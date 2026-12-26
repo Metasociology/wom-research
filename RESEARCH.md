@@ -1,4 +1,4 @@
-# wom-research · 연구 기록 / Research log · 2026-12-26
+# wom-research · 연구 기록 / Research log · 2026-12-27
 
 [한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
@@ -97,6 +97,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 보조 세션 없이 세 차례 독립 검토했다. 1차 지적 14건과 2차 보완 사항 7건의 반영을 후속 검토에서 확인했다. 2차에 원문이나 해당 지면을 직접 본 범위는 34건 중 27건이다. H06·H11·H17·H19·H32·H33·H34의 본문 확인은 보류했다. H34는 부록만, H31은 일부 지면만 확인했다. 3차에는 H20의 방법과 결과, H02·H05·H15의 표를 다시 확인했다.
 
 마지막 검토 뒤 Codex가 H20 저자 보고와 인쇄식으로 계산한 결과를 분리하고, 입력 사례 7개와 H29의 결측 처리 차이를 보완했다. 33개 규칙을 여덟 언어에서 각각 1,171건씩 검사했다. Rattle 실행 기록을 대조하고 Rust 호환 부분과 Lean 증명을 다시 실행했다. 수정본과 번역은 자체 검사만 마쳤다. 사람의 학술 검토와 번역 감수는 아직 없다.
+
+<a name="ko-09"></a>
+
+### 09 · [인용 분포와 관찰 기간](references/citation-opportunities/README.md) · 2026-12-27
+
+연구자가 시기와 문헌 접근 조건을 구분하자고 제안했다. OpenAI Codex(모델 gpt-6.3-astra, 추론 ultra) 연구 담당이 원전을 대조하고 가상 예시와 다섯 언어 해설을 작성·번역했다. 논문 쌍을 유형별로 나눠 식을 유도하고, 길이 1–5에 각 원소가 0–4인 순서 있는 정수 벡터 중 합이 양수인 3,900개로 계산을 확인했다. 같은 설정의 OpenAI Codex 통합 담당은 공개 범위 조율과 통합 검사를 맡았다.
+
+Anthropic Claude Code 2.1.358(모델 claude-opus-5-6, 추론 high)의 같은 검토자가 두 차례 독립 검토했다. CN-04에서 계산과 원전 일부, 다섯 언어의 뜻을 대조했다. CN-04.1에서 기존 지적 6건의 해결을 확인하고 표와 식을 별도 계산으로 재현했으며 네 문헌의 관련 지면과 번역을 다시 확인했다. 두 번째 검토에서 해석과 근거 표시에 추가 수정을 요청했다.
+
+공개용 CN-04.2에서는 연구 담당이 초고의 두 주석과 총수의 증가 속도를 보완하고 원전 보고와 해석을 분리했다. 이번 수정·번역과 공개 파일 구성은 Codex가 자체 검사했다. 이 최종 변경에 대한 별도 AI 검토와 사람의 학술·번역 감수는 없었다. 원자료 재추정과 연구 프로그램 구현은 범위 밖이다.
 
 <a name="ko-transfer"></a>
 
@@ -204,6 +214,16 @@ One reviewer conducted three rounds without supporting sessions. Follow-up revie
 
 After the last review, Codex separated the tests reported in H20 from calculations using the printed formula, added seven input cases and documented different treatments of missing values in H29. Each of the eight languages was tested on 1,171 cases across 33 rules. Stored Rattle runs were checked and the Rust-compatible subset and Lean proofs rerun. The revisions and translations received internal checks only. No human scholarly or translation review is on record.
 
+<a name="en-09"></a>
+
+### 09 · [Citation distributions and observation windows](references/citation-opportunities/README.en.md) · 2026-12-27
+
+The researcher proposed distinguishing historical periods and conditions of access to the literature. The research lead, OpenAI Codex (model gpt-6.3-astra, reasoning effort ultra), compared the sources, devised the hypothetical example and wrote and translated the five versions. It derived the identity by grouping pairs of papers and checked the calculation on all 3,900 ordered integer vectors of lengths 1–5 with entries from 0 to 4 and a positive sum. The integration lead, also OpenAI Codex with the same settings, was responsible for coordinating publication scope and integrated checks.
+
+The same AI reviewer, Anthropic Claude Code 2.1.358 (model claude-opus-5-6, reasoning effort high), conducted both independent reviews. For CN-04 the reviewer checked the calculations, selected primary evidence and meaning across the five languages. For CN-04.1 the reviewer confirmed that all six earlier issues were resolved, reproduced the table and identity with separate calculations, revisited the relevant passages in the four sources, checked the translations and requested further changes to the interpretation and attribution.
+
+For the public version CN-04.2 the research lead clarified both draft notes and the rates of growth and separated the source findings from our interpretation. Codex checked its revisions, translations and preparation of the public files. The final changes have had no further independent AI review. Human scholarly and translation reviews have not been carried out. Re-estimation from the original data and research software implementation are outside the scope.
+
 <a name="en-transfer"></a>
 
 ### Repository transfer · 2026-12-26
@@ -309,6 +329,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 補助セッションを使わず、独立した立場から3回検証した。第1回の指摘14件と第2回の指摘7件への対応を、その後の検証で確認した。第2回に検証者が本文または該当箇所を直接確認したのは34件中27件である。H06・H11・H17・H19・H32・H33・H34の本文は未確認で、H34は付録のみ、H31は一部のページのみを確認した。第3回にはH20の方法と結果、H02・H05・H15の表を再確認した。
 
 最終検証後、CodexはH20で著者が報告した検定結果と掲載式による計算を区別し、入力例を7件追加して、H29での欠測の扱いの違いを明記した。33の規則について8言語で各1,171件を検証した。Rattleの実行記録を照合し、Rust互換部分とLeanの証明を再実行した。修正と翻訳は内部で確認した。人による学術的な査読と翻訳監修はまだ行われていない。
+
+<a name="ja-09"></a>
+
+### 09 · [被引用数の分布と観察期間](references/citation-opportunities/README.ja.md) · 2026-12-27
+
+研究者が時期と文献へのアクセス条件を区別することを提案した。研究担当の OpenAI Codex（モデル gpt-6.3-astra、推論レベル ultra）が原典を照合し、仮想例の作成と5言語の執筆・翻訳を担当した。論文の対を種類別に分けて式を導き、長さ1–5、各要素が0–4で総和が正となる整数ベクトルについて、順序の異なるものを区別して全3,900通りの計算を確認した。同じ設定の OpenAI Codex の統合担当が公開範囲の調整と全体の検査を担当した。
+
+Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high）による独立した検討は、2回とも同じAIが担当した。初回の CN-04 では計算、原典の一部、5言語の意味の一致を確認した。2回目の CN-04.1 では当初の指摘6件の解消を確認し、別の計算で表と式を再現した。さらに4文献の該当箇所と翻訳を再確認し、解釈と出典の示し方について修正を求めた。
+
+公開用の CN-04.2 では研究担当が草稿の二つの注と総数の伸び率の説明を補い、原典の報告と私たちの解釈を分けた。今回の修正・翻訳と公開ファイルの構成は Codex が自己点検した。この最終変更について他のAIによる追加の検討は受けていない。人による学術的な検討と翻訳の監修もまだ受けていない。原データからの再推定と研究用ソフトウェアの実装は対象外である。
 
 <a name="ja-transfer"></a>
 
@@ -416,6 +446,16 @@ La revisión independiente se realizó en tres rondas sin sesiones auxiliares. E
 
 Tras la última revisión, Codex distinguió las pruebas descritas por los autores de H20 de los cálculos con la fórmula impresa, añadió siete casos y documentó las diferencias en el tratamiento de los datos faltantes en H29. Se probaron 33 reglas con 1.171 casos en cada uno de los ocho lenguajes. Se cotejaron las ejecuciones guardadas de Rattle y se volvieron a ejecutar el subconjunto compatible con Rust y las demostraciones de Lean. Las correcciones y traducciones solo pasaron comprobaciones internas. No consta una revisión académica ni lingüística por especialistas humanos.
 
+<a name="es-09"></a>
+
+### 09 · [Distribución de las citas y periodos de observación](references/citation-opportunities/README.es.md) · 2026-12-27
+
+Quien planteó la investigación propuso distinguir las épocas y las condiciones de acceso a las publicaciones. OpenAI Codex (modelo gpt-6.3-astra, nivel de razonamiento ultra) se encargó de cotejar las fuentes, elaborar el ejemplo hipotético y redactar y traducir las cinco versiones. Dedujo la igualdad agrupando los pares de artículos y comprobó el cálculo con los 3.900 vectores ordenados de enteros de longitud 1–5 con elementos de 0 a 4 y suma positiva. La coordinación del alcance de la publicación y las comprobaciones de conjunto correspondieron a OpenAI Codex en su función de integración, con la misma configuración.
+
+Las dos revisiones independientes estuvieron a cargo del mismo revisor de IA, Anthropic Claude Code 2.1.358 (modelo claude-opus-5-6, nivel de razonamiento high). En CN-04 comprobó los cálculos, una selección de fuentes primarias y la correspondencia de sentido en las cinco lenguas. En CN-04.1 confirmó que se habían resuelto las seis observaciones iniciales, reprodujo la tabla y la igualdad con cálculos propios, volvió a cotejar los pasajes pertinentes de las cuatro obras y las traducciones, y pidió cambios adicionales en la interpretación y la atribución.
+
+Para la versión pública CN-04.2, Codex aclaró las dos notas del borrador y los ritmos de crecimiento, y separó los resultados de las fuentes de nuestra interpretación. Codex verificó sus propias correcciones, traducciones y la preparación de los archivos públicos. Estos cambios finales no han pasado por otra revisión independiente de IA. Aún no se han realizado la revisión académica ni la de las traducciones por personas. El trabajo no abarca la reestimación con los datos originales ni la implementación de programas de investigación.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -521,6 +561,16 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 A revisão independente ocorreu em três rodadas, sem sessões auxiliares. Nas rodadas seguintes, confirmou-se o atendimento às 14 observações da primeira e às sete da segunda. Na segunda, foram consultados diretamente os textos ou as páginas pertinentes de 27 das 34 obras. Ficou pendente a conferência do corpo do texto de H06, H11, H17, H19, H32, H33 e H34. De H34, conferiu-se apenas o apêndice e, de H31, algumas páginas. Na terceira, foram reexaminados os métodos e resultados de H20 e as tabelas de H02, H05 e H15.
 
 Após a última revisão, o Codex separou os testes relatados pelos autores de H20 dos cálculos com a fórmula impressa, acrescentou sete casos e documentou as diferenças no tratamento dos dados ausentes em H29. Foram testadas 33 regras com 1.171 casos em cada uma das oito linguagens. Conferiram-se as execuções salvas de Rattle e executaram-se novamente o subconjunto compatível com Rust e as provas em Lean. As correções e traduções passaram apenas por verificações internas. Não há registro de revisão acadêmica ou linguística por especialistas humanos.
+
+<a name="pt-br-09"></a>
+
+### 09 · [Distribuição das citações e períodos de observação](references/citation-opportunities/README.pt-BR.md) · 2026-12-27
+
+Quem formulou a pesquisa propôs distinguir épocas e condições de acesso às publicações. O OpenAI Codex (modelo gpt-6.3-astra, nível de raciocínio ultra) ficou responsável por conferir as fontes, elaborar o exemplo hipotético, redigir e traduzir as cinco versões. Deduziu a igualdade agrupando os pares de artigos e conferiu o cálculo com todos os 3.900 vetores ordenados de números inteiros de comprimento 1–5, com elementos de 0 a 4 e soma positiva. Na função de integração, o OpenAI Codex, com a mesma configuração, ficou responsável por coordenar o escopo da publicação e as verificações de conjunto.
+
+O mesmo revisor de IA, Anthropic Claude Code 2.1.358 (modelo claude-opus-5-6, nível de raciocínio high), fez as duas revisões independentes. Na versão CN-04, conferiu os cálculos, uma seleção de fontes primárias e a equivalência de sentido nos cinco idiomas. Na CN-04.1, confirmou a resolução dos seis pontos iniciais, reproduziu a tabela e a igualdade com cálculos próprios, voltou a conferir os trechos pertinentes das quatro obras e as traduções e pediu novos ajustes na interpretação e na atribuição das conclusões.
+
+Na versão pública CN-04.2, o Codex esclareceu as duas notas da versão preliminar e as taxas de crescimento e separou os resultados das fontes da nossa interpretação. O Codex verificou as próprias correções, as traduções e a preparação dos arquivos públicos. Essas mudanças finais não passaram por outra revisão independente de IA. A revisão acadêmica e a revisão das traduções por pessoas ainda não foram realizadas. A reestimação com os dados originais e a implementação de programas de pesquisa estão fora do escopo.
 
 <a name="pt-br-transfer"></a>
 

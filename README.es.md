@@ -8,6 +8,7 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [Distribución de las citas y periodos de observación](references/citation-opportunities/README.es.md) · [09](RESEARCH.md#es-09)
 - [Relaciones sociales y salud](references/health-networks/README.es.md) · [34 obras y casos de prueba](references/health-networks/STUDIES.es.md) · [08](RESEARCH.md#es-08)
 - [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
 - [Argumentos y contraejemplos ejecutables](references/social-capital/studies/claims/README.es.md)
@@ -37,6 +38,7 @@ La distribución de las tareas de implementación y revisión varió según la v
 - [02–08](RESEARCH.md#es-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (solo cierre y traspaso)
 - [05–08](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [09](RESEARCH.md#es-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
 - [Traslado del repositorio](RESEARCH.md#es-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 Para citar un resultado, consulte la obra original y sus correcciones. Para citar el código, indique el identificador del commit y el del caso.

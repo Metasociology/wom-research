@@ -8,6 +8,7 @@ wom-research compares how programming languages express claims in the social sci
 
 ## Research materials
 
+- [Citation distributions and observation windows](references/citation-opportunities/README.en.md) · [09](RESEARCH.md#en-09)
 - [Social relationships and health](references/health-networks/README.en.md) · [34 works and test cases](references/health-networks/STUDIES.en.md) · [08](RESEARCH.md#en-08)
 - [Measurement and inference in social networks](references/social-capital/README.en.md)
 - [Arguments and executable counterexamples](references/social-capital/studies/claims/README.en.md)
@@ -37,6 +38,7 @@ Implementation and review responsibilities changed across revisions.
 - [02–08](RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (handoff only)
 - [05–08](RESEARCH.md#en-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [09](RESEARCH.md#en-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
 - [Repository transfer](RESEARCH.md#en-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 For substantive claims, consult the original work and any corrections. For code, cite the commit and case ID.

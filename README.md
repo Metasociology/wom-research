@@ -8,6 +8,7 @@ wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 �
 
 ## 연구 자료
 
+- [인용 분포와 관찰 기간](references/citation-opportunities/README.md) · [09](RESEARCH.md#ko-09)
 - [사회적 관계와 건강](references/health-networks/README.md) · [문헌 34건과 검증 사례](references/health-networks/STUDIES.md) · [08](RESEARCH.md#ko-08)
 - [사회연결망의 측정과 추론](references/social-capital/README.md)
 - [논문의 주장과 실행 가능한 반례](references/social-capital/studies/claims/README.md)
@@ -37,6 +38,7 @@ python -B references/social-capital/studies/claims/check.py
 - [02–08](RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (중단·정리만)
 - [05–08](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [09](RESEARCH.md#ko-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
 - [저장소 이전](RESEARCH.md#ko-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 문헌을 인용할 때는 원저작과 정정을 함께 확인하세요. 코드를 인용할 때는 사용한 커밋과 사례 ID를 명시합니다.

@@ -8,6 +8,7 @@ wom-researchは、社会科学の文献に示された主張を前提条件や�
 
 ## 研究資料
 
+- [被引用数の分布と観察期間](references/citation-opportunities/README.ja.md) · [09](RESEARCH.md#ja-09)
 - [社会関係と健康](references/health-networks/README.ja.md) · [文献34件と検証例](references/health-networks/STUDIES.ja.md) · [08](RESEARCH.md#ja-08)
 - [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
 - [論文の主張と実行可能な反例](references/social-capital/studies/claims/README.ja.md)
@@ -37,6 +38,7 @@ python -B references/social-capital/studies/claims/check.py
 - [02–08](RESEARCH.md#ja-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 - [05](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (中断・引き継ぎのみ)
 - [05–08](RESEARCH.md#ja-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [09](RESEARCH.md#ja-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
 - [リポジトリの移行](RESEARCH.md#ja-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 研究上の主張を引用する際は、原著と訂正の有無を確認してください。コードの引用にはコミットと事例IDを明記してください。
