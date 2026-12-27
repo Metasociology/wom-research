@@ -1,0 +1,57 @@
+{
+  "version": "FC01.3",
+  "prior": [
+    "C3",
+    "FC01.1",
+    "C9"
+  ],
+  "change": "State the inferred team size, chance baseline and residual-variation requirement. Distinguish paper-level pooling from the sign within a field.",
+  "method": "check.py",
+  "sources": {
+    "J": "https://doi.org/10.1371/journal.pone.0251176",
+    "D": "https://doi.org/10.17026/dans-z72-4qp3"
+  },
+  "claims": [
+    {
+      "id": "FC-Q",
+      "source": "J",
+      "locator": "sec009–010, sec013 paragraph 2, Table 1",
+      "condition": "C equals team size minus one. Distinct sortable names, equiprobable orders, rounded size summaries with divisor n or n minus one.",
+      "unit": "minimum and maximum expected percentage in the reference model to four decimals",
+      "example": "reference model",
+      "expected": [
+        "30.7421",
+        "30.7652"
+      ],
+      "unknown": "actual intentions and underlying coding"
+    },
+    {
+      "id": "FC-P",
+      "source": "J",
+      "locator": "sec013 paragraphs 2, 4–5, Tables 1–2",
+      "condition": "Same equally weighted rows, complete partition into four fields, positive residual variances, half-unit rounding.",
+      "unit": "plug-in residual correlation then strict lower and upper bounds",
+      "example": "calculation from reported summaries",
+      "expected": [
+        "-0.312315",
+        "-0.314",
+        "-0.311"
+      ],
+      "unknown": "exact unrounded correlation, joint year adjustment"
+    },
+    {
+      "id": "FC-W",
+      "source": "J",
+      "locator": "Table 1 selected summaries, Table 2 correlations among six variables",
+      "condition": "Two nonnegative integer constructions preserving selected rounded summaries. No observed row assignments.",
+      "unit": "within-accounting correlation in I and II, then pooled residual correlation in both",
+      "example": "synthetic",
+      "expected": [
+        "+0.04364",
+        "-0.16462",
+        "-0.31232433"
+      ],
+      "unknown": "actual sign in accounting and causal effects of ordering rules"
+    }
+  ]
+}

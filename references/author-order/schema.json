@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "FC01.3"
+    },
+    "prior": {
+      "const": [
+        "C3",
+        "FC01.1",
+        "C9"
+      ]
+    },
+    "change": {
+      "const": "State the inferred team size, chance baseline and residual-variation requirement. Distinguish paper-level pooling from the sign within a field."
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "J": "https://doi.org/10.1371/journal.pone.0251176",
+        "D": "https://doi.org/10.17026/dans-z72-4qp3"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "FC-Q"
+                },
+                "example": {
+                  "const": "reference model"
+                },
+                "expected": {
+                  "const": [
+                    "30.7421",
+                    "30.7652"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "FC-P"
+                },
+                "example": {
+                  "const": "calculation from reported summaries"
+                },
+                "expected": {
+                  "const": [
+                    "-0.312315",
+                    "-0.314",
+                    "-0.311"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "FC-W"
+                },
+                "example": {
+                  "const": "synthetic"
+                },
+                "expected": {
+                  "const": [
+                    "+0.04364",
+                    "-0.16462",
+                    "-0.31232433"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "items": false
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "required": [
+        "id",
+        "source",
+        "locator",
+        "condition",
+        "unit",
+        "example",
+        "expected",
+        "unknown"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "const": "J"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "example": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unknown": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

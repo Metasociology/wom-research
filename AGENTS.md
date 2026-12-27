@@ -35,3 +35,7 @@ Read [EC01.2](references/editor-comments/README.en.md), its [index](references/e
 ## Citation requests in peer review
 
 Use [RC01.3](references/citation-requests/README.en.md), its [index](references/citation-requests/claims.json) and [schema](references/citation-requests/schema.json). Run `python -B references/citation-requests/check.py` and `node references/citation-requests/crosscheck.mjs` for CR-U, CR-S and CR-M. Keep S minus I, reports, requests and manuscripts distinct. Python rejects invalid budgets and zero denominators. The change limits are hypothetical and do not estimate the number of errors.
+
+## Alphabetical order and team size
+
+Read [FC01.3](references/author-order/README.en.md), its [index](references/author-order/claims.json) and [schema](references/author-order/schema.json). Run `python -B references/author-order/check.py` and `node references/author-order/crosscheck.mjs`. FC-Q assumes distinct ranks and uniform permutations. FC-P requires a single complete partition and positive residual variances. FC-W uses synthetic counts. A negative pooled correlation does not determine each field's sign. The checks reject a negative cell and a constant residual. The original article and data deposit have distinct citations.

@@ -144,6 +144,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 정정, 계산, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 CR01.1과 RC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 원전과 계산을 검토했다. RC01.3는 요청 단위와 원고 단위, 변경 한도와 누락의 방향을 함께 명시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
 
+<a name="ko-14"></a>
+
+### 14 · [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.md) · 2026-12-27
+
+**FC01.3** · 네 분야를 합친 잔차 상관의 범위와 특정 분야 안에서 부호가 달라지는 예를 확인했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 표, 구현, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex가 FC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 분석을 검토했다. FC01.3는 팀 크기 해석과 우연 정렬 범위, 잔차 변동 조건을 함께 제시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -295,6 +303,14 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked t
 **RC01.3** · We checked when denominator and classification changes can reverse the gap in incorporation of requested citations.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, designed hypothetical changes, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked CR01.1 and RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and calculations. RC01.3 specifies the request and manuscript units, change limits and direction of missed incorporations together. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.
+
+<a name="en-14"></a>
+
+### 14 · [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.en.md) · 2026-12-27
+
+**FC01.3** · We checked bounds on the pooled residual correlation and a sign reversal within one field.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, constructed examples, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. FC01.3 combines the team size interpretation, chance range and residual variation condition. The separate Codex check for this version covers the five texts, evidence links and code. There has been no human academic or translation review.
 
 <a name="en-transfer"></a>
 
@@ -448,6 +464,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想訂正、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがCR01.1とRC01.1を検算した。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の原典分析と計算を検証した。RC01.3で要請と原稿の単位、変更の上限と見落としの方向を併記した。今回の別のCodexによる照合範囲は5言語の解説、根拠への対応とコードである。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-14"></a>
+
+### 14 · [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · 2026-12-27
+
+**FC01.3** · 4分野をまとめた残差相関の範囲と、特定分野内で符号が変わる例を検証した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想表の作成、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがFC01.1を検算した。Anthropic Claude Code `claude-opus-5-6`（high）は先行分析を検証した。FC01.3はチーム規模の解釈、偶然の整列の範囲、残差の変動条件を併記した。今回の別のCodexによる照合範囲は5言語、根拠との対応、コードである。人による学術面・翻訳の監修は未実施である。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -600,6 +624,14 @@ La persona responsable fijó la dirección de la investigación. OpenAI Codex `g
 
 La persona responsable definió la dirección de la investigación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, diseñó las correcciones hipotéticas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó CR01.1 y RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis previo de la fuente y los cálculos. RC01.3 precisa las unidades de solicitud y manuscrito, los límites de cambios y la dirección de las omisiones. La comprobación separada de Codex abarca los cinco textos, los vínculos a las fuentes y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-14"></a>
+
+### 14 · [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · 2026-12-27
+
+**FC01.3** · Comprobamos las cotas de la correlación residual conjunta y un cambio de signo dentro de un campo.
+
+La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, construyó las tablas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior. FC01.3 reúne la interpretación del tamaño del equipo, el intervalo bajo azar y la condición de variación residual. La revisión separada de Codex abarca los cinco textos, los vínculos a las fuentes y el código. No ha habido revisión académica ni lingüística humana.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -751,6 +783,14 @@ A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-ast
 **RC01.3** · Conferimos quando mudanças de denominador ou classificação podem inverter a diferença de incorporação de citações solicitadas.
 
 A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, elaborou correções hipotéticas, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou CR01.1 e RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior da fonte e os cálculos. RC01.3 esclarece as unidades de pedido e manuscrito, os limites de alterações e a direção das omissões. A verificação separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-14"></a>
+
+### 14 · [As equipes que assinam em ordem alfabética são menores dentro da mesma área?](references/author-order/README.pt-BR.md) · 2026-12-27
+
+**FC01.3** · Conferimos os limites da correlação residual conjunta e uma inversão de sinal dentro de uma área.
+
+A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, construiu as tabelas, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior. FC01.3 reúne a interpretação do tamanho da equipe, o intervalo sob ordenação aleatória e a condição de variação residual. A revisão separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
 
 <a name="pt-br-transfer"></a>
 

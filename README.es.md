@@ -8,6 +8,7 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [14](RESEARCH.md#es-14)
 - [¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?](references/citation-requests/README.es.md) · [13](RESEARCH.md#es-13)
 - [¿Significa un campo confidencial en blanco que los comentarios coinciden?](references/editor-comments/README.es.md) · [12](RESEARCH.md#es-12)
 - [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · [11](RESEARCH.md#es-11)
