@@ -128,6 +128,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조·계산·반례·다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 PV01.1의 표와 계산을 대조했고 Anthropic Claude Code `claude-opus-5-6` (high)가 앞선 원전·가상 사례를 검토했다. PV01.2는 검정 표기의 불일치, 제외군, 인용 누락의 방향과 인지 단위를 명시했다. 이번 별도 Codex 대조 범위는 다섯 언어와 근거·코드의 연결이다. 사람의 학술·번역 감수는 없었다.
 
+<a name="ko-12"></a>
+
+### 12 · [편집자 전용란이 비어 있으면 두 의견이 일치한 것인가?](references/editor-comments/README.md) · 2026-12-27
+
+**EC01.2** · 전용란 사용률의 분모와 공란 처리에 따른 내용 일치율을 구분하고, 원고 수의 경계를 가상 배치로 검산했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조·가상 배치·코드·다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 EC01.1의 집계와 경계를 확인했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 계산과 원전을 검토했다. EC01.2는 분류 단계와 표시값 차이를 본문에 반영했다. 이번 별도 Codex 대조 범위는 다섯 전문과 근거·코드다. 사람의 학술·번역 감수는 받지 않았다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -263,6 +271,14 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked t
 **PV01.2** · Composition among accepted papers, acceptance rates among submissions and recognition before scoring are distinct observations. We varied denominators and the placement of recognition flags to check interpretations.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, calculated examples, designed counterexamples, drafted all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the tables and calculations in PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and examples. PV01.2 clarifies conflicting test descriptions, exclusions, the direction of omission bias and the unit of recognition. The separate Codex check of this version covers the five texts and links to evidence and code. No human academic or translation review has been performed.
+
+<a name="en-12"></a>
+
+### 12 · [Does a blank confidential field mean that comments agree?](references/editor-comments/README.en.md) · 2026-12-27
+
+**EC01.2** · We separate denominators for field use from the treatment of blanks in content agreement and test manuscript bounds with synthetic assignments.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the article, designed synthetic assignments, implemented the programs, wrote all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the counts and bounds in EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier calculations and source analysis. EC01.2 incorporates the coding stages and the discrepancy in printed percentages. The separate Codex check for this version covers the five texts, evidence and code. No human academic or translation review has been performed.
 
 <a name="en-transfer"></a>
 
@@ -400,6 +416,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、計算、反例の設計、5言語の執筆と自己検査を担当した。同じ設定の別のCodexが先行版PV01.1の表と計算を照合し、Anthropic Claude Code `claude-opus-5-6`（high）が先行版の原典分析と仮想例を検証した。PV01.2で検定の記載の食い違い、除外群、引用漏れによる偏りの方向、認知の単位を明記した。今回の別のCodexによる照合範囲は5言語の解説と根拠・コードへの対応である。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-12"></a>
+
+### 12 · [編集者専用欄が空白なら意見は一致したといえるか](references/editor-comments/README.ja.md) · 2026-12-27
+
+**EC01.2** · 専用欄の使用率の分母と内容の一致率における空欄の扱いを区別し、原稿数の境界を仮想配置で検算した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想配置の作成、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがEC01.1の集計と境界を検証した。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の計算と原典分析を検証した。EC01.2で分類手順と表示値の違いを本文に反映した。今回の別のCodexによる照合範囲は5言語の解説、根拠、コードである。人による学術面・翻訳の監修は未実施である。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -536,6 +560,14 @@ La dirección de la investigación fue definida por la persona responsable del e
 
 La persona responsable de la investigación fijó la dirección. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó las fuentes, calculó los ejemplos, diseñó los contraejemplos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes comprobó las tablas y los cálculos de PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis previo de las fuentes y los ejemplos. PV01.2 precisa las discrepancias en las pruebas, las exclusiones, la dirección del sesgo por omisión de citas y la unidad de percepción. La comprobación separada de Codex para esta versión abarca los cinco textos y la conexión con las fuentes y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-12"></a>
+
+### 12 · [¿Significa un campo confidencial en blanco que los comentarios coinciden?](references/editor-comments/README.es.md) · 2026-12-27
+
+**EC01.2** · Distinguimos los denominadores del uso del campo y el tratamiento de los blancos en la concordancia del contenido. Verificamos los límites del número de manuscritos con asignaciones simuladas.
+
+La persona responsable fijó la dirección de la investigación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó el artículo, diseñó las asignaciones simuladas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó los recuentos y límites de EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó los cálculos y el análisis previo de la fuente. EC01.2 incorpora las etapas de codificación y la discrepancia en los porcentajes publicados. La comprobación separada de Codex abarca los cinco textos, la evidencia y el código. No ha habido revisión académica ni lingüística humana.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -671,6 +703,14 @@ A pessoa responsável pela pesquisa definiu a direção do estudo. OpenAI Codex 
 **PV01.2** · A composição dos trabalhos aceitos, a taxa de aceitação entre as submissões e a percepção antes da avaliação são observações distintas. Variamos os denominadores e os casos de percepção para verificar as interpretações.
 
 A pessoa responsável pela pesquisa definiu a direção. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu as fontes, calculou os exemplos, elaborou os contraexemplos, redigiu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações conferiu as tabelas e os cálculos de PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior das fontes e os exemplos. PV01.2 esclarece as divergências nos testes, as exclusões, a direção do viés por omissão de citações e a unidade de percepção. A verificação separada do Codex nesta versão abrange os cinco textos e a ligação com as fontes e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-12"></a>
+
+### 12 · [Um campo confidencial em branco significa que os comentários concordam?](references/editor-comments/README.pt-BR.md) · 2026-12-27
+
+**EC01.2** · Distinguimos os denominadores de uso do campo e o tratamento dos campos em branco na concordância de conteúdo. Conferimos os limites do número de manuscritos com distribuições simuladas.
+
+A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu o artigo, elaborou as distribuições simuladas, implementou os programas, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações conferiu as contagens e os limites de EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou os cálculos e a análise anterior da fonte. EC01.2 incorpora as etapas de codificação e a divergência nos percentuais publicados. A verificação separada do Codex abrange os cinco textos, a evidência e o código. Não houve revisão acadêmica ou linguística humana.
 
 <a name="pt-br-transfer"></a>
 

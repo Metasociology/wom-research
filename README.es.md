@@ -8,6 +8,7 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [¿Significa un campo confidencial en blanco que los comentarios coinciden?](references/editor-comments/README.es.md) · [12](RESEARCH.md#es-12)
 - [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · [11](RESEARCH.md#es-11)
 - [¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?](references/citation-networks/README.es.md) · [10](RESEARCH.md#es-10)
 - [Distribución de las citas y periodos de observación](references/citation-opportunities/README.es.md) · [09](RESEARCH.md#es-09)

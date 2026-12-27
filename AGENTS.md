@@ -27,3 +27,7 @@ Start with the [study](references/citation-networks/README.en.md), [claims](refe
 ## Prestige and peer review
 
 Use [PV01.2](references/prestige-review/README.en.md) and its [claim index](references/prestige-review/claims.json) and [schema](references/prestige-review/schema.json). Run `python -B references/prestige-review/check.py` and `node references/prestige-review/crosscheck.mjs`. The independent check reports PV-A PV-B PV-C OK. Python also tests invalid counts, flags and scores. Keep recognition events distinct from people. All assignments and scores in these examples are synthetic.
+
+## Confidential reviewer comments
+
+Read [EC01.2](references/editor-comments/README.en.md), its [index](references/editor-comments/claims.json) and [schema](references/editor-comments/schema.json). Run `python -B references/editor-comments/check.py` and `node references/editor-comments/crosscheck.mjs` for EC-U, EC-C and EC-M. The bounds are attainable under the stated margins. The two assignments are synthetic. The Python checks reject infeasible counts and categories. Do not equate a blank field with an observed second text or a recommendation with a decision.

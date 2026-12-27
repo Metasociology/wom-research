@@ -1,0 +1,51 @@
+{
+  "version": "EC01.2",
+  "prior": "EC01.1",
+  "change": "Separate the three coding stages and the printed and rounded shares. Retain the original bounds.",
+  "method": "check.py",
+  "sources": {
+    "E": "https://doi.org/10.1371/journal.pone.0260558"
+  },
+  "claims": [
+    {
+      "id": "EC-U",
+      "source": "E",
+      "locator": "sec011–013, Tables 1–2",
+      "condition": "New submissions only. Count each report and each distinct reviewer separately.",
+      "unit": "reports with comments, reviewers ever using the field, rounded percentage of manuscripts with one report",
+      "example": "reported margins",
+      "expected": [
+        "176/358",
+        "136/233",
+        "14.9"
+      ],
+      "unknown": "reason for printed 14.8"
+    },
+    {
+      "id": "EC-C",
+      "source": "E",
+      "locator": "sec011 and sec018, Table 2",
+      "condition": "Reports recommending rejection, count blank fields as agreement or exclude them",
+      "unit": "agreement in content, first with and then without blanks",
+      "example": "conditional",
+      "expected": [
+        "69/86",
+        "31/48"
+      ],
+      "unknown": "information transmitted to authors"
+    },
+    {
+      "id": "EC-M",
+      "source": "E",
+      "locator": "sec012–013, Tables 1–2",
+      "condition": "Fixed type, status, workload and reviewer margins. At least one report with a comment.",
+      "unit": "lower and upper counts of manuscripts",
+      "example": "synthetic",
+      "expected": [
+        "65",
+        "162"
+      ],
+      "unknown": "actual number of manuscripts with comments"
+    }
+  ]
+}

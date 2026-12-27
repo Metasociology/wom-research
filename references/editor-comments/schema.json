@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "version": {
+      "const": "EC01.2"
+    },
+    "prior": {
+      "const": "EC01.1"
+    },
+    "change": {
+      "const": "Separate the three coding stages and the printed and rounded shares. Retain the original bounds."
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "E": "https://doi.org/10.1371/journal.pone.0260558"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "locator",
+          "condition",
+          "unit",
+          "example",
+          "expected",
+          "unknown"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "EC-U",
+              "EC-C",
+              "EC-M"
+            ]
+          },
+          "source": {
+            "const": "E"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "enum": [
+              "reported margins",
+              "conditional",
+              "synthetic"
+            ]
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9]+([./][0-9]+)?$"
+            }
+          },
+          "unknown": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "EC-U"
+              },
+              "example": {
+                "const": "reported margins"
+              },
+              "expected": {
+                "minItems": 3,
+                "maxItems": 3
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "EC-C"
+              },
+              "example": {
+                "const": "conditional"
+              },
+              "expected": {
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "EC-M"
+              },
+              "example": {
+                "const": "synthetic"
+              },
+              "expected": {
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}
