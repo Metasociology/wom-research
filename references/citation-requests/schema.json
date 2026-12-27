@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "version": {
+      "const": "RC01.3"
+    },
+    "prior": {
+      "const": [
+        "CR01.1",
+        "RC01.1",
+        "RC01.I03.1",
+        "DC01.1"
+      ]
+    },
+    "change": {
+      "const": "Clarify what counted as a request, report eligibility and separate manuscript counts for S and I. The computations are unchanged from RC01.2."
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "I": "https://doi.org/10.1371/journal.pone.0237804"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "locator",
+          "condition",
+          "unit",
+          "example",
+          "expected",
+          "unknown"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "CR-U",
+              "CR-S",
+              "CR-M"
+            ]
+          },
+          "source": {
+            "const": "I"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "enum": [
+              "reported margins",
+              "synthetic"
+            ]
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+            }
+          },
+          "unknown": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "CR-U"
+              },
+              "example": {
+                "const": "reported margins"
+              },
+              "expected": {
+                "minItems": 4,
+                "maxItems": 4
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "CR-S"
+              },
+              "example": {
+                "const": "synthetic"
+              },
+              "expected": {
+                "minItems": 4,
+                "maxItems": 4
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "CR-M"
+              },
+              "example": {
+                "const": "synthetic"
+              },
+              "expected": {
+                "minItems": 3,
+                "maxItems": 3
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}

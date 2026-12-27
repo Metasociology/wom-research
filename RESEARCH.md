@@ -136,6 +136,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조·가상 배치·코드·다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 EC01.1의 집계와 경계를 확인했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 계산과 원전을 검토했다. EC01.2는 분류 단계와 표시값 차이를 본문에 반영했다. 이번 별도 Codex 대조 범위는 다섯 전문과 근거·코드다. 사람의 학술·번역 감수는 받지 않았다.
 
+<a name="ko-13"></a>
+
+### 13 · [심사자의 저작을 인용해 달라는 요청은 더 자주 반영되는가?](references/citation-requests/README.md) · 2026-12-27
+
+**RC01.3** · 인용 요청의 반영률 차이가 분모와 분류 변경에 따라 언제 반전되는지 확인했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 정정, 계산, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 CR01.1과 RC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 원전과 계산을 검토했다. RC01.3는 요청 단위와 원고 단위, 변경 한도와 누락의 방향을 함께 명시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -279,6 +287,14 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared 
 **EC01.2** · We separate denominators for field use from the treatment of blanks in content agreement and test manuscript bounds with synthetic assignments.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the article, designed synthetic assignments, implemented the programs, wrote all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the counts and bounds in EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier calculations and source analysis. EC01.2 incorporates the coding stages and the discrepancy in printed percentages. The separate Codex check for this version covers the five texts, evidence and code. No human academic or translation review has been performed.
+
+<a name="en-13"></a>
+
+### 13 · [Are requests to cite the reviewer’s own work incorporated more often?](references/citation-requests/README.en.md) · 2026-12-27
+
+**RC01.3** · We checked when denominator and classification changes can reverse the gap in incorporation of requested citations.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, designed hypothetical changes, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked CR01.1 and RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and calculations. RC01.3 specifies the request and manuscript units, change limits and direction of missed incorporations together. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.
 
 <a name="en-transfer"></a>
 
@@ -424,6 +440,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想配置の作成、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがEC01.1の集計と境界を検証した。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の計算と原典分析を検証した。EC01.2で分類手順と表示値の違いを本文に反映した。今回の別のCodexによる照合範囲は5言語の解説、根拠、コードである。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-13"></a>
+
+### 13 · [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · 2026-12-27
+
+**RC01.3** · 分母や分類が変わると引用要請の反映率の差が逆転する条件を検証した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想訂正、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがCR01.1とRC01.1を検算した。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の原典分析と計算を検証した。RC01.3で要請と原稿の単位、変更の上限と見落としの方向を併記した。今回の別のCodexによる照合範囲は5言語の解説、根拠への対応とコードである。人による学術面・翻訳の監修は未実施である。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -568,6 +592,14 @@ La persona responsable de la investigación fijó la dirección. OpenAI Codex `g
 
 La persona responsable fijó la dirección de la investigación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó el artículo, diseñó las asignaciones simuladas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó los recuentos y límites de EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó los cálculos y el análisis previo de la fuente. EC01.2 incorpora las etapas de codificación y la discrepancia en los porcentajes publicados. La comprobación separada de Codex abarca los cinco textos, la evidencia y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-13"></a>
+
+### 13 · [¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?](references/citation-requests/README.es.md) · 2026-12-27
+
+**RC01.3** · Comprobamos cuándo un cambio de denominador o clasificación puede invertir la diferencia de incorporación de citas solicitadas.
+
+La persona responsable definió la dirección de la investigación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, diseñó las correcciones hipotéticas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó CR01.1 y RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis previo de la fuente y los cálculos. RC01.3 precisa las unidades de solicitud y manuscrito, los límites de cambios y la dirección de las omisiones. La comprobación separada de Codex abarca los cinco textos, los vínculos a las fuentes y el código. No ha habido revisión académica ni lingüística humana.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -711,6 +743,14 @@ A pessoa responsável pela pesquisa definiu a direção. OpenAI Codex `gpt-6.3-a
 **EC01.2** · Distinguimos os denominadores de uso do campo e o tratamento dos campos em branco na concordância de conteúdo. Conferimos os limites do número de manuscritos com distribuições simuladas.
 
 A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu o artigo, elaborou as distribuições simuladas, implementou os programas, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações conferiu as contagens e os limites de EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou os cálculos e a análise anterior da fonte. EC01.2 incorpora as etapas de codificação e a divergência nos percentuais publicados. A verificação separada do Codex abrange os cinco textos, a evidência e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-13"></a>
+
+### 13 · [As citações solicitadas a trabalhos do próprio parecerista são incorporadas com mais frequência?](references/citation-requests/README.pt-BR.md) · 2026-12-27
+
+**RC01.3** · Conferimos quando mudanças de denominador ou classificação podem inverter a diferença de incorporação de citações solicitadas.
+
+A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, elaborou correções hipotéticas, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou CR01.1 e RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior da fonte e os cálculos. RC01.3 esclarece as unidades de pedido e manuscrito, os limites de alterações e a direção das omissões. A verificação separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
 
 <a name="pt-br-transfer"></a>
 

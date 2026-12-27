@@ -8,6 +8,7 @@ wom-researchは、社会科学の文献に示された主張を前提条件や�
 
 ## 研究資料
 
+- [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · [13](RESEARCH.md#ja-13)
 - [編集者専用欄が空白なら意見は一致したといえるか](references/editor-comments/README.ja.md) · [12](RESEARCH.md#ja-12)
 - [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [11](RESEARCH.md#ja-11)
 - [共著関係と書誌結合から読者が論文に接したか分かるか](references/citation-networks/README.ja.md) · [10](RESEARCH.md#ja-10)

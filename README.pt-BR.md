@@ -8,6 +8,7 @@ wom-research é um repositório aberto que compara como diferentes linguagens de
 
 ## Materiais de pesquisa
 
+- [As citações solicitadas a trabalhos do próprio parecerista são incorporadas com mais frequência?](references/citation-requests/README.pt-BR.md) · [13](RESEARCH.md#pt-br-13)
 - [Um campo confidencial em branco significa que os comentários concordam?](references/editor-comments/README.pt-BR.md) · [12](RESEARCH.md#pt-br-12)
 - [Artigos de autores de prestígio têm maior probabilidade de aceitação?](references/prestige-review/README.pt-BR.md) · [11](RESEARCH.md#pt-br-11)
 - [A coautoria e o acoplamento bibliográfico revelam se os leitores tiveram contato com um artigo?](references/citation-networks/README.pt-BR.md) · [10](RESEARCH.md#pt-br-10)

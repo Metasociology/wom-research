@@ -31,3 +31,7 @@ Use [PV01.2](references/prestige-review/README.en.md) and its [claim index](refe
 ## Confidential reviewer comments
 
 Read [EC01.2](references/editor-comments/README.en.md), its [index](references/editor-comments/claims.json) and [schema](references/editor-comments/schema.json). Run `python -B references/editor-comments/check.py` and `node references/editor-comments/crosscheck.mjs` for EC-U, EC-C and EC-M. The bounds are attainable under the stated margins. The two assignments are synthetic. The Python checks reject infeasible counts and categories. Do not equate a blank field with an observed second text or a recommendation with a decision.
+
+## Citation requests in peer review
+
+Use [RC01.3](references/citation-requests/README.en.md), its [index](references/citation-requests/claims.json) and [schema](references/citation-requests/schema.json). Run `python -B references/citation-requests/check.py` and `node references/citation-requests/crosscheck.mjs` for CR-U, CR-S and CR-M. Keep S minus I, reports, requests and manuscripts distinct. Python rejects invalid budgets and zero denominators. The change limits are hypothetical and do not estimate the number of errors.

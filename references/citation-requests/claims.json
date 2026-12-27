@@ -1,0 +1,60 @@
+{
+  "version": "RC01.3",
+  "prior": [
+    "CR01.1",
+    "RC01.1",
+    "RC01.I03.1",
+    "DC01.1"
+  ],
+  "change": "Clarify what counted as a request, report eligibility and separate manuscript counts for S and I. The computations are unchanged from RC01.2.",
+  "method": "check.py",
+  "sources": {
+    "I": "https://doi.org/10.1371/journal.pone.0237804"
+  },
+  "claims": [
+    {
+      "id": "CR-U",
+      "source": "I",
+      "locator": "sec006 paragraphs 1–5, sec007 paragraphs 1–4, Table 1",
+      "condition": "Exclude papers without peer review, papers retracted after publication and those with any inaccessible review. Count all references mentioned by reviewers except those already cited in the initial submission. Count manuscripts separately by type. S minus I.",
+      "unit": "signed cross-product for individual requests, two conditional manuscript rates and difference over all included manuscripts",
+      "example": "reported margins",
+      "expected": [
+        "9827",
+        "72/94",
+        "102/149",
+        "-30/373"
+      ],
+      "unknown": "requests not identified correctly"
+    },
+    {
+      "id": "CR-S",
+      "source": "I",
+      "locator": "sec006 paragraph 3, sec007 paragraphs 2–4",
+      "condition": "Only originally I records may change. Up to 29, up to 30, exactly 30 with at least one initially incorporated, then classification alone with that constraint.",
+      "unit": "minimum signed cross-product, not percentage points",
+      "example": "synthetic",
+      "expected": [
+        "315",
+        "-13",
+        "212",
+        "568"
+      ],
+      "unknown": "number and composition of actual errors"
+    },
+    {
+      "id": "CR-M",
+      "source": "I",
+      "locator": "sec007 paragraphs 2–4",
+      "condition": "Each of seven manuscripts has one unincorporated I and no other request. Move those requests to S.",
+      "unit": "two conditional manuscript rates followed by signed cross-product",
+      "example": "synthetic",
+      "expected": [
+        "72/101",
+        "102/142",
+        "-78"
+      ],
+      "unknown": "where actual errors occur"
+    }
+  ]
+}

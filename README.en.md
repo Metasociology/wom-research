@@ -8,6 +8,7 @@ wom-research compares how programming languages express claims in the social sci
 
 ## Research materials
 
+- [Are requests to cite the reviewer’s own work incorporated more often?](references/citation-requests/README.en.md) · [13](RESEARCH.md#en-13)
 - [Does a blank confidential field mean that comments agree?](references/editor-comments/README.en.md) · [12](RESEARCH.md#en-12)
 - [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.en.md) · [11](RESEARCH.md#en-11)
 - [Do coauthorship and bibliographic coupling reveal reader exposure?](references/citation-networks/README.en.md) · [10](RESEARCH.md#en-10)
