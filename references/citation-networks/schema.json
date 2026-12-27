@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "version": {
+      "const": "N4.2"
+    },
+    "prior": {
+      "const": "N4.1"
+    },
+    "change": {
+      "type": "string"
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "B": "https://doi.org/10.1371/journal.pone.0099502",
+        "Z": "https://doi.org/10.1371/journal.pone.0018975"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "locator",
+          "condition",
+          "unit",
+          "example",
+          "expected",
+          "unknown"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "N4-A",
+              "N4-B",
+              "N4-T",
+              "N4-D"
+            ]
+          },
+          "source": {
+            "enum": [
+              "B",
+              "Z"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "enum": [
+              "synthetic",
+              "conditional"
+            ]
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": [
+                "string",
+                "integer"
+              ]
+            }
+          },
+          "unknown": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "N4-A"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "N4-B"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "N4-T"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "N4-D"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}

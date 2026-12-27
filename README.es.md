@@ -8,6 +8,7 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?](references/citation-networks/README.es.md) · [10](RESEARCH.md#es-10)
 - [Distribución de las citas y periodos de observación](references/citation-opportunities/README.es.md) · [09](RESEARCH.md#es-09)
 - [Relaciones sociales y salud](references/health-networks/README.es.md) · [34 obras y casos de prueba](references/health-networks/STUDIES.es.md) · [08](RESEARCH.md#es-08)
 - [Medición e inferencia en redes sociales](references/social-capital/README.es.md)

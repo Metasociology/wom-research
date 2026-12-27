@@ -1,0 +1,67 @@
+{
+  "version": "N4.2",
+  "prior": "N4.1",
+  "change": "B and Z identified by title. A sharp integer bound of 1561 replaces the conservative bound 1567 under the stated precision.",
+  "method": "check.py",
+  "sources": {
+    "B": "https://doi.org/10.1371/journal.pone.0099502",
+    "Z": "https://doi.org/10.1371/journal.pone.0018975"
+  },
+  "claims": [
+    {
+      "id": "N4-A",
+      "source": "B",
+      "locator": "s2c1, Fig. 3",
+      "condition": "Connected unweighted author graph, one maximum per metric",
+      "unit": "degree, closeness, unnormalized betweenness",
+      "example": "synthetic",
+      "expected": [
+        "3",
+        "6/11",
+        "9"
+      ],
+      "unknown": "individual credit"
+    },
+    {
+      "id": "N4-B",
+      "source": "B",
+      "locator": "s2b and s2c1",
+      "condition": "Five papers. R, S and T each share x with L or keep distinct works",
+      "unit": "counts of configurations in order of increasing clustering",
+      "example": "synthetic",
+      "expected": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "unknown": "actual reading"
+    },
+    {
+      "id": "N4-T",
+      "source": "Z",
+      "locator": "Z s2, Figs. 1–4 and B s2d7",
+      "condition": "Fixed through 2010. K gains 11 or 0 citations",
+      "unit": "retrospective indicator for H",
+      "example": "synthetic",
+      "expected": [
+        1,
+        0
+      ],
+      "unknown": "prior awareness"
+    },
+    {
+      "id": "N4-D",
+      "source": "B",
+      "locator": "s3a paragraph 1 and Fig. 5 caption",
+      "condition": "3343 articles, integer counts 0–273, mean 4.95, SD 9.890, threshold at least 10",
+      "unit": "caption denominator, maximum count",
+      "example": "conditional",
+      "expected": [
+        1606,
+        1561
+      ],
+      "unknown": "caption citation window"
+    }
+  ]
+}

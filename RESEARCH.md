@@ -112,6 +112,14 @@ Anthropic Claude Code 2.1.358(모델 claude-opus-5-6, 추론 high)의 같은 검
 
 OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다섯 언어 개정, 수치·링크 검사를 맡았다. 같은 설정의 별도 Codex 검토자가 관찰 기간, 그림 3, 양수 기준을 재검사했다. 앞선 두 판을 검토한 Anthropic Claude Code 2.1.358(claude-opus-5-6, 추론 high)도 보완 초안을 원전과 대조했다. 그 검토를 반영해 문헌 4에 공개 초고를 연결했다. 원자료 재추정과 사람의 학술·번역 감수는 하지 않았다.
 
+<a name="ko-10"></a>
+
+### 10 · [공저망과 서지결합망은 독자의 노출을 보여 주는가?](references/citation-networks/README.md) · 2026-12-27
+
+**N4.2** · 공저망의 지표별 최고점을 한 사람의 공로로 읽기 어렵다. 같은 참고문헌 수와 이웃 수에서도 서지결합망의 매개가 달라진다. 가상망과 보고된 요약값의 조건부 상한을 검산했다.
+
+연구자가 연구 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 반례 설계, 계산, 다섯 언어 작성과 자체검사를 맡았다. 같은 모델과 추론 수준의 별도 Codex 검토자가 N4.1의 계산을 독립 대조해 정수 상한을 좁혔다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 원전 대조와 가상 계산을 다시 확인했다. N4.2의 전문과 실행 파일은 그 검토 뒤에 구성했다. 사람의 학술·번역 감수는 받지 않았다. N4.2의 별도 Codex 대조 범위는 다섯 언어 해설과 실행 예제, 근거 연결이다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -231,6 +239,14 @@ For the public version CN-04.2 the research lead clarified both draft notes and 
 **CN-04.3** distinguishes the citing year in reference 4 from the publication year of the cited papers in reference 1. It clarifies partial coverage in 2014, the exception in health, the missing adjusted estimates for the humanities and the two curves in figure 3. For nonnegative real values, the criterion for inclusion in the positive subset is x > 0.
 
 The research lead, OpenAI Codex (gpt-6.3-astra, reasoning effort ultra), checked the sources, revised all five languages and checked the numbers and links. A separate Codex reviewer with the same settings rechecked the observation windows, figure 3 and the positivity criterion. Anthropic Claude Code 2.1.358 (claude-opus-5-6, reasoning effort high), which reviewed the two earlier drafts, also checked the revised draft against the sources. Following that review, we linked reference 4 to the public draft. We did not re-estimate the empirical results. There has been no human scholarly or translation review.
+
+<a name="en-10"></a>
+
+### 10 · [Do coauthorship and bibliographic coupling reveal reader exposure?](references/citation-networks/README.en.md) · 2026-12-27
+
+**N4.2** · Maxima across coauthors need not describe one person’s contribution. With the same numbers of references and neighbors, betweenness in a coupling network can change. We checked synthetic networks and a conditional bound from published summary statistics.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the papers, designed the counterexamples, implemented the calculations, wrote the five language versions and ran self-checks. A separate Codex reviewer using the same model and effort independently checked N4.1 and tightened the integer bound. Anthropic Claude Code `claude-opus-5-6` (high) checked the earlier source analysis and synthetic calculations. We assembled the full N4.2 text and programs after that review. No human academic or translation review has been performed. The separate Codex check for N4.2 covers the five texts, worked examples and source links.
 
 <a name="en-transfer"></a>
 
@@ -352,6 +368,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究担当の OpenAI Codex（gpt-6.3-astra、推論レベル ultra）が原典の照合、5言語の改訂、数値とリンクの確認を行った。同じ設定の別の Codex 検討者が観察期間、図3、正の値の条件を再確認した。先の二つの草稿を検討した Anthropic Claude Code 2.1.358（claude-opus-5-6、推論レベル high）も改訂草稿を原典と照合した。その指摘を受けて文献4に公開草稿へのリンクを付けた。原データからの再推定や人による学術的な検討・翻訳の監修は行っていない。
 
+<a name="ja-10"></a>
+
+### 10 · [共著関係と書誌結合から読者が論文に接したか分かるか](references/citation-networks/README.ja.md) · 2026-12-27
+
+**N4.2** · 共著者の各指標の最大値から個人の功績は決められない。参考文献数と隣接論文数が同じでも書誌結合の媒介中心性は変わる。仮想ネットワークと報告値に基づく条件付き上限を検算した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典の照合、反例の設計、計算の実装、5言語の執筆と自己検査を担当した。別の対話で同じモデルと推論設定のCodexがN4.1を独立に検算し、整数の上限を絞り込んだ。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の原典照合と仮想例の計算を検証した。その後にN4.2の全文と実行ファイルを構成した。人による学術面・翻訳の監修は未実施である。 N4.2の別のCodexによる照合範囲は5言語の解説、計算例、根拠へのリンクである。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -472,6 +496,14 @@ Para la versión pública CN-04.2, Codex aclaró las dos notas del borrador y lo
 
 OpenAI Codex (gpt-6.3-astra, nivel de razonamiento ultra) se encargó de cotejar las fuentes, actualizar las cinco versiones lingüísticas y comprobar cifras y enlaces. Otra instancia de Codex con la misma configuración volvió a comprobar los periodos de observación, la figura 3 y el criterio de positividad. Anthropic Claude Code 2.1.358 (claude-opus-5-6, nivel de razonamiento high), responsable de la revisión de los dos borradores anteriores, también cotejó el borrador actualizado con las fuentes. A raíz de esa revisión se añadió el enlace al borrador público en la referencia 4. No se repitió la estimación con los datos originales. No ha habido revisión académica ni de traducción por personas.
 
+<a name="es-10"></a>
+
+### 10 · [¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?](references/citation-networks/README.es.md) · 2026-12-27
+
+**N4.2** · Los máximos de los coautores no permiten atribuir el mérito a una sola persona. Con igual número de referencias y vecinos, la intermediación en la red de acoplamiento puede cambiar. Verificamos redes simuladas y una cota condicionada a los estadísticos publicados.
+
+La dirección de la investigación fue definida por la persona responsable del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó los artículos, diseñó los contraejemplos, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con el mismo modelo y nivel de razonamiento verificó N4.1 de forma independiente y afinó la cota entera. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior de las fuentes y los cálculos simulados. El texto completo y los programas de N4.2 se prepararon después. No ha habido revisión académica ni lingüística humana. La comprobación separada de Codex para N4.2 abarca los cinco textos, los ejemplos y los enlaces a las fuentes.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -591,6 +623,14 @@ Na versão pública CN-04.2, o Codex esclareceu as duas notas da versão prelimi
 **CN-04.3** distingue o ano do artigo que cita na referência 4 do ano de publicação do artigo citado na referência 1. Esclarece a cobertura parcial de 2014, a exceção na área da saúde, a ausência de estimativas ajustadas nas humanidades e as duas curvas da figura 3. Para números reais não negativos, o critério de inclusão no subconjunto positivo é x > 0.
 
 O OpenAI Codex (gpt-6.3-astra, nível de raciocínio ultra) conferiu as fontes, revisou as versões nos cinco idiomas e verificou os números e os links. Outra instância do Codex com as mesmas configurações conferiu novamente os períodos de observação, a figura 3 e o critério de positividade. O Anthropic Claude Code 2.1.358 (claude-opus-5-6, nível de raciocínio high), responsável pela revisão das duas versões preliminares anteriores, também cotejou o texto revisado com as fontes. Após essa revisão, incluímos na referência 4 o link para a versão preliminar pública. Não refizemos a estimação com os dados originais. Não houve revisão acadêmica nem de tradução por pessoas.
+
+<a name="pt-br-10"></a>
+
+### 10 · [A coautoria e o acoplamento bibliográfico revelam se os leitores tiveram contato com um artigo?](references/citation-networks/README.pt-BR.md) · 2026-12-27
+
+**N4.2** · Os máximos entre coautores não permitem atribuir o mérito a uma única pessoa. Mesmo com o mesmo número de referências e vizinhos, a intermediação na rede de acoplamento pode mudar. Verificamos redes simuladas e um limite condicionado às estatísticas publicadas.
+
+A pessoa responsável pela pesquisa definiu a direção do estudo. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu os artigos, elaborou os contraexemplos, programou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com o mesmo modelo e nível de raciocínio verificou N4.1 de forma independente e refinou o limite inteiro. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior das fontes e os cálculos simulados. O texto completo e os programas de N4.2 foram preparados depois. Não houve revisão acadêmica ou linguística humana. A verificação separada do Codex para N4.2 abrange os cinco textos, os exemplos e os links para as fontes.
 
 <a name="pt-br-transfer"></a>
 
