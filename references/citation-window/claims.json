@@ -1,0 +1,114 @@
+{
+  "format": "1.0",
+  "edition": "CT01.3",
+  "prior": [
+    "CT01.1",
+    "CT01.2"
+  ],
+  "sources": {
+    "article": "https://aclanthology.org/D11-1055/"
+  },
+  "forecast": [
+    [
+      2004,
+      56,
+      69
+    ],
+    [
+      2005,
+      60,
+      70
+    ],
+    [
+      2006,
+      50,
+      72
+    ]
+  ],
+  "fields": {
+    "forecast": [
+      "publication year",
+      "training majority accuracy in percent",
+      "Full time series accuracy in percent"
+    ],
+    "bounds": "percentage of all test papers before ceiling, cited constant then uncited constant, by year",
+    "threshold": "papers out of a synthetic 200, same order as bounds",
+    "comparison": "model, always cited, always uncited for 13 corrections among true negatives and then among false positives",
+    "missing": "unknown is not zero",
+    "unit": "one test paper, equal weight"
+  },
+  "claims": [
+    {
+      "id": "CT-W",
+      "locator": "Yogatama et al. (2011), p. 595 §2.2 Table 1, p. 599 Figure 3, p. 600 §5.3 Table 4",
+      "kind": "reported scores and conditional bounds",
+      "condition": "Same test set per year, one constant class chosen in training, half a percentage point on either side of each rounded score. Only new evidence of eligible citations made within three years.",
+      "unknown": "Individual predictions, original training mode, test size per year and coverage of citation records",
+      "expected": [
+        [
+          6,
+          7
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          4.5,
+          5.5
+        ],
+        [
+          14.5,
+          15.5
+        ],
+        [
+          10.5,
+          11.5
+        ],
+        [
+          10.5,
+          11.5
+        ]
+      ]
+    },
+    {
+      "id": "CT-J",
+      "locator": "README.en.md section CT-J, derived after reading Table 4",
+      "kind": "algebra and constructed cases",
+      "condition": "Fixed predictions and strict initial lead over both constants. No positive label is removed.",
+      "unknown": "Observed number of newly found citations",
+      "expected": [
+        13,
+        25,
+        10,
+        30,
+        22,
+        22
+      ]
+    },
+    {
+      "id": "CT-P",
+      "locator": "README.en.md section CT-P, hypothetical 2004 cohort",
+      "kind": "counterexample",
+      "condition": "200 papers with 112 positives, 138 correct and no false negatives. Change labels for 13 papers in one cell at a time.",
+      "unknown": "Which predictions would actually be affected",
+      "expected": [
+        [
+          125,
+          125,
+          75
+        ],
+        [
+          151,
+          125,
+          75
+        ]
+      ]
+    }
+  ],
+  "replay": [
+    "python -B check.py",
+    "node crosscheck.mjs"
+  ],
+  "review": "Separate Codex checks of CT01.1 and CT01.2. Claude Code reviewed the preceding analyses. This edition adds checks in Python and JavaScript and five-language explanations checked by the preparing Codex. No human academic or translation review."
+}

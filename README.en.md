@@ -8,6 +8,7 @@ wom-research compares how programming languages express claims in the social sci
 
 ## Research materials
 
+- [Can discovering citations later change which prediction does better?](references/citation-window/README.en.md) · [16](RESEARCH.md#en-16)
 - [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.en.md) · [15](RESEARCH.md#en-15)
 - [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.en.md) · [14](RESEARCH.md#en-14)
 - [Are requests to cite the reviewer’s own work incorporated more often?](references/citation-requests/README.en.md) · [13](RESEARCH.md#en-13)

@@ -43,3 +43,7 @@ Read [FC01.3](references/author-order/README.en.md), its [index](references/auth
 ## Agreement between reviewers
 
 Read [AM01.3](references/review-agreement/README.en.md), the [index](references/review-agreement/claims.json) and its [schema](references/review-agreement/schema.json). Run `python -B references/review-agreement/check.py` and `node references/review-agreement/crosscheck.mjs`. AM-N separates a totals discrepancy from missing peer grades. AM-R compares two reviewers within each rating group. AM-K switches to two evaluation methods with binary synthetic grades. Undefined kappa is distinct from zero. Python rejects negative and fractional counts. The checks do not reconstruct individual assessments.
+
+## Citation windows and delayed discovery
+
+Read [CT01.3](references/citation-window/README.en.md), [claims](references/citation-window/claims.json) and the [schema](references/citation-window/schema.json). Run `python -B references/citation-window/check.py` and `node references/citation-window/crosscheck.mjs`. CT-W keeps the citation event within three years even if evidence arrives later. CT-J assumes fixed predictions and only newly documented positives. CT-P changes 13 labels in each of two synthetic 200-paper cases. Expect 125 or 151 model successes against 125 for always cited. Reject infeasible counts and noninteger inputs. The threshold does not estimate actual omissions.

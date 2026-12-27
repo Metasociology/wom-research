@@ -160,6 +160,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 예, 구현, 다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex가 AM01.1과 AM01.A05.1을 대조했다. Anthropic Claude Code `claude-opus-5-6` (high)는 선행 분석을 검토했다. AM01.3는 두 비교 기준과 가상 결측 예를 구분한다. 이번 별도 Codex 검토 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
 
+<a name="ko-16"></a>
+
+### 16 · [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · 2026-12-27
+
+**CT01.3** · 3년 안에 발생한 인용을 뒤늦게 확인한 경우에 한해, 학습 다수 예측과 정정 후 최선의 상수 예측을 구분했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조·식 유도·예시·코드·다섯 언어 집필과 자체검사를 맡았다. 같은 설정의 별도 Codex는 CT01.1과 시점 한정 CT01.2를 검토했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 분석을 검토했다. CT01.3에서 관찰창과 두 비교 기준을 한 예제로 연결했다. 이번 편집·번역과 두 구현은 작성자가 검사했다. 사람의 학술·번역 감수는 없었다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -327,6 +335,14 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked t
 **AM01.3** · We distinguished reviewer agreement by bibliometric rating status from the effect of missing final peer grades.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, designed examples, implemented calculations, wrote five texts and ran self-checks. A separate Codex reviewer with the same settings checked AM01.1 and AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. AM01.3 separates the two reference groups from the synthetic missing-grade example. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.
+
+<a name="en-16"></a>
+
+### 16 · [Can discovering citations later change which prediction does better?](references/citation-window/README.en.md) · 2026-12-27
+
+**CT01.3** · For citations made within three years but found later, we distinguish the training majority rule from the best constant after correction.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the literature, derived the formulas, built the examples and code, wrote the five language versions and ran internal checks. A separate Codex with the same settings reviewed CT01.1 and the timing clarification CT01.2. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the preceding analyses. CT01.3 links the observation window and both benchmarks in one example. The preparing Codex checked this edition’s editing, translations and implementations. There was no human academic or translation review.
 
 <a name="en-transfer"></a>
 
@@ -496,6 +512,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想例、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがAM01.1とAM01.A05.1を照合した。Anthropic Claude Code `claude-opus-5-6`（high）は先行分析を検証した。AM01.3は2つの比較基準と欠測の仮想例を区別した。今回の別のCodexによる検証範囲は5言語、根拠との対応、コードである。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-16"></a>
+
+### 16 · [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · 2026-12-27
+
+**CT01.3** · 3 年以内に発生し後から確認された引用に限り、訓練時の多数クラス予測と訂正後の最良の定数予測を区別した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra` (ultra) が文献照合、式の導出、例とコードの作成、5 言語での執筆と自己検査を担った。同じ設定の別の Codex が CT01.1 と時点を明確にした CT01.2 を検討した。Anthropic Claude Code `claude-opus-5-6` (high) は先行分析を検討した。CT01.3 では観測期間と二つの比較基準を一例で結び付けた。本版の編集・翻訳・実装は作成側で確認した。人による学術・翻訳監修は受けていない。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -664,6 +688,14 @@ La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3
 
 La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, diseñó ejemplos, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó AM01.1 y AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior. AM01.3 distingue los dos grupos de referencia del ejemplo de datos ausentes. La revisión separada de Codex abarca los cinco textos, los vínculos a la fuente y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-16"></a>
+
+### 16 · [¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?](references/citation-window/README.es.md) · 2026-12-27
+
+**CT01.3** · Para las citas realizadas en tres años y detectadas después, se distingue la regla de la mayoría en el entrenamiento de la mejor predicción constante tras la corrección.
+
+La persona responsable de la investigación fijó la orientación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la bibliografía, derivó las fórmulas, preparó ejemplos y código, redactó las cinco versiones y realizó comprobaciones internas. Otro Codex con la misma configuración revisó CT01.1 y la precisión temporal CT01.2. Anthropic Claude Code `claude-opus-5-6` (high) revisó los análisis previos. CT01.3 vincula la ventana de observación y ambos criterios en un ejemplo. El Codex que preparó esta edición comprobó la edición, las traducciones y las implementaciones. No hubo revisión académica ni de traducción por una persona.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -831,6 +863,14 @@ A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-ast
 **AM01.3** · Distinguimos a concordância entre pareceristas conforme a situação da avaliação bibliométrica do efeito da ausência de notas finais.
 
 A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, construiu os exemplos, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou AM01.1 e AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior. AM01.3 distingue os dois grupos de referência do exemplo de notas ausentes. A revisão separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-16"></a>
+
+### 16 · [Descobrir citações mais tarde pode mudar qual previsão acerta mais?](references/citation-window/README.pt-BR.md) · 2026-12-27
+
+**CT01.3** · Para citações feitas em até três anos e identificadas mais tarde, distinguimos a regra da maioria no treinamento da melhor previsão constante após a correção.
+
+A pessoa responsável pela pesquisa definiu o rumo. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a literatura, deduziu as fórmulas, preparou exemplos e código, redigiu as cinco versões e realizou as verificações internas. Outro Codex com a mesma configuração revisou CT01.1 e o esclarecimento temporal CT01.2. Anthropic Claude Code `claude-opus-5-6` (high) revisou as análises anteriores. CT01.3 reúne a janela de observação e as duas referências em um exemplo. O Codex responsável por esta edição verificou a edição, as traduções e as implementações. Não houve revisão acadêmica nem de tradução por uma pessoa.
 
 <a name="pt-br-transfer"></a>
 
