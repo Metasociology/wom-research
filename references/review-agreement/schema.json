@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims",
+    "inputs"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "AM01.3"
+    },
+    "prior": {
+      "const": [
+        "AM01.1",
+        "AM01.A05.1"
+      ]
+    },
+    "change": {
+      "const": "Separate comparisons with definite ratings and all papers. Distinguish agreement of two reviewers from agreement of two evaluation methods."
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "B": "https://doi.org/10.1371/journal.pone.0242520",
+        "D": "https://doi.org/10.5281/zenodo.3727460"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "AM-N"
+                },
+                "example": {
+                  "const": "reported margins"
+                },
+                "expected": {
+                  "const": [
+                    "7559",
+                    "7667",
+                    "108",
+                    "503"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "AM-R"
+                },
+                "example": {
+                  "const": "calculation from reported summaries"
+                },
+                "expected": {
+                  "const": [
+                    "2/9",
+                    "2/9",
+                    "6/10",
+                    "5/10"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/claim"
+            },
+            {
+              "properties": {
+                "id": {
+                  "const": "AM-K"
+                },
+                "example": {
+                  "const": "synthetic"
+                },
+                "expected": {
+                  "const": [
+                    "1/2",
+                    "7/12",
+                    "2/5",
+                    "3/13"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "items": false
+    },
+    "inputs": {
+      "const": {
+        "sample_missing": [
+          [
+            467,
+            23
+          ],
+          [
+            1018,
+            10
+          ],
+          [
+            662,
+            9
+          ],
+          [
+            394,
+            6
+          ],
+          [
+            1037,
+            86
+          ],
+          [
+            1524,
+            231
+          ],
+          [
+            638,
+            8
+          ],
+          [
+            237,
+            3
+          ],
+          [
+            890,
+            108
+          ],
+          [
+            180,
+            5
+          ],
+          [
+            512,
+            14
+          ]
+        ],
+        "printed": 7667,
+        "EXP1": {
+          "1": [
+            -629,
+            -444
+          ],
+          "2": [
+            -340,
+            -411
+          ],
+          "3": [
+            -2125,
+            -1827
+          ],
+          "4": [
+            -1311,
+            -1090
+          ],
+          "5": [
+            -1605,
+            -1373
+          ],
+          "6": [
+            -1172,
+            -1001
+          ],
+          "7": [
+            -58,
+            -106
+          ],
+          "8a": [
+            434,
+            385
+          ],
+          "9": [
+            292,
+            171
+          ]
+        },
+        "EXP2": {
+          "1": [
+            1553,
+            1179
+          ],
+          "2": [
+            79,
+            -84
+          ],
+          "3": [
+            154,
+            86
+          ],
+          "4": [
+            -654,
+            -623
+          ],
+          "5": [
+            120,
+            52
+          ],
+          "6": [
+            -1139,
+            -1015
+          ],
+          "7": [
+            877,
+            596
+          ],
+          "8b": [
+            1894,
+            1371
+          ],
+          "9": [
+            -238,
+            -265
+          ],
+          "11b": [
+            -504,
+            -511
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "required": [
+        "id",
+        "source",
+        "locator",
+        "condition",
+        "unit",
+        "example",
+        "expected",
+        "unknown"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "const": "B"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "example": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unknown": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

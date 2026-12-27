@@ -152,6 +152,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 표, 구현, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex가 FC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 분석을 검토했다. FC01.3는 팀 크기 해석과 우연 정렬 범위, 잔차 변동 조건을 함께 제시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
 
+<a name="ko-15"></a>
+
+### 15 · [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.md) · 2026-12-27
+
+**AM01.3** · 서지계량 판정 집단별 두 심사자의 일치도와 최종 심사 등급 결측의 영향을 구분했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 예, 구현, 다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex가 AM01.1과 AM01.A05.1을 대조했다. Anthropic Claude Code `claude-opus-5-6` (high)는 선행 분석을 검토했다. AM01.3는 두 비교 기준과 가상 결측 예를 구분한다. 이번 별도 Codex 검토 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -311,6 +319,14 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared 
 **FC01.3** · We checked bounds on the pooled residual correlation and a sign reversal within one field.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, constructed examples, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. FC01.3 combines the team size interpretation, chance range and residual variation condition. The separate Codex check for this version covers the five texts, evidence links and code. There has been no human academic or translation review.
+
+<a name="en-15"></a>
+
+### 15 · [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.en.md) · 2026-12-27
+
+**AM01.3** · We distinguished reviewer agreement by bibliometric rating status from the effect of missing final peer grades.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, designed examples, implemented calculations, wrote five texts and ran self-checks. A separate Codex reviewer with the same settings checked AM01.1 and AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. AM01.3 separates the two reference groups from the synthetic missing-grade example. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.
 
 <a name="en-transfer"></a>
 
@@ -472,6 +488,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想表の作成、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがFC01.1を検算した。Anthropic Claude Code `claude-opus-5-6`（high）は先行分析を検証した。FC01.3はチーム規模の解釈、偶然の整列の範囲、残差の変動条件を併記した。今回の別のCodexによる照合範囲は5言語、根拠との対応、コードである。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-15"></a>
+
+### 15 · [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · 2026-12-27
+
+**AM01.3** · 計量書誌評価の判定別の査読者間一致度と、最終査読評定の欠測の影響を区別した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想例、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがAM01.1とAM01.A05.1を照合した。Anthropic Claude Code `claude-opus-5-6`（high）は先行分析を検証した。AM01.3は2つの比較基準と欠測の仮想例を区別した。今回の別のCodexによる検証範囲は5言語、根拠との対応、コードである。人による学術面・翻訳の監修は未実施である。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -632,6 +656,14 @@ La persona responsable definió la dirección de la investigación. OpenAI Codex
 
 La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, construyó las tablas, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior. FC01.3 reúne la interpretación del tamaño del equipo, el intervalo bajo azar y la condición de variación residual. La revisión separada de Codex abarca los cinco textos, los vínculos a las fuentes y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-15"></a>
+
+### 15 · [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · 2026-12-27
+
+**AM01.3** · Distinguimos el acuerdo entre revisores según el estado de la calificación bibliométrica del efecto de las evaluaciones finales ausentes.
+
+La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, diseñó ejemplos, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó AM01.1 y AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior. AM01.3 distingue los dos grupos de referencia del ejemplo de datos ausentes. La revisión separada de Codex abarca los cinco textos, los vínculos a la fuente y el código. No ha habido revisión académica ni lingüística humana.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -791,6 +823,14 @@ A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-ast
 **FC01.3** · Conferimos os limites da correlação residual conjunta e uma inversão de sinal dentro de uma área.
 
 A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, construiu as tabelas, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior. FC01.3 reúne a interpretação do tamanho da equipe, o intervalo sob ordenação aleatória e a condição de variação residual. A revisão separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-15"></a>
+
+### 15 · [Os pareceristas concordam menos quando a avaliação bibliométrica é inconclusiva?](references/review-agreement/README.pt-BR.md) · 2026-12-27
+
+**AM01.3** · Distinguimos a concordância entre pareceristas conforme a situação da avaliação bibliométrica do efeito da ausência de notas finais.
+
+A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, construiu os exemplos, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou AM01.1 e AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior. AM01.3 distingue os dois grupos de referência do exemplo de notas ausentes. A revisão separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
 
 <a name="pt-br-transfer"></a>
 

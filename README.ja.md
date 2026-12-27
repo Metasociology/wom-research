@@ -8,6 +8,7 @@ wom-researchは、社会科学の文献に示された主張を前提条件や�
 
 ## 研究資料
 
+- [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [15](RESEARCH.md#ja-15)
 - [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [14](RESEARCH.md#ja-14)
 - [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · [13](RESEARCH.md#ja-13)
 - [編集者専用欄が空白なら意見は一致したといえるか](references/editor-comments/README.ja.md) · [12](RESEARCH.md#ja-12)

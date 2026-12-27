@@ -39,3 +39,7 @@ Use [RC01.3](references/citation-requests/README.en.md), its [index](references/
 ## Alphabetical order and team size
 
 Read [FC01.3](references/author-order/README.en.md), its [index](references/author-order/claims.json) and [schema](references/author-order/schema.json). Run `python -B references/author-order/check.py` and `node references/author-order/crosscheck.mjs`. FC-Q assumes distinct ranks and uniform permutations. FC-P requires a single complete partition and positive residual variances. FC-W uses synthetic counts. A negative pooled correlation does not determine each field's sign. The checks reject a negative cell and a constant residual. The original article and data deposit have distinct citations.
+
+## Agreement between reviewers
+
+Read [AM01.3](references/review-agreement/README.en.md), the [index](references/review-agreement/claims.json) and its [schema](references/review-agreement/schema.json). Run `python -B references/review-agreement/check.py` and `node references/review-agreement/crosscheck.mjs`. AM-N separates a totals discrepancy from missing peer grades. AM-R compares two reviewers within each rating group. AM-K switches to two evaluation methods with binary synthetic grades. Undefined kappa is distinct from zero. Python rejects negative and fractional counts. The checks do not reconstruct individual assessments.

@@ -8,6 +8,7 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · [15](RESEARCH.md#es-15)
 - [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [14](RESEARCH.md#es-14)
 - [¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?](references/citation-requests/README.es.md) · [13](RESEARCH.md#es-13)
 - [¿Significa un campo confidencial en blanco que los comentarios coinciden?](references/editor-comments/README.es.md) · [12](RESEARCH.md#es-12)

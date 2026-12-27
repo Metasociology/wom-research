@@ -8,6 +8,7 @@ wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 �
 
 ## 연구 자료
 
+- [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.md) · [15](RESEARCH.md#ko-15)
 - [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.md) · [14](RESEARCH.md#ko-14)
 - [심사자의 저작을 인용해 달라는 요청은 더 자주 반영되는가?](references/citation-requests/README.md) · [13](RESEARCH.md#ko-13)
 - [편집자 전용란이 비어 있으면 두 의견이 일치한 것인가?](references/editor-comments/README.md) · [12](RESEARCH.md#ko-12)
