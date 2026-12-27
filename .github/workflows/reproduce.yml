@@ -1,0 +1,72 @@
+name: Public research checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  reproduce:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Lint the workflow
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location --max-time 90 \
+            https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz \
+            -o "$RUNNER_TEMP/actionlint.tar.gz"
+          echo "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  $RUNNER_TEMP/actionlint.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/actionlint.tar.gz" -C "$RUNNER_TEMP" actionlint
+          "$RUNNER_TEMP/actionlint" .github/workflows/reproduce.yml
+
+      - name: Prepare hash-checked Python dependencies
+        shell: bash
+        run: |
+          python3.12 -m pip install --disable-pip-version-check --no-cache-dir --only-binary=:all: \
+            --require-hashes --target "$RUNNER_TEMP/research-deps" -r ci/requirements.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/research-deps" >> "$GITHUB_ENV"
+          python3.12 --version
+          node --version
+          rustc --version
+          perl -e 'print "$^V\n"'
+
+      - name: Check five-language navigation, local links and claim schemas
+        run: python3.12 -B ci/check.py documents
+
+      - name: Reproduce public examples and cross-language comparisons
+        run: python3.12 -B ci/check.py examples
+
+      - name: Run Lean proofs, generated propositions and rejection cases
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location --max-time 240 \
+            https://github.com/leanprover/lean4/releases/download/v4.8.0/lean-4.8.0-linux.tar.zst \
+            -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "c1c6b8c431e0358de4ee75be3a1ced682fb6cedcef63c153adf268d267711a20  $RUNNER_TEMP/lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          lean="$RUNNER_TEMP/lean-4.8.0-linux/bin/lean"
+          "$lean" --version
+          python3.12 -B references/health-networks/proofs/check.py --lean "$lean"
+
+      - name: Confirm the checkout is unchanged
+        run: |
+          git diff --exit-code HEAD
+          test -z "$(git ls-files --others --exclude-standard)"

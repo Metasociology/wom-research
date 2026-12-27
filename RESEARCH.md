@@ -160,6 +160,18 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 예, 구현, 다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex가 AM01.1과 AM01.A05.1을 대조했다. Anthropic Claude Code `claude-opus-5-6` (high)는 선행 분석을 검토했다. AM01.3는 두 비교 기준과 가상 결측 예를 구분한다. 이번 별도 Codex 검토 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
 
+<a name="ko-ci"></a>
+
+### CI · 공개 예제 자동 검사
+
+연구자가 공개 예제의 자동 검사를 요청했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 검사 범위 선정, 구현, 다섯 언어 작성과 로컬 자체검사를 맡았다. 학술적 타당성과 번역의 의미는 자동으로 판정하지 않는다.
+
+표준 Ubuntu 24.04에서 [설정](.github/workflows/reproduce.yml)과 [검사기](ci/check.py)는 다섯 언어의 탐색과 내부 링크, 주장 색인과 스키마를 확인한다. 예제에는 Python, JavaScript, SQLite, Perl, NetworkX와 Rust 비교가 포함된다. 저장 기록 검사와 별도로 Lean 4.8.0으로 정리 26개, 계산 566개, 거절해야 할 변형 5개를 실행한다. R·Julia·C#·Java·Rattle의 과거 실행은 다시 실행하지 않는다. 외부 링크는 형식만 확인한다. 성공 여부는 해당 커밋의 모든 단계 결과로 확인한다.
+
+별도 검토자 OpenAI Codex `gpt-6.3-astra` (ultra)는 격리한 공개 파일 사본에서 문서 검사와 예제 진입점 30개를 재실행하고, 잘못된 입력의 거절과 실패 전파, 워크플로 설정을 확인했다. 이 로컬 검토에서 Linux 워크플로, actionlint와 Lean 증명기는 실행하지 않았다. Lean은 저장 기록만 대조했다. 사람 감수는 없었다.
+
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+
 <a name="ko-16"></a>
 
 ### 16 · [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · 2026-12-27
@@ -335,6 +347,18 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked t
 **AM01.3** · We distinguished reviewer agreement by bibliometric rating status from the effect of missing final peer grades.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, designed examples, implemented calculations, wrote five texts and ran self-checks. A separate Codex reviewer with the same settings checked AM01.1 and AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. AM01.3 separates the two reference groups from the synthetic missing-grade example. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.
+
+<a name="en-ci"></a>
+
+### CI · Automated checks for public examples
+
+The researcher requested automated checks of public examples. OpenAI Codex `gpt-6.3-astra` (ultra) chose the coverage, implemented it, wrote five language versions and performed local self-checks. Automation does not assess scholarly validity or translation meaning.
+
+On standard Ubuntu 24.04 the [workflow](.github/workflows/reproduce.yml) and [checker](ci/check.py) check navigation in five languages, local links, claim indexes and schemas. Examples include comparisons using Python, JavaScript, SQLite, Perl, NetworkX and Rust. Separately from checking saved evidence, Lean 4.8.0 runs 26 theorems, 566 computations and 5 variants expected to fail. Past R, Julia, C#, Java and Rattle runs are not repeated. External links are checked for format only. Check every step on the relevant commit to determine success.
+
+A separate OpenAI Codex reviewer using `gpt-6.3-astra` (ultra) reran document checks and 30 example entry points on an isolated copy of the public files, tested rejection and failure propagation, and inspected the workflow configuration. This local review did not run the Linux workflow, actionlint or the Lean prover. Only the saved Lean evidence was checked. There was no human review.
+
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="en-16"></a>
 
@@ -512,6 +536,18 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、仮想例、実装、5言語の執筆と自己検査を担当した。同じ設定の別のCodexがAM01.1とAM01.A05.1を照合した。Anthropic Claude Code `claude-opus-5-6`（high）は先行分析を検証した。AM01.3は2つの比較基準と欠測の仮想例を区別した。今回の別のCodexによる検証範囲は5言語、根拠との対応、コードである。人による学術面・翻訳の監修は未実施である。
 
+<a name="ja-ci"></a>
+
+### CI · 公開例の自動検査
+
+研究者が公開例の自動検査を依頼した。OpenAI Codex `gpt-6.3-astra`（ultra）が範囲の選定、実装、5言語での執筆とローカルの自己検査を担当した。学術的妥当性と翻訳の意味は自動判定しない。
+
+標準の Ubuntu 24.04 で[設定](.github/workflows/reproduce.yml)と[検査プログラム](ci/check.py)が5言語の案内、内部リンク、主張の索引とスキーマを確認する。例には Python、JavaScript、SQLite、Perl、NetworkX、Rust による比較を含む。保存記録の検査とは別に Lean 4.8.0 で定理26件、計算566件、拒否されるべき変形5件を実行する。過去の R、Julia、C#、Java、Rattle の実行は繰り返さない。外部リンクは形式のみ確認する。成否は対象コミットの全ステップで確認する。
+
+別の検査担当 OpenAI Codex `gpt-6.3-astra`（ultra）は公開ファイルの隔離した複製で文書検査と例の実行項目30件を再実行し、不正な入力の拒否、失敗の伝播、ワークフローの設定を確認した。このローカル検査では Linux ワークフロー、actionlint、Lean 証明器を実行していない。Lean は保存記録のみ照合した。人による校閲は受けていない。
+
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+
 <a name="ja-16"></a>
 
 ### 16 · [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · 2026-12-27
@@ -688,6 +724,18 @@ La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3
 
 La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la fuente, diseñó ejemplos, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes verificó AM01.1 y AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior. AM01.3 distingue los dos grupos de referencia del ejemplo de datos ausentes. La revisión separada de Codex abarca los cinco textos, los vínculos a la fuente y el código. No ha habido revisión académica ni lingüística humana.
 
+<a name="es-ci"></a>
+
+### CI · Comprobaciones automáticas de los ejemplos públicos
+
+El investigador pidió automatizar las comprobaciones de los ejemplos públicos. OpenAI Codex `gpt-6.3-astra` (ultra) eligió el alcance, implementó las pruebas, redactó cinco versiones e hizo comprobaciones locales propias. La automatización no evalúa la validez académica ni el sentido de las traducciones.
+
+En Ubuntu 24.04 estándar, el [flujo](.github/workflows/reproduce.yml) y el [programa](ci/check.py) comprueban la navegación en cinco idiomas, los enlaces internos, los índices de afirmaciones y sus esquemas. Los ejemplos incluyen comparaciones con Python, JavaScript, SQLite, Perl, NetworkX y Rust. Además de comprobar los registros guardados, se ejecutan en Lean 4.8.0 un total de 26 teoremas, 566 cálculos y 5 variantes que deben rechazarse. No se repiten las ejecuciones anteriores de R, Julia, C#, Java y Rattle. Solo se comprueba el formato de los enlaces externos. Para determinar el éxito se consulta cada paso del commit correspondiente.
+
+Otro revisor de OpenAI Codex con `gpt-6.3-astra` (ultra) repitió las comprobaciones documentales y los 30 puntos de entrada de los ejemplos en una copia aislada de los archivos públicos. Verificó el rechazo de entradas inválidas, la propagación de fallos y la configuración del flujo. Esta revisión local no ejecutó el flujo de Linux, actionlint ni el demostrador Lean. De Lean solo se cotejaron los registros guardados. No hubo revisión humana.
+
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+
 <a name="es-16"></a>
 
 ### 16 · [¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?](references/citation-window/README.es.md) · 2026-12-27
@@ -863,6 +911,18 @@ A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-ast
 **AM01.3** · Distinguimos a concordância entre pareceristas conforme a situação da avaliação bibliométrica do efeito da ausência de notas finais.
 
 A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a fonte, construiu os exemplos, implementou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações verificou AM01.1 e AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior. AM01.3 distingue os dois grupos de referência do exemplo de notas ausentes. A revisão separada do Codex abrange os cinco textos, a ligação com a fonte e o código. Não houve revisão acadêmica ou linguística humana.
+
+<a name="pt-br-ci"></a>
+
+### CI · Verificações automáticas dos exemplos públicos
+
+O responsável pela pesquisa solicitou a verificação automática dos exemplos públicos. OpenAI Codex `gpt-6.3-astra` (ultra) definiu o alcance, implementou os testes, redigiu as cinco versões e fez verificações locais próprias. A automação não avalia a validade acadêmica nem o sentido das traduções.
+
+No Ubuntu 24.04 padrão, o [fluxo](.github/workflows/reproduce.yml) e o [programa](ci/check.py) verificam a navegação em cinco idiomas, os links internos, os índices de afirmações e seus esquemas. Os exemplos incluem comparações com Python, JavaScript, SQLite, Perl, NetworkX e Rust. Além da conferência dos registros salvos, o Lean 4.8.0 executa 26 teoremas, 566 cálculos e 5 variantes que devem ser rejeitadas. Não se repetem as execuções anteriores de R, Julia, C#, Java e Rattle. Nos links externos verifica-se apenas o formato. O sucesso depende do resultado de cada etapa no commit correspondente.
+
+Outro revisor do OpenAI Codex com `gpt-6.3-astra` (ultra) repetiu as verificações de documentos e os 30 pontos de entrada dos exemplos em uma cópia isolada dos arquivos públicos. Conferiu a rejeição de entradas inválidas, a propagação de falhas e a configuração do fluxo. Essa revisão local não executou o fluxo do Linux, o actionlint nem o provador Lean. Do Lean, só foram conferidos os registros salvos. Não houve revisão humana.
+
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="pt-br-16"></a>
 
