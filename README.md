@@ -8,6 +8,7 @@ wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 �
 
 ## 연구 자료
 
+- [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.md) · [11](RESEARCH.md#ko-11)
 - [공저망과 서지결합망은 독자의 노출을 보여 주는가?](references/citation-networks/README.md) · [10](RESEARCH.md#ko-10)
 - [인용 분포와 관찰 기간](references/citation-opportunities/README.md) · [09](RESEARCH.md#ko-09)
 - [사회적 관계와 건강](references/health-networks/README.md) · [문헌 34건과 검증 사례](references/health-networks/STUDIES.md) · [08](RESEARCH.md#ko-08)

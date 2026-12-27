@@ -23,3 +23,7 @@ Codex and Claude use this one agreement. Keep the project name lowercase. Explai
 ## Coauthorship and bibliographic coupling
 
 Start with the [study](references/citation-networks/README.en.md), [claims](references/citation-networks/claims.json) and [schema](references/citation-networks/schema.json). Use N4.2 and preserve the distinction between synthetic networks and the conditional bound. Unknown exposure is never zero by default. From the repository root run `python -B references/citation-networks/check.py` and `node references/citation-networks/crosscheck.mjs`. Expect N4-D 1606 1561 and the JavaScript confirmation for N4-B and N4-D. The Python checks reject disconnected closeness and infeasible citation totals. Do not infer the original figure’s time window or reader behavior from these tests.
+
+## Prestige and peer review
+
+Use [PV01.2](references/prestige-review/README.en.md) and its [claim index](references/prestige-review/claims.json) and [schema](references/prestige-review/schema.json). Run `python -B references/prestige-review/check.py` and `node references/prestige-review/crosscheck.mjs`. The independent check reports PV-A PV-B PV-C OK. Python also tests invalid counts, flags and scores. Keep recognition events distinct from people. All assignments and scores in these examples are synthetic.

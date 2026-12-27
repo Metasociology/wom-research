@@ -8,6 +8,7 @@ wom-research é um repositório aberto que compara como diferentes linguagens de
 
 ## Materiais de pesquisa
 
+- [Artigos de autores de prestígio têm maior probabilidade de aceitação?](references/prestige-review/README.pt-BR.md) · [11](RESEARCH.md#pt-br-11)
 - [A coautoria e o acoplamento bibliográfico revelam se os leitores tiveram contato com um artigo?](references/citation-networks/README.pt-BR.md) · [10](RESEARCH.md#pt-br-10)
 - [Distribuição das citações e períodos de observação](references/citation-opportunities/README.pt-BR.md) · [09](RESEARCH.md#pt-br-09)
 - [Relações sociais e saúde](references/health-networks/README.pt-BR.md) · [34 obras e casos de teste](references/health-networks/STUDIES.pt-BR.md) · [08](RESEARCH.md#pt-br-08)

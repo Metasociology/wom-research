@@ -120,6 +120,14 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 연구 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 반례 설계, 계산, 다섯 언어 작성과 자체검사를 맡았다. 같은 모델과 추론 수준의 별도 Codex 검토자가 N4.1의 계산을 독립 대조해 정수 상한을 좁혔다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 원전 대조와 가상 계산을 다시 확인했다. N4.2의 전문과 실행 파일은 그 검토 뒤에 구성했다. 사람의 학술·번역 감수는 받지 않았다. N4.2의 별도 Codex 대조 범위는 다섯 언어 해설과 실행 예제, 근거 연결이다.
 
+<a name="ko-11"></a>
+
+### 11 · [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.md) · 2026-12-27
+
+**PV01.2** · 채택된 논문의 구성, 투고 후 채택률과 평가 전 인지는 서로 다른 관측이다. 분모와 인지 사례의 배치를 바꿔 점수 차이의 해석을 검산했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조·계산·반례·다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 PV01.1의 표와 계산을 대조했고 Anthropic Claude Code `claude-opus-5-6` (high)가 앞선 원전·가상 사례를 검토했다. PV01.2는 검정 표기의 불일치, 제외군, 인용 누락의 방향과 인지 단위를 명시했다. 이번 별도 Codex 대조 범위는 다섯 언어와 근거·코드의 연결이다. 사람의 학술·번역 감수는 없었다.
+
 <a name="ko-transfer"></a>
 
 ### 저장소 이전 · 2026-12-26
@@ -247,6 +255,14 @@ The research lead, OpenAI Codex (gpt-6.3-astra, reasoning effort ultra), checked
 **N4.2** · Maxima across coauthors need not describe one person’s contribution. With the same numbers of references and neighbors, betweenness in a coupling network can change. We checked synthetic networks and a conditional bound from published summary statistics.
 
 The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the papers, designed the counterexamples, implemented the calculations, wrote the five language versions and ran self-checks. A separate Codex reviewer using the same model and effort independently checked N4.1 and tightened the integer bound. Anthropic Claude Code `claude-opus-5-6` (high) checked the earlier source analysis and synthetic calculations. We assembled the full N4.2 text and programs after that review. No human academic or translation review has been performed. The separate Codex check for N4.2 covers the five texts, worked examples and source links.
+
+<a name="en-11"></a>
+
+### 11 · [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.en.md) · 2026-12-27
+
+**PV01.2** · Composition among accepted papers, acceptance rates among submissions and recognition before scoring are distinct observations. We varied denominators and the placement of recognition flags to check interpretations.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, calculated examples, designed counterexamples, drafted all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the tables and calculations in PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and examples. PV01.2 clarifies conflicting test descriptions, exclusions, the direction of omission bias and the unit of recognition. The separate Codex check of this version covers the five texts and links to evidence and code. No human academic or translation review has been performed.
 
 <a name="en-transfer"></a>
 
@@ -376,6 +392,14 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典の照合、反例の設計、計算の実装、5言語の執筆と自己検査を担当した。別の対話で同じモデルと推論設定のCodexがN4.1を独立に検算し、整数の上限を絞り込んだ。Anthropic Claude Code `claude-opus-5-6`（high）は先行版の原典照合と仮想例の計算を検証した。その後にN4.2の全文と実行ファイルを構成した。人による学術面・翻訳の監修は未実施である。 N4.2の別のCodexによる照合範囲は5言語の解説、計算例、根拠へのリンクである。
 
+<a name="ja-11"></a>
+
+### 11 · [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · 2026-12-27
+
+**PV01.2** · 採択論文の構成、投稿後の採択率、採点前の認知は異なる観測である。分母と認知の配置を変えて評点差の解釈を検証した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が原典照合、計算、反例の設計、5言語の執筆と自己検査を担当した。同じ設定の別のCodexが先行版PV01.1の表と計算を照合し、Anthropic Claude Code `claude-opus-5-6`（high）が先行版の原典分析と仮想例を検証した。PV01.2で検定の記載の食い違い、除外群、引用漏れによる偏りの方向、認知の単位を明記した。今回の別のCodexによる照合範囲は5言語の解説と根拠・コードへの対応である。人による学術面・翻訳の監修は未実施である。
+
 <a name="ja-transfer"></a>
 
 ### リポジトリの移行 · 2026-12-26
@@ -504,6 +528,14 @@ OpenAI Codex (gpt-6.3-astra, nivel de razonamiento ultra) se encargó de cotejar
 
 La dirección de la investigación fue definida por la persona responsable del estudio. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó los artículos, diseñó los contraejemplos, programó los cálculos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con el mismo modelo y nivel de razonamiento verificó N4.1 de forma independiente y afinó la cota entera. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis anterior de las fuentes y los cálculos simulados. El texto completo y los programas de N4.2 se prepararon después. No ha habido revisión académica ni lingüística humana. La comprobación separada de Codex para N4.2 abarca los cinco textos, los ejemplos y los enlaces a las fuentes.
 
+<a name="es-11"></a>
+
+### 11 · [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · 2026-12-27
+
+**PV01.2** · La composición de los trabajos aceptados, la tasa de aceptación entre los envíos y la percepción antes de puntuar son observaciones distintas. Variamos los denominadores y los casos de percepción para comprobar las interpretaciones.
+
+La persona responsable de la investigación fijó la dirección. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó las fuentes, calculó los ejemplos, diseñó los contraejemplos, redactó las cinco versiones y las comprobó. Otra instancia de Codex con los mismos ajustes comprobó las tablas y los cálculos de PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisó el análisis previo de las fuentes y los ejemplos. PV01.2 precisa las discrepancias en las pruebas, las exclusiones, la dirección del sesgo por omisión de citas y la unidad de percepción. La comprobación separada de Codex para esta versión abarca los cinco textos y la conexión con las fuentes y el código. No ha habido revisión académica ni lingüística humana.
+
 <a name="es-transfer"></a>
 
 ### Traslado del repositorio · 2026-12-26
@@ -631,6 +663,14 @@ O OpenAI Codex (gpt-6.3-astra, nível de raciocínio ultra) conferiu as fontes, 
 **N4.2** · Os máximos entre coautores não permitem atribuir o mérito a uma única pessoa. Mesmo com o mesmo número de referências e vizinhos, a intermediação na rede de acoplamento pode mudar. Verificamos redes simuladas e um limite condicionado às estatísticas publicadas.
 
 A pessoa responsável pela pesquisa definiu a direção do estudo. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu os artigos, elaborou os contraexemplos, programou os cálculos, escreveu as cinco versões e fez a autoverificação. Outra instância do Codex com o mesmo modelo e nível de raciocínio verificou N4.1 de forma independente e refinou o limite inteiro. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior das fontes e os cálculos simulados. O texto completo e os programas de N4.2 foram preparados depois. Não houve revisão acadêmica ou linguística humana. A verificação separada do Codex para N4.2 abrange os cinco textos, os exemplos e os links para as fontes.
+
+<a name="pt-br-11"></a>
+
+### 11 · [Artigos de autores de prestígio têm maior probabilidade de aceitação?](references/prestige-review/README.pt-BR.md) · 2026-12-27
+
+**PV01.2** · A composição dos trabalhos aceitos, a taxa de aceitação entre as submissões e a percepção antes da avaliação são observações distintas. Variamos os denominadores e os casos de percepção para verificar as interpretações.
+
+A pessoa responsável pela pesquisa definiu a direção. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu as fontes, calculou os exemplos, elaborou os contraexemplos, redigiu as cinco versões e fez a autoverificação. Outra instância do Codex com as mesmas configurações conferiu as tabelas e os cálculos de PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) revisou a análise anterior das fontes e os exemplos. PV01.2 esclarece as divergências nos testes, as exclusões, a direção do viés por omissão de citações e a unidade de percepção. A verificação separada do Codex nesta versão abrange os cinco textos e a ligação com as fontes e o código. Não houve revisão acadêmica ou linguística humana.
 
 <a name="pt-br-transfer"></a>
 

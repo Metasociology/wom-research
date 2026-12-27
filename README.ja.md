@@ -8,6 +8,7 @@ wom-researchは、社会科学の文献に示された主張を前提条件や�
 
 ## 研究資料
 
+- [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [11](RESEARCH.md#ja-11)
 - [共著関係と書誌結合から読者が論文に接したか分かるか](references/citation-networks/README.ja.md) · [10](RESEARCH.md#ja-10)
 - [被引用数の分布と観察期間](references/citation-opportunities/README.ja.md) · [09](RESEARCH.md#ja-09)
 - [社会関係と健康](references/health-networks/README.ja.md) · [文献34件と検証例](references/health-networks/STUDIES.ja.md) · [08](RESEARCH.md#ja-08)

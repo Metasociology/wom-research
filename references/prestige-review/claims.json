@@ -1,0 +1,57 @@
+{
+  "version": "PV01.2",
+  "prior": "PV01.1",
+  "change": "Separate acceptance from accepted composition, add reporting and selection limits, count instances of recognition.",
+  "method": "check.py",
+  "sources": {
+    "F": "https://doi.org/10.1371/journal.pone.0264131",
+    "S": "https://doi.org/10.1371/journal.pone.0283980"
+  },
+  "claims": [
+    {
+      "id": "PV-A",
+      "source": "F",
+      "locator": "sec001–004, sec012–013, sec019, Table 1, Figs. 3–6",
+      "condition": "20 submissions per policy, 10 accepted in each, 20 classified as prestigious across policies, x = 10, 12, 14",
+      "unit": "SB minus DB acceptance proportions within submissions classified as prestigious",
+      "example": "synthetic",
+      "expected": [
+        "1/5",
+        "0",
+        "-5/21"
+      ],
+      "unknown": "prestige among rejected submissions"
+    },
+    {
+      "id": "PV-B",
+      "source": "S",
+      "locator": "sec009–010, sec014–016, sec020–021, Tables 1–2",
+      "condition": "50 submissions each with a cited and uncited reviewer, then one false match corrected",
+      "unit": "mean within-submission score gap, before and after losing submission 1, 2 or any other",
+      "example": "synthetic",
+      "expected": [
+        "1/25",
+        "-2/49",
+        "4/49",
+        "2/49"
+      ],
+      "unknown": "joint distribution of linkage errors and scores"
+    },
+    {
+      "id": "PV-C",
+      "source": "S",
+      "locator": "sec013–014, sec018–021",
+      "condition": "All links correct, 25 of 50 instances noticed, first two flags 00, 01, 10, 11",
+      "unit": "difference in mean gaps by recognition, then total assignments",
+      "example": "synthetic",
+      "expected": [
+        "-2/25",
+        "-6/25",
+        "6/25",
+        "2/25",
+        "126410606437752"
+      ],
+      "unknown": "which citation each reviewer noticed before scoring"
+    }
+  ]
+}

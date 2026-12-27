@@ -8,6 +8,7 @@ wom-research compares how programming languages express claims in the social sci
 
 ## Research materials
 
+- [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.en.md) · [11](RESEARCH.md#en-11)
 - [Do coauthorship and bibliographic coupling reveal reader exposure?](references/citation-networks/README.en.md) · [10](RESEARCH.md#en-10)
 - [Citation distributions and observation windows](references/citation-opportunities/README.en.md) · [09](RESEARCH.md#en-09)
 - [Social relationships and health](references/health-networks/README.en.md) · [34 works and test cases](references/health-networks/STUDIES.en.md) · [08](RESEARCH.md#en-08)

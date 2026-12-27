@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "prior",
+    "change",
+    "method",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "version": {
+      "const": "PV01.2"
+    },
+    "prior": {
+      "const": "PV01.1"
+    },
+    "change": {
+      "const": "Separate acceptance from accepted composition, add reporting and selection limits, count instances of recognition."
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "sources": {
+      "const": {
+        "F": "https://doi.org/10.1371/journal.pone.0264131",
+        "S": "https://doi.org/10.1371/journal.pone.0283980"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "locator",
+          "condition",
+          "unit",
+          "example",
+          "expected",
+          "unknown"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "PV-A",
+              "PV-B",
+              "PV-C"
+            ]
+          },
+          "source": {
+            "enum": [
+              "F",
+              "S"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "const": "synthetic"
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 5,
+            "items": {
+              "type": "string",
+              "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+            }
+          },
+          "unknown": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "PV-A"
+              },
+              "source": {
+                "const": "F"
+              },
+              "expected": {
+                "minItems": 3,
+                "maxItems": 3
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "PV-B"
+              },
+              "source": {
+                "const": "S"
+              },
+              "expected": {
+                "minItems": 4,
+                "maxItems": 4
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "id": {
+                "const": "PV-C"
+              },
+              "source": {
+                "const": "S"
+              },
+              "expected": {
+                "minItems": 5,
+                "maxItems": 5
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}
