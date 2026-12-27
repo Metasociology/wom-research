@@ -2,54 +2,59 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom-research es un repositorio abierto que compara cómo se expresan las afirmaciones de las ciencias sociales en distintos lenguajes de programación. Cada ejemplo especifica los supuestos y las unidades de observación.
+El archivo recoge reglas de medición y supuestos de inferencia de artículos de ciencias sociales. Compara implementaciones en distintos lenguajes con los mismos datos de entrada.
 
-[wom](https://github.com/MOW-Basoon/wom) · diseño del lenguaje  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · redes de citación y similitud semántica
+[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.es.md)
 
-## Materiales de investigación
+## Ejemplo
 
-- [¿Con cuánta antelación se pueden identificar los artículos que acabarán en cabeza?](references/citation-ranks/README.es.md) · [18](RESEARCH.md#es-18)
-- [¿Cambia la elección del modelo con el coste de omitir una cita?](references/citation-votes/README.es.md) · [17](RESEARCH.md#es-17)
-- [¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?](references/citation-window/README.es.md) · [16](RESEARCH.md#es-16)
-- [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · [15](RESEARCH.md#es-15)
-- [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [14](RESEARCH.md#es-14)
-- [¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?](references/citation-requests/README.es.md) · [13](RESEARCH.md#es-13)
-- [¿Significa un campo confidencial en blanco que los comentarios coinciden?](references/editor-comments/README.es.md) · [12](RESEARCH.md#es-12)
-- [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · [11](RESEARCH.md#es-11)
-- [¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?](references/citation-networks/README.es.md) · [10](RESEARCH.md#es-10)
-- [Distribución de las citas y periodos de observación](references/citation-opportunities/README.es.md) · [09](RESEARCH.md#es-09)
-- [Relaciones sociales y salud](references/health-networks/README.es.md) · [34 obras y casos de prueba](references/health-networks/STUDIES.es.md) · [08](RESEARCH.md#es-08)
-- [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
-- [Argumentos y contraejemplos ejecutables](references/social-capital/studies/claims/README.es.md)
-- [120 argumentos de 28 obras](references/social-capital/studies/arguments/README.es.md)
-- [Fuerza de los vínculos, restricción, recursos movilizables y homofilia](references/social-capital/studies/core/README.es.md)
-- [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md)
-- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
-- [128 obras y 3 correcciones](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris)
+En una encuesta simulada sobre a quién se pide consejo, B indicó que no había recurrido a nadie. C no respondió. A mencionó a ambos.
 
-## Ejecución
+Ejecuta el ejemplo desde la raíz del repositorio con Python 3.12.
 
-Se requieren Python 3.10 o posterior y Node.js 18 o posterior. Este comando se ejecuta desde la raíz del repositorio y compara los resultados obtenidos con los previstos para datos sintéticos.
+PowerShell
 
-```sh
-python -B references/social-capital/studies/claims/check.py
+```powershell
+Get-Content examples/01-advice/responses.tsv | python -B examples/01-advice/advice.py
 ```
 
-Se comparan argumentos de 28 obras en Python y JavaScript, con contraejemplos y explicaciones alternativas de las mismas observaciones. El caso de homofilia incluye implementaciones en SQLite y, de forma opcional, en Rust.
+Bash
 
-## Verificación y contribuciones
+```sh
+python -B examples/01-advice/advice.py < examples/01-advice/responses.tsv
+```
 
-[Alcance de la revisión y participación de la IA](RESEARCH.md#es) · [Cómo contribuir](CONTRIBUTING.md#es) · [Citación](CITATION.cff) · [Licencias](LICENSING.md#es)
+B no hizo ninguna nominación. Se desconoce cuántas hizo C (`UNKNOWN`). C recibió una nominación.
 
-La distribución de las tareas de implementación y revisión varió según la versión.
+[Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
-- [01](RESEARCH.md#es-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
-- [02–08](RESEARCH.md#es-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- [05](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (solo cierre y traspaso)
-- [05–08](RESEARCH.md#es-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [09](RESEARCH.md#es-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [Traslado del repositorio](RESEARCH.md#es-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+## Estudios
 
-Para citar un resultado, consulte la obra original y sus correcciones. Para citar el código, indique el identificador del commit y el del caso.
+- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
+- [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
+- [Relaciones sociales y salud](references/health-networks/README.es.md)
+- [Identificación temprana de artículos muy citados](references/citation-ranks/README.es.md)
+
+## Créditos y contribuciones
+
+[Registro de investigación y contribuciones de la IA](RESEARCH.md#es) · [Cómo citar](CITATION.cff) · [Cómo contribuir](CONTRIBUTING.md#es) · [Licencias](LICENSING.md#es) · [Instrucciones para agentes](AGENTS.md)
+
+<details>
+<summary>Registro completo</summary>
+
+[01](RESEARCH.md#es-01) · [02](RESEARCH.md#es-02) · [03](RESEARCH.md#es-03) · [04](RESEARCH.md#es-04) · [05](RESEARCH.md#es-05) · [06](RESEARCH.md#es-06) · [07](RESEARCH.md#es-07) · [08](RESEARCH.md#es-08) · [09](RESEARCH.md#es-09) · [10](RESEARCH.md#es-10) · [11](RESEARCH.md#es-11) · [12](RESEARCH.md#es-12) · [13](RESEARCH.md#es-13) · [14](RESEARCH.md#es-14) · [15](RESEARCH.md#es-15) · [16](RESEARCH.md#es-16) · [17](RESEARCH.md#es-17) · [18](RESEARCH.md#es-18) · [Traslado del repositorio](RESEARCH.md#es-transfer)
 
 [Apache-2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+</details>
+
+<details>
+<summary>Contribuciones de la IA a los estudios previos</summary>
+
+[Contribuciones de la IA a los estudios previos](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`, `ultra`) · Anthropic Claude Code `claude-fable-5-2` (`max`, `medium`¹) · `claude-opus-5-6` (`high`)
+
+¹ Solo para resumir el trabajo interrumpido.
+
+</details>
+
+[Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente

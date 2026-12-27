@@ -2,54 +2,59 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 나누고, 같은 연구 규칙을 여러 프로그래밍 언어로 구현해 비교하는 공개 연구 저장소다.
+사회과학 논문에서 사용한 측정 규칙과 추론의 전제를 코드로 옮기고, 같은 입력에 대해 언어별 결과를 비교한다.
 
-[wom](https://github.com/MOW-Basoon/wom) · 언어 설계  |  [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al) · 인용 관계와 의미 유사도
+[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.md)
+
+## 예제
+
+조언을 구한 사람을 묻는 가상 조사에서 B는 아무도 지명하지 않았고 C는 응답하지 않았다. A는 B와 C를 모두 지명했다.
+
+저장소 최상위에서 Python 3.12로 실행한다.
+
+PowerShell
+
+```powershell
+Get-Content examples/01-advice/responses.tsv | python -B examples/01-advice/advice.py
+```
+
+Bash
+
+```sh
+python -B examples/01-advice/advice.py < examples/01-advice/responses.tsv
+```
+
+B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다(`UNKNOWN`). C가 지명받은 횟수는 1회다.
+
+[설문 무응답과 명시적 비지명](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
 ## 연구 자료
 
-- [최종 상위 논문을 얼마나 일찍 알아볼 수 있을까?](references/citation-ranks/README.md) · [18](RESEARCH.md#ko-18)
-- [인용 표시를 놓칠 때의 비용이 모형 선택을 바꿀까?](references/citation-votes/README.md) · [17](RESEARCH.md#ko-17)
-- [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · [16](RESEARCH.md#ko-16)
-- [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.md) · [15](RESEARCH.md#ko-15)
-- [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.md) · [14](RESEARCH.md#ko-14)
-- [심사자의 저작을 인용해 달라는 요청은 더 자주 반영되는가?](references/citation-requests/README.md) · [13](RESEARCH.md#ko-13)
-- [편집자 전용란이 비어 있으면 두 의견이 일치한 것인가?](references/editor-comments/README.md) · [12](RESEARCH.md#ko-12)
-- [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.md) · [11](RESEARCH.md#ko-11)
-- [공저망과 서지결합망은 독자의 노출을 보여 주는가?](references/citation-networks/README.md) · [10](RESEARCH.md#ko-10)
-- [인용 분포와 관찰 기간](references/citation-opportunities/README.md) · [09](RESEARCH.md#ko-09)
-- [사회적 관계와 건강](references/health-networks/README.md) · [문헌 34건과 검증 사례](references/health-networks/STUDIES.md) · [08](RESEARCH.md#ko-08)
-- [사회연결망의 측정과 추론](references/social-capital/README.md)
-- [논문의 주장과 실행 가능한 반례](references/social-capital/studies/claims/README.md)
-- [28편에서 고른 논증 120개](references/social-capital/studies/arguments/README.md)
-- [유대의 강도, 제약, 동원 가능한 자원, 동류성](references/social-capital/studies/core/README.md)
-- [설문 무응답과 명시적 비지명](examples/01-advice/README.md)
 - [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md)
-- [문헌 128건과 정정 3건](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris)
+- [사회연결망의 측정과 추론](references/social-capital/README.md)
+- [사회적 관계와 건강](references/health-networks/README.md)
+- [상위 논문의 조기 식별](references/citation-ranks/README.md)
 
-## 사례 실행
+## 기록과 기여
 
-Python 3.10 이상과 Node.js 18 이상이 필요합니다. 저장소 최상위에서 아래 명령을 실행하면 가상 입력에 대한 예상값과 각 구현의 출력을 대조합니다.
+[연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)
 
-```sh
-python -B references/social-capital/studies/claims/check.py
-```
+<details>
+<summary>전체 연구 기록</summary>
 
-28편에서 선택한 논증을 Python과 JavaScript로 비교합니다. 같은 관찰을 만드는 다른 설명과 반례도 포함합니다. 동류성 사례에는 SQLite 구현과 선택적으로 실행할 수 있는 Rust 구현이 있습니다.
-
-## 검증과 기여
-
-[검토 범위와 AI 기여](RESEARCH.md#ko) · [기여 절차](CONTRIBUTING.md#ko) · [인용 정보](CITATION.cff) · [이용 조건](LICENSING.md#ko)
-
-프로젝트의 주요 작업과 AI 검토는 판본마다 담당이 달랐다.
-
-- [01](RESEARCH.md#ko-01) · OpenAI Codex · `gpt-6.3-astra` · `high` → `ultra`
-- [02–08](RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- [05](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max`, `medium` (중단·정리만)
-- [05–08](RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [09](RESEARCH.md#ko-09) · OpenAI Codex · `gpt-6.3-astra` · `ultra` / Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [저장소 이전](RESEARCH.md#ko-transfer) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-문헌을 인용할 때는 원저작과 정정을 함께 확인하세요. 코드를 인용할 때는 사용한 커밋과 사례 ID를 명시합니다.
+[01](RESEARCH.md#ko-01) · [02](RESEARCH.md#ko-02) · [03](RESEARCH.md#ko-03) · [04](RESEARCH.md#ko-04) · [05](RESEARCH.md#ko-05) · [06](RESEARCH.md#ko-06) · [07](RESEARCH.md#ko-07) · [08](RESEARCH.md#ko-08) · [09](RESEARCH.md#ko-09) · [10](RESEARCH.md#ko-10) · [11](RESEARCH.md#ko-11) · [12](RESEARCH.md#ko-12) · [13](RESEARCH.md#ko-13) · [14](RESEARCH.md#ko-14) · [15](RESEARCH.md#ko-15) · [16](RESEARCH.md#ko-16) · [17](RESEARCH.md#ko-17) · [18](RESEARCH.md#ko-18) · [저장소 이전](RESEARCH.md#ko-transfer)
 
 [Apache-2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+</details>
+
+<details>
+<summary>기존 연구의 AI 기여</summary>
+
+[기존 연구의 AI 기여](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`, `ultra`) · Anthropic Claude Code `claude-fable-5-2` (`max`, `medium`¹) · `claude-opus-5-6` (`high`)
+
+¹ 중단된 작업의 정리에만 사용.
+
+</details>
+
+[첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음

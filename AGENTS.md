@@ -1,5 +1,7 @@
 # wom-research · 공동 연구 규칙 / Working agreement
 
+Browse [the index](INDEX.en.md) or read [documents.tsv](documents.tsv) at the same revision. Each row identifies one entry by its repository-relative directory. Follow the language column for the guide or, for a code-only example, the program. Optional columns point to a claim table or input and a check script. A blank field makes no assertion about coverage. Read the guide and dependencies before running code. Preserve document IDs and check all five routes after moving a file.
+
 [한국어](CONTRIBUTING.md#ko) · [English](CONTRIBUTING.md#en) · [日本語](CONTRIBUTING.md#ja) · [Español](CONTRIBUTING.md#es) · [Português (Brasil)](CONTRIBUTING.md#pt-br)
 
 Codex and Claude use this one agreement. Keep the project name lowercase. Explain reasoning and uncertainty in the researcher's language. Read the relevant README, [research record](RESEARCH.md), [license scope](LICENSING.md) and latest task handoff first. For owner sessions, consult `private/next.md` if present locally. Keep its contents private.

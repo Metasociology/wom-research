@@ -107,7 +107,7 @@ def documents():
 
     groups = set()
     for path in docs:
-        match = re.fullmatch(r"(.*?)(README|STUDIES)(?:\.(?:en|ja|es|pt-BR))?\.md", path)
+        match = re.fullmatch(r"(.*?)(README|STUDIES|INDEX)(?:\.(?:en|ja|es|pt-BR))?\.md", path)
         if match:
             groups.add(match.groups())
     require(len(groups) >= 25, "Missing language group")
@@ -118,6 +118,10 @@ def documents():
             require(path in docs and (family - {filename}) <= links[path], f"Incomplete language links: {path}")
             require(docs[path].startswith("# ") and len(docs[path].splitlines()) >= 5, f"Empty page: {path}")
     for lang, suffix in LANGUAGES.items():
+        home, index = f"README{suffix}.md", f"INDEX{suffix}.md"
+        require({index, "documents.tsv"} <= links[home], f"Missing index: {home}")
+        entries = {folder + home for folder, stem in groups if stem == "README"}
+        require(entries | {"documents.tsv"} <= links[index], f"Incomplete index: {index}")
         for n in range(1, 17):
             require(f"{lang}-{n:02}" in anchors["RESEARCH.md"], f"Missing research record: {lang}-{n:02}")
         for n in range(9, 17):

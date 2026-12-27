@@ -1,10 +1,16 @@
-# wom-research · 연구 기록 / Research log · 2026-12-27
+# wom-research · 연구 기록 / Research log · 2026-12-28
 
 [한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="ko"></a>
 
 ## 한국어
+
+### 문서와 색인 · 2026-12-28
+
+[README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
+
+연구자가 문서 개편 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 다섯 언어의 첫 화면과 주제별 목록을 편집하고, 자료 경로와 예제 출력을 대조했다. 이번 문서 변경은 자체 검사만 거쳤다. 독립 검토와 사람의 번역 감수는 받지 않았다. 기존 연구의 검토 범위는 아래 판본별 기록을 따른다. 기존 자동 검사에 색인 링크 대조를 추가했다.
 
 <a name="ko-01"></a>
 
@@ -210,6 +216,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## English
 
+### Documentation and index · 2026-12-28
+
+[README](README.en.md) · [INDEX](INDEX.en.md) · [documents.tsv](documents.tsv)
+
+The researcher set the editorial scope. OpenAI Codex `gpt-6.3-astra` (`high`) edited the landing pages and topical indexes in five languages and checked file paths and example outputs. This documentation revision was self-checked. It received no independent review or human translation review. The entries below describe the review of each study. The existing checks now also verify index links.
+
 <a name="en-01"></a>
 
 ### 01 · How do we count a nonresponse?
@@ -413,6 +425,12 @@ The researcher chose to retain the research archive and its history here, with l
 <a name="ja"></a>
 
 ## 日本語
+
+### 文書と索引 · 2026-12-28
+
+[README](README.ja.md) · [INDEX](INDEX.ja.md) · [documents.tsv](documents.tsv)
+
+研究者が編集方針を定めた。OpenAI Codex `gpt-6.3-astra`（`high`）が5言語のトップページと主題別索引を編集し、参照先と実行例の出力を照合した。今回の文書改訂は自己点検のみで、独立した検証と人による翻訳の校閲は受けていない。各研究の検証範囲は以下の版別記録に示す。 既存の自動検証に索引のリンク確認を追加した。
 
 <a name="ja-01"></a>
 
@@ -618,6 +636,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### Documentación e índice · 2026-12-28
+
+[README](README.es.md) · [INDEX](INDEX.es.md) · [documents.tsv](documents.tsv)
+
+El investigador definió el alcance de la revisión editorial. OpenAI Codex `gpt-6.3-astra` (`high`) editó las páginas de inicio y los índices temáticos en cinco idiomas y comprobó las rutas y los resultados de los ejemplos. Solo se realizó una comprobación propia. Esta actualización no tuvo revisión independiente ni revisión humana de las traducciones. Las entradas siguientes detallan el alcance de la revisión de cada estudio. Las comprobaciones automáticas ahora también verifican los enlaces del índice.
+
 <a name="es-01"></a>
 
 ### 01 · ¿Cómo contamos una respuesta ausente?
@@ -821,6 +845,12 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+### Documentação e índice · 2026-12-28
+
+[README](README.pt-BR.md) · [INDEX](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
+
+O pesquisador definiu o escopo da revisão editorial. O OpenAI Codex `gpt-6.3-astra` (`high`) editou as páginas iniciais e os índices temáticos em cinco idiomas e conferiu os caminhos dos arquivos e os resultados dos exemplos. Esta atualização passou apenas por verificação própria, sem revisão independente nem revisão humana das traduções. Os registros abaixo indicam o alcance da revisão de cada estudo. As verificações automáticas agora também conferem os links do índice.
 
 <a name="pt-br-01"></a>
 
