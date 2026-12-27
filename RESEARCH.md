@@ -106,7 +106,11 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Anthropic Claude Code 2.1.358(모델 claude-opus-5-6, 추론 high)의 같은 검토자가 두 차례 독립 검토했다. CN-04에서 계산과 원전 일부, 다섯 언어의 뜻을 대조했다. CN-04.1에서 기존 지적 6건의 해결을 확인하고 표와 식을 별도 계산으로 재현했으며 네 문헌의 관련 지면과 번역을 다시 확인했다. 두 번째 검토에서 해석과 근거 표시에 추가 수정을 요청했다.
 
-공개용 CN-04.2에서는 연구 담당이 초고의 두 주석과 총수의 증가 속도를 보완하고 원전 보고와 해석을 분리했다. 이번 수정·번역과 공개 파일 구성은 Codex가 자체 검사했다. 이 최종 변경에 대한 별도 AI 검토와 사람의 학술·번역 감수는 없었다. 원자료 재추정과 연구 프로그램 구현은 범위 밖이다.
+공개용 CN-04.2에서는 연구 담당이 초고의 두 주석과 총수의 증가 속도를 보완하고 원전 보고와 해석을 분리했다. 이번 수정·번역과 공개 파일 구성은 Codex가 자체 검사했다. 공개 당시 이 최종 변경에 대한 별도 AI 검토와 사람의 학술·번역 감수는 없었다. 원자료 재추정은 이번에도 하지 않았다.
+
+**CN-04.3**에서는 문헌 4의 인용 연도와 문헌 1의 피인용 논문 발행 연도를 구별했다. 2014년의 불완전한 관측, 보건 분야의 예외, 인문학 조정치의 공백과 그림 3의 두 곡선을 명시했다. 실수로 일반화한 예제에서 양수의 기준은 x > 0이다.
+
+OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다섯 언어 개정, 수치·링크 검사를 맡았다. 같은 설정의 별도 Codex 검토자가 관찰 기간, 그림 3, 양수 기준을 재검사했다. 앞선 두 판을 검토한 Anthropic Claude Code 2.1.358(claude-opus-5-6, 추론 high)도 보완 초안을 원전과 대조했다. 그 검토를 반영해 문헌 4에 공개 초고를 연결했다. 원자료 재추정과 사람의 학술·번역 감수는 하지 않았다.
 
 <a name="ko-transfer"></a>
 
@@ -222,7 +226,11 @@ The researcher proposed distinguishing historical periods and conditions of acce
 
 The same AI reviewer, Anthropic Claude Code 2.1.358 (model claude-opus-5-6, reasoning effort high), conducted both independent reviews. For CN-04 the reviewer checked the calculations, selected primary evidence and meaning across the five languages. For CN-04.1 the reviewer confirmed that all six earlier issues were resolved, reproduced the table and identity with separate calculations, revisited the relevant passages in the four sources, checked the translations and requested further changes to the interpretation and attribution.
 
-For the public version CN-04.2 the research lead clarified both draft notes and the rates of growth and separated the source findings from our interpretation. Codex checked its revisions, translations and preparation of the public files. The final changes have had no further independent AI review. Human scholarly and translation reviews have not been carried out. Re-estimation from the original data and research software implementation are outside the scope.
+For the public version CN-04.2 the research lead clarified both draft notes and the rates of growth and separated the source findings from our interpretation. Codex checked its revisions, translations and preparation of the public files. At publication, no further independent AI review or human scholarly or translation review had been conducted. We did not re-estimate the empirical results.
+
+**CN-04.3** distinguishes the citing year in reference 4 from the publication year of the cited papers in reference 1. It clarifies partial coverage in 2014, the exception in health, the missing adjusted estimates for the humanities and the two curves in figure 3. For nonnegative real values, the criterion for inclusion in the positive subset is x > 0.
+
+The research lead, OpenAI Codex (gpt-6.3-astra, reasoning effort ultra), checked the sources, revised all five languages and checked the numbers and links. A separate Codex reviewer with the same settings rechecked the observation windows, figure 3 and the positivity criterion. Anthropic Claude Code 2.1.358 (claude-opus-5-6, reasoning effort high), which reviewed the two earlier drafts, also checked the revised draft against the sources. Following that review, we linked reference 4 to the public draft. We did not re-estimate the empirical results. There has been no human scholarly or translation review.
 
 <a name="en-transfer"></a>
 
@@ -338,7 +346,11 @@ Anthropic Claude Code · `claude-opus-5-6` · `high`
 
 Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high）による独立した検討は、2回とも同じAIが担当した。初回の CN-04 では計算、原典の一部、5言語の意味の一致を確認した。2回目の CN-04.1 では当初の指摘6件の解消を確認し、別の計算で表と式を再現した。さらに4文献の該当箇所と翻訳を再確認し、解釈と出典の示し方について修正を求めた。
 
-公開用の CN-04.2 では研究担当が草稿の二つの注と総数の伸び率の説明を補い、原典の報告と私たちの解釈を分けた。今回の修正・翻訳と公開ファイルの構成は Codex が自己点検した。この最終変更について他のAIによる追加の検討は受けていない。人による学術的な検討と翻訳の監修もまだ受けていない。原データからの再推定と研究用ソフトウェアの実装は対象外である。
+公開用の CN-04.2 では研究担当が草稿の二つの注と総数の伸び率の説明を補い、原典の報告と私たちの解釈を分けた。今回の修正・翻訳と公開ファイルの構成は Codex が自己点検した。公開時点では、この最終変更に対する追加の独立したAI検証も、人による学術的な検討や翻訳の監修も行われていなかった。原データからの再推定は今回も行っていない。
+
+**CN-04.3** では、文献4の引用する側の発表年と、文献1の引用される側の発表年を区別した。2014年のデータが年の途中までであること、保健分野の例外、人文学の調整値の欠落、図3の二つの曲線について明記した。非負の実数に拡張した場合、正の値の条件は x > 0 である。
+
+研究担当の OpenAI Codex（gpt-6.3-astra、推論レベル ultra）が原典の照合、5言語の改訂、数値とリンクの確認を行った。同じ設定の別の Codex 検討者が観察期間、図3、正の値の条件を再確認した。先の二つの草稿を検討した Anthropic Claude Code 2.1.358（claude-opus-5-6、推論レベル high）も改訂草稿を原典と照合した。その指摘を受けて文献4に公開草稿へのリンクを付けた。原データからの再推定や人による学術的な検討・翻訳の監修は行っていない。
 
 <a name="ja-transfer"></a>
 
@@ -454,7 +466,11 @@ Quien planteó la investigación propuso distinguir las épocas y las condicione
 
 Las dos revisiones independientes estuvieron a cargo del mismo revisor de IA, Anthropic Claude Code 2.1.358 (modelo claude-opus-5-6, nivel de razonamiento high). En CN-04 comprobó los cálculos, una selección de fuentes primarias y la correspondencia de sentido en las cinco lenguas. En CN-04.1 confirmó que se habían resuelto las seis observaciones iniciales, reprodujo la tabla y la igualdad con cálculos propios, volvió a cotejar los pasajes pertinentes de las cuatro obras y las traducciones, y pidió cambios adicionales en la interpretación y la atribución.
 
-Para la versión pública CN-04.2, Codex aclaró las dos notas del borrador y los ritmos de crecimiento, y separó los resultados de las fuentes de nuestra interpretación. Codex verificó sus propias correcciones, traducciones y la preparación de los archivos públicos. Estos cambios finales no han pasado por otra revisión independiente de IA. Aún no se han realizado la revisión académica ni la de las traducciones por personas. El trabajo no abarca la reestimación con los datos originales ni la implementación de programas de investigación.
+Para la versión pública CN-04.2, Codex aclaró las dos notas del borrador y los ritmos de crecimiento, y separó los resultados de las fuentes de nuestra interpretación. Codex verificó sus propias correcciones, traducciones y la preparación de los archivos públicos. Cuando se publicó esta versión, no se había realizado otra revisión independiente de IA ni una revisión académica o de traducción por personas. No volvimos a estimar los resultados empíricos.
+
+**CN-04.3** distingue el año del artículo que cita en la referencia 4 del año de publicación del artículo citado en la referencia 1. Aclara la cobertura parcial de 2014, la excepción del campo de la salud, la ausencia de estimaciones ajustadas en humanidades y las dos curvas de la figura 3. Para números reales no negativos, el criterio de inclusión en el subconjunto positivo es x > 0.
+
+OpenAI Codex (gpt-6.3-astra, nivel de razonamiento ultra) se encargó de cotejar las fuentes, actualizar las cinco versiones lingüísticas y comprobar cifras y enlaces. Otra instancia de Codex con la misma configuración volvió a comprobar los periodos de observación, la figura 3 y el criterio de positividad. Anthropic Claude Code 2.1.358 (claude-opus-5-6, nivel de razonamiento high), responsable de la revisión de los dos borradores anteriores, también cotejó el borrador actualizado con las fuentes. A raíz de esa revisión se añadió el enlace al borrador público en la referencia 4. No se repitió la estimación con los datos originales. No ha habido revisión académica ni de traducción por personas.
 
 <a name="es-transfer"></a>
 
@@ -570,7 +586,11 @@ Quem formulou a pesquisa propôs distinguir épocas e condições de acesso às 
 
 O mesmo revisor de IA, Anthropic Claude Code 2.1.358 (modelo claude-opus-5-6, nível de raciocínio high), fez as duas revisões independentes. Na versão CN-04, conferiu os cálculos, uma seleção de fontes primárias e a equivalência de sentido nos cinco idiomas. Na CN-04.1, confirmou a resolução dos seis pontos iniciais, reproduziu a tabela e a igualdade com cálculos próprios, voltou a conferir os trechos pertinentes das quatro obras e as traduções e pediu novos ajustes na interpretação e na atribuição das conclusões.
 
-Na versão pública CN-04.2, o Codex esclareceu as duas notas da versão preliminar e as taxas de crescimento e separou os resultados das fontes da nossa interpretação. O Codex verificou as próprias correções, as traduções e a preparação dos arquivos públicos. Essas mudanças finais não passaram por outra revisão independente de IA. A revisão acadêmica e a revisão das traduções por pessoas ainda não foram realizadas. A reestimação com os dados originais e a implementação de programas de pesquisa estão fora do escopo.
+Na versão pública CN-04.2, o Codex esclareceu as duas notas da versão preliminar e as taxas de crescimento e separou os resultados das fontes da nossa interpretação. O Codex verificou as próprias correções, as traduções e a preparação dos arquivos públicos. Na data da publicação, essas mudanças ainda não tinham passado por nova revisão independente de IA nem por avaliação acadêmica ou de tradução por pessoas. Não reestimamos os resultados empíricos.
+
+**CN-04.3** distingue o ano do artigo que cita na referência 4 do ano de publicação do artigo citado na referência 1. Esclarece a cobertura parcial de 2014, a exceção na área da saúde, a ausência de estimativas ajustadas nas humanidades e as duas curvas da figura 3. Para números reais não negativos, o critério de inclusão no subconjunto positivo é x > 0.
+
+O OpenAI Codex (gpt-6.3-astra, nível de raciocínio ultra) conferiu as fontes, revisou as versões nos cinco idiomas e verificou os números e os links. Outra instância do Codex com as mesmas configurações conferiu novamente os períodos de observação, a figura 3 e o critério de positividade. O Anthropic Claude Code 2.1.358 (claude-opus-5-6, nível de raciocínio high), responsável pela revisão das duas versões preliminares anteriores, também cotejou o texto revisado com as fontes. Após essa revisão, incluímos na referência 4 o link para a versão preliminar pública. Não refizemos a estimação com os dados originais. Não houve revisão acadêmica nem de tradução por pessoas.
 
 <a name="pt-br-transfer"></a>
 
