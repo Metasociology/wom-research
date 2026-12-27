@@ -40,7 +40,7 @@ A amostra de teste e as previsões ficam fixas e as correções vão apenas de n
 
 ## Reprodução e limites
 
-Nesta pasta, use os recursos padrão do Python 3.12 e do Node.js 24. O Python verifica as fórmulas, os limiares inteiros, um artigo de cada lado e quatro entradas inválidas. O JavaScript constrói os rótulos e as previsões de 200 artigos individuais. A saída segue a ordem dos comandos.
+`check.py` não lê nem verifica o texto ou as tabelas deste documento. Nesta pasta, use os recursos padrão do Python 3.12 e do Node.js 24. O Python verifica as fórmulas, os limiares inteiros, um artigo de cada lado e quatro entradas inválidas. O JavaScript constrói os rótulos e as previsões de 200 artigos individuais. A saída segue a ordem dos comandos.
 
 ```sh
 python -B check.py

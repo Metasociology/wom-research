@@ -40,7 +40,7 @@ Dani Yogatama, Michael Heilman, Brendan O’Connor, Chris Dyer, Bryan R. Routled
 
 ## 검산과 한계
 
-이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 식과 정수 경계, 전후 한 편, 잘못된 입력 4개를 검사한다. JavaScript는 200편의 정답과 예측을 한 편씩 구성한다. 아래는 순서대로 두 명령의 출력이다.
+`check.py`는 이 해설의 본문과 표를 직접 읽거나 검증하지 않는다. 이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 식과 정수 경계, 전후 한 편, 잘못된 입력 4개를 검사한다. JavaScript는 200편의 정답과 예측을 한 편씩 구성한다. 아래는 순서대로 두 명령의 출력이다.
 
 ```sh
 python -B check.py

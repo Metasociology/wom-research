@@ -40,7 +40,7 @@ Se mantienen fijas la muestra de prueba y las predicciones y solo se corrigen et
 
 ## Reproducción y límites
 
-En esta carpeta se usan las funciones estándar de Python 3.12 y Node.js 24. Python comprueba las fórmulas, los umbrales enteros, un artículo a cada lado y cuatro entradas inválidas. JavaScript construye las etiquetas y predicciones de 200 artículos individuales. La salida sigue el orden de los comandos.
+`check.py` no lee ni verifica el texto ni las tablas de este documento. En esta carpeta se usan las funciones estándar de Python 3.12 y Node.js 24. Python comprueba las fórmulas, los umbrales enteros, un artículo a cada lado y cuatro entradas inválidas. JavaScript construye las etiquetas y predicciones de 200 artículos individuales. La salida sigue el orden de los comandos.
 
 ```sh
 python -B check.py

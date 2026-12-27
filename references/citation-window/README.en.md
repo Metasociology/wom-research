@@ -40,7 +40,7 @@ These results require a fixed test set, fixed predictions and only uncited-to-ci
 
 ## Reproduction and limits
 
-Run both commands here with standard Python 3.12 and Node.js 24. Python checks the formulas, the integer thresholds, one paper on either side and four invalid inputs. JavaScript constructs labels and predictions for 200 individual papers. Output follows in command order.
+`check.py` does not read or verify the text or tables in this README. Run both commands here with standard Python 3.12 and Node.js 24. Python checks the formulas, the integer thresholds, one paper on either side and four invalid inputs. JavaScript constructs labels and predictions for 200 individual papers. Output follows in command order.
 
 ```sh
 python -B check.py
