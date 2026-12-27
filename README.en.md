@@ -8,6 +8,8 @@ wom-research compares how programming languages express claims in the social sci
 
 ## Research materials
 
+- [How early can we identify the papers that finish near the top?](references/citation-ranks/README.en.md) · [18](RESEARCH.md#en-18)
+- [Can the cost of missing a citation marker change model choice?](references/citation-votes/README.en.md) · [17](RESEARCH.md#en-17)
 - [Can discovering citations later change which prediction does better?](references/citation-window/README.en.md) · [16](RESEARCH.md#en-16)
 - [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.en.md) · [15](RESEARCH.md#en-15)
 - [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.en.md) · [14](RESEARCH.md#en-14)

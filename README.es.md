@@ -8,6 +8,8 @@ wom-research es un repositorio abierto que compara cómo se expresan las afirmac
 
 ## Materiales de investigación
 
+- [¿Con cuánta antelación se pueden identificar los artículos que acabarán en cabeza?](references/citation-ranks/README.es.md) · [18](RESEARCH.md#es-18)
+- [¿Cambia la elección del modelo con el coste de omitir una cita?](references/citation-votes/README.es.md) · [17](RESEARCH.md#es-17)
 - [¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?](references/citation-window/README.es.md) · [16](RESEARCH.md#es-16)
 - [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · [15](RESEARCH.md#es-15)
 - [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [14](RESEARCH.md#es-14)

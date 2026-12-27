@@ -8,6 +8,8 @@ wom-researchは、社会科学の文献に示された主張を前提条件や�
 
 ## 研究資料
 
+- [最終的な上位論文をどれほど早く見分けられるか](references/citation-ranks/README.ja.md) · [18](RESEARCH.md#ja-18)
+- [引用の見落としの費用でモデルの選択は変わるか](references/citation-votes/README.ja.md) · [17](RESEARCH.md#ja-17)
 - [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · [16](RESEARCH.md#ja-16)
 - [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [15](RESEARCH.md#ja-15)
 - [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [14](RESEARCH.md#ja-14)

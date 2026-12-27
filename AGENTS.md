@@ -47,3 +47,11 @@ Read [AM01.3](references/review-agreement/README.en.md), the [index](references/
 ## Citation windows and delayed discovery
 
 Read [CT01.3](references/citation-window/README.en.md), [claims](references/citation-window/claims.json) and the [schema](references/citation-window/schema.json). Run `python -B references/citation-window/check.py` and `node references/citation-window/crosscheck.mjs`. CT-W keeps the citation event within three years even if evidence arrives later. CT-J assumes fixed predictions and only newly documented positives. CT-P changes 13 labels in each of two synthetic 200-paper cases. Expect 125 or 151 model successes against 125 for always cited. Reject infeasible counts and noninteger inputs. The threshold does not estimate actual omissions.
+
+## Citation markers and voting
+
+Read [V1.0](references/citation-votes/README.en.md), [claims](references/citation-votes/claims.json) and the [schema](references/citation-votes/schema.json). From the root run `python -B references/citation-votes/check.py` and `node references/citation-votes/crosscheck.cjs`. V-L assumes a shared positive count and a strict win. V-K fixes one compatible set of margins. V-J compares two synthetic joint tables. Expect opposite loss gaps of +5/2 and −5/2. Python rejects invalid margins. Joint predictions on the actual test are unknown.
+
+## Early identification and rank correlations
+
+Read [R1.0](references/citation-ranks/README.en.md), [claims](references/citation-ranks/claims.json) and the [schema](references/citation-ranks/schema.json). From the root run `python -B references/citation-ranks/check.py` and `node references/citation-ranks/crosscheck.cjs`. R-G compares correct classifications against predicting outside the top group. R-F keeps assignments fixed. R-P checks two years at a time with fixed marginals. Expect 0/72 fixed and 34/72 or 36/72 after separate matches. R-B distinguishes two exclusion directions. Python rejects decreases and changed margins. The examples are synthetic.

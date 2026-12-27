@@ -8,6 +8,8 @@ wom-research는 사회과학 문헌의 주장을 가정과 관찰 단위별로 �
 
 ## 연구 자료
 
+- [최종 상위 논문을 얼마나 일찍 알아볼 수 있을까?](references/citation-ranks/README.md) · [18](RESEARCH.md#ko-18)
+- [인용 표시를 놓칠 때의 비용이 모형 선택을 바꿀까?](references/citation-votes/README.md) · [17](RESEARCH.md#ko-17)
 - [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · [16](RESEARCH.md#ko-16)
 - [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.md) · [15](RESEARCH.md#ko-15)
 - [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.md) · [14](RESEARCH.md#ko-14)

@@ -8,6 +8,8 @@ wom-research é um repositório aberto que compara como diferentes linguagens de
 
 ## Materiais de pesquisa
 
+- [Com que antecedência é possível identificar os artigos que terminarão no topo?](references/citation-ranks/README.pt-BR.md) · [18](RESEARCH.md#pt-br-18)
+- [O custo de deixar passar uma citação muda a escolha do modelo?](references/citation-votes/README.pt-BR.md) · [17](RESEARCH.md#pt-br-17)
 - [Descobrir citações mais tarde pode mudar qual previsão acerta mais?](references/citation-window/README.pt-BR.md) · [16](RESEARCH.md#pt-br-16)
 - [Os pareceristas concordam menos quando a avaliação bibliométrica é inconclusiva?](references/review-agreement/README.pt-BR.md) · [15](RESEARCH.md#pt-br-15)
 - [As equipes que assinam em ordem alfabética são menores dentro da mesma área?](references/author-order/README.pt-BR.md) · [14](RESEARCH.md#pt-br-14)

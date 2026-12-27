@@ -1,0 +1,130 @@
+{
+  "version": "R1.0",
+  "source_id": "10.1371/journal.pone.0112520",
+  "claims": [
+    {
+      "claim_id": "R-G",
+      "condition_id": "cumulative_2006_2012_half_up_smallest_K",
+      "artifact": "panels.py",
+      "unit": "correct classifications minus always outside",
+      "denominator": {
+        "economics": 8715,
+        "political_science": 2983
+      },
+      "value": {
+        "economics": [
+          35,
+          0,
+          -1
+        ],
+        "political_science": [
+          7,
+          0,
+          -1
+        ]
+      },
+      "expected": "Three gains per field, repeated after spreading top citations. The 2009 ratio rounds to 39.2% vs printed 39.5%.",
+      "missing_reason": "Individual histories and actual cutoff ties unknown.",
+      "source_id": "10.1371/journal.pone.0112520",
+      "locator": "pp. 3–4 and 8–9, Tables 1, 11 and 12",
+      "run_id": "R1.0-R-G",
+      "kind": "conditional_synthetic",
+      "empirical_value": null
+    },
+    {
+      "claim_id": "R-F",
+      "condition_id": "fixed_assignment_midrank",
+      "artifact": "check.py",
+      "unit": "rounded targets reached",
+      "denominator": 72,
+      "value": {
+        "table": 0,
+        "text": 0
+      },
+      "expected": "Two fields by six panels by six comparisons. Only 12 source targets per reading.",
+      "missing_reason": "Individual histories unknown.",
+      "source_id": "10.1371/journal.pone.0112520",
+      "locator": "pp. 3–5, Table 1 and paragraph on 2007",
+      "run_id": "R1.0-R-F",
+      "kind": "conditional_synthetic",
+      "empirical_value": null
+    },
+    {
+      "claim_id": "R-P",
+      "condition_id": "pairwise_nondecreasing_midrank",
+      "artifact": "pairs.json",
+      "unit": "targets reached separately",
+      "denominator": 72,
+      "value": {
+        "table": 34,
+        "text": 36
+      },
+      "expected": "The two political science minima switch for the 2007 text value 0.724.",
+      "missing_reason": "Joint attainment across years not tested.",
+      "source_id": "10.1371/journal.pone.0112520",
+      "locator": "pp. 3–5, Table 1 and paragraph on 2007",
+      "run_id": "R1.0-R-P",
+      "kind": "conditional_synthetic",
+      "empirical_value": null
+    },
+    {
+      "claim_id": "R-B",
+      "condition_id": "ascending_mid_first_last_dense",
+      "artifact": "extrema.py",
+      "unit": "excluded comparisons and conditional minimum cited papers",
+      "denominator": 72,
+      "value": {
+        "max_below": [
+          36,
+          48,
+          12,
+          12
+        ],
+        "min_above_table": [
+          2,
+          12,
+          0,
+          0
+        ],
+        "min_above_text": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "necessary_cited_2006": {
+          "economics": 244,
+          "political_science": 92
+        }
+      },
+      "expected": "Necessary lower bounds only for midranks and the synthetic final distributions.",
+      "missing_reason": "Actual ranking function and individual citation data unknown.",
+      "source_id": "10.1371/journal.pone.0112520",
+      "locator": "pp. 3–5, Table 1 and paragraph on 2007",
+      "run_id": "R1.0-R-B",
+      "kind": "conditional_synthetic",
+      "empirical_value": null
+    }
+  ],
+  "artifacts_sha256": {
+    "check.py": "21708715f8b5b10a41c5b847080c6dea331d5418e082147c83e0451bc08f6cd4",
+    "crosscheck.cjs": "f24ea655f03cda49b3fca6b1cad31658810b9fb1cd26e71d2d7fe328c824bb25",
+    "extrema.py": "2bdaa2374716a970e1ed6bd407294a1585cd30582264c8ca6d65ae02f82f1c67",
+    "histories.json": "545e2d4488945c5d42a824363be7362ffe9439479c21dcb75618616f14e7fb9a",
+    "inputs.json": "a422447952a2aa68b3f07354329933cade57fa0aac0a493602d3c0955dcb29c0",
+    "pairs.json": "edfa50693a82c758ea2b47307cfc9b648790443233bb9c926e4f15e5983f60ba",
+    "panels.py": "badf1f049c62b1f135a54f1bfa3893bdbefbad0a47a790502a843608bc8d5779"
+  },
+  "check": [
+    "python -B references/citation-ranks/check.py",
+    "node references/citation-ranks/crosscheck.cjs"
+  ],
+  "inputs": "Published summaries and constructed integer examples. No individual source records.",
+  "execution": "Executed locally with Python 3.12.10 and Node.js 24.14.0. Deterministic. No fitted models.",
+  "review": "OpenAI Codex gpt-6.3-astra (ultra) performed self-checks. A separate OpenAI Codex reviewer with the same settings checked the printed values and sources of both papers, synthetic calculations, five language versions, and the local CI document checks and 34 example entry points on the combined public files. Anthropic Claude Code claude-opus-5-6 (high) reviewed the initial analyses only. No human review, original-data replication or remote execution in this review.",
+  "publication": "Repository edition R1.0. For publication and remote check status, consult the containing Git commit and its GitHub Actions run.",
+  "rights": "Original program and synthetic fixtures Apache-2.0. Explanations CC BY 4.0. External works retain their own terms.",
+  "access": "No network or external data needed for the included checks.",
+  "limitations": "Separate matches do not certify a single trajectory, retained top-group shares or the actual tie convention.",
+  "negative_test": "Reject a decreasing pair, Boolean count or changed margin."
+}

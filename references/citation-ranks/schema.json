@@ -1,0 +1,408 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "R1.0 fixed claim index",
+  "type": "object",
+  "required": [
+    "version",
+    "source_id",
+    "claims",
+    "artifacts_sha256",
+    "check",
+    "inputs",
+    "execution",
+    "review",
+    "publication",
+    "rights",
+    "access",
+    "limitations",
+    "negative_test"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "R1.0"
+    },
+    "source_id": {
+      "const": "10.1371/journal.pone.0112520"
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "R-G"
+            },
+            "condition_id": {
+              "const": "cumulative_2006_2012_half_up_smallest_K"
+            },
+            "artifact": {
+              "const": "panels.py"
+            },
+            "unit": {
+              "const": "correct classifications minus always outside"
+            },
+            "denominator": {
+              "const": {
+                "economics": 8715,
+                "political_science": 2983
+              }
+            },
+            "value": {
+              "const": {
+                "economics": [
+                  35,
+                  0,
+                  -1
+                ],
+                "political_science": [
+                  7,
+                  0,
+                  -1
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.1371/journal.pone.0112520"
+            },
+            "locator": {
+              "const": "pp. 3–4 and 8–9, Tables 1, 11 and 12"
+            },
+            "run_id": {
+              "const": "R1.0-R-G"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "R-F"
+            },
+            "condition_id": {
+              "const": "fixed_assignment_midrank"
+            },
+            "artifact": {
+              "const": "check.py"
+            },
+            "unit": {
+              "const": "rounded targets reached"
+            },
+            "denominator": {
+              "const": 72
+            },
+            "value": {
+              "const": {
+                "table": 0,
+                "text": 0
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.1371/journal.pone.0112520"
+            },
+            "locator": {
+              "const": "pp. 3–5, Table 1 and paragraph on 2007"
+            },
+            "run_id": {
+              "const": "R1.0-R-F"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "R-P"
+            },
+            "condition_id": {
+              "const": "pairwise_nondecreasing_midrank"
+            },
+            "artifact": {
+              "const": "pairs.json"
+            },
+            "unit": {
+              "const": "targets reached separately"
+            },
+            "denominator": {
+              "const": 72
+            },
+            "value": {
+              "const": {
+                "table": 34,
+                "text": 36
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.1371/journal.pone.0112520"
+            },
+            "locator": {
+              "const": "pp. 3–5, Table 1 and paragraph on 2007"
+            },
+            "run_id": {
+              "const": "R1.0-R-P"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "R-B"
+            },
+            "condition_id": {
+              "const": "ascending_mid_first_last_dense"
+            },
+            "artifact": {
+              "const": "extrema.py"
+            },
+            "unit": {
+              "const": "excluded comparisons and conditional minimum cited papers"
+            },
+            "denominator": {
+              "const": 72
+            },
+            "value": {
+              "const": {
+                "max_below": [
+                  36,
+                  48,
+                  12,
+                  12
+                ],
+                "min_above_table": [
+                  2,
+                  12,
+                  0,
+                  0
+                ],
+                "min_above_text": [
+                  0,
+                  12,
+                  0,
+                  0
+                ],
+                "necessary_cited_2006": {
+                  "economics": 244,
+                  "political_science": 92
+                }
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.1371/journal.pone.0112520"
+            },
+            "locator": {
+              "const": "pp. 3–5, Table 1 and paragraph on 2007"
+            },
+            "run_id": {
+              "const": "R1.0-R-B"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        }
+      ]
+    },
+    "artifacts_sha256": {
+      "type": "object",
+      "required": [
+        "check.py",
+        "crosscheck.cjs",
+        "extrema.py",
+        "histories.json",
+        "inputs.json",
+        "pairs.json",
+        "panels.py"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "check.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "crosscheck.cjs": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "extrema.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "histories.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "inputs.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "pairs.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "panels.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "check": {
+      "const": [
+        "python -B references/citation-ranks/check.py",
+        "node references/citation-ranks/crosscheck.cjs"
+      ]
+    },
+    "inputs": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 1
+    },
+    "access": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "negative_test": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

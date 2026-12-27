@@ -172,6 +172,22 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 [Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
+<a name="ko-18"></a>
+
+### 18 · [최종 상위 논문을 얼마나 일찍 알아볼 수 있을까?](references/citation-ranks/README.md)
+
+**R1.0** · 초기 상위권의 정확도와 순위상관을 구분하고 2007년 두 지면을 각각 검사했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조, 가상 예의 설계와 계산, 구현, 다섯 언어 집필과 자체검사를 맡았다. 별도 Codex가 같은 설정으로 선행 분석과 보완을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)의 검토는 최초 분석까지다. 이번에 통합한 설명과 실행 코드는 작성자가 검사했다. 사람의 학술·번역 감수는 없었다. 같은 설정의 별도 OpenAI Codex 검토자가 두 논문의 인쇄값과 출처, 가상 계산, 다섯 언어의 설명, 공개 파일을 결합한 로컬 CI의 문서 검사와 예제 34개 진입점을 대조했다. 검토 범위에서 원자료 재현과 원격 실행은 제외했다.
+
+<a name="ko-17"></a>
+
+### 17 · [인용 표시를 놓칠 때의 비용이 모형 선택을 바꿀까?](references/citation-votes/README.md)
+
+**V1.0** · 문장 분류의 손실과 투표 범위를 한 실행으로 연결했다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조, 가상 예의 설계와 계산, 구현, 다섯 언어 집필과 자체검사를 맡았다. 별도 Codex가 같은 설정으로 선행 분석과 보완을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)의 검토는 최초 분석까지다. 이번에 통합한 설명과 실행 코드는 작성자가 검사했다. 사람의 학술·번역 감수는 없었다. 같은 설정의 별도 OpenAI Codex 검토자가 두 논문의 인쇄값과 출처, 가상 계산, 다섯 언어의 설명, 공개 파일을 결합한 로컬 CI의 문서 검사와 예제 34개 진입점을 대조했다. 검토 범위에서 원자료 재현과 원격 실행은 제외했다.
+
 <a name="ko-16"></a>
 
 ### 16 · [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · 2026-12-27
@@ -359,6 +375,22 @@ On standard Ubuntu 24.04 the [workflow](.github/workflows/reproduce.yml) and [ch
 A separate OpenAI Codex reviewer using `gpt-6.3-astra` (ultra) reran document checks and 30 example entry points on an isolated copy of the public files, tested rejection and failure propagation, and inspected the workflow configuration. This local review did not run the Linux workflow, actionlint or the Lean prover. Only the saved Lean evidence was checked. There was no human review.
 
 [Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+
+<a name="en-18"></a>
+
+### 18 · [How early can we identify the papers that finish near the top?](references/citation-ranks/README.en.md)
+
+**R1.0** · Separated early top-group accuracy from rank correlation and tested both printed readings for 2007.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the literature, designed and calculated the synthetic examples, implemented them, wrote five language versions and ran self-checks. A separate Codex reviewer with the same settings checked the earlier analyses and revisions. Anthropic Claude Code `claude-opus-5-6` (high) reviewed only the initial analyses. The author checked the integrated text and executable code. There was no human scholarly or translation review. A separate OpenAI Codex reviewer with the same settings checked the printed values and sources of both papers, synthetic calculations, five language versions, and the local CI document checks and 34 example entry points on the combined public files. The review excluded replication from original data and remote execution.
+
+<a name="en-17"></a>
+
+### 17 · [Can the cost of missing a citation marker change model choice?](references/citation-votes/README.en.md)
+
+**V1.0** · Combined classification loss and voting bounds in one run.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the literature, designed and calculated the synthetic examples, implemented them, wrote five language versions and ran self-checks. A separate Codex reviewer with the same settings checked the earlier analyses and revisions. Anthropic Claude Code `claude-opus-5-6` (high) reviewed only the initial analyses. The author checked the integrated text and executable code. There was no human scholarly or translation review. A separate OpenAI Codex reviewer with the same settings checked the printed values and sources of both papers, synthetic calculations, five language versions, and the local CI document checks and 34 example entry points on the combined public files. The review excluded replication from original data and remote execution.
 
 <a name="en-16"></a>
 
@@ -548,6 +580,22 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 [Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
+<a name="ja-18"></a>
+
+### 18 · [最終的な上位論文をどれほど早く見分けられるか](references/citation-ranks/README.ja.md)
+
+**R1.0** · 早期上位群の正解率と順位相関を分け、2007年の二つの記載を個別に確認した。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が文献照合、仮想例の設計と計算、実装、5言語での執筆と自己検査を担当した。同じ設定の別の Codex が先行分析と補足を検算した。Anthropic Claude Code `claude-opus-5-6`（high）の検討範囲は最初の分析までである。今回の統合原稿と実行コードは執筆者が検査した。人による学術・翻訳の校閲は受けていない。 同じ設定の別の OpenAI Codex 検査担当が、両論文の印刷値と出典、仮想計算、5言語の説明、公開ファイルを統合したローカル CI の文書検査と例の実行項目34件を照合した。原データからの再現とリモート実行は検討範囲外である。
+
+<a name="ja-17"></a>
+
+### 17 · [引用の見落としの費用でモデルの選択は変わるか](references/citation-votes/README.ja.md)
+
+**V1.0** · 文分類の損失と投票範囲を一度の実行で検証できるようにした。
+
+研究者が方向を定めた。OpenAI Codex `gpt-6.3-astra`（ultra）が文献照合、仮想例の設計と計算、実装、5言語での執筆と自己検査を担当した。同じ設定の別の Codex が先行分析と補足を検算した。Anthropic Claude Code `claude-opus-5-6`（high）の検討範囲は最初の分析までである。今回の統合原稿と実行コードは執筆者が検査した。人による学術・翻訳の校閲は受けていない。 同じ設定の別の OpenAI Codex 検査担当が、両論文の印刷値と出典、仮想計算、5言語の説明、公開ファイルを統合したローカル CI の文書検査と例の実行項目34件を照合した。原データからの再現とリモート実行は検討範囲外である。
+
 <a name="ja-16"></a>
 
 ### 16 · [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · 2026-12-27
@@ -736,6 +784,22 @@ Otro revisor de OpenAI Codex con `gpt-6.3-astra` (ultra) repitió las comprobaci
 
 [Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
+<a name="es-18"></a>
+
+### 18 · [¿Con cuánta antelación se pueden identificar los artículos que acabarán en cabeza?](references/citation-ranks/README.es.md)
+
+**R1.0** · Se distinguió la exactitud del grupo superior inicial de la correlación de rangos y se comprobaron ambas versiones impresas de 2007.
+
+El investigador fijó la orientación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la bibliografía, diseñó y calculó los ejemplos sintéticos, los implementó, redactó las cinco versiones y realizó comprobaciones propias. Otro Codex con la misma configuración comprobó los análisis previos y sus revisiones. Anthropic Claude Code `claude-opus-5-6` (high) revisó solo los análisis iniciales. El autor comprobó el texto integrado y el código ejecutable. No hubo revisión académica ni de traducción por personas. Otro revisor de OpenAI Codex con la misma configuración comprobó los valores impresos y las fuentes de ambos artículos, los cálculos sintéticos y las cinco versiones lingüísticas. También verificó los documentos y los 34 puntos de entrada de los ejemplos mediante la CI local sobre los archivos públicos combinados. Quedaron fuera la reproducción con datos originales y la ejecución remota.
+
+<a name="es-17"></a>
+
+### 17 · [¿Cambia la elección del modelo con el coste de omitir una cita?](references/citation-votes/README.es.md)
+
+**V1.0** · Se reunieron la pérdida de clasificación y los límites de la votación en una ejecución.
+
+El investigador fijó la orientación. OpenAI Codex `gpt-6.3-astra` (ultra) cotejó la bibliografía, diseñó y calculó los ejemplos sintéticos, los implementó, redactó las cinco versiones y realizó comprobaciones propias. Otro Codex con la misma configuración comprobó los análisis previos y sus revisiones. Anthropic Claude Code `claude-opus-5-6` (high) revisó solo los análisis iniciales. El autor comprobó el texto integrado y el código ejecutable. No hubo revisión académica ni de traducción por personas. Otro revisor de OpenAI Codex con la misma configuración comprobó los valores impresos y las fuentes de ambos artículos, los cálculos sintéticos y las cinco versiones lingüísticas. También verificó los documentos y los 34 puntos de entrada de los ejemplos mediante la CI local sobre los archivos públicos combinados. Quedaron fuera la reproducción con datos originales y la ejecución remota.
+
 <a name="es-16"></a>
 
 ### 16 · [¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?](references/citation-window/README.es.md) · 2026-12-27
@@ -923,6 +987,22 @@ No Ubuntu 24.04 padrão, o [fluxo](.github/workflows/reproduce.yml) e o [program
 Outro revisor do OpenAI Codex com `gpt-6.3-astra` (ultra) repetiu as verificações de documentos e os 30 pontos de entrada dos exemplos em uma cópia isolada dos arquivos públicos. Conferiu a rejeição de entradas inválidas, a propagação de falhas e a configuração do fluxo. Essa revisão local não executou o fluxo do Linux, o actionlint nem o provador Lean. Do Lean, só foram conferidos os registros salvos. Não houve revisão humana.
 
 [Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+
+<a name="pt-br-18"></a>
+
+### 18 · [Com que antecedência é possível identificar os artigos que terminarão no topo?](references/citation-ranks/README.pt-BR.md)
+
+**R1.0** · A acurácia do grupo superior inicial foi separada da correlação de postos e foram verificadas as duas leituras impressas de 2007.
+
+A orientação veio do responsável pela pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a literatura, elaborou e calculou os exemplos sintéticos, implementou os cálculos, redigiu as cinco versões e fez as próprias verificações. Outro Codex com as mesmas configurações conferiu as análises anteriores e suas revisões. Anthropic Claude Code `claude-opus-5-6` (high) revisou apenas as análises iniciais. O autor conferiu o texto integrado e o código executável. Não houve revisão acadêmica nem de tradução por pessoas. Outro revisor do OpenAI Codex com as mesmas configurações conferiu os valores impressos e as fontes dos dois artigos, os cálculos sintéticos e as cinco versões linguísticas. Também verificou os documentos e os 34 pontos de entrada dos exemplos na CI local com os arquivos públicos combinados. A reprodução com os dados originais e a execução remota ficaram fora da revisão.
+
+<a name="pt-br-17"></a>
+
+### 17 · [O custo de deixar passar uma citação muda a escolha do modelo?](references/citation-votes/README.pt-BR.md)
+
+**V1.0** · A perda de classificação e os limites da votação foram reunidos em uma execução.
+
+A orientação veio do responsável pela pesquisa. OpenAI Codex `gpt-6.3-astra` (ultra) conferiu a literatura, elaborou e calculou os exemplos sintéticos, implementou os cálculos, redigiu as cinco versões e fez as próprias verificações. Outro Codex com as mesmas configurações conferiu as análises anteriores e suas revisões. Anthropic Claude Code `claude-opus-5-6` (high) revisou apenas as análises iniciais. O autor conferiu o texto integrado e o código executável. Não houve revisão acadêmica nem de tradução por pessoas. Outro revisor do OpenAI Codex com as mesmas configurações conferiu os valores impressos e as fontes dos dois artigos, os cálculos sintéticos e as cinco versões linguísticas. Também verificou os documentos e os 34 pontos de entrada dos exemplos na CI local com os arquivos públicos combinados. A reprodução com os dados originais e a execução remota ficaram fora da revisão.
 
 <a name="pt-br-16"></a>
 

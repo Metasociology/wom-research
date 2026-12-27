@@ -1,0 +1,339 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V1.0 fixed claim index",
+  "type": "object",
+  "required": [
+    "version",
+    "source_id",
+    "claims",
+    "artifacts_sha256",
+    "check",
+    "inputs",
+    "execution",
+    "review",
+    "publication",
+    "rights",
+    "access",
+    "limitations",
+    "negative_test",
+    "dataset_reference"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "V1.0"
+    },
+    "source_id": {
+      "const": "10.18653/v1/2021.naacl-main.359"
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "V-L"
+            },
+            "condition_id": {
+              "const": "common_labels_weighted_F1_closed_tolerance_0.0005"
+            },
+            "artifact": {
+              "const": "loss.py"
+            },
+            "unit": {
+              "const": "miss cost / false alarm cost"
+            },
+            "denominator": {
+              "const": 542081
+            },
+            "value": {
+              "const": {
+                "possible_strict_gt": "797/1706",
+                "guaranteed_strict_gt": "896/1621",
+                "four_minus_H": [
+                  "111/2",
+                  "-171/2"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.18653/v1/2021.naacl-main.359"
+            },
+            "locator": {
+              "const": "pp. 4541–4543, §3.1, Tables 2 and 3 and discussion of section headers. Only the six ACL-cite rows of Table 2 enter the score search."
+            },
+            "run_id": {
+              "const": "V1.0-V-L"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "V-K"
+            },
+            "condition_id": {
+              "const": "positive_gap_case_m60945_xhalf"
+            },
+            "artifact": {
+              "const": "vote.py"
+            },
+            "unit": {
+              "const": "total loss"
+            },
+            "denominator": {
+              "const": {
+                "positive": 60945,
+                "negative": 481136
+              }
+            },
+            "value": {
+              "const": {
+                "H": "39083/2",
+                "votes_ge4": [
+                  "2650",
+                  "73705/2"
+                ],
+                "votes_ge3": [
+                  "0",
+                  "70451/2"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.18653/v1/2021.naacl-main.359"
+            },
+            "locator": {
+              "const": "pp. 4541–4543, §3.1, Tables 2 and 3 and discussion of section headers. Only the six ACL-cite rows of Table 2 enter the score search."
+            },
+            "run_id": {
+              "const": "V1.0-V-K"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "claim_id",
+            "condition_id",
+            "artifact",
+            "unit",
+            "denominator",
+            "value",
+            "expected",
+            "missing_reason",
+            "source_id",
+            "locator",
+            "run_id",
+            "kind",
+            "empirical_value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "claim_id": {
+              "const": "V-J"
+            },
+            "condition_id": {
+              "const": "proper_joint_margins_by_class_odd_then_even"
+            },
+            "artifact": {
+              "const": "overlap.py"
+            },
+            "unit": {
+              "const": "four-vote loss minus H"
+            },
+            "denominator": {
+              "const": 542081
+            },
+            "value": {
+              "const": {
+                "all_six_true": [
+                  21851,
+                  21852
+                ],
+                "true_positive": [
+                  21857,
+                  21867
+                ],
+                "false_positive": [
+                  0,
+                  0
+                ],
+                "gap": [
+                  "5/2",
+                  "-5/2"
+                ]
+              }
+            },
+            "expected": {
+              "type": "string",
+              "minLength": 1
+            },
+            "missing_reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_id": {
+              "const": "10.18653/v1/2021.naacl-main.359"
+            },
+            "locator": {
+              "const": "pp. 4541–4543, §3.1, Tables 2 and 3 and discussion of section headers. Only the six ACL-cite rows of Table 2 enter the score search."
+            },
+            "run_id": {
+              "const": "V1.0-V-J"
+            },
+            "kind": {
+              "const": "conditional_synthetic"
+            },
+            "empirical_value": {
+              "const": null
+            }
+          }
+        }
+      ]
+    },
+    "artifacts_sha256": {
+      "type": "object",
+      "required": [
+        "check.py",
+        "crosscheck.cjs",
+        "loss.py",
+        "overlap.py",
+        "results.json",
+        "vote.py"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "check.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "crosscheck.cjs": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "loss.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "overlap.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "results.json": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "vote.py": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "check": {
+      "const": [
+        "python -B references/citation-votes/check.py",
+        "node references/citation-votes/crosscheck.cjs"
+      ]
+    },
+    "inputs": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 1
+    },
+    "access": {
+      "type": "string",
+      "minLength": 1
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "negative_test": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_reference": {
+      "const": "10.5281/zenodo.4651554"
+    }
+  }
+}
