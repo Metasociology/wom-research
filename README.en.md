@@ -37,6 +37,8 @@ B made zero nominations. The number C made is unknown (`UNKNOWN`). C received on
 
 ## Credits and contributions
 
+[Distinguishing the researcher’s perspective from research evidence](RESEARCH.md#en-principles)
+
 [Research record and AI contributions](RESEARCH.md#en) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [Agent instructions](AGENTS.md)
 
 <details>
