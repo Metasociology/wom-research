@@ -6,6 +6,14 @@
 
 ## 한국어
 
+### 구현 범위와 연구 질문 · 2026-12-28
+
+검증을 자동화해 확보한 시간을 같은 연구 질문을 여러 언어로 표현하는 데 쓰기로 했다. 각 연구의 핵심 규칙을 가능한 한 모든 대상 언어로 구현한다. 예를 들어 무응답을 표시하려면 어떤 언어에서 별도 자료형이 필요하고, 어떤 언어에서 기본값 때문에 무응답과 0이 섞이기 쉬운지 비교할 수 있다.
+
+규칙별로 공통 입력과 반례를 정하고 언어별 구현, 실행, 증명, 검토 여부를 구분해 기록할 예정이다. 빠진 조합에는 이유를 남긴다. 여러 구현의 결과가 일치해도 원문 해석의 타당성은 별도로 검토해야 한다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 방법을 제안하고 다섯 언어로 작성해 자체 점검했다. 새 비교는 실행 전이며 독립 검토와 사람의 번역 감수는 받지 않았다.
+
 ### 검증과 연구 생산성 · 2026-12-28
 
 반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
@@ -227,6 +235,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English
+
+### Implementation coverage and research questions · 2026-12-28
+
+We decided to use time saved by automating checks to express the same research question in different languages. Our aim is to implement each study’s core rules in every target language where feasible. For instance, when does nonresponse require a distinct type, and when might a default value conflate nonresponse with zero?
+
+For each rule we plan to use common inputs and counterexamples, record implementation, execution, proof and review separately for each language, and explain any gaps. Agreement across implementations still leaves the interpretation of the source to be assessed.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (`high`) proposed the comparison, prepared all five language editions and checked its own work. The new comparison has not been run. This entry has had no independent review or human translation review.
 
 ### Verification and research productivity · 2026-12-28
 
@@ -450,6 +466,14 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 日本語
 
+### 実装範囲と研究課題 · 2026-12-28
+
+検証の自動化で得た時間を、同じ研究課題を複数の言語で表現するために使うことにした。各研究の中核となる規則を、可能な限りすべての対象言語で実装する。例えば、無回答を表すために独自の型が必要になるのはどのような場合か、既定値によって無回答とゼロを混同しやすいのはどのような場合かを比較できる。
+
+規則ごとに共通の入力と反例を定め、言語別に実装・実行・証明・検証の状況を分けて記録する予定である。未対応の組み合わせには理由を記す。実装間で結果が一致しても、原著の解釈の妥当性は別途検討する必要がある。
+
+研究者が方針を定めた。OpenAI Codex `gpt-6.3-astra`（`high`） が比較方法を提案し、5言語版を作成して自己点検した。新たな比較は未実施であり、本項は独立した検証と人による翻訳の校閲を受けていない。
+
 ### 検証と研究の生産性 · 2026-12-28
 
 反復可能な検証手順をコードで記述する目的の一つは、限られた時間と計算資源で、より多くの研究課題を厳密に検討することにある。そこで、研究の生産性を評価する際には、検証範囲と誤りの検出能力も記録することにした。
@@ -672,6 +696,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### Alcance de la implementación y preguntas de investigación · 2026-12-28
+
+Decidimos dedicar el tiempo que ahorramos al automatizar las verificaciones a expresar la misma pregunta de investigación en varios lenguajes. El objetivo es implementar las reglas centrales de cada estudio en todos los lenguajes previstos siempre que sea posible. Por ejemplo, ¿cuándo se necesita un tipo específico para representar la falta de respuesta y cuándo puede un valor predeterminado confundirla con un cero?
+
+Para cada regla prevemos usar las mismas entradas y los mismos contraejemplos, registrar por separado la implementación, la ejecución, la demostración y la revisión en cada lenguaje y explicar las omisiones. Aunque coincidan los resultados, hay que evaluar por separado la interpretación de la fuente.
+
+La persona responsable de la investigación fijó la orientación. OpenAI Codex `gpt-6.3-astra` (`high`) propuso el método de comparación, redactó las cinco versiones y revisó su propio trabajo. La nueva comparación está pendiente. Esta entrada no ha recibido una revisión independiente ni una revisión humana de las traducciones.
+
 ### Verificación y productividad de la investigación · 2026-12-28
 
 Uno de los objetivos de expresar en código las comprobaciones repetibles es examinar con rigor más preguntas de investigación con tiempo y recursos de cómputo limitados. Por ello decidimos evaluar la productividad junto con el alcance de la verificación y la capacidad de detectar errores.
@@ -893,6 +925,14 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+### Abrangência da implementação e perguntas de pesquisa · 2026-12-28
+
+Decidimos usar o tempo economizado com a automação das verificações para expressar a mesma pergunta de pesquisa em várias linguagens. O objetivo é implementar as regras centrais de cada estudo em todas as linguagens previstas sempre que possível. Por exemplo, quando é preciso criar um tipo específico para representar a ausência de resposta e quando um valor padrão pode confundi-la com zero?
+
+Para cada regra, planejamos usar as mesmas entradas e os mesmos contraexemplos, registrar separadamente a implementação, a execução, a demonstração e a revisão em cada linguagem e justificar as lacunas. Mesmo que os resultados coincidam, a interpretação da fonte exige uma avaliação própria.
+
+A pessoa responsável pela pesquisa definiu a orientação. OpenAI Codex `gpt-6.3-astra` (`high`) propôs o método de comparação, redigiu as cinco versões e revisou o próprio trabalho. A nova comparação ainda não foi realizada. Este registro não passou por revisão independente nem por revisão humana das traduções.
 
 ### Verificação e produtividade da pesquisa · 2026-12-28
 
