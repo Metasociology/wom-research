@@ -4,7 +4,7 @@
 
 사회과학 논문에서 사용한 측정 규칙과 추론의 전제를 코드로 옮기고, 같은 입력에 대해 언어별 결과를 비교한다.
 
-[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.md)
+[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
 ## 예제
 
@@ -58,3 +58,5 @@ B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다
 </details>
 
 [첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.

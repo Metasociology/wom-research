@@ -6,7 +6,7 @@
 
 ## 한국어
 
-**주제 하나로 시작하세요.** [이슈](https://github.com/MOW-Basoon/wom-research/issues/new)에 궁금한 주장, 출처와 쪽수(알면), 해석이 갈릴 가상의 상황을 적어 주세요. 수업 자료나 실제 응답은 첨부하지 마세요.
+**주제 하나로 시작하세요.** [이슈](https://github.com/Metasociology/wom-research/issues/new)에 궁금한 주장, 출처와 쪽수(알면), 해석이 갈릴 가상의 상황을 적어 주세요. 수업 자료나 실제 응답은 첨부하지 마세요.
 
 1. 원문과 후대 해석을 구분하고 사람·관계·시점·누락된 정보와 가정을 표시합니다.
 2. 기존 도구가 계산하는 부분을 먼저 대조합니다. 같은 가상 자료를 여러 언어로 옮겨 결과가 갈리는 조건과 판단이 필요한 부분을 설명합니다.
@@ -20,7 +20,7 @@
 
 ## English
 
-**Start with a question.** [Open an issue](https://github.com/MOW-Basoon/wom-research/issues/new) with a claim, a source and page if known, and a fictional example where interpretations diverge. Keep teaching materials and real responses private.
+**Start with a question.** [Open an issue](https://github.com/Metasociology/wom-research/issues/new) with a claim, a source and page if known, and a fictional example where interpretations diverge. Keep teaching materials and real responses private.
 
 1. Separate the original text from later readings. Identify people, relationships, time, missing information and assumptions.
 2. Compare existing tools first. Express the same synthetic case in several languages. Explain when results diverge and where judgment is needed.
@@ -34,7 +34,7 @@ Only contribute material you can share under the [applicable terms](LICENSING.md
 
 ## 日本語
 
-**問いを一つお寄せください。** [Issue](https://github.com/MOW-Basoon/wom-research/issues/new) に主張、わかれば出典とページ、解釈の分かれる架空の例を書いてください。教材や実際の回答は添付しないでください。
+**問いを一つお寄せください。** [Issue](https://github.com/Metasociology/wom-research/issues/new) に主張、わかれば出典とページ、解釈の分かれる架空の例を書いてください。教材や実際の回答は添付しないでください。
 
 1. 原典と後の解釈を分け、人、関係、時点、欠測と仮定を示します。
 2. 既存のツールを先に確認します。同じ架空の例を複数の言語で表し、結果が分かれる条件と判断が必要な点を説明します。
@@ -48,7 +48,7 @@ Only contribute material you can share under the [applicable terms](LICENSING.md
 
 ## Español
 
-**Empieza con una pregunta.** [Abre un hilo](https://github.com/MOW-Basoon/wom-research/issues/new) con una afirmación, la fuente y la página si las conoces, y un caso ficticio con interpretaciones distintas. No adjuntes materiales de clase ni respuestas reales.
+**Empieza con una pregunta.** [Abre un hilo](https://github.com/Metasociology/wom-research/issues/new) con una afirmación, la fuente y la página si las conoces, y un caso ficticio con interpretaciones distintas. No adjuntes materiales de clase ni respuestas reales.
 
 1. Distingue el texto original de las lecturas posteriores. Identifica personas, vínculos, periodo, datos ausentes y supuestos.
 2. Compara primero las herramientas existentes. Expresa el mismo caso ficticio en varios lenguajes y explica cuándo difieren los resultados y dónde hace falta interpretar.
@@ -62,7 +62,7 @@ Comparte solo aquello que puedas aportar bajo las [condiciones correspondientes]
 
 ## Português (Brasil)
 
-**Comece com uma pergunta.** [Abra uma issue](https://github.com/MOW-Basoon/wom-research/issues/new) com uma afirmação, fonte e página se souber, e um caso fictício com interpretações diferentes. Não anexe material de aula nem respostas reais.
+**Comece com uma pergunta.** [Abra uma issue](https://github.com/Metasociology/wom-research/issues/new) com uma afirmação, fonte e página se souber, e um caso fictício com interpretações diferentes. Não anexe material de aula nem respostas reais.
 
 1. Separe o texto original das interpretações posteriores. Identifique pessoas, relações, período, dados ausentes e pressupostos.
 2. Compare primeiro as ferramentas existentes. Expresse o mesmo caso fictício em várias linguagens e explique quando os resultados divergem e onde é preciso interpretar.

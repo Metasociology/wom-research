@@ -4,7 +4,7 @@
 
 El archivo recoge reglas de medición y supuestos de inferencia de artículos de ciencias sociales. Compara implementaciones en distintos lenguajes con los mismos datos de entrada.
 
-[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.es.md)
+[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
 ## Ejemplo
 
@@ -58,3 +58,5 @@ B no hizo ninguna nominación. Se desconoce cuántas hizo C (`UNKNOWN`). C recib
 </details>
 
 [Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
+
+Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.

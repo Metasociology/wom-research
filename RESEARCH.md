@@ -6,6 +6,10 @@
 
 ## 한국어
 
+### 저장소 이전 · 2026-12-28
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
 ### 구현 범위와 연구 질문 · 2026-12-28
 
 검증을 자동화해 확보한 시간을 같은 연구 질문을 여러 언어로 표현하는 데 쓰기로 했다. 각 연구의 핵심 규칙을 가능한 한 모든 대상 언어로 구현한다. 예를 들어 무응답을 표시하려면 어떤 언어에서 별도 자료형이 필요하고, 어떤 언어에서 기본값 때문에 무응답과 0이 섞이기 쉬운지 비교할 수 있다.
@@ -82,7 +86,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra` · 주 세션과 보조 세션 5개.
 
 05판 공개 후 Anthropic Claude Code가 원문과 구현을 대조했다. `claude-fable-5-2`는 `max`로 초기 검토를 맡았고 `medium`은 작업 중단과 진행 상황 정리에만 썼다. `claude-opus-5-6`는 `high`로 추가 대조와 반례 검사를 거쳐 최종 판정을 내렸다.
 
-Fable 보조 에이전트 45개 중 일부가 원문 17편의 판독 기록을 남겼다. 핵심 28편 중 해설·코드를 원문이나 다른 판본과 대조한 19편의 최초 대조 담당은 Fable 7편, Opus 12편이다. Opus는 추가 사례 11건 가운데 3건도 대조했다. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
+Fable 보조 에이전트 45개 중 일부가 원문 17편의 판독 기록을 남겼다. 핵심 28편 중 해설·코드를 원문이나 다른 판본과 대조한 19편의 최초 대조 담당은 Fable 7편, Opus 12편이다. Opus는 추가 사례 11건 가운데 3건도 대조했다. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/Metasociology/wom-research/commit/770b0fd)
 
 <a name="ko-06"></a>
 
@@ -236,6 +240,10 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## English
 
+### Repository transfer · 2026-12-28
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
+
 ### Implementation coverage and research questions · 2026-12-28
 
 We decided to use time saved by automating checks to express the same research question in different languages. Our aim is to implement each study’s core rules in every target language where feasible. For instance, when does nonresponse require a distinct type, and when might a default value conflate nonresponse with zero?
@@ -312,7 +320,7 @@ The researcher defined the topic and scope. The lead OpenAI Codex session and th
 
 After revision 05 was published, Anthropic Claude Code checked the implementation against the sources. `claude-fable-5-2` used `max` for the initial review and `medium` only to stop work and record progress. `claude-opus-5-6` used `high` for further comparisons, counterexamples and the final assessment.
 
-Only some of the 45 supporting agents launched under Fable returned results. Their notes covered 17 works. Of the 28 core works, 19 were checked against the original text or another edition. Fable made the first comparison for 7 and Opus for 12. Opus also checked 3 of the 11 additional cases. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
+Only some of the 45 supporting agents launched under Fable returned results. Their notes covered 17 works. Of the 28 core works, 19 were checked against the original text or another edition. Fable made the first comparison for 7 and Opus for 12. Opus also checked 3 of the 11 additional cases. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/Metasociology/wom-research/commit/770b0fd)
 
 <a name="en-06"></a>
 
@@ -466,6 +474,10 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 日本語
 
+### リポジトリの移管 · 2026-12-28
+
+研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
+
 ### 実装範囲と研究課題 · 2026-12-28
 
 検証の自動化で得た時間を、同じ研究課題を複数の言語で表現するために使うことにした。各研究の中核となる規則を、可能な限りすべての対象言語で実装する。例えば、無回答を表すために独自の型が必要になるのはどのような場合か、既定値によって無回答とゼロを混同しやすいのはどのような場合かを比較できる。
@@ -542,7 +554,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra` · 主セッションと補助セッ�
 
 05版の初回公開後、Anthropic Claude Code が原文と実装を照合した。`claude-fable-5-2` は `max` で初期検証を担当し、`medium` は作業の中断と進捗の記録にのみ用いた。`claude-opus-5-6` は `high` で追加の照合と反例の検討を行い、最終判断を報告書にまとめた。
 
-Fable で起動した45の補助エージェントのうち、結果を返したのは一部で、17件の文献について読解記録が残った。主要28文献のうち、解説・コードを原文または別の版と照合した19文献について、最初の照合を Fable が7件、Opus が12件担当した。追加11事例のうち3件も Opus が照合した。 [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
+Fable で起動した45の補助エージェントのうち、結果を返したのは一部で、17件の文献について読解記録が残った。主要28文献のうち、解説・コードを原文または別の版と照合した19文献について、最初の照合を Fable が7件、Opus が12件担当した。追加11事例のうち3件も Opus が照合した。 [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/Metasociology/wom-research/commit/770b0fd)
 
 <a name="ja-06"></a>
 
@@ -696,6 +708,10 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### Traslado del repositorio · 2026-12-28
+
+Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
+
 ### Alcance de la implementación y preguntas de investigación · 2026-12-28
 
 Decidimos dedicar el tiempo que ahorramos al automatizar las verificaciones a expresar la misma pregunta de investigación en varios lenguajes. El objetivo es implementar las reglas centrales de cada estudio en todos los lenguajes previstos siempre que sea posible. Por ejemplo, ¿cuándo se necesita un tipo específico para representar la falta de respuesta y cuándo puede un valor predeterminado confundirla con un cero?
@@ -772,7 +788,7 @@ La persona responsable de la investigación definió el tema y delimitó el alca
 
 Tras la publicación de la versión 05, Anthropic Claude Code cotejó la implementación con las fuentes. `claude-fable-5-2` utilizó `max` para la revisión inicial y `medium` solo para interrumpir el trabajo y documentar su estado. `claude-opus-5-6` utilizó `high` para ampliar el cotejo, examinar contraejemplos y emitir el dictamen final.
 
-De los 45 agentes auxiliares de Fable, solo algunos entregaron resultados. Sus notas de lectura abarcaron 17 obras. En 19 de las 28 obras principales se cotejaron las explicaciones y el código con el texto original u otra edición. Fable realizó el primer cotejo de 7 y Opus el de 12. Opus también cotejó 3 de los 11 casos adicionales. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
+De los 45 agentes auxiliares de Fable, solo algunos entregaron resultados. Sus notas de lectura abarcaron 17 obras. En 19 de las 28 obras principales se cotejaron las explicaciones y el código con el texto original u otra edición. Fable realizó el primer cotejo de 7 y Opus el de 12. Opus también cotejó 3 de los 11 casos adicionales. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/Metasociology/wom-research/commit/770b0fd)
 
 <a name="es-06"></a>
 
@@ -926,6 +942,10 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 ## Português (Brasil)
 
+### Transferência do repositório · 2026-12-28
+
+Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
+
 ### Abrangência da implementação e perguntas de pesquisa · 2026-12-28
 
 Decidimos usar o tempo economizado com a automação das verificações para expressar a mesma pergunta de pesquisa em várias linguagens. O objetivo é implementar as regras centrais de cada estudo em todas as linguagens previstas sempre que possível. Por exemplo, quando é preciso criar um tipo específico para representar a ausência de resposta e quando um valor padrão pode confundi-la com zero?
@@ -1002,7 +1022,7 @@ A pessoa responsável pela pesquisa definiu o tema e delimitou o escopo do estud
 
 Após a publicação da versão 05, o Anthropic Claude Code comparou a implementação com as fontes. O modelo `claude-fable-5-2` usou `max` na revisão inicial e `medium` apenas para interromper o trabalho e registrar o andamento da revisão. O modelo `claude-opus-5-6` usou `high` para ampliar a comparação, examinar contraexemplos e emitir o parecer final.
 
-Dos 45 agentes auxiliares do Fable, apenas alguns entregaram resultados. Seus registros de leitura abrangeram 17 obras. Em 19 das 28 obras principais, as explicações e o código foram comparados com o texto original ou outra edição. O Fable fez a primeira comparação em 7 obras e o Opus, em 12. O Opus também conferiu 3 dos 11 casos adicionais. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/MOW-Basoon/wom-research/commit/770b0fd)
+Dos 45 agentes auxiliares do Fable, apenas alguns entregaram resultados. Seus registros de leitura abrangeram 17 obras. Em 19 das 28 obras principais, as explicações e o código foram comparados com o texto original ou outra edição. O Fable fez a primeira comparação em 7 obras e o Opus, em 12. O Opus também conferiu 3 dos 11 casos adicionais. [05 · TSV](references/social-capital/studies/review-05.tsv) · [770b0fd](https://github.com/Metasociology/wom-research/commit/770b0fd)
 
 <a name="pt-br-06"></a>
 

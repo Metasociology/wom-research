@@ -4,7 +4,7 @@
 
 O acervo reúne regras de mensuração e pressupostos de inferência de artigos de ciências sociais. Compara implementações em diferentes linguagens a partir dos mesmos dados de entrada.
 
-[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.pt-BR.md)
+[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
 ## Exemplo
 
@@ -58,3 +58,5 @@ B não fez nenhuma indicação. Não se sabe quantas indicações C fez (`UNKNOW
 </details>
 
 [Página inicial e índice](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
+
+Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.

@@ -4,7 +4,7 @@
 
 This archive translates measurement rules and assumptions from social science papers into code and compares implementations on the same inputs.
 
-[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.en.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.en.md)
+[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.en.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md)
 
 ## Example
 
@@ -58,3 +58,5 @@ B made zero nominations. The number C made is unknown (`UNKNOWN`). C received on
 </details>
 
 [README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.

@@ -4,7 +4,7 @@
 
 社会科学の論文で用いられた測定規則と推論の前提をコードで表し、同じ入力に対する各言語の実装結果を比較する。
 
-[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/MOW-Basoon/black-box-et-al/blob/main/README.ja.md)
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
 ## 実行例
 
@@ -58,3 +58,5 @@ Bが挙げた人数は0人で、Cが挙げた人数は不明（`UNKNOWN`）で�
 </details>
 
 [トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
+
+研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。

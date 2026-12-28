@@ -4,7 +4,7 @@ title: "wom-research: Comparing social science research decisions across program
 type: software
 authors:
   - name: "wom contributors"
-repository-code: "https://github.com/MOW-Basoon/wom-research"
+repository-code: "https://github.com/Metasociology/wom-research"
 license: Apache-2.0
 keywords:
   - social science
