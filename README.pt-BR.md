@@ -37,8 +37,6 @@ B não fez nenhuma indicação. Não se sabe quantas indicações C fez (`UNKNOW
 
 ## Créditos e contribuições
 
-[Distinção entre a perspectiva de quem pesquisa e as evidências científicas](RESEARCH.md#pt-br-principles)
-
 [Registro da pesquisa e contribuições da IA](RESEARCH.md#pt-br) · [Como citar](CITATION.cff) · [Como contribuir](CONTRIBUTING.md#pt-br) · [Licenças](LICENSING.md#pt-br) · [Instruções para agentes](AGENTS.md)
 
 <details>

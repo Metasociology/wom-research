@@ -6,23 +6,6 @@
 
 ## 한국어
 
-<a id="ko-principles"></a>
-
-### 연구자의 관점과 연구 근거의 구분
-
-연구자의 경험과 직관은 연구 질문의 출발점이 될 수 있다. 연구자와 연구를 돕는 AI 사이의 개인적인 대화와 그 안에서 언급된 민감한 사례는 비공개로 보관하며, 연구 가설을 뒷받침하는 증거로 사용하지 않는다.
-
-Git에서는 `.gitignore`의 `private/` 규칙으로 비공개 작업 기록을 추적 대상에서 제외한다. 이 설정만으로 연구의 객관성이나 자료의 보안이 보장되지는 않는다.
-
-독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유를 기록한다. 반례, 수정 내역, 한계, 공개 가능한 검증 코드와 검토 결과도 기록한다. AI의 연구 기여는 제공사, 도구, 모델, 추론 수준, 역할, 검토 범위와 함께 공개한다.
-
-**이번 문서 변경의 역할** · OpenAI Codex `gpt-6.3-astra`
-
-- `ultra` · 고문 · 일반 원칙의 한국어 문안 제안
-- `high` · 편집 · 다섯 언어 편집과 자체검사
-- `ultra` · 별도 검토 · 이번 문서 변경에 한정
-- `medium` · 총괄(HQ) · 검증 및 게시
-
 ### 저장소 이전 · 2026-12-28
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
@@ -256,23 +239,6 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English
-
-<a id="en-principles"></a>
-
-### Distinguishing the researcher’s perspective from research evidence
-
-A researcher’s experience and intuition can suggest research questions. Personal conversations between the researcher and the AI assisting with the research, including sensitive cases discussed in those conversations, remain private and are excluded as evidence for the research hypotheses.
-
-The `private/` rule in `.gitignore` excludes private working records from Git tracking. This setting alone guarantees neither research objectivity nor data security.
-
-To help readers assess how the researcher’s choices influence the conclusions, we document the research questions and hypotheses, the definitions and operationalization of concepts, the criteria for selecting literature and data, the analytical methods, and the reasons for key decisions. We also record counterexamples, revisions, limitations, and any verification code and review findings that can be made public. We disclose AI contributions along with the provider, tool, model, reasoning effort, role, and scope of review.
-
-**Roles for this documentation change** · OpenAI Codex `gpt-6.3-astra`
-
-- `ultra` · Advisory · Korean wording proposal for the general principle
-- `high` · Editing · five language versions and self-checks
-- `ultra` · Separate review · limited to this documentation change
-- `medium` · Coordination (HQ) · verification and publication
 
 ### Repository transfer · 2026-12-28
 
@@ -508,23 +474,6 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 日本語
 
-<a id="ja-principles"></a>
-
-### 研究者の視点と研究上の根拠の区別
-
-研究者の経験や直感は、研究上の問いの出発点になり得る。研究者と研究を支援するAIとの私的な対話や、その中で言及された機微に触れる事例は非公開で保管し、研究仮説を裏付ける証拠には用いない。
-
-Gitでは、`.gitignore` の `private/` ルールにより、非公開の作業記録を追跡対象から除外する。この設定だけで研究の客観性や資料の安全性が保証されるわけではない。
-
-研究者の選択が結論に及ぼす影響を読者が検討できるよう、研究上の問いと仮説、概念の定義と操作化、文献とデータの選定基準、分析方法、主要な判断の理由を記録する。反例、修正履歴、限界、公開可能な検証コードと検討結果も記録する。AIの研究への貢献については、提供元、ツール、モデル、推論レベル、役割、検討範囲を併せて公開する。
-
-**今回の文書変更の役割分担** · OpenAI Codex `gpt-6.3-astra`
-
-- `ultra` · 助言 · 一般原則の韓国語案の提案
-- `high` · 編集 · 5言語版の編集と自己点検
-- `ultra` · 別担当による検討 · 今回の文書変更に限定
-- `medium` · 統括（HQ） · 検証と公開
-
 ### リポジトリの移管 · 2026-12-28
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
@@ -759,23 +708,6 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
-<a id="es-principles"></a>
-
-### Distinción entre la perspectiva de quien investiga y la evidencia científica
-
-La experiencia y la intuición de quien investiga pueden dar origen a preguntas de investigación. Las conversaciones personales con la IA que presta apoyo a la investigación y los casos sensibles mencionados en ellas se conservan de forma privada y no se emplean como evidencia a favor de las hipótesis.
-
-La regla `private/` de `.gitignore` excluye del seguimiento de Git los registros privados de trabajo. Esta configuración por sí sola no garantiza la objetividad de la investigación ni la seguridad de los datos.
-
-Para que el público lector pueda examinar cómo influyen en las conclusiones las decisiones de quien investiga, documentamos las preguntas e hipótesis, la definición y operacionalización de los conceptos, los criterios de selección de la bibliografía y los datos, los métodos de análisis y los motivos de las decisiones principales. También registramos los contraejemplos, las revisiones, las limitaciones y el código de verificación y los resultados de la revisión que se puedan publicar. Al divulgar las contribuciones de la IA, indicamos el proveedor, la herramienta, el modelo, el nivel de esfuerzo de razonamiento, la función y el alcance de la revisión.
-
-**Funciones en esta modificación de la documentación** · OpenAI Codex `gpt-6.3-astra`
-
-- `ultra` · Asesoramiento · propuesta en coreano del principio general
-- `high` · Edición · versiones en cinco idiomas y comprobación propia
-- `ultra` · Revisión por separado · limitada a esta modificación de la documentación
-- `medium` · Coordinación (HQ) · verificación y publicación
-
 ### Traslado del repositorio · 2026-12-28
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
@@ -1009,23 +941,6 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
-
-<a id="pt-br-principles"></a>
-
-### Distinção entre a perspectiva de quem pesquisa e as evidências científicas
-
-A experiência e a intuição de quem pesquisa podem dar origem a perguntas de pesquisa. As conversas pessoais com a IA que auxilia na pesquisa e os casos sensíveis mencionados nessas conversas são mantidos em caráter privado e não são usados como evidências em favor das hipóteses.
-
-A regra `private/` do arquivo `.gitignore` exclui os registros privados de trabalho do rastreamento pelo Git. Essa configuração, por si só, não garante a objetividade da pesquisa nem a segurança dos dados.
-
-Para que os leitores possam examinar como as escolhas de quem pesquisa influenciam as conclusões, documentamos as perguntas e hipóteses, a definição e a operacionalização dos conceitos, os critérios de seleção da literatura e dos dados, os métodos de análise e as razões das principais decisões. Registramos também os contraexemplos, as alterações, as limitações, o código de verificação e os resultados da revisão que podem ser divulgados. Ao divulgar as contribuições da IA, informamos o fornecedor, a ferramenta, o modelo, o nível de esforço de raciocínio, a função e o escopo da revisão.
-
-**Funções nesta alteração da documentação** · OpenAI Codex `gpt-6.3-astra`
-
-- `ultra` · Assessoria · proposta em coreano do princípio geral
-- `high` · Edição · versões em cinco idiomas e verificação própria
-- `ultra` · Revisão em separado · limitada a esta alteração da documentação
-- `medium` · Coordenação (HQ) · verificação e publicação
 
 ### Transferência do repositório · 2026-12-28
 
