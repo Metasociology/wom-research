@@ -109,7 +109,7 @@ The answer also depends on what we count as progress for a community.
 
 If we learn more about when people admit fault, we can revisit the assumptions we made when we first interpreted the punishment records. We are still designing procedures for testing one project’s assumptions against another’s findings.
 
-**If our findings change what people choose to disclose, how will we tell whether our next study gives us a more accurate picture of their lives?**
+**In observing the society we belong to, we change it. How accurately can we understand our own society as we change it?**
 
 ---
 

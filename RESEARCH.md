@@ -6,6 +6,12 @@
 
 ## English
 
+### Revised introduction · 2026-12-30
+
+The introduction explains how we check the effect of changing an assumption while holding the data fixed. The closing question of *The wom problem* again asks how accurately we can understand a society we change by observing it.
+
+At the research lead’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
+
 ### Reading across the four projects · 2026-12-30
 
 Each project opens with a different part of the research question. English is the default. Korean editions use `.ko.md` and existing `.en.md` addresses retain the same English text.
@@ -269,6 +275,12 @@ The researcher chose to retain the research archive and its history here, with l
 <a name="ko"></a>
 
 ## 한국어
+
+### 첫 문단 개정 · 2026-12-30
+
+같은 자료를 두고 가정을 바꿨을 때 결론이 달라지는지 확인하는 과정을 풀어 썼다. 「wom 문제」의 맺음말에는 우리가 관측하면서 바꾸는 사회를 얼마나 정확히 이해할 수 있는지 묻는 질문을 복원했다.
+
+연구자의 요청에 따라 OpenAI Codex `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 편집·번역하고 점검했다. Anthropic Claude Code `claude-opus-5-6`(설정 `high`)이 수정한 대목의 문체와 의미를 별도로 검토했다. 이번 검토는 문안에 한정했고 연구 결과는 그대로 유지했다.
 
 ### 네 연구를 이어 읽는 방법 · 2026-12-30
 
@@ -534,6 +546,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語
 
+### 導入文の改訂 · 2026-12-30
+
+同じデータで仮定を変えたときに結論が変わるかを、どう確かめるのかを説明した。結びには、観測を通じて自ら変えていく社会をどこまで正確に理解できるのかという問いを戻した。
+
+研究責任者の依頼で、OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集・翻訳し、点検した。Anthropic Claude Code `claude-opus-5-6`（設定は `high`）が改訂箇所の文体と意味を別途確認した。今回の確認は文章に限り、研究結果に変更はない。
+
 ### 四つの研究をつなぐ問い · 2026-12-30
 
 四つの研究の入口に、それぞれの研究が受け持つ問いを置いた。英語を標準とし、韓国語版は `.ko.md` に移した。従来の `.en.md` でも同じ英語版を読める。
@@ -798,6 +816,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### Revisión de la introducción · 2026-12-30
+
+Explicamos cómo comprobamos si la conclusión cambia al modificar un supuesto sin cambiar los datos. Recuperamos la pregunta final sobre la precisión con la que podemos comprender una sociedad que transformamos al observarla.
+
+A petición del responsable de la investigación, OpenAI Codex `gpt-6.3-astra` (`ultra`) editó, tradujo y comprobó las cinco versiones. Anthropic Claude Code `claude-opus-5-6` (esfuerzo configurado en `high`) revisó por separado el tono y el sentido de los pasajes modificados. La revisión fue editorial. Los resultados de la investigación no cambiaron.
+
 ### Cómo se relacionan los cuatro proyectos · 2026-12-30
 
 Cada proyecto parte de una pregunta distinta. El inglés es el idioma predeterminado. La versión coreana se encuentra en `.ko.md` y las direcciones anteriores con `.en.md` conservan el mismo texto en inglés.
@@ -1061,6 +1085,12 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+### Revisão da introdução · 2026-12-30
+
+Explicamos como verificamos se a conclusão muda quando alteramos uma premissa sem mudar os dados. Retomamos a pergunta final sobre a precisão com que podemos compreender uma sociedade que transformamos ao observá-la.
+
+A pedido da coordenação da pesquisa, o OpenAI Codex `gpt-6.3-astra` (`ultra`) editou, traduziu e conferiu as cinco versões. O Anthropic Claude Code `claude-opus-5-6` (nível de esforço configurado como `high`) fez uma revisão à parte do tom e do sentido dos trechos alterados. A revisão foi editorial. Os resultados da pesquisa permanecem os mesmos.
 
 ### Como os quatro projetos se relacionam · 2026-12-30
 

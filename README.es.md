@@ -4,7 +4,7 @@
 
 **¿Qué más tendríamos que observar para distinguir dos situaciones que parecen idénticas en los registros?**
 
-Expresamos en código los conceptos, las reglas de medición y los supuestos de las inferencias en ciencias sociales para estudiar qué juicios se pueden verificar de forma automática.
+Leemos artículos de ciencias sociales para reconstruir cómo pasan los investigadores de sus observaciones a sus conclusiones. Traducimos sus métodos de medición y los pasos de su razonamiento a código y lo ejecutamos en varios lenguajes de programación. Así comprobamos si, con los mismos datos, la conclusión cambia al modificar un supuesto.
 
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 

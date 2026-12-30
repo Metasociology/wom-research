@@ -109,7 +109,7 @@ La respuesta también depende de qué entendamos por progreso de la comunidad.
 
 Si entendemos mejor cuándo reconoce la gente sus propias faltas, podremos revisar los supuestos de los que partimos al interpretar el registro de sanciones. Aún estamos diseñando los procedimientos concretos para poner a prueba los supuestos de una investigación con los resultados de otra.
 
-**Si nuestras conclusiones influyen en lo que las personas deciden revelar u ocultar, ¿cómo sabremos si el siguiente estudio nos permite comprender mejor su vida?**
+**Al observar la sociedad a la que pertenecemos, los seres humanos la transformamos. En medio de esos cambios, ¿con qué precisión podemos comprender la sociedad de la que formamos parte?**
 
 ---
 

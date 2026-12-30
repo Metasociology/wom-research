@@ -109,7 +109,7 @@ As respostas também dependem do que entendemos por desenvolvimento da comunidad
 
 Se entendermos melhor quando as pessoas admitem as próprias faltas, poderemos reexaminar as premissas que adotamos ao interpretar os registros de punições do exemplo inicial. Ainda estamos definindo os procedimentos para testar as premissas de uma pesquisa com os resultados de outra.
 
-**Se as nossas conclusões influenciam o que as pessoas decidem revelar ou esconder, como saber se o próximo estudo nos permite compreender melhor a vida delas?**
+**Ao observar a sociedade da qual fazemos parte, nós a transformamos. Em meio a essas mudanças, com que precisão conseguimos compreender a nossa própria sociedade?**
 
 ---
 

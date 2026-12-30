@@ -4,7 +4,7 @@
 
 **When two situations look identical on paper, what else would we need to observe to tell them apart?**
 
-We express concepts, measurement rules and assumptions behind inferences in the social sciences as code to study which judgments can be checked mechanically.
+We read social science papers to trace how researchers draw conclusions from their observations. We turn their methods of measurement and the steps in their reasoning into code and run it in several programming languages. With the data held constant, we check whether changing an assumption changes the conclusion.
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 

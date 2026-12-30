@@ -4,7 +4,7 @@
 
 **O que mais precisamos observar para distinguir duas situações que parecem idênticas nos registros?**
 
-Expressamos em código os conceitos, as regras de mensuração e os pressupostos das inferências em ciências sociais para estudar quais julgamentos podem ser verificados automaticamente.
+Lemos artigos de ciências sociais para entender como os pesquisadores chegam às suas conclusões a partir do que observam. Traduzimos os métodos de medição e as etapas do raciocínio em código e o executamos em várias linguagens de programação. Mantemos os dados fixos e verificamos se a conclusão muda quando alteramos uma premissa.
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
