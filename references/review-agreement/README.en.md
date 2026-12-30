@@ -1,6 +1,6 @@
 # Do reviewers agree less when the bibliometric rating is inconclusive?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 The answer depends on the reference group. In the second exercise, reviewer agreement in the inconclusive group was higher in six of ten areas when compared with the definite group and in five when compared with the whole area.
 

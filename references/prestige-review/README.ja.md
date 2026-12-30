@@ -1,6 +1,6 @@
 # 著名な著者の論文は採択されやすいか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 採択された10編のうち、著名な著者を含む論文がシングルブラインド査読では6編、ダブルブラインド査読では4編だったとする。分母の投稿数だけを変えると、同じ6編と4編でも採択率の大小は逆転しうる。
 

@@ -1,6 +1,6 @@
 # Relatos de tentativas de mediação e centralidade de intermediação
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A, B e C se conhecem entre si. Nessa rede de três pessoas, a centralidade de intermediação de C é zero. Segundo o relato, quando surgiu um conflito entre A e B, C tentou ajudar as duas partes a chegar a um acordo por conta própria. Não se sabe se houve acordo.
 

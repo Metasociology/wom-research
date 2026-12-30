@@ -1,6 +1,6 @@
 # Does a blank confidential field mean that comments agree?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Of 86 reports recommending rejection, 48 had comments for both authors and editors. Counting the 38 blank editor fields as agreement gives 69/86. Restricting comparison to two existing texts gives 31/48. The two rates answer different questions.
 

@@ -1,8 +1,8 @@
 # Tie strength, constraint, resources and opportunities for contact
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[Catalogue guide](../../README.en.md) · [Related readings and numerical checks](../theory/README.en.md)
+[Catalogue guide](../../README.md) · [Related readings and numerical checks](../theory/README.md)
 
 Does having half your friends in your own group indicate strong homophily? The same friendships can yield opposite conclusions as the pool of potential contacts changes. Each case separates a published claim from the assumptions needed to compute an example. Inputs are synthetic except where we check published numbers or reconstruct a diagram.
 

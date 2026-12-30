@@ -1,8 +1,8 @@
 # Survey nonresponse and explicit non-nomination
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← wom](../../README.en.md) · [TSV](responses.tsv) · [Python](advice.py) · [JavaScript](advice.mjs) · [Perl](advice.pl) · [SQLite](advice.sql) · [SQL DDL](schema.sql)
+[← wom](../../README.md) · [TSV](responses.tsv) · [Python](advice.py) · [JavaScript](advice.mjs) · [Perl](advice.pl) · [SQLite](advice.sql) · [SQL DDL](schema.sql)
 
 In a survey of advice seeking, A names B and C, and D names B. B explicitly reports seeking advice from nobody. C does not respond. B has two observed nominations and could have three if C responded. C already has one incoming nomination.
 

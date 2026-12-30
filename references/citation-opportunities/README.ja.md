@@ -1,6 +1,6 @@
 # 引用された論文が多い集団で、その論文間の被引用数の格差も大きくなることはあるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
 
 あり得る。発表年が異なる二つの集団からそれぞれ4本の論文を選び、同じ長さの期間に受けた引用を比べる仮想例を考える。引用は各集団で計4件。第1の集団では引用された2本が各2件、第2の集団では引用された3本がそれぞれ1件、1件、2件だった。**第2の集団では、引用された論文間の格差は大きいが、4本全体の分布はより均等である。** 最多の1本が占める割合はどちらも半分である。
 

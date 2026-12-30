@@ -1,6 +1,6 @@
 # Are requests to cite the reviewer’s own work incorporated more often?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Yes for individual requests. Counting separately across all 373 manuscripts reverses the comparison. Of these, 72 added at least one work by a reviewer (S) and 102 added at least one work classified as other (I).
 

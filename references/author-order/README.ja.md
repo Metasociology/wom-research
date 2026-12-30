@@ -1,6 +1,6 @@
 # 同じ分野でも著者名がアルファベット順の論文はチームが小さいか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 分野ごとに平均を引いてから全論文をまとめると負の相関が残る。ただし会計学の分野だけを見ると、公表された同じ要約統計量と整合する正の相関も負の相関も構成できる。
 

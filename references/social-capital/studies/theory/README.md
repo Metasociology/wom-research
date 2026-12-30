@@ -1,162 +1,162 @@
-# 사회적 자본과 관계망의 측정
+# Measuring social capital and social networks
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회연결망 연구 문헌](../../README.md)
+[← Research on social networks](../../README.md)
 
-같은 구인 공고를 두 지인이 알려 줬다면 도움을 받은 경로는 둘이고 공고는 하나다. 무엇을 세느냐에 따라 답이 달라진다. 아래 질문들은 각 저작에서 대조한 대목을 바탕으로 한다. 문헌에서 가져온 값과 우리가 만든 가상 사례를 구별했다. 저작 간 연결은 따로 밝힌 경우 외에는 우리의 비교다.
+If two contacts tell you about the same job opening, you have two sources and one opening. The answer depends on what you count. These questions draw on selected passages. We distinguish published figures from our hypothetical examples. Connections between works are our comparisons unless otherwise indicated.
 
-[고전의 핵심 명제와 반례](../core/README.md) · F02, F08, F20, R08
+[Core propositions and counterexamples](../core/README.md) · F02, F08, F20, R08
 
 <a name="f02"></a>
 
-## [F02](../../CATALOGUE.md#f02) · 가끔 만나는 지인에게서 일자리 소식을 더 잘 얻을까?
+## [F02](../../CATALOGUE.md#f02) · Do occasional contacts bring better job leads?
 
-Granovetter (1973) · *The Strength of Weak Ties* · 1361–1365, 1371–1372쪽
+Granovetter (1973) · *The Strength of Weak Ties* · pp. 1361–1365, 1371–1372
 
-친한 사람끼리 지인이 겹친다면 드물게 보는 지인이 다른 집단의 정보를 가져올 수 있다. 구직 사례에서 정보를 준 사람을 만난 빈도는 54명이 답했고, 전달 단계는 64명이 답했다. 첫 문항에서 연 1회 이하로 만났다는 27.8%는 비가중으로 반올림했다면 15명이다. 가장 흔한 답은 ‘가끔’(55.6%)이었다.
+When close friends share acquaintances, a person you rarely see may bring information from another circle. In the job study, 54 people reported how often they saw their source. The question about the length of the information chain had 64 responses. Of those answering the frequency question, 27.8% saw their source at most 1 time a year. That would be 15 people under unweighted, rounded percentages. The most frequent answer was “occasionally” (55.6%).
 
-**성공한 경로의 구성만으로 지인별 성공률은 알 수 없다.** 접촉할 수 있었던 기회와 실패한 시도, 두 응답의 개인별 대응이 필요하다. 예전 동료는 드물게 만나도 신뢰할 수 있다. 추천 방식을 무작위로 바꾼 [N05](../../CATALOGUE.md#n05)의 초록도 공통 지인 수와 교류 강도를 나눠 살핀다. Granovetter도 1372쪽 주 18에서 비교 기준이 될 지인 구성 자료가 부족하다고 지적한다. 지인을 한 명씩 똑같이 세는 기준과 접촉 시간에 비례해 기회를 부여하는 기준은 예측이 다르다.
+**Successful routes alone cannot tell us the success rate per contact.** We need opportunities, failed attempts and linked answers to both questions. A former colleague may still be trusted despite infrequent meetings. The abstract of [N05](../../CATALOGUE.md#n05), an experiment varying recommendations at random, distinguishes mutual contacts from interaction intensity. Granovetter himself notes the lack of baseline data on acquaintanceship networks (p. 1372, note 18). Weighting all contacts equally and weighting them by time spent together yield different predictions.
 
 <a name="f20"></a>
 
-## [F20](../../CATALOGUE.md#f20) · 지인이 많으면 그만큼 자원도 많을까?
+## [F20](../../CATALOGUE.md#f20) · Does knowing more people mean having more resources?
 
-Pierre Bourdieu (1986) · *The Forms of Capital* · Richard Nice 영어 번역, J. G. Richardson 편, *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, 241–258쪽 · 이번 대조는 S. J. Ball 편 *The RoutledgeFalmer Reader in Sociology of Education* (2004) 재수록본 21–22쪽을 기준으로 했다. 초판의 해당 쪽은 재확인하지 못했다.
+Pierre Bourdieu (1986) · *The Forms of Capital* · Translated by Richard Nice. In J. G. Richardson (ed.), *Handbook of Theory and Research for the Sociology of Education*, Greenwood Press, pp. 241–258 · For this check we used pp. 21–22 in the 2004 reprint in S. J. Ball (ed.), *The RoutledgeFalmer Reader in Sociology of Education*. The corresponding pages in the first edition have not been rechecked.
 
-지속적으로 서로 알고 인정하는 관계가 있으면 집단 구성원이 보유한 자원을 동원할 여지가 생긴다. 관계를 유지하는 데 시간도 든다. 가상의 구직자가 지인 2명에게 같은 공고를 받으면 공고는 1개, 서로 다른 공고를 받으면 2개다. 같은 공고라도 두 번째 추천이 신뢰를 더할 수 있다.
+Durable ties of mutual acquaintance and recognition may open access to resources held by group members. Maintaining ties takes time. Suppose 2 contacts share the same opening. That gives a job seeker 1 opportunity, versus 2 if the vacancies differ. A second recommendation for the same job might still add credibility.
 
-**접근과 실제 도움을 나눠 기록해야 한다.** 부탁 전 관계와 권한, 공고별 전달·지원 기록이 필요하다. [F10](../../CATALOGUE.md#f10)의 3·22쪽은 이 장을 1985년으로 인용한다. 여기서는 위 영어판의 연도를 따른다. 표기 차이의 경위는 확인되지 않았다.
+**Record access separately from help received.** We need ties and authority before the request, then referrals and applications by vacancy. On pp. 3 and 22, [F10](../../CATALOGUE.md#f10) cites this chapter as published in 1985. We use the date of the English edition above. The reason for the difference remains unclear.
 
 <a name="f06"></a>
 
-## [F06](../../CATALOGUE.md#f06) · 전학하면 부모 사이의 협력이 줄어들까?
+## [F06](../../CATALOGUE.md#f06) · Do school transfers weaken cooperation among parents?
 
-Coleman (1988) · *Social Capital in the Creation of Human Capital* · S106–S107, S111–S115, S119쪽
+Coleman (1988) · *Social Capital in the Creation of Human Capital* · pp. S106–S107, S111–S115, S119
 
-친구의 부모끼리 연락하면 자녀를 함께 살필 수 있다. 이사로 전학하면 그 기회가 줄 수 있다. 미국 공립고 표본의 로지스틱 회귀모형에서 5학년 이후 이사에 따른 전학이 0·1·2회일 때 예측 중퇴율은 각각 11.8%, 16.7%, 23.1%였다. 증가폭은 4.9와 6.4퍼센트포인트다.
+When children are friends, their parents may stay in touch and coordinate supervision. Changing schools after a move may reduce opportunities to do so. For the US public high school sample, the logistic regression model predicted dropout rates of 11.8%, 16.7% and 23.1% for 0, 1 and 2 changes of school due to residential moves since grade 5. The increases were 4.9 and 6.4 percentage points.
 
-**전학 횟수에 부모 사이의 연락 여부는 들어 있지 않다.** 연락이 유지돼도 수업 진도가 달라질 수 있다. 이사 전후의 부모 관계와 협력을 조사해야 한다. [R05](../../CATALOGUE.md#r05)처럼 도움의 종류를 나눠 물으면 무엇이 달라졌는지 좁힐 수 있다.
+**Transfer counts leave contact between parents unobserved.** A student could face a different curriculum even if parents stayed in touch. We need measures of contact and cooperation before and after the move. Distinguishing kinds of help as in [R05](../../CATALOGUE.md#r05) would narrow down what changed.
 
 <a name="r05"></a>
 
-## [R05](../../CATALOGUE.md#r05) · 강한 관계가 도움을 줄 확률과 도움을 준 관계가 강할 확률은 같을까?
+## [R05](../../CATALOGUE.md#r05) · Are strong ties likely to help, or are helpful ties likely to be strong?
 
-Wellman & Wortley (1990) · *Different Strokes from Different Folks: Community Ties and Social Support* · 561–567, 577쪽
+Wellman & Wortley (1990) · *Different Strokes from Different Folks: Community Ties and Social Support* · pp. 561–567, 577
 
-도움의 종류에 따라 기댈 상대가 달라진다. 친밀감, 자발적 교류, 여러 맥락에서의 접촉 중 적어도 두 조건을 만족하면 강한 관계로 분류했다. 정서적 지지를 제공한 비율은 강한 관계 중 72%였다. 반대로 그 지지를 제공한 관계 중 강한 관계는 63%였다.
+People turn to different contacts for different kinds of help. A tie counted as strong if it met at least two criteria among intimacy, voluntary contact and contact in multiple settings. Of strong ties, 72% provided emotional support. Of ties providing emotional support, 63% were strong.
 
-**분모가 다르다.** 표 1·2의 주석은 334건, 표 3 주석은 344건을 가리키는데 표 3의 괄호 속 건수를 더하면 328건이다. 표별 포함 기준과 결측 처리 전후의 값이 있어야 차이를 설명할 수 있다. [R07](../../CATALOGUE.md#r07)은 최근에 만난 사람도 큰 도움을 줄 수 있는 상황을 보여 준다.
+**The denominators differ.** Notes to Tables 1 and 2 give 334 ties. The note to Table 3 gives 344, yet the parenthetical counts in Table 3 add up to 328. We need inclusion rules for each table and values before and after handling missing data. [R07](../../CATALOGUE.md#r07) describes circumstances in which a recent contact offers substantial help.
 
 <a name="f08"></a>
 
-## [F08](../../CATALOGUE.md#f08) · 같은 수의 지인을 두고도 승진 기회가 달라질까?
+## [F08](../../CATALOGUE.md#f08) · Can managers with the same number of contacts face different promotion prospects?
 
-Burt (1997) · *The Contingent Value of Social Capital* · 341–342, 347–349, 352–356, 358–361쪽
+Burt (1997) · *The Contingent Value of Social Capital* · pp. 341–342, 347–349, 352–356, 358–361
 
-정보원이 겹치지 않는 집단을 이으면 재량이 큰 직무에서 조정 기회를 얻을 수 있다. 그림 1의 두 사람은 직접 지인이 각각 5명인데 직접·간접 관계의 집중을 반영한 제약 점수는 20.0과 53.6이다. 제조업 관리자 자료에서 제약이 높을수록 예상보다 일찍 승진한 연수는 작았다. 승진이 관계를 바꿨을 수도 있다.
+Linking groups with distinct information sources may help managers coordinate where they have discretion. Both people in Figure 1 have 5 direct contacts. Their constraint scores, reflecting concentration in direct and indirect ties, are 20.0 and 53.6. Among manufacturing managers, higher constraint was associated with a smaller lead over the expected age at promotion. Promotion itself could reshape ties.
 
-**승진 전 관계와 원래 추정식이 필요하다.** 358쪽 그림 6의 곡선 C에는 지수가 −0.78, 359쪽 계산에는 −0.76으로 인쇄돼 있다. 361쪽의 두 수치로 대조했다. 별도 집단의 곡선 `8.40 × N^b`에서 b를 −0.76으로 두면 직무 인원 N이 24명과 276명에서 예측한 상관 크기가 약 0.75와 0.12다. −0.78은 같은 반올림으로 맞지 않는다. [N40](../../CATALOGUE.md#n40)의 초록은 제약과 의사의 의료 행위에 관한 자기보고를 연결한다. 성과의 단위가 다르다. 그림 6에서 N이 50, 100, 150, 200인 지점의 곡선 C 높이를 축 눈금으로 환산하니 네 지점 모두 −0.76을 쓴 예측에 더 가까웠다. 그림의 지수 표기가 잘못됐을 가능성이 있다. 도상에서 읽은 근삿값으로 원래 추정치를 확정할 수는 없다.
+**We need ties measured before promotion and the original fitted equation.** Curve C in Figure 6 (p. 358) uses −0.78, while the calculation on p. 359 uses −0.76. We checked both against the two values on p. 361. For a separate group, the curve `8.40 × N^b` with b = −0.76 gives predicted correlation magnitudes of about 0.75 and 0.12 at job group sizes N of 24 and 276. The alternative −0.78 fails the same rounding check. The abstract of [N40](../../CATALOGUE.md#n40) relates constraint to physicians’ self-reported practice, a different outcome. At N = 50, 100, 150 and 200, the heights of curve C read from the axes of Figure 6 were all closer to the predictions for −0.76. A misprint in the exponent is plausible. Readings from the graph cannot establish the original estimate.
 
 <a name="f10"></a>
 
-## [F10](../../CATALOGUE.md#f10) · 전체 승인율이 오르면 외부인에게도 유리할까?
+## [F10](../../CATALOGUE.md#f10) · Does a rise in overall approvals benefit outsiders?
 
-Portes (1998) · *Social Capital: Its Origins and Applications in Modern Sociology* · 5–9, 15–21쪽
+Portes (1998) · *Social Capital: Its Origins and Applications in Modern Sociology* · pp. 5–9, 15–21
 
-협력 규범은 내부자를 돕는 동시에 외부인의 진입을 막을 수 있다. 가상 모임에서 회원 10명 중 8명, 외부인 10명 중 4명이 승인됐다. 이듬해 각각 16명 중 15명과 4명 중 1명이 승인되면 전체 승인율은 60%에서 80%로 오르지만 외부인은 40%에서 25%로 내려간다.
+A cooperative group may help insiders while limiting entry. Suppose it approves 8 of 10 members and 4 of 10 outsiders. The next year it approves 15 of 16 members and 1 of 4 outsiders. Overall approval rises from 60% to 80%, while outsider approval falls from 40% to 25%.
 
-**신청자 구성과 배제 사유를 구별하자.** 첫해의 집단 비중을 유지하면 이듬해 승인율은 59.375%다. 자격, 심사 기준과 신청을 포기한 사람을 모르면 차별을 단정할 수 없다. [F06](../../CATALOGUE.md#f06)의 공동 규범을 평가할 때도 누가 혜택을 받는지 먼저 정해야 한다.
+**Separate who applied from why people were turned away.** Keeping the first year’s group shares gives 59.375% in the next year. We need eligibility rules, selection criteria and information about people who did not apply to assess discrimination. When studying shared norms in [F06](../../CATALOGUE.md#f06), we should also specify who benefits.
 
 <a name="f11"></a>
 
-## [F11](../../CATALOGUE.md#f11) · 같은 행에 결과가 두 개 있으면 두 명제를 모두 지지할까?
+## [F11](../../CATALOGUE.md#f11) · Does reporting results for two propositions imply support for both?
 
-Lin (1999) · *Social Networks and Status Attainment* · 471–474, 479, 481–483, 487쪽
+Lin (1999) · *Social Networks and Status Attainment* · pp. 471–474, 479, 481–483, 487
 
-구직 전에 접근할 수 있었던 자원 중 일부가 실제로 동원된다. 종설 474쪽 표 1의 31행 중 출발 지위와 유대 강도의 효과를 모두 보고한 행은 8개다. 두 명제를 모두 조건 없이 지지한 행은 3개, 조건부 지지를 포함하면 5개다. 모형별 소계와 공동 보고 건수만 남기고 행별 짝을 모른다고 가정하면 가능한 범위는 각각 1–3개와 3–6개다.
+Job seekers mobilize a subset of the resources they can access. Of the 31 rows in Table 1 (p. 474), 8 report both position and tie effects. Of these, 3 support both propositions unconditionally and 5 do so if conditional findings count. If we knew only the subtotals by model and the number of joint reports, the possible counts would be 1–3 and 3–6, respectively.
 
-**판독에 따른 차이.** 동독의 지위생성기 연구를 다룬 23번째 행은 Volker와 Flap(1997)의 유대 효과를 지지로 표시한다. 479쪽 본문은 최고 직업 위신을 기준으로 약한 유대 효과를 찾지 못했다고 하며, 본문과 487쪽 참고문헌의 연도는 1996년이다. 같은 연구와 결과를 가리킨다고 가정해 그 칸을 미지지로 바꾸면 2개와 4개가 된다. 동일 연구가 반복될 수 있어 [F12](../../CATALOGUE.md#f12)와 단순 합산하지 않았다.
+**Sensitivity to coding.** Row 23, an East German position-generator study attributed to Volker and Flap (1997), reports support for the tie effect. On p. 479 the text reports no weak-tie effect for the highest occupational prestige accessed. The text and bibliography (p. 487) give 1996. If both entries concern the same study and outcome, recoding that cell as unsupported yields 2 and 4. We did not pool these counts with [F12](../../CATALOGUE.md#f12) because the same study can appear more than once.
 
 <a name="f17"></a>
 
-## [F17](../../CATALOGUE.md#f17) · 한 모임이 내부 결속과 외부 연결을 모두 도울까?
+## [F17](../../CATALOGUE.md#f17) · Can a group build internal bonds and bridge boundaries?
 
-Putnam (2000) · *Thinking about Social Change in America* · *Bowling Alone*, 1장 온라인 수록본 · ISBN 0-684-83283-6
+Putnam (2000) · *Thinking about Social Change in America* · *Bowling Alone*, online excerpt of chapter 1 · ISBN 0-684-83283-6
 
-Putnam은 결속과 교량을 정도의 차원으로 구분하며, 둘을 분리해 측정할 신뢰할 만한 전국 단위의 종합 지표를 찾지 못했다고 썼다(온라인 수록본 14면). 가상 사례에서는 **같은 동네에 사는 네 사람** A, B, X, Y의 교류를 AX, XB, XY, YA로 둔다. 각자 직군은 하나이며 A와 B의 직군은 다르고 X와 Y의 직군은 모른다.
+Putnam treats bonding and bridging as dimensions of degree and reports finding no reliable, comprehensive national measures that distinguish them (web edition, p. 14). In a hypothetical example, **all four people live in the same neighborhood**. The ties are AX, XB, XY and YA. Each person has one occupation. A and B have different occupations, and those of X and Y are unknown.
 
-**직군이 2개뿐이면** 다른 직군을 잇는 관계는 1–3쌍이다. X는 A와 B 중 한 사람과 반드시 같은 직군이다. 직군이 3개라면 4쌍 모두 경계를 넘을 수 있다. [R08](../../CATALOGUE.md#r08)처럼 만날 기회를 따져야 하며 실제 정보 교환은 따로 물어야 한다. 인쇄본 쪽수와 미주는 대조하지 못했다. A와 B만 같은 동네이고 X와 Y가 각각 다른 두 동네에 살면, 같은 동네 안에서 직군을 가로지르는 쌍은 0개다. 이 분류는 한 가지 가상 조작화다.
+**With just 2 occupations,** 1–3 pairs cross the divide. X must share an occupation with either A or B. With 3 occupations all 4 pairs could cross. As in [R08](../../CATALOGUE.md#r08), consider who could meet, then ask separately about actual information exchange. We could not check the printed pagination or endnotes. If A and B share a neighborhood and X and Y each live in a different neighborhood from them and from one another, 0 pairs both share a neighborhood and cross occupational boundaries. This is one illustrative operationalization.
 
 <a name="f12"></a>
 
-## [F12](../../CATALOGUE.md#f12) · 지인을 통한 취업과 지인의 지위는 어떻게 다를까?
+## [F12](../../CATALOGUE.md#f12) · How does using contacts differ from the status of those contacts?
 
-Lin (2001) · *Social Capital and Status Attainment: A Research Tradition* · *Social Capital: A Theory of Social Structure and Action*, 6장 · 78–79, 82–85, 92–95쪽
+Lin (2001) · *Social Capital and Status Attainment: A Research Tradition* · *Social Capital: A Theory of Social Structure and Action*, chapter 6 · pp. 78–79, 82–85, 92–95
 
-이 장은 [F11](../../CATALOGUE.md#f11)을 바탕으로 구직 경로 간 비교와 지인을 이용한 집단 안의 비교를 나눈다. 가상 직업 지위 점수가 기관만 이용한 사람은 45와 55, 지인만 이용한 사람은 조력자 지위가 낮을 때 30, 높을 때 60이라고 하자.
+Building on [F11](../../CATALOGUE.md#f11), the chapter distinguishes comparisons across job search channels from comparisons among contact users. Suppose the job status scores are 45 and 55 for people using only an agency. Among those relying only on contacts, the score is 30 with a lower-status helper and 60 with a higher-status helper.
 
-**혼합 경로 한 명으로 결론이 달라진다.** 점수 85인 혼합 경로 이용자를 빼면 지인 집단 평균이 기관만 이용한 집단보다 5점 낮다. 지인 집단에 포함하면 약 8.33점 높다. 실제 도움과 지원 경로, 학력과 이전 직업을 구분해야 한다. 취업자의 점수로 미취업자의 취업 가능성을 추정할 수 없다.
+**One person using both channels can change the conclusion.** Exclude a mixed-channel user scoring 85 and the contact group averages 5 points below the agency-only group. Include that person in the contact group and it averages about 8.33 points above. We need records of help, application channels, education and prior work. Scores for people who found jobs cannot tell us the chances of finding one.
 
 <a name="r08"></a>
 
-## [R08](../../CATALOGUE.md#r08) · 비슷한 친구가 많으면 서로를 더 골랐을까?
+## [R08](../../CATALOGUE.md#r08) · Do similar friends choose each other more often?
 
-McPherson, Smith-Lovin & Cook (2001) · *Birds of a Feather: Homophily in Social Networks* · 418–421, 431–433, 435–438쪽
+McPherson, Smith-Lovin & Cook (2001) · *Birds of a Feather: Homophily in Social Networks* · pp. 418–421, 431–433, 435–438
 
-만날 수 있는 사람들의 구성과 관계가 사라지는 속도도 친구 구성을 바꾼다. 종설 436쪽의 인용 중 [R11](../../CATALOGUE.md#r11)은 한 시점의 지명 자료다. [R09](../../CATALOGUE.md#r09)의 1272–1274쪽 표 1에서는 직전 최친구였던 2140건 중 다음에 최친구로 분류된 비율이 69.7%, 친구가 25.7%, 비친구가 4.6%였다.
+Opportunities to meet and the rate at which ties dissolve also shape friendship. Among the studies cited on p. 436, [R11](../../CATALOGUE.md#r11) measured nominations at a single point. Table 1 in [R09](../../CATALOGUE.md#r09), pp. 1272–1274, tracks 2140 observations initially classified as best friends. At the next wave, 69.7% retained that label, 25.7% were classified as friends and 4.6% as nonfriends.
 
-**최친구에서 친구로 바뀌어도 우정은 남는다.** 지명이 빠진 이유가 응답 상한일 수도 있다. 선택과 해체를 구별하려면 만날 수 있던 상대와 실제로 지명한 상대를 시점별로 연결해야 한다. 반복 관찰 건수는 서로 다른 사람 수와 다르다.
+**Losing best-friend status can leave a friendship intact.** Nomination limits can also push someone off a list. To separate selection from dissolution, track potential and named friends across waves. Repeated observations can include the same person more than once.
 
 <a name="r13"></a>
 
-## [R13](../../CATALOGUE.md#r13) · 세계관이 달라서 친구를 바꿨을까?
+## [R13](../../CATALOGUE.md#r13) · Did a difference in worldviews lead to a change of friends?
 
-Vaisey & Lizardo (2010) · *Can Cultural Worldviews Influence Network Composition?* · 1602–1608, 1611–1613쪽
+Vaisey & Lizardo (2010) · *Can Cultural Worldviews Influence Network Composition?* · pp. 1602–1608, 1611–1613
 
-미국 청소년을 대상으로 한 분석(1606쪽 표 1)에서 세계관 관련 계수 12개 중 6개가 5% 수준에서 유의했다. 도덕적 상대주의는 세 모형 모두에서 유의하지 않았다. 절댓값이 가장 큰 계수는 −0.305였다. 도덕적 판단 기준으로 행복을 택한 집단은 존경하는 어른의 조언을 택한 집단보다 후속 조사에서 정기적으로 봉사한다고 보고한 친구의 예측 인원이 약 26.3% 적었다. 친구의 행동을 응답자가 보고했으므로 같은 친구를 추적해도 실제 행동 변화와 지각 변화를 가르기 어렵다. [N03](../../CATALOGUE.md#n03)도 선택과 영향의 구분을 다룬다.
+In the US adolescent sample, 6 of the 12 worldview coefficients in Table 1 (p. 1606) were significant at the 5% level. Moral relativism was nonsignificant in all three models. The largest coefficient in absolute value was −0.305. Compared with adolescents who relied on a respected adult’s advice for moral judgments, those who chose happiness as their guide had a 26.3% lower expected count of friends they reported as regular volunteers at follow-up. Even if the same friends were followed over time, these reports could reflect either a change in the friends’ behavior or a change in respondents’ perceptions. [N03](../../CATALOGUE.md#n03) also examines selection and influence.
 
-**응답 일치율은 별도 문제다.** 주 6의 두 범주 일치 66%에서 우연 일치 52.6%를 빼고 100%에서 우연 일치율을 뺀 값으로 나누면 28.27%다. 같은 표본과 가중치라면 반올림으로도 인쇄된 32%에 닿지 않는다. 실제 전이표와 보정 방법이 필요하다. 한편 1608쪽 본문의 범주 이동률 33%를 적용하면 일치율은 67%이고 같은 방식의 보정값은 약 30.4%다.
+**Agreement in worldview responses is a separate question.** In note 6, subtracting chance agreement of 52.6% from observed two-category agreement of 66% and dividing by the difference between 100% and chance agreement gives 28.27%. With the same sample and weights, rounding cannot explain the printed 32% under that formula. We need the transition table and adjustment method. The text on p. 1608 reports 33% switching categories. This implies 67% agreement, or about 30.4% after the same adjustment.
 
 <a name="r07"></a>
 
-## [R07](../../CATALOGUE.md#r07) · 다시 만났다면 도움도 다시 시작됐을까?
+## [R07](../../CATALOGUE.md#r07) · Does renewed contact mean support resumed?
 
-Desmond (2012) · *Disposable Ties and the Urban Poor* · 1300–1303, 1316–1321, 1328–1330쪽
+Desmond (2012) · *Disposable Ties and the Urban Poor* · pp. 1300–1303, 1316–1321, 1328–1330
 
-참여관찰에서 먼저 숙소를 제공했던 사람은 재회 때 두 사람을 위해 돈을 썼다. 상대방은 숙박 부탁을 승낙했다가 약속을 거뒀다(1316–1318쪽). [R05](../../CATALOGUE.md#r05)처럼 자원 유형을 구별하고 방향과 시점도 기록해야 하는 이유다.
+In Desmond’s field observations, the person who had provided lodging paid expenses for both parties at a later meeting. The other person agreed to a request for lodging and then withdrew that commitment (pp. 1316–1318). As in [R05](../../CATALOGUE.md#r05), resource type matters, as do timing and direction.
 
-**가상 사례.** A가 B에게 숙소를 제공했다가 중단했다. 재회 때 A가 B의 비용을 부담하면 A에서 B로 이어진 자원 제공은 숙박만 셀 때 0건, 비용 부담을 포함할 때 1건이다. B가 A를 재워 주기로 한 약속을 거두면 숙박은 발생하지 않는다. 실제로 재워 줬다고 가정하면 반대 방향의 숙박이 1건이다. 관찰 종료만으로 영구 단절을 판정할 수 없다.
+**Hypothetical example.** A hosted B and later stopped. When they meet again, A pays an expense for B. Subsequent transfers from A to B number 0 if only lodging counts and 1 if expenses count too. B’s withdrawn promise to host A does not entail a stay. If B actually hosts A, that adds 1 stay in the reverse direction. The end of observation cannot establish permanent dissolution.
 
 <a name="r22"></a>
 
-## [R22](../../CATALOGUE.md#r22) · 외향적인 사람이 리더를 더 많이 고를까, 더 많이 뽑힐까?
+## [R22](../../CATALOGUE.md#r22) · Do extraverts name more leaders or receive more nominations?
 
-Selden & Goodie (2018) · *Review of the effects of Five Factor Model personality traits on network structures and perceptions of structure* · 2017년 출판 전 조판본 6–8, 10, 14쪽
+Selden & Goodie (2018) · *Review of the effects of Five Factor Model personality traits on network structures and perceptions of structure* · 2017 article in press, pp. 6–8, 10, 14
 
-관계를 시작하는 성향과 남에게 선택되는 경향은 다를 수 있다. 표 2와 8쪽에서는 외향성과 리더로 지명받은 수가 양의 관련을 보이고 남을 지명한 수와의 관련은 뚜렷하지 않다. 10쪽 요약은 방향이 반대다. [R03](../../CATALOGUE.md#r03)의 개인 관계망 규모와도 다른 측정이다.
+Initiating ties and being chosen may reflect different tendencies. Table 2 and p. 8 link extraversion positively with receiving leadership nominations and report no clear association with giving them. The summary on p. 10 reverses the direction. These measures also differ from personal network size in [R03](../../CATALOGUE.md#r03).
 
-**방향을 바꿔 보는 진단.** 두 리더 유형에 같은 요약을 적용하고 비유의와 증가 근거 없음을 한 표시로 묶었다. 교정쇄 6쪽 표 2에서 개방성과 과업 중심 리더를 지명한 수의 관계는 통계적으로 유의하지 않다(발신 연결정도, `ns`의 `8T`, 7쪽 주 c). 14쪽 본문은 과업 중심 리더로 지명받은 수와의 관계를 양으로 기술한다. 표와 본문을 대조한 7칸 중 방향을 바꾸면 6칸이 맞고 이 1칸은 어긋난다. Emery·Calvard·Pierce(2013)의 원연구 초록 [R23](../../CATALOGUE.md#r23)은 외향성 또는 개방성이 높을수록 관계 중심과 과업 중심 리더로 모두 더 많이 지명받았다고 보고한다. 이는 수신 방향의 근거다. 원연구 초록은 개방성이 낮으면 관계 중심 리더를 덜 지명했다고도 한다. [지명 방향 대조](../bridges/README.md#r23)에서 외향성의 발신과 개방성의 과업 지명은 미확인으로 둔다. 별도 연구 [R27](../../CATALOGUE.md#r27)은 초록을 대조했다. 두 원연구의 계수표와 종설의 권호판은 확인하지 못했다.
+**Reversing direction as a diagnostic.** We applied one summary to both leadership types and grouped nonsignificance with lack of evidence for an increase. Table 2 of the proof (p. 6) shows a nonsignificant association between openness and outgoing task leader nominations (out-degree, `8T` under `ns`, p. 7, note c). On p. 14 the review describes a positive association with incoming task leader nominations. Reversing direction brings 6 of 7 entries into agreement and leaves this 1 in conflict. In the abstract of their original study [R23](../../CATALOGUE.md#r23), Emery, Calvard and Pierce (2013) report more nominations received for both relationship-oriented and task-oriented leadership with higher extraversion and also with higher openness. This supports the incoming direction. Lower openness was also associated with sending fewer relationship-oriented nominations. The [direction check](../bridges/README.md#r23) leaves outgoing nominations for extraversion and outgoing task nominations for openness unresolved. We checked the abstract of [R27](../../CATALOGUE.md#r27). Neither study’s coefficient tables nor the review’s issue version were available for comparison.
 
 <a name="r03"></a>
 
-## [R03](../../CATALOGUE.md#r03) · 내 지인들끼리 얼마나 가까운지 모르면 밀도를 어떻게 셀까?
+## [R03](../../CATALOGUE.md#r03) · How dense is a network if we do not know which contacts know each other?
 
-Brashears, Brashears & Harder (2020) · *Where you are, what you want, and what you can do: The role of master statuses, personality traits, and social cognition in shaping ego network size, structure, and composition* · 367–369, 375쪽
+Brashears, Brashears & Harder (2020) · *Where you are, what you want, and what you can do: The role of master statuses, personality traits, and social cognition in shaping ego network size, structure, and composition* · pp. 367–369, 375
 
-만남의 기회, 성격과 관계를 기억하는 능력이 명단과 지인 간 관계 보고에 각각 영향을 줄 수 있다. 이 연구는 응답자를 빼고 지인 쌍의 관계에 점수를 줬다. 친구는 1, 아는 사이는 0.5, 가족은 0.75, 서로 모르거나 반감이 있으면 0이다. [N21](../../CATALOGUE.md#n21)의 초록에서 다룬 명단 길이 제한과는 별개의 문제다.
+Meeting opportunities, personality and recall may shape both the list of contacts and the reported ties among them. The study scored pairs of contacts, excluding the respondent. Friends scored 1, acquaintances 0.5, relatives 0.75 and pairs who were strangers or disliked each other 0. This differs from the list length limit discussed in the abstract of [N21](../../CATALOGUE.md#n21).
 
-**가상 명단에 지인이 셋이면** 가능한 쌍도 셋이다. 한 쌍만 친구로 확인되고 나머지는 미상이라면 관측한 쌍의 평균은 1이다. 미상에 허용 점수를 넣으면 전체 평균은 1/3에서 1 사이다. 모르는 관계를 0으로 놓으면 하한만 남는다. 연구에서 실제로 쓴 분모와 결측 처리 코드를 확인해야 한다.
+**Suppose a list of three people gives three pairs.** If only one pair is known to be friends and both other ties are unknown, the observed mean is 1. Filling the gaps with allowed scores gives a full mean from 1/3 to 1. Assigning 0 to both unknowns keeps only the lower bound. We need the study’s actual denominator and missing-data code.
 
-### [핵심 계산을 실행하는 코드](../calculations/check.py)
+### [Run the main calculations](../calculations/check.py)
 
-각 문헌 번호와 같은 항목을 찾으면 두 구현의 계산 과정을 비교할 수 있다.
+Look up a reference ID in each implementation to compare the calculations.
 
 - F06 F02 F08 F20 F17 F10 F11 · [Python](../calculations/foundations/check.py) · [JavaScript](../calculations/foundations/claims.mjs)
 - F12 R05 R07 R08 R13 R22 R03 · [Python](../calculations/relations/check.py) · [JavaScript](../calculations/relations/claims.mjs)
 
 ---
 
-연구자가 범위를 정했다. OpenAI Codex(`gpt-6.3-astra`, 추론 수준 `ultra`)가 해설·번역·구현과 자체 검사를 맡았다. 두 언어의 일치는 원자료 재분석을 뜻하지 않는다. [검토자별 모델·추론 수준과 원문 대조 범위](../../../../RESEARCH.md#ko)를 별도로 기록했다.
+The researcher set the scope. OpenAI Codex (`gpt-6.3-astra`, reasoning effort `ultra`) prepared the analysis, translations, implementations and internal checks. Agreement across languages does not amount to a reanalysis of the original data. [Reviewers, settings and source coverage](../../../../RESEARCH.md#en).
 
-[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

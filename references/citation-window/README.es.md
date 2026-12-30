@@ -1,6 +1,6 @@
 # ¿Puede el hallazgo tardío de citas cambiar qué predicción acierta más?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Imaginemos 200 artículos de 2004. Aparecen citas de 13 artículos que constaban como no citados. Según cuáles sean esos 13, el modelo puede empatar con la regla de clasificar todos los artículos como citados o acertar 26 más. Importa cómo se habían clasificado esos artículos.
 

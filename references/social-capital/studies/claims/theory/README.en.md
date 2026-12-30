@@ -1,8 +1,8 @@
 # Ten arguments about ties and resources
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[Study notes](../../theory/README.en.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
+[Study notes](../../theory/README.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
 A change in reported behavior need not imply a change of friends. R13 constructs three histories with identical counts. Each opening sentence identifies an argument from the cited work. The code checks conditional implications in synthetic examples designed for this project.
 
@@ -10,7 +10,7 @@ A change in reported behavior need not imply a change of friends. R13 constructs
 
 ## [F06](../../../CATALOGUE.md#f06) · Intergenerational closure
 
-[Coleman (1988), S106–S107, S113](../../theory/README.en.md#f06)
+[Coleman (1988), S106–S107, S113](../../theory/README.md#f06)
 
 When the parents of friends are in contact, they may coordinate supervision.
 
@@ -22,7 +22,7 @@ When the parents of friends are in contact, they may coordinate supervision.
 
 ## [R05](../../../CATALOGUE.md#r05) · Tie strength and kinds of support
 
-[Wellman & Wortley (1990), 562, 566–567](../../theory/README.en.md#r05)
+[Wellman & Wortley (1990), 562, 566–567](../../theory/README.md#r05)
 
 People turn to different ties for different forms of support.
 
@@ -34,7 +34,7 @@ People turn to different ties for different forms of support.
 
 ## [F10](../../../CATALOGUE.md#f10) · Sources and outcomes
 
-[Portes (1998), 5 n. 2, 6, 19–21](../../theory/README.en.md#f10)
+[Portes (1998), 5 n. 2, 6, 19–21](../../theory/README.md#f10)
 
 Inferring social capital from assistance received and then invoking it to explain that assistance risks circularity.
 
@@ -46,7 +46,7 @@ Inferring social capital from assistance received and then invoking it to explai
 
 ## [F11](../../../CATALOGUE.md#f11) · Access and mobilization
 
-[Lin (1999), 471–473, 480](../../theory/README.en.md#f11)
+[Lin (1999), 471–473, 480](../../theory/README.md#f11)
 
 Reachable positions in a network can differ from the position of the contact mobilized in a job search.
 
@@ -58,7 +58,7 @@ Reachable positions in a network can differ from the position of the contact mob
 
 ## [F12](../../../CATALOGUE.md#f12) · Between and within job search channels
 
-[Lin (2001), 92–93](../../theory/README.en.md#f12)
+[Lin (2001), 92–93](../../theory/README.md#f12)
 
 Using a personal contact and the resources available through that contact raise distinct questions. Independent source comparison for this chapter is pending.
 
@@ -70,7 +70,7 @@ Using a personal contact and the resources available through that contact raise 
 
 ## [F17](../../../CATALOGUE.md#f17) · Bonding and bridging
 
-[Putnam (2000), ch. 1, web ed., 14](../../theory/README.en.md#f17)
+[Putnam (2000), ch. 1, web ed., 14](../../theory/README.md#f17)
 
 The two dimensions can coexist to varying degrees within a group.
 
@@ -82,7 +82,7 @@ The two dimensions can coexist to varying degrees within a group.
 
 ## [R13](../../../CATALOGUE.md#r13) · Worldviews and friendship composition
 
-[Vaisey & Lizardo (2010), 1602–1605](../../theory/README.en.md#r13)
+[Vaisey & Lizardo (2010), 1602–1605](../../theory/README.md#r13)
 
 The authors hypothesize that friendships at odds with one’s worldview dissolve faster.
 
@@ -94,7 +94,7 @@ The authors hypothesize that friendships at odds with one’s worldview dissolve
 
 ## [R07](../../../CATALOGUE.md#r07) · Intimacy and exchange in short-lived ties
 
-[Desmond (2012), 1311, 1316–1318, 1328–1329](../../theory/README.en.md#r07)
+[Desmond (2012), 1311, 1316–1318, 1328–1329](../../theory/README.md#r07)
 
 Brief ties observed in Milwaukee sometimes involved intensive interaction.
 
@@ -106,7 +106,7 @@ Brief ties observed in Milwaukee sometimes involved intensive interaction.
 
 ## [R22](../../../CATALOGUE.md#r22) · Personality, direction and perception
 
-[Selden & Goodie (2017 proof), 1–2, 6–8, 17](../../theory/README.en.md#r22)
+[Selden & Goodie (2017 proof), 1–2, 6–8, 17](../../theory/README.md#r22)
 
 Personality may relate differently to network position and perception of structure.
 
@@ -118,7 +118,7 @@ Personality may relate differently to network position and perception of structu
 
 ## [R03](../../../CATALOGUE.md#r03) · Composition of personal networks
 
-[Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.en.md#r03)
+[Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.md#r03)
 
 Diversity depends on whose differences are measured. The review of revision 06 checked the full text.
 

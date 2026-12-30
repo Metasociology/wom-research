@@ -1,6 +1,6 @@
 # Quantas vezes contamos a mesma entrada?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Várias trajetórias simuladas podem usar o mesmo pareamento. Por isso, o número de chamadas pode superar o de entradas distintas. Duas implementações podem coincidir nos valores e divergir quanto às entradas aceitas. As três verificações se limitam aos exemplos simulados já existentes.
 

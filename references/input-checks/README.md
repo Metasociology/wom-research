@@ -1,48 +1,48 @@
-# 같은 입력을 몇 번 셌는가
+# How often did we count the same input?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-같은 짝짓기를 여러 가상 이력에서 쓰면 실행 횟수가 서로 다른 입력 수보다 많아진다. 계산을 마친 경우에도 입력을 받아들인 조건이 같은지 확인해야 한다. 아래 세 검사는 기존 가상 예제의 범위만 다룬다.
+Several synthetic histories can use the same pairing. Calls can therefore outnumber distinct inputs. Even when two implementations compute the same values, they may accept different inputs. These three checks cover the existing synthetic examples.
 
-[연구 기록과 AI 기여](../../RESEARCH.md#ko-input-checks) · [results.json](results.json) · [results.schema.json](results.schema.json)
+[Research record and AI contributions](../../RESEARCH.md#en-input-checks) · [results.json](results.json) · [results.schema.json](results.schema.json)
 
 <a name="ranks"></a>
 
-## 평균순위와 별도 짝짓기
+## Midranks and separate pairings
 
-이력과 연도, 목표값으로 구분한 짝짓기 46회에 서로 다른 계산 입력은 30종이다. 표 1에 일치한 34회는 18종, 2007년 본문 값을 적용해 일치한 36회는 20종이다.
+The 46 pairings indexed by history, year and target use 30 distinct calculation inputs. The 34 matches to Table 1 represent 18 inputs. The 36 matches using the 2007 values in the text represent 20.
 
-동점에는 평균순위를 부여한다. 두 목표값과 순서가 있는 (초기 인용 수, 최종 인용 수, 편수) 열이 모두 같으면 한 입력이다. 연도별 주변합을 보존하고 누계가 줄지 않는지 확인한 뒤 중심화한 순위의 상관이 표시 구간에 드는지 정수로 비교한다. 표와 본문에 모두 맞는 입력도 있다. 고정 이력의 72종은 양쪽 모두 0/72다. 별도 배정의 34/72·36/72는 각각 72개 비교에서 도달한 수로 유지한다. 30종은 독립 표본 수가 아니며 여러 해에 동시에 맞는 하나의 이력은 확인하지 않았다.
+Ties receive midranks. Two inputs coincide when both targets and the ordered triples of early citations, final citations and paper counts coincide. We check that yearly margins hold and cumulative citations never decrease. Integer comparisons then test whether the correlation of centered ranks lies in the rounding interval. Some inputs match both readings. The 72 distinct fixed inputs give 0/72 under either reading. For separate assignments, 34/72 and 36/72 still count attainable comparisons out of 72 each. The 30 inputs do not constitute independent samples. Joint attainment in one history across years remains unverified.
 
-[인용 순위와 원전](../citation-ranks/README.md) · [histories.json](../citation-ranks/histories.json) · [pairs.json](../citation-ranks/pairs.json)
+[Citation ranks and source](../citation-ranks/README.md) · [histories.json](../citation-ranks/histories.json) · [pairs.json](../citation-ranks/pairs.json)
 
-## 건강 변화 응답이 목록이거나 객체라면
+## When the health change response is a list or an object
 
-779개월과 780개월은 65세 기준의 양쪽이다. 연령과 기존 조건을 통과해도 이전 Python 구현은 마지막 답변이 `[]`, `[1]`, `{}`이면 각 63회씩 중단됐다. 총 28,224회 중 예외가 189회에서 0회로 줄었다. 앞서 값을 반환한 28,035회는 결과가 같았고, 나머지 189회는 앞의 네 항목에 기존 규칙을 적용하고 다섯째를 미상으로 처리했다. 셋째와 넷째도 진릿값이 없으면 미상이다. 이 검사는 다섯 인자를 6×14×7×3×16으로 조합한다. 검증 코드는 이전 판의 판정식을 이 범위에서 재구성한다. 이전 공개 코드와 직접 대조했다. 명단을 포함한 별도 경계 192건과 합산하지 않는다.
+Ages 779 and 780 months bracket the age-65 threshold. After the other checks passed, the earlier Python code raised an exception 63 times each for `[]`, `[1]` and `{}` in the last field. Across 28,224 calls the exception count fell from 189 to 0. The earlier 28,035 returns were unchanged. In the other 189 calls the first four fields followed their existing rules and the fifth was set to unknown. The third and fourth fields can also be unknown if their inputs are not booleans. The grid combines 6×14×7×3×16 options across five arguments. The script reconstructs the previous decision on this grid. We also checked the earlier public code directly. The separate 192 boundary examples, including roster checks, are counted separately.
 
-[건강망 입력](../health-networks/README.md#input-boundaries) · [H25_cut](../health-networks/rules/c/rules.py)
+[Health inputs](../health-networks/README.md#input-boundaries) · [H25_cut](../health-networks/rules/c/rules.py)
 
-## 같은 계산과 다른 거절 조건
+## Agreement on values and differences in rejection
 
-사회연결망 규칙 24개의 기존 사례 111건에서 두 구현은 87건의 값과 24건의 거절에서 일치했다. 규칙별로 매 사례를 150회 확인했다. 정수 하나를 골라 −1, 1, 2, −3, 7 중 하나를 더했다. 진릿값은 제외했다. 전체 16,650회 중 바꿀 정수가 없어 그대로인 경우가 3,300회다.
+For 111 original examples covering 24 social network rules, both implementations agreed on 87 returns and 24 rejections. For each example we made 150 attempts, adding one of −1, 1, 2, −3 or 7 to one integer. Booleans were excluded. Of 16,650 attempts, 3,300 repeated the input because it contained no eligible integer.
 
-양쪽이 반환한 8,615회에서 값이 일치했고 7,434회는 모두 거절했다. Python만 반환한 경우는 0회다. Python이 거절하고 SQLite만 반환한 601회는 규칙과 인자 조합 2,303종 중 101종이다. 이 질의는 차이를 재현하기 위한 것이다. 반환값만으로 입력이 유효하다고 판단할 수 없다. 나머지 20개 규칙에서 차이가 없었다는 결과는 이 범위에 한정된다. 예를 들어 참여 기준이 −1인 경우 Python은 입력을 거절하지만 SQLite는 단체별 비율을 반환한다.
+Both implementations returned matching results in 8,615 calls and rejected 7,434. Python alone returned a value in 0 calls. In 601 calls SQLite returned a value that Python rejected. Those calls cover 101 of 2,303 distinct rule and argument combinations. These queries reproduce the discrepancy. A returned value cannot establish input validity. Agreement for the other 20 rules is limited to these cases. For example, with a participation threshold of −1, Python rejects the input and SQLite returns group shares.
 
-|규칙|시도|SQLite만 반환|해당 고유 입력|Python이 거절한 조건과 횟수|
+|Rule|Attempts|SQLite only|Distinct SQLite-only inputs|Failed Python conditions and counts|
 |---|---:|---:|---:|---|
-|R13|600|356|47|행동 176회·보고 180회에서 0과 1 이외의 값|
-|C02|750|144|14|동료 수 70회·작가 수 67회·경과 연수 7회가 음수|
-|C10|750|12|3|참여 기준이 음수인 경우 12회|
-|C16|750|89|37|접촉 횟수 10회·증상 점수 11회가 음수, 외로움 68회가 1–4 범위 밖|
+|R13|600|356|47|Action 176 and report 180 outside {0, 1}|
+|C02|750|144|14|Negative peer counts 70, writer counts 67, years elapsed 7|
+|C10|750|12|3|Negative participation threshold 12|
+|C16|750|89|37|Negative contacts 10 and symptom scores 11, loneliness outside 1–4 in 68|
 
-[이론](../social-capital/studies/claims/theory/README.md) · [관계](../social-capital/studies/claims/networks/README.md) · [건강](../social-capital/studies/claims/health/README.md) · [24개 규칙별 집계](network_counts.tsv) · [diagnostic.sql](diagnostic.sql)
+[Theory](../social-capital/studies/claims/theory/README.md) · [Networks](../social-capital/studies/claims/networks/README.md) · [Health](../social-capital/studies/claims/health/README.md) · [Counts for all 24 rules](network_counts.tsv) · [diagnostic.sql](diagnostic.sql)
 
-## 재현과 근거
+## Reproduction and evidence
 
-저장소 루트에서 실행한다. Python 3.12.10과 SQLite 3.49.1에서 확인했다. 입력 순서는 theory, networks, health의 파일 순이며 난수 시드는 9다. 객체는 필드 순서로, 진릿값은 0과 1로 비교한다. 숫자의 절대 허용 오차는 10⁻¹¹이다. 개인별 자료나 연구 모형의 재추정은 포함하지 않는다.
+Run from the repository root. Tested with Python 3.12.10 and SQLite 3.49.1. Input order follows the files in theory, networks and health, with seed 9. Objects are compared in field order and booleans as 0 or 1. The absolute numeric tolerance is 10⁻¹¹. No individual records or model refits are involved.
 
 ```sh
 python -I -B references/input-checks/check.py
 ```
 
-[check.py](check.py) · [연구 기록과 AI 기여](../../RESEARCH.md#ko-input-checks) · [LICENSING.md](../../LICENSING.md#ko)
+[check.py](check.py) · [Research record and AI contributions](../../RESEARCH.md#en-input-checks) · [LICENSING.md](../../LICENSING.md#en)

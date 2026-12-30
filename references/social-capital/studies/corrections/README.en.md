@@ -1,8 +1,8 @@
 # Corrections and interpretation of estimates
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Measurement and inference in social networks](../../README.en.md)
+[← Measurement and inference in social networks](../../README.md)
 
 Before citing a number, check which variables explain the outcome, whose time is measured and which groups and adjustments define a comparison.
 

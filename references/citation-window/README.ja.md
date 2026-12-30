@@ -1,6 +1,6 @@
 # 後から判明した引用で予測精度の優劣は変わるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 2004 年の論文 200 編を考える。当初は被引用なしと記録した 13 編について、後から引用が確認された。どの 13 編かによって、モデルは全件を被引用ありとする方法と同点になることも、正解数で 26 編上回ることもある。対象論文に対する元の予測が鍵になる。
 

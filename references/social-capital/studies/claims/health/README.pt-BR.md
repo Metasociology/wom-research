@@ -1,6 +1,6 @@
 # Território, relações sociais e saúde
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← wom](../README.pt-BR.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 

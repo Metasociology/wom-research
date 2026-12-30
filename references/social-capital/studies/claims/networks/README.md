@@ -1,79 +1,79 @@
-# 중개 기회, 지위와 이동의 측정
+# Measuring brokerage opportunities, status and mobility
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 중개, 이동과 건강](../../applied/README.md)
+[← Brokerage, mobility and health](../../applied/README.md)
 
-각 절은 문헌에서 다룬 주장과 그 주장을 검토하기 위해 만든 가상 사례를 차례로 제시한다. 사례에서 바꾼 조건이 해석에 미치는 영향만 검사한다. 원자료로 모형을 다시 추정하지 않았다.
+Each entry pairs a reported argument with a synthetic contrast designed for this project. The calculations isolate the implications of changing an assumption. They do not refit the published models.
 
-06판 검토에서 일곱 편 모두를 원문과 대조했다. C02의 온라인 부록은 확인하지 못했다. 07판의 검토 범위와 담당은 [연구 기록](../../../../../RESEARCH.md#ko)에 있다. 다른 논증은 [28편의 논증](../../arguments/README.md)에 있다.
+The review of revision 06 compared all seven works with their texts. The online appendix of C02 could not be checked. The review scope and contributors of revision 07 are in the [research record](../../../../../RESEARCH.md#en). Further arguments are in [Arguments of 28 works](../../arguments/README.md).
 
 <a name="f15"></a>
 
-## [F15](../../../CATALOGUE.md#f15) · 관계와 중개 행위
+## [F15](../../../CATALOGUE.md#f15) · Ties and brokerage acts
 
-Stovel과 Shaw는 기존 지인끼리도 새로운 목적의 중개가 가능하며, 한 건의 중개 기회가 끝나도 중개자의 역할은 지속될 수 있다고 본다. (141, 145–146쪽)
+Stovel and Shaw argue that acquaintances may be brought together for a new purpose and that a broker’s role may persist after a specific opportunity ends. (pp. 141, 145–146)
 
-`opportunities` · 같은 두 사람에게 가능한 협력 과제, 전후의 직접 협력 과제, 중개자가 소개한 과제를 구분한다. A에서 협력하던 두 사람이 B에서도 협력하게 되면 B의 기회는 끝나지만 C는 남는다. 소개가 없던 경우에도 같은 변화가 가능하므로 두 시점의 관계만으로 중개 행위를 판정할 수 없다.
+`opportunities` · For one pair, distinguish eligible projects, direct collaboration before and after, and introductions. A pair already collaborating on A starts working on B. The opportunity on B closes while C remains open. The same transition can occur without an introduction, so two network snapshots cannot establish that brokerage took place.
 
 <a name="c01"></a>
 
-## [C01](../../../CATALOGUE.md#c01) · 역 U자형과 관측 범위
+## [C01](../../../CATALOGUE.md#c01) · An inverted U over which range?
 
-영화 투자·배급사의 전년도 고유벡터 중심성과 이듬해 작품당 관객 수 사이에 전반기에는 양의 관계, 후반기에는 역 U자형 관계가 보고되었다. (264–268, 276–278쪽)
+Prior-year eigenvector centrality of film investment and distribution companies was positively associated with admissions per release in the earlier period. The later period showed a reported inverted U. (pp. 264–268, 276–278)
 
-`support` · 후반기 계수로 놓은 곡선 2.15x − 2.54x²의 양 끝 기울기를 비교하면 표 3의 관측 범위 [0, 0.861]에서는 내부에 정점이 있고 가상 구간 [0.5, 1]에서는 감소만 한다. 시차가 1년이 아니면 판정을 유보한다. 정점 0.423보다 중심성이 높은 회사는 둘뿐이고 두 계수는 p < 0.10 수준이므로 산업의 임계점으로 쓸 수 없다. 전반기와 후반기의 차이는 [따로 비교한다](../../arguments/README.md#c01).
+`support` · With the later coefficients, the endpoint slopes of 2.15x − 2.54x² imply an interior peak on the observed range [0, 0.861] of Table 3 and only decline on the hypothetical interval [0.5, 1]. A lag other than 1 year leaves the comparison undefined. Only two companies lie above the peak at 0.423 and both coefficients are significant only at p < 0.10, so the peak cannot serve as an industry threshold. The difference between the two periods is [compared separately](../../arguments/README.md#c01).
 
 <a name="c02"></a>
 
-## [C02](../../../CATALOGUE.md#c02) · 배우의 지위와 동료의 이력
+## [C02](../../../CATALOGUE.md#c02) · Individual status and team history
 
-크레디트 순서에 기초한 배우의 지위와 동료의 과거 후보 지명 이력이 모두 본인의 후보 지명과 관련된다. (36–39, 43쪽)
+An actor’s status derived from billing order and the nomination histories of colleagues were both associated with the actor’s nomination. (pp. 36–39, 43)
 
-`billing` · 지난 5년간 크레디트 후순위에서 선순위로 향하는 연결을 작품별로 센다. 현재 분석 대상인 상위 10개 배역의 기준을 과거 명단에도 적용하면 첫 배우가 받는 연결이 10개에서 9개로 준다. 동료 배우·작가의 후보 이력 인원과 감독의 이력 여부를 모두 0에서 1로 바꾸면 조건부 로그 오즈 차이는 1.746이다. 연결 수는 논문의 알파 중심성을 재현하지 않으며 이 비교로 선발 효과를 배제할 수 없다.
+`billing` · Count arcs per film from actors billed later to those billed earlier over the previous 5 years. Applying the current top-10 outcome restriction to earlier casts can reduce the first actor’s incoming count from 10 to 9. Raising counts of previously nominated co-stars and writers and the director indicator from 0 to 1 each gives a conditional log-odds difference of 1.746. Arc counts do not reproduce alpha centrality. Team selection remains a rival explanation.
 
 <a name="c04"></a>
 
-## [C04](../../../CATALOGUE.md#c04) · 들어오는 지명과 첫 학업중단
+## [C04](../../../CATALOGUE.md#c04) · Incoming ratings and first interruption
 
-상의 상대로 지명받을 때 상대가 부여한 친밀도의 합이 클수록 첫 학업중단의 추정 순간 위험이 낮았다. (36–41쪽)
+A higher sum of closeness ratings from peers who named a student for consultation was associated with a lower estimated hazard of first interruption of enrollment. (pp. 36–41)
 
-`retention` · 두 사람이 평가해도 점수 합은 5 또는 2가 될 수 있다. 다른 조건을 고정하고 점수 0을 기준으로 exp(−0.103 × 합)을 계산한다. 평정이 누락되면 지명 수만 유지한다. 두 번째 학기에 중단한 뒤 복귀하는 경우와 두 학기 연속 등록 후 관찰이 끝난 경우의 관찰 길이는 같지만 후자만 우측 중도절단이다.
+`retention` · Two nominations can yield a sum of 5 or 2. Relative to score 0, holding covariates fixed, the hazard ratio is exp(−0.103 × sum). Missing ratings preserve the count alone. A student returning after an interruption in term 2 and one observed continuously enrolled through term 2 have equal follow-up to the endpoint, but only the latter is right-censored.
 
 <a name="c05"></a>
 
-## [C05](../../../CATALOGUE.md#c05) · 도움의 영역과 지명
+## [C05](../../../CATALOGUE.md#c05) · Domains of help seeking
 
-학업과 교우 문제에서 지명을 많이 받은 학생들이 달랐다. (926–927, 930–931쪽)
+The most frequently nominated students differed between academic matters and peer relations. (pp. 926–927, 930–931)
 
-`nominations` · 문항별 명단에서 행 번호는 지명자, 각 원소는 지명 대상이다. 지명을 받은 횟수가 양수인 학생에게 동점 다음 순위를 건너뛰지 않고 부여한다. 두 문항의 1위가 달라도 2위까지 포함하면 두 명이 모두 겹칠 수 있다. 이 순위 규칙은 우리가 가정했으며 실제 도움 제공 여부는 측정하지 않는다.
+`nominations` · In each roster a row index identifies the nominator and its entries identify nominees. Rank positive incoming counts using dense ranks. Even if the leaders differ, the first 2 ranks can contain the same two students. This is our ranking convention. Nominations do not document help delivered.
 
 <a name="c06"></a>
 
-## [C06](../../../CATALOGUE.md#c06) · 유학생 이동과 지식 교류
+## [C06](../../../CATALOGUE.md#c06) · Student mobility and knowledge exchange
 
-국제학생 이동으로 지식 네트워크의 중심과 주변을 논한다. 학생 수와 이동망에서의 위치는 별도로 측정된다. (73–79, 82–86쪽)
+International student flows inform a core–periphery account of knowledge networks. Enrollment volumes and network positions are measured separately. (pp. 73–79, 82–86)
 
-`destinations` · 모든 인원을 아는 가상 행렬에서 행은 출신국, 열은 목적국이다. 5명 이상인 흐름만 연결로 두면 유입 12명과 직결 출신국 1곳이 같아도, 다른 나라에서 그 출신국을 거치는 두 단계 경로는 0개 또는 1개다. 순환 귀환은 뺀다. 이 수는 베타중심성이 아니며 지식 전달이나 불균형의 심화를 입증하지 않는다.
+`destinations` · In a complete fictional matrix, rows are origins and columns are destinations. With a threshold of 5, two destinations can each receive 12 students from 1 qualifying origin yet have 0 or 1 two-step paths via that origin. Return paths are excluded. These path counts do not estimate beta centrality or establish knowledge transfer or rising inequality.
 
 <a name="c07"></a>
 
-## [C07](../../../CATALOGUE.md#c07) · 이동량과 공간 경계
+## [C07](../../../CATALOGUE.md#c07) · Mobility and spatial boundaries
 
-세대주만 신고한 이동 자료에서 유입과 유출이 모두 큰 지역이 관찰된다. 신고 인원만으로 실제 독거 여부는 알 수 없다. (97–99, 103–107쪽)
+Some districts exhibit large inflows and outflows among moves registered by the household head alone. Registration alone cannot establish solitary residence. (pp. 97–99, 103–107)
 
-`moves` · 같은 구 안의 이동과 세대원이 함께 신고된 건을 제외한다. 도시 내 구 간 이동만 세면 유입 9건, 유출 11건으로 순이동은 −2건이다. 외부 유입 5건까지 포함하면 +3건으로 바뀐다. 이 값은 선택한 신고 흐름의 수지이며 지역 전체의 인구 변화량과는 구분된다.
+`moves` · Exclude moves within districts and filings that include other household members. Between districts in one city, 9 arrivals and 11 departures yield a balance of −2. Including 5 external arrivals changes it to +3. This balance pertains to selected registrations and cannot measure total population change.
 
 ---
 
 [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
-저장소 최상위에서 실행한다. 36개 사례의 기댓값을 두 구현과 각각 비교한다. 실수의 절대 허용 오차는 `1e-12`다. `null`은 값을 산출하지 않은 경우, `invalid`는 입력 조건에 어긋난 경우다.
+Run from the repository root. Both implementations are checked against expected answers for 36 cases. Absolute tolerance for decimal results is `1e-12`. `null` marks an unavailable result and `invalid` denotes an input outside the specified domain.
 
 ```sh
 python -B references/social-capital/studies/claims/networks/check.py
 ```
 
-- [06판 구현·해설·번역·자체 검사](../../../../../RESEARCH.md#ko-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- [06판 검토와 07판 구현](../../../../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [07판 독립 검토](../../../../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Implementation, commentary, translation and internal checks for 06](../../../../../RESEARCH.md#en-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Review of 06 and implementation of 07](../../../../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../../../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

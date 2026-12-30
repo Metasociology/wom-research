@@ -1,23 +1,23 @@
 # Arguments and executable counterexamples
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Measurement and inference in social networks](../../README.en.md) · [Catalogue](../../CATALOGUE.md) · [TSV](index.tsv)
+[← Measurement and inference in social networks](../../README.md) · [Catalogue](../../CATALOGUE.md) · [TSV](index.tsv)
 
 Each model varies a premise or constructs different processes compatible with the same observations. The exercises cover selected implications of the cited works. Formalizing entire theories and reproducing analyses of the original data remain separate tasks.
 
 | Cases and limits | ID | Inputs and expected results |
 |---|---|---|
-| [Core propositions](../core/README.en.md) | [F02](../../CATALOGUE.md#f02) · [F08](../../CATALOGUE.md#f08) · [F20](../../CATALOGUE.md#f20) · [R08](../../CATALOGUE.md#r08) | [JSON](../core/cases.json) · [Python](../core/rules.py) · [JavaScript](../core/rules.mjs) |
-| [Resources, support and changing ties](theory/README.en.md) | [F06](../../CATALOGUE.md#f06) · [R05](../../CATALOGUE.md#r05) · [F10](../../CATALOGUE.md#f10) · [F11](../../CATALOGUE.md#f11) · [F12](../../CATALOGUE.md#f12) · [F17](../../CATALOGUE.md#f17) · [R13](../../CATALOGUE.md#r13) · [R07](../../CATALOGUE.md#r07) · [R22](../../CATALOGUE.md#r22) · [R03](../../CATALOGUE.md#r03) | [JSON](theory/cases.json) · [Python](theory/rules.py) · [JavaScript](theory/rules.mjs) |
-| [Brokerage, mobility and network measurement](networks/README.en.md) | [F15](../../CATALOGUE.md#f15) · [C01](../../CATALOGUE.md#c01) · [C02](../../CATALOGUE.md#c02) · [C04](../../CATALOGUE.md#c04) · [C05](../../CATALOGUE.md#c05) · [C06](../../CATALOGUE.md#c06) · [C07](../../CATALOGUE.md#c07) | [JSON](networks/cases.json) · [Python](networks/rules.py) · [JavaScript](networks/rules.mjs) |
-| [Neighbourhoods and health](health/README.en.md) | [C09](../../CATALOGUE.md#c09) · [C23](../../CATALOGUE.md#c23) · [C10](../../CATALOGUE.md#c10) · [C12](../../CATALOGUE.md#c12) · [C16](../../CATALOGUE.md#c16) · [C15](../../CATALOGUE.md#c15) · [C11](../../CATALOGUE.md#c11) | [JSON](health/cases.json) · [Python](health/rules.py) · [JavaScript](health/rules.mjs) |
+| [Core propositions](../core/README.md) | [F02](../../CATALOGUE.md#f02) · [F08](../../CATALOGUE.md#f08) · [F20](../../CATALOGUE.md#f20) · [R08](../../CATALOGUE.md#r08) | [JSON](../core/cases.json) · [Python](../core/rules.py) · [JavaScript](../core/rules.mjs) |
+| [Resources, support and changing ties](theory/README.md) | [F06](../../CATALOGUE.md#f06) · [R05](../../CATALOGUE.md#r05) · [F10](../../CATALOGUE.md#f10) · [F11](../../CATALOGUE.md#f11) · [F12](../../CATALOGUE.md#f12) · [F17](../../CATALOGUE.md#f17) · [R13](../../CATALOGUE.md#r13) · [R07](../../CATALOGUE.md#r07) · [R22](../../CATALOGUE.md#r22) · [R03](../../CATALOGUE.md#r03) | [JSON](theory/cases.json) · [Python](theory/rules.py) · [JavaScript](theory/rules.mjs) |
+| [Brokerage, mobility and network measurement](networks/README.md) | [F15](../../CATALOGUE.md#f15) · [C01](../../CATALOGUE.md#c01) · [C02](../../CATALOGUE.md#c02) · [C04](../../CATALOGUE.md#c04) · [C05](../../CATALOGUE.md#c05) · [C06](../../CATALOGUE.md#c06) · [C07](../../CATALOGUE.md#c07) | [JSON](networks/cases.json) · [Python](networks/rules.py) · [JavaScript](networks/rules.mjs) |
+| [Neighbourhoods and health](health/README.md) | [C09](../../CATALOGUE.md#c09) · [C23](../../CATALOGUE.md#c23) · [C10](../../CATALOGUE.md#c10) · [C12](../../CATALOGUE.md#c12) · [C16](../../CATALOGUE.md#c16) · [C15](../../CATALOGUE.md#c15) · [C11](../../CATALOGUE.md#c11) | [JSON](health/cases.json) · [Python](health/rules.py) · [JavaScript](health/rules.mjs) |
 
 ## Interpreting a contrast
 
 In R13 a respondent initially reports 1 friend who engages in a given activity and later reports 0. The friend could have been replaced, the same friend could have changed behaviour, or the report alone could have changed. All three inputs produce identical reports. Matching friend identities reveals turnover. Distinguishing behaviour from perception requires additional evidence.
 
-[R13](theory/README.en.md) · [Python](theory/rules.py) · [JavaScript](theory/rules.mjs) · [JSON](theory/cases.json)
+[R13](theory/README.md) · [Python](theory/rules.py) · [JavaScript](theory/rules.mjs) · [JSON](theory/cases.json)
 
 All inputs are synthetic. Each guide specifies the source location and assumptions. Compare the inputs and expected answers with the Python and JavaScript functions in its folder. Earlier numerical checks are maintained separately.
 
@@ -52,7 +52,7 @@ Of the 28 core works, Fable made the first comparison for 7 and Opus for 12. Opu
 
 ## Review of revision 06 and implementation of revision 07
 
-The review of revision 06 covered 28 works. It checked the entire stated edition of 23 and another edition or part of 4. The text of C09 could not be checked. Following the findings of that review, revision 07 connects 120 arguments to [rules and cases](../arguments/README.en.md).
+The review of revision 06 covered 28 works. It checked the entire stated edition of 23 and another edition or part of 4. The text of C09 could not be checked. Following the findings of that review, revision 07 connects 120 arguments to [rules and cases](../arguments/README.md).
 
 | Revision | Role | Tool · model · reasoning effort |
 |---|---|---|

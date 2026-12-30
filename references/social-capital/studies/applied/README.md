@@ -1,164 +1,164 @@
-# 중개, 이동과 건강
+# Brokerage, mobility and health
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회연결망의 측정과 추론](../../README.md)
+[← Measurement and inference in social networks](../../README.md)
 
-누가 누구와 이어져 있고, 그 관계를 통해 실제로 무엇이 오갔을까? 각 절의 첫 단락은 표시한 지면에서 저자들이 사용한 자료와 해석을 설명한다. 다음 단락은 우리가 계산해 본 값이나 가정한 상황이다. 다른 문헌과의 연결은 별도 설명이 없으면 우리가 제안한 비교다.
+Who is connected, and what actually passes between them? The first paragraph of each section describes the authors’ evidence and interpretation on the pages indicated. The next gives our calculation or a hypothetical case. Unless otherwise indicated, the comparisons with other studies are ours.
 
 <a name="f15"></a>
 
-## [F15](../../CATALOGUE.md#f15) · 중개 기회와 중개자의 역할
+## [F15](../../CATALOGUE.md#f15) · A brokerage opportunity and the broker’s role
 
-Katherine Stovel · Lynette Shaw (2012) · *Brokerage* · 139–158쪽
+Katherine Stovel · Lynette Shaw (2012) · *Brokerage* · pp. 139–158
 
-이미 아는 사람들도 새로운 목적을 위해 중개자가 연결할 수 있다(141쪽 주 1). 그림 2는 집단 소속과 자원의 흐름에 따라 중개 위치를 구분한다(143쪽). 당사자 사이의 직접 연결을 촉진하는 중개가 완료되면 그 건의 중개 기회는 끝난다. 저자들은 개별 중개 행위와 중개자의 사회적 역할을 구분한다(145–146쪽).
+A broker can bring people who already know each other together for a new purpose (p. 141, note 1). Figure 2 distinguishes brokerage positions by group membership and the direction of resource flows (p. 143). Once an act of catalyst brokerage is complete, that particular opportunity ends. The authors distinguish the act from the broker’s social role (pp. 145–146).
 
-**가상 사례** · M이 서로 모르는 4명을 모두 안다면 직접 연결되지 않은 쌍은 6개다. 소개로 1쌍이 연결돼도 다른 5쌍이 남는다. 별개로, A가 M에게 보낸 두 사안 X와 Y를 M이 B와 C에게 하나씩 전달했다고 하자. 이후 A가 B와 X를, C와 Y를 논의했다면 전달한 사안과 일치하는 후속 논의는 배정에 따라 2건 또는 0건이다. [F01](../../CATALOGUE.md#f01)의 제삼자 역할을 판별하려면 각 사안의 전달 시점과 사전에 잡힌 연락 계획도 알아야 한다.
+**Hypothetical cases** · M knows 4 people who have no direct ties to one another. They form 6 unconnected pairs. If M introduces 1 pair and they form a tie, 5 pairs remain unconnected. In a separate example, A sends topics X and Y to M, who passes one to B and the other to C. Later, A discusses X with B and Y with C. Depending on the assignment, 2 or 0 follow-up discussions match the referrals. Distinguishing the third-party roles in [F01](../../CATALOGUE.md#f01) requires the timing of each referral and information on any prior plans for direct contact.
 
 <a name="c01"></a>
 
-## [C01](../../CATALOGUE.md#c01) · 연결망에서 중심에 있는 회사의 영화가 더 잘될까?
+## [C01](../../CATALOGUE.md#c01) · Do well-connected companies draw larger audiences?
 
-노혜령 · 황용석 (2018) · *영화 투자·배급사의 사회연결망 중심성과 흥행성과에 대한 연구* · 253–292쪽
+노혜령 · 황용석 (2018) · *영화 투자·배급사의 사회연결망 중심성과 흥행성과에 대한 연구* · pp. 253–292
 
-제작에 참여한 인력이 겹치는 회사들을 연결하고, 중심에 있는 회사와의 연결을 더 높게 평가하는 고유벡터 중심성을 구했다. 전년도 위치와 이듬해 개봉작 한 편당 전국 관객 수의 관계는 2007–2011년 양의 방향, 2012–2017년 역 U자형으로 보고됐다(264–266, 268, 276–278쪽 표 6–7).
+The authors linked firms that shared production personnel, using eigenvector centrality to give more weight to ties to central firms. They report a positive relationship between the previous year’s position and national admissions per release in 2007–2011 and an inverted U in 2012–2017 (pp. 264–266, 268, 276–278, Tables 6–7).
 
-**재계산** · 표 6 모형 3의 계수를 표준오차로 나누면 2.58 ÷ 1.96 ≈ 1.316이다. 반올림만으로 본문의 t = 2.364가 나오지 않는다. 같은 모형의 공분산 행렬과 검정 출력이 필요하다. [C02](../../CATALOGUE.md#c02)의 배우 배역 배정처럼 흥행력이 높은 회사가 유능한 인력을 먼저 확보했을 수도 있다.
+**Recalculation** · Dividing the coefficient by its standard error in Table 6, model 3 gives 2.58 ÷ 1.96 ≈ 1.316. Rounding alone cannot explain t = 2.364 in the text. We need the covariance matrix and test output for that model. As with casting in [C02](../../CATALOGUE.md#c02), firms with a strong record may have attracted skilled people first.
 
 <a name="c02"></a>
 
-## [C02](../../CATALOGUE.md#c02) · 동료의 후보 지명 이력은 무엇을 예측할까?
+## [C02](../../CATALOGUE.md#c02) · What does a teammate’s nomination history predict?
 
-Gabriel Rossman · Nicole Esparza · Phillip Bonacich (2010) · *I’d Like to Thank the Academy, Team Spillovers, and Network Centrality* · 31–51쪽
+Gabriel Rossman · Nicole Esparza · Phillip Bonacich (2010) · *I’d Like to Thank the Academy, Team Spillovers, and Network Centrality* · pp. 31–51
 
-지난 5년간 출연 명단에서 뒤에 적힌 배우가 앞선 배우를 가리키게 해 지위를 쟀다. 작은 배역도 이 망에 들어가지만 후보 지명 분석은 상위 10개 배역에 한정됐다. 배우 지위와 동료 이력이 모두 지명과 관련됐다(36–39, 43쪽 표 3).
+Status draws on the previous 5 years of credits, with later names pointing to earlier ones. Small parts contribute to the network, but only the top 10 roles enter the nomination analysis. Both status and colleagues’ records were associated with nomination (pp. 36–39, 43, Table 3).
 
-**수치와 가정** · 모형 4에서 과거 후보였던 동료 배우와 작가는 각각 0명에서 1명으로, 감독은 후보 이력이 없음에서 있음으로 바꿔 본다. 다른 조건이 같으면 로그 오즈 차이는 0.163 + 1.224 + 0.359 = 1.746으로 오즈비는 약 5.73이다. 가상 기준 확률 1%에서 오즈는 1 대 99다. 여기에 오즈비를 곱하고 다시 확률로 바꾸면 약 5.47%가 된다. [C01](../../CATALOGUE.md#c01)과 마찬가지로 유망한 작품에 함께 뽑히는 과정을 구분하려면 배역 선정 정보가 필요하다.
+**Figures and assumptions** · In model 4, raise the counts of previously nominated fellow actors and writers from zero to one each and switch the director’s prior nomination indicator from no to yes. Holding other factors fixed, the log odds difference is 0.163 + 1.224 + 0.359 = 1.746, an odds ratio of about 5.73. At a hypothetical baseline probability of 1%, the odds are 1 to 99. Multiplying those odds by the odds ratio and converting back gives a probability of about 5.47%. As in [C01](../../CATALOGUE.md#c01), selection into promising projects remains possible. We need casting records.
 
 <a name="c04"></a>
 
-## [C04](../../CATALOGUE.md#c04) · 상의 상대로 지명된 학생은 학업을 더 오래 이어갈까?
+## [C04](../../CATALOGUE.md#c04) · Do students named as confidants stay enrolled longer?
 
-이연주 · 최승원 (2021) · *대학 신입생들의 교우관계를 통한 학업유지 예측* · 31–48쪽
+이연주 · 최승원 (2021) · *대학 신입생들의 교우관계를 통한 학업유지 예측* · pp. 31–48
 
-전공 안에서 상의 상대를 최대 5명 적었다. 다른 사람이 내게 부여한 친밀도를 더한다. 첫 중단을 사건으로 두면 이 합이 한 점 높을 때 표 2의 계수 −0.103은 조건부 순간 위험비 약 0.902에 해당한다(36–41쪽).
+Students named up to 5 people in their major. The score adds up the closeness ratings received. If the event is the first interruption, Table 2’s coefficient of −0.103 implies a conditional hazard ratio of about 0.902 per extra point (pp. 36–41).
 
-**재계산** · 41쪽 본문은 친구 관계망에 속한 105명 중 32명이 휴학을 경험했다고 적고 그 비율을 30.1%로 제시한다. 같은 문장에 나온 인원수로 계산하면 32/105 ≈ 30.5%다. 인원과 백분율이 일치하지 않는 이유는 확인되지 않았다. [R08](../../CATALOGUE.md#r08)의 동류성처럼 학업 계획이 비슷한 학생들끼리 친해져도 친밀도와 학업 유지가 관련돼 보일 수 있다.
+**Recalculation** · On p. 41, the authors report that 32 of the 105 students in the friendship network had taken a leave of absence. They give the proportion as 30.1%. The counts in the same sentence yield 32/105 ≈ 30.5%. The discrepancy remains unexplained. Homophily, as discussed in [R08](../../CATALOGUE.md#r08), could also generate an association between closeness and persistence if students with similar study plans become friends.
 
 <a name="c05"></a>
 
-## [C05](../../CATALOGUE.md#c05) · 공부할 때와 친구 문제로 찾는 사람이 같을까?
+## [C05](../../CATALOGUE.md#c05) · Do students turn to the same people for schoolwork and friendship problems?
 
-김정은 · 이한주 (2021) · *중등학교 여학생들의 도움 네트워크 분석* · 921–942쪽
+김정은 · 이한주 (2021) · *중등학교 여학생들의 도움 네트워크 분석* · pp. 921–942
 
-한 학급 여학생 26명이 문항마다 최대 5명을 지명했다. 도움을 구하는 쪽에서 지명받은 쪽으로 화살표를 그리면 학업과 교우 문제에서 중심 학생이 달랐다. 표 2는 3순위까지 비교한다(926–927, 930–931쪽).
+In one class, 26 girls named up to 5 people per question. Arrows run from the person seeking help to the person named. Central students differed by topic. Table 2 compares the top 3 ranks (pp. 926–927, 930–931).
 
-**가상 사례** · 받은 지명이 4·3·3·2회일 때 순위를 1·2·2·3으로 매기면 넷, 1·2·2·4로 매기면 셋이 든다. 문항별 원점수와 동점 규칙이 필요하다. [R05](../../CATALOGUE.md#r05)처럼 도움의 종류를 나누되 실제 제공 여부는 따로 물어야 한다.
+**Hypothetical case** · With 4·3·3·2 nominations received, ranks 1·2·2·3 include four students, while 1·2·2·4 include three. We need scores by question and the rule for ties. As in [R05](../../CATALOGUE.md#r05), distinguish kinds of support. Whether anyone actually helped needs a separate question.
 
 <a name="c06"></a>
 
-## [C06](../../CATALOGUE.md#c06) · 같은 수의 유학생이 오면 연결된 나라도 같을까?
+## [C06](../../CATALOGUE.md#c06) · Do equal student inflows imply equal numbers of partner countries?
 
-김안나 · 함자영 (2019) · *국제학생이동의 확산을 통해 본 세계 지식네트워크의 구조적 특성* · 67–92쪽
+김안나 · 함자영 (2019) · *국제학생이동의 확산을 통해 본 세계 지식네트워크의 구조적 특성* · pp. 67–92
 
-2016년 학생 이동을 지식 교류의 단서로 삼은 연구다. 원자료에서 5명 미만의 이동은 결측으로 처리된다. 저자들은 베타중심성을 계산할 때 5명 미만을 0, 5명 이상을 1로 부호화했다(75쪽 주 2). 75쪽 연결정도 식에서 센 단위는 국가이고, 표 1·2의 유입 연결정도 열은 학생 수를 제시한다. 표 1의 46개국 중 4개국은 유출만 보고했다(77, 79쪽).
+The study uses student mobility in 2016 as an indicator of knowledge exchange. The source data treat flows of fewer than 5 students as missing. To compute beta centrality, the authors code flows of fewer than 5 students as 0 and flows of at least 5 as 1 (p. 75, note 2). The degree formula on p. 75 counts countries, whereas the in-degree columns of Tables 1 and 2 report student counts. Of the 46 countries in Table 1, 4 reported only outflows (pp. 77, 79).
 
-**가상 사례** · 한 나라에서 12명이 오고 다른 2개국에서는 각각 5명 미만이 왔다는 정보만 있다. 두 칸에 각각 0–4명을 허용하면 유입 학생은 12–20명, 1명 이상 보낸 나라는 1–3곳이다. 5명 이상 보낸 나라는 1곳으로 확정된다. 유입 전체를 미보고한 국가에 이 범위를 적용할 근거는 없다. 전공별 집계에는 출신국 정보가 없다(82–83쪽). [F05](../../CATALOGUE.md#f05)의 자원 접근과 마찬가지로 실제 지식 전달은 별도로 확인해야 한다.
+**Hypothetical case** · One country sends 12 students. Each of 2 others sends fewer than 5. Allowing 0–4 students in each of these cells yields 12–20 arrivals, with 1–3 countries sending at least 1 student. Exactly 1 country meets the threshold of 5. These bounds do not apply where all inflow data are missing. Totals by field of study lack countries of origin (pp. 82–83). As with access to resources in [F05](../../CATALOGUE.md#f05), actual knowledge transfer requires separate evidence.
 
 <a name="c07"></a>
 
-## [C07](../../CATALOGUE.md#c07) · 유입이 많은 구는 인구가 늘었을까?
+## [C07](../../CATALOGUE.md#c07) · Does a district with many arrivals gain residents?
 
-변미리 · 민보경 · 박민진 (2019) · *서울시 1인가구의 공간분포과 주거이동 분석* · 91–119쪽
+변미리 · 민보경 · 박민진 (2019) · *서울시 1인가구의 공간분포과 주거이동 분석* · pp. 91–119
 
-2015년 전입 신고상 세대주만 이동한 사례에서 서울의 구 경계를 넘은 흐름을 비교했다. 관악과 강남은 들어오고 나가는 양이 모두 컸다. 신고만으로 실제 독거 여부를 알 수 없다(98, 103–105쪽 표 4).
+The study compared moves across Seoul district boundaries in 2015 where only the household head moved on the registration form. Gwanak and Gangnam ranked high on both inflows and outflows. Registration alone cannot establish who lived alone (pp. 98, 103–105, Table 4).
 
-**재계산** · 유입과 유출을 따로 정렬해 25행 중 6행만 같은 구다. 이름으로 맞추면 관악은 11784 − 12397 = −613건이다. 서울 밖 이동을 더하면 결과가 달라질 수 있다. [C06](../../CATALOGUE.md#c06)처럼 경계와 방향을 정해야 한다. 표의 매개값 194를 확인하려면 구별 출발지·목적지 행렬과 이동량을 거리로 바꾼 규칙도 필요하다.
+**Recalculation** · The two rankings align by district in only 6 of 25 rows. Matching by name gives Gwanak 11784 − 12397 = −613 moves. Including moves across the city boundary could change the balance. As in [C06](../../CATALOGUE.md#c06), boundaries and direction matter. Checking the reported betweenness of 194 also requires the origin–destination matrix and the rule converting flow to distance.
 
 <a name="c09"></a>
 
-## [C09](../../CATALOGUE.md#c09) · 어떤 주의 신뢰가 누구의 건강과 이어지는가?
+## [C09](../../CATALOGUE.md#c09) · Whose trust is linked to whose health?
 
-Ichiro Kawachi · Lisa F. Berkman (2000) · *Social Cohesion, Social Capital, and Health* · 8장, 174–190쪽
+Ichiro Kawachi · Lisa F. Berkman (2000) · *Social Cohesion, Social Capital, and Health* · ch. 8, pp. 174–190
 
-이 장은 지역의 관계가 행동, 서비스 접근, 스트레스를 통해 단체에 속하지 않은 사람에게도 영향을 줄 수 있다고 본다. [C22](../../CATALOGUE.md#c22)는 미국 주별 평균 단체 가입 수와 사망률을 비교했다. [C21](../../CATALOGUE.md#c21)은 주별 주민 간 신뢰와 개인이 건강을 보통·나쁨으로 평가한 응답을 연결했다(181–184쪽).
+The chapter suggests local ties may reach even nonmembers through behavior, access to services and stress. While [C22](../../CATALOGUE.md#c22) compares average group memberships and mortality rates across US states, [C21](../../CATALOGUE.md#c21) links interpersonal trust across a state to an individual’s report of fair or poor health (pp. 181–184).
 
-**재계산** · 높은 신뢰를 기준으로 중간 신뢰의 오즈비를 비교했다. 183쪽 표 8-2 첫 열은 1.19, 논문 1192쪽 표 3 모형 1은 1.41로 차이는 0.22다. 둘째 열은 모두 1.14다. 반올림만으로 첫 차이를 설명할 수 없다. 지역 효과와 주민 구성의 차이를 가르려면 두 표의 보정 조건과 대상이 같은지 먼저 확인해야 한다.
+**Recalculation** · Compare odds ratios for medium versus high trust. The first column of Table 8-2 on p. 183 gives 1.19. The article’s Table 3, model 1 on p. 1192 gives 1.41, a difference of 0.22. Both second columns give 1.14. Rounding cannot explain the first gap. Before separating local context from resident composition, check whether populations and adjustments match.
 
 <a name="c23"></a>
 
-## [C23](../../CATALOGUE.md#c23) · 아무도 나서지 않은 동네에는 집합효능감이 낮을까?
+## [C23](../../CATALOGUE.md#c23) · Does no intervention imply low collective efficacy?
 
-Robert J. Sampson (2012) · *The Theory of Collective Efficacy* · 7장, 149–178쪽
+Robert J. Sampson (2012) · *The Theory of Collective Efficacy* · ch. 7, pp. 149–178
 
-Sampson은 이웃 간 신뢰와 지역 문제에 함께 나설 것이라는 공유된 기대를 묶어 집합효능감으로 본다. 개입할 필요가 없다면 집합효능감이 높아도 개입이 관찰되지 않을 수 있다는 설명은 저자의 것이다(156쪽). 개입 기대 5문항과 응집·신뢰 5문항으로 343개 지역을 비교하고 폭력이 기대를 바꿀 가능성도 검토했다(155–157, 173–178쪽).
+Sampson’s concept of collective efficacy combines mutual trust among neighbors with shared expectations of action on local problems. He explains that where there is no need to intervene, even high collective efficacy may yield no observed intervention (p. 156). He compares 343 neighborhoods using 5 items on expected intervention and 5 on cohesion and trust, and considers how violence might in turn affect expectations (pp. 155–157, 173–178).
 
-**수치와 가정** · 기회가 없던 날과 4번 모두 나서지 않은 날의 개입 건수는 똑같이 0이다. 전자는 비율을 구할 수 없고 어느 쪽도 기대를 직접 측정하지 않았다. 1995년 조사 인원은 156쪽 8782명, 168쪽 8732명으로 50명 차이다. [C08](../../CATALOGUE.md#c08)에서 모형에 필요한 정보가 있는 7729명만으로는 풀리지 않아 단계별 포함 기준이 필요하다.
+**Figures and assumptions** · A day with no opportunity and a day with 4 missed opportunities both yield 0 interventions. The first has no defined rate. Neither measures expectations directly. The 1995 sample is 8782 on p. 156 and 8732 on p. 168, a gap of 50. The 7729 with the information required for analysis in [C08](../../CATALOGUE.md#c08) cannot resolve it. We need inclusion criteria at each stage.
 
 <a name="c10"></a>
 
-## [C10](../../CATALOGUE.md#c10) · 결속과 교량 중 어느 쪽이 건강과 더 관련될까?
+## [C10](../../CATALOGUE.md#c10) · Which is more closely linked to health, bonding or bridging?
 
-D. Kim · S. V. Subramanian · I. Kawachi (2006) · *Bonding versus bridging social capital and their associations with self rated health: a multilevel analysis of 40 US communities* · 116–122쪽
+D. Kim · S. V. Subramanian · I. Kawachi (2006) · *Bonding versus bridging social capital and their associations with self rated health: a multilevel analysis of 40 US communities* · pp. 116–122
 
-참여가 전국 중앙값 이상인 사람의 주요 단체가 세 측면에서 동질적인지 이질적인지 구별하고 다른 지표도 합쳤다. 40개 지역의 결속형·교량형 지수 상관은 −0.60이지만 여섯 곳은 두 지수 모두 중앙값을 넘었다(표 3 및 논의). [F02](../../CATALOGUE.md#f02)의 개인 간 유대 강도와 측정 단위가 다르다.
+For people participating at or above the national median, the authors distinguish main groups homogeneous or heterogeneous on three dimensions and incorporate other indicators. Across 40 communities the two indices correlate at −0.60, yet six exceed both medians (Table 3 and Discussion). This measures a different unit from the strength of a personal tie in [F02](../../CATALOGUE.md#f02).
 
-**수치와 가정** · 건강을 보통·나쁨으로 평가할 로그 오즈 계수 차이는 −0.151 − (−0.053) = −0.098이다(표 5 모형 2C). 결속형과 교량형의 표준오차는 각각 0.035와 0.039다. 두 추정량의 상관을 0으로 가정하면 절대 z값은 1.87, 0.5라면 2.64다. 지역 지수 상관으로 대신할 수 없다. 어느 쪽이 더 강한지 검정하려면 추정량의 공분산이 필요하다.
+**Figures and assumptions** · The difference in log odds coefficients for fair or poor health is −0.151 − (−0.053) = −0.098 (Table 5, model 2C). The standard errors for bonding and bridging are 0.035 and 0.039 respectively. Assuming a correlation of 0 between the estimators gives an absolute z of 1.87. At 0.5 it is 2.64. The community correlation cannot substitute. Testing which association is stronger requires the covariance of the estimates.
 
 <a name="c12"></a>
 
-## [C12](../../CATALOGUE.md#c12) · 배우자와 함께 금연했다면 서로 영향을 준 걸까?
+## [C12](../../CATALOGUE.md#c12) · If spouses quit together, did they influence each other?
 
-Nicholas A. Christakis · James H. Fowler (2008) · *The Collective Dynamics of Smoking in a Large Social Network* · 2249–2258쪽
+Nicholas A. Christakis · James H. Fowler (2008) · *The Collective Dynamics of Smoking in a Large Social Network* · pp. 2249–2258
 
-1971–2003년 관계망에서 흡연자가 모여 있는지와 두 사람의 상태가 함께 변하는지를 나누어 분석했다. 이전 흡연 상태 등을 고려했을 때 배우자의 금연과 함께 본인의 흡연 가능성이 상대적으로 67% 낮았다고 보고했다(2251, 2255쪽 그림 4).
+The authors distinguish clustering of smokers from paired changes in smoking over 1971–2003. Accounting for previous smoking and other factors, they report a relative reduction of 67% in the likelihood of smoking associated with a spouse quitting (pp. 2251, 2255, Figure 4).
 
-**비교 방향** · [저자 원고](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822344/)의 그림 4 설명은 상대방의 현재 흡연 상태를 1(흡연)에서 0(비흡연)으로 바꿨을 때의 예측확률 차이를 제시한다. 통계분석 절에는 반대 방향인 0→1이 적혀 있다. 배우자의 금연에 따른 상대적 감소율 67%(95% 신뢰구간 59–73%)를 기준값 100에 적용하면 33이 남는다. 역으로 33에서 100으로 돌아가려면 약 203.03% 증가해야 한다. 실제 계산 절차는 재현하지 못했다. [N03](../../CATALOGUE.md#n03)이 지적하듯 비슷한 사람끼리 관계를 맺거나 같은 환경에 노출돼도 두 사람의 행동이 함께 바뀔 수 있다.
+**Direction of comparison** · In the [author manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822344/), the caption to Figure 4 describes the difference in predicted probabilities when the other person’s current smoking status changes from 1 (smoking) to 0 (not smoking). The statistical analysis section describes the reverse change, 0→1. A relative reduction of 67% for spouses (95% confidence interval, 59–73%) takes a baseline index of 100 to 33. Returning from 33 to 100 requires an increase of about 203.03%. We have not reproduced the original estimation procedure. As [N03](../../CATALOGUE.md#n03) notes, selection of similar partners and shared exposures can also produce parallel changes in behavior.
 
 <a name="c16"></a>
 
-## [C16](../../CATALOGUE.md#c16) · 증가폭이 작다는 말이 증상이 줄었다는 뜻일까?
+## [C16](../../CATALOGUE.md#c16) · Does a smaller increase mean fewer symptoms?
 
-Juyeon Kim · Jungtaek Lee (2024) · *Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence From the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic* · 475–486쪽
+Juyeon Kim · Jungtaek Lee (2024) · *Age-Specific Changes in the Effects of Social Connectedness and Loneliness on Depressive Symptoms: Evidence From the Korean Longitudinal Study of Ageing Before and During the COVID-19 Pandemic* · pp. 475–486
 
-교류 빈도와 외로움을 따로 묻고 우울 증상의 변화를 연령대별로 비교했다. 표 2의 개인 고정효과 모형에서 75세 이상의 2014–2020년 변화는 기준인 45–64세보다 작았다(477–481쪽).
+Contact frequency and loneliness were measured separately. In the individual fixed effects model in Table 2, the change in depressive symptoms over 2014–2020 was smaller for ages 75 and over than for the reference group aged 45–64 (pp. 477–481).
 
-**재계산** · 표 2의 인쇄값으로 계산하면 75세 이상 집단의 모형상 변화는 0.4819 − 0.4440 = +0.0379점이다. 두 계수의 표준오차는 0.0560과 0.0859다. 합의 표준오차는 두 값의 절대차와 합 사이인 0.0299–0.1419다. 따라서 공분산을 몰라도 |z| ≤ 1.27이고 양측 5% 검정에서 변화가 0이라는 귀무가설을 기각할 수 없다. 정확한 표준오차에는 공분산이 필요하다.
+**Recalculation** · Using the printed values in Table 2, the fitted change for people aged 75 and over is 0.4819 − 0.4440 = +0.0379 points. The two standard errors are 0.0560 and 0.0859. The standard error of the sum lies between their absolute difference and their sum, 0.0299–0.1419. Thus |z| ≤ 1.27 for any admissible covariance. A two-sided test at the 5% level cannot reject the null hypothesis that the change is 0. The exact standard error still requires the covariance.
 
-**비교 기준** · 481쪽은 −0.4440을 2014년 45–64세 집단과의 점수 차이로 설명한다. 그러나 이 상호작용 계수는 두 집단의 변화량 차이다. 2020년의 75세 이상 집단과 2014년의 45–64세 집단을 비교한 모형의 계수 합은 0.3596 + 0.0379 = +0.3975다. [N26](../../CATALOGUE.md#n26)에서 다루는 시점별 결측으로 응답자 구성이 달라질 수 있다. 이 비교만으로 유행병의 인과효과를 식별할 수 없다.
+**Reference group** · The text on p. 481 describes −0.4440 as a score difference relative to people aged 45–64 in 2014. The interaction coefficient measures the difference between the two groups’ changes. The coefficient contrast for people aged 75 and over in 2020 relative to those aged 45–64 in 2014 is 0.3596 + 0.0379 = +0.3975. Missing observations across waves, as in [N26](../../CATALOGUE.md#n26), can change the composition of the sample. This comparison alone cannot identify a causal effect of the pandemic.
 
 <a name="c15"></a>
 
-## [C15](../../CATALOGUE.md#c15) · 자녀가 많으면 역할도 다양한가?
+## [C15](../../CATALOGUE.md#c15) · Do more children mean more diverse roles?
 
-김주연 (2017) · *한국 노인의 사회적 연결망의 다양성과 인지기능* · 1–24쪽
+김주연 (2017) · *한국 노인의 사회적 연결망의 다양성과 인지기능* · pp. 1–24
 
-역할의 종류와 인지기능 사이의 관계가 곡선 형태이고 시간에 따라 달라질 수 있다고 본다. 역할은 최대 11개 영역이지만 표본에서 가장 많았던 수는 8개다(8–11, 15–16쪽). [R03](../../CATALOGUE.md#r03)의 지인 특성 차이와도 구별된다.
+The study considers a curved relationship between role diversity and cognition that may vary over time. There are 11 possible domains, with an observed maximum of 8 (pp. 8–11, 15–16). [R03](../../CATALOGUE.md#r03) measures how contacts differ in their attributes, a separate question.
 
-**가상 사례** · 따로 사는 자녀 3명과 각각 2주마다 연락해도 자녀 역할은 1개다. 한 달에 한 번이라면 이 기준에는 못 미치지만 단체 모임 기준은 충족한다. 인지기능이 좋아서 여러 역할을 유지할 수도 있다. 곡선을 평가하려면 역할 수별 인원과 계수 공분산이 필요하다. 곡선만 보고 개인별 최적 인원을 정할 수 없다.
+**Hypothetical case** · Contact with 3 children living elsewhere every 2 weeks counts as 1 role. Once a month falls short for those children but qualifies for group meetings. Better cognition might help sustain multiple roles. Counts by role and coefficient covariances are needed to assess the curve. It cannot prescribe a personal target number of contacts.
 
 <a name="c11"></a>
 
-## [C11](../../CATALOGUE.md#c11) · 지역 신뢰의 평균을 낼 때 누구에게 더 큰 비중이 갈까?
+## [C11](../../CATALOGUE.md#c11) · Whose answers count more in an area’s average trust score?
 
-김형용 (2010) · *지역사회 건강불평등에 대한 고찰 — 사회자본 맥락효과에 대한 해석* · 59–92쪽
+김형용 (2010) · *지역사회 건강불평등에 대한 고찰 — 사회자본 맥락효과에 대한 해석* · pp. 59–92
 
-57개 지역의 1542명을 분석했다. 초록은 개인 특성을 고려한 뒤 지역 빈곤·신뢰·연결망 중 신뢰만 건강과의 관련성이 남았다고 보고한다. 신뢰 5문항 중 3개 이상에 답한 사람의 응답을 개인별로 먼저 평균 냈다(71–73쪽).
+The study covers 1542 people in 57 localities. The abstract reports that of area poverty, trust and networks, only trust remained associated with health after adjustment for personal characteristics. A person’s average requires answers to at least 3 of 5 trust items (pp. 71–73).
 
-**수치와 가정** · 한 사람은 세 문항 모두 1점, 다른 사람은 다섯 문항 모두 4점으로 답했다고 가정하자. 사람마다 같은 비중을 주면 2.5점, 문항을 모으면 2.875점이다. 79–80쪽의 식 exp(−3.830 + 1.894)는 약 0.144다. 표 4 모형 4의 상수 −3.470을 넣으면 보고값 0.207과 맞는다. 해석에는 실제 문턱값과 가중치가 필요하다. [C09](../../CATALOGUE.md#c09)에서처럼 거주지 선택도 연관을 낳을 수 있다.
+**Figures and assumptions** · Suppose one person answers three items with 1 and another answers five with 4. Weighting people equally gives 2.5, pooling answers gives 2.875. On pp. 79–80, exp(−3.830 + 1.894) gives about 0.144. Substituting the constant −3.470 from Table 4, model 4 yields the reported 0.207. We need the actual thresholds and weights. Residential selection could also explain the association, as in [C09](../../CATALOGUE.md#c09).
 
-### [핵심 계산을 실행하는 코드](../calculations/check.py)
+### [Run the main calculations](../calculations/check.py)
 
-각 문헌 번호와 같은 항목을 찾으면 두 구현의 계산 과정을 비교할 수 있다.
+Look up a reference ID in each implementation to compare the calculations.
 
 - F15 C01 C02 C04 C05 C06 C07 · [Python](../calculations/applications/check.py) · [JavaScript](../calculations/applications/claims.mjs)
 - C09 C23 C10 C12 C16 C15 C11 · [Python](../calculations/health/check.py) · [JavaScript](../calculations/health/claims.mjs)
 
 ---
 
-원자료에서 모형을 재추정하지 않았다.
+The models were not refitted to the original data.
 
-[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)
 
-[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

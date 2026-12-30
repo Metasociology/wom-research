@@ -1,50 +1,50 @@
-# 편집자 전용란이 비어 있으면 두 의견이 일치한 것인가?
+# Does a blank confidential field mean that comments agree?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-거절을 권고한 보고서 86건 중 저자용 의견과 편집자용 의견이 모두 있는 것은 48건이었다. 편집자 전용란을 비운 38건을 일치로 처리하면 69/86, 두 글이 모두 있는 경우만 세면 31/48이다. 두 수치는 서로 다른 질문에 답한다.
+Of 86 reports recommending rejection, 48 had comments for both authors and editors. Counting the 38 blank editor fields as agreement gives 69/86. Restricting comparison to two existing texts gives 31/48. The two rates answer different questions.
 
-**EC01.2** · [12](../../RESEARCH.md#ko-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**EC01.2** · [12](../../RESEARCH.md#en-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## 어떤 심사를 관찰했는가
+## Which reviews were observed?
 
 **E** · Bridget C. O’Brien, Anthony R. Artino Jr, Joseph A. Costello, Erik Driessen & Lauren A. Maggio (2021-11-29). [Transparency in peer review: Exploring the content and tone of reviewers’ confidential comments to editors](https://doi.org/10.1371/journal.pone.0260558). *PLOS ONE* 16(11), e0260558. `sec007–013`, `sec018`.
 
-대상 학술지 · *Perspectives on Medical Education*.
+Journal studied · *Perspectives on Medical Education*.
 
-저자에게 보이지 않는 의견을 따로 기록한 연구라서 골랐다. 한 학술지의 단일 익명 심사에서 저자 이름은 보이고 심사자 이름은 가려졌다. 2019-01-01부터 2020-08-24까지 투고한 원저·교육 혁신 사례·종설의 첫 외부 심사를 포함하고 수정 후 재심을 제외했다. 편집자 전용 의견은 선택 사항이었다.
+We chose this study because it recorded comments unavailable to authors separately. In one journal’s single-anonymous review, reviewers saw author names while authors could not see reviewer names. The study included first external reviews of original research, descriptions of educational innovations and reviews submitted from 2019-01-01 through 2020-08-24. It excluded rereviews after revision. Comments for editors were optional.
 
-sec011 문단 3에서 처음 15건은 네 사람이 각자 분류한 뒤 논의해 기준을 고쳤다. 다음 35건은 두 사람이 독립 적용한 뒤 논의했다. 나머지는 건마다 두 사람이 맡아 협의했다. 협의 후 결과로 협의 전의 일치도를 알 수 없다.
+In sec011 paragraph 3, four people independently coded the first 15 reports and discussed differences to revise the codebook. Two independently applied it to the next 35 and discussed their decisions. Two people per remaining report reconciled their coding. Consensus does not reveal initial agreement.
 
-## EC-U · 분모를 바꾸면
+## EC-U · Changing the denominator
 
-표 1·2와 sec012–013에 따르면 보고서 358건 중 176건에 전용 의견이 있다. 233명 중 한 번이라도 쓴 사람은 136명, 쓴 적과 비운 적이 모두 있는 사람은 29명이다. 원고 168편 중 심사 1건만 있는 원고는 25편이다. 25/168은 14.88%에 가깝다. 표에는 14.8%로 실렸고 한 자리 반올림은 14.9%다. 차이의 원인은 미상이다.
+Tables 1–2 and sec012–013 show editor comments in 176 of 358 reports. Of 233 reviewers, 136 used the field at least once and 29 both used it and left it blank on different occasions. Of 168 manuscripts, 25 had one report. The fraction 25/168 is about 14.88%. The table prints 14.8%, whereas rounding to one decimal gives 14.9%. The reason is unknown.
 
-## EC-C · 내용의 일치
+## EC-C · Agreement in content
 
-sec011·018에서 거절 권고만 보았다. 편집자에게만 전한 원고 관련 우려를 중심으로 내용 불일치를 판정했다. 불일치가 17건이므로 공란을 포함하면 80.23%, 빼면 64.58%다. 전자는 별도의 우려가 확인되지 않은 비율이고 후자는 두 의견이 있을 때의 일치율이다. 거절 권고를 최종 거절로 바꾸거나 문장 동일성·논조·인용 요구 누락률로 해석할 수 없다.
+In sec011 and sec018 the comparison covers rejection recommendations only. Disagreement centers on manuscript concerns expressed to editors alone. With 17 disagreements, agreement is 80.23% including blanks and 64.58% excluding them. The first measures absence of an identified additional concern and the second measures agreement given both texts. A recommendation does not establish final rejection. Neither measure gives textual identity, tone or the rate of missed citation requests.
 
-## EC-M · 원고 단위에서 가능한 두 끝값
+## EC-M · Two attainable manuscript counts
 
-표 1의 원고당 보고서가 1–5건인 원고는 순서대로 25·106·28·8·1편이다. 가장 많은 보고서가 있는 64편에도 합계 175건밖에 배정할 수 없어 적어도 65편에 전용 의견이 있다. 원고 유형별로 한 편에 한 건씩 최대한 넓게 나눠도 106 + 50 + 6 = 162편이 상한이다.
+In Table 1 the numbers of manuscripts with 1–5 reports are 25, 106, 28, 8 and 1. Even the 64 manuscripts with the most reports can hold only 175, so at least 65 manuscripts had an editor comment. Spreading comments over as many manuscripts as possible within each type gives an upper bound of 106 + 50 + 6 = 162.
 
-원고 유형별 합계와 관측 당시 상태별 합계를 고정한 가상 배치를 비교한다. 표의 마지막 두 열은 보고서 건수다. 0부터 시작하는 유형과 상태 번호는 각 구분의 표 순서다. 유형과 관측 상태는 같은 원고를 두 방식으로 분류한다. 두 구분의 합계를 더하지 않는다.
+We compare synthetic assignments holding both type and status margins fixed at observation. The last two columns count reports. Type and status codes each start at 0 in table order. Type and status classify the same manuscripts twice. Do not add their totals.
 
-|구분|원고|의견 있음|공란|
+|Group|Manuscripts|With comments|Blank|
 |---|---:|---:|---:|
-|원저|109|106|120|
-|교육 혁신 사례|50|64|50|
-|종설|9|6|12|
-|채택|56|57|64|
-|거절|88|99|94|
-|진행 중|23|18|24|
-|철회|1|2|0|
+|Original research|109|106|120|
+|Educational innovations|50|64|50|
+|Reviews|9|6|12|
+|Accepted|56|57|64|
+|Rejected|88|99|94|
+|In progress|23|18|24|
+|Withdrawn|1|2|0|
 
-가상 배치의 groups 각 행은 유형·상태·보고서 수·전용 의견이 있는 보고서 수·같은 원고 수다. roster_shifts는 가상 심사자 번호 순환 이동량이다. 한 사람이 한 원고에 두 번 들어가지 않게 233명 중 75명이 반복하고 한 사람당 1–9건을 맡는다. 두 예 모두 조건을 충족한다. 65편과 162편은 통계적 신뢰구간의 끝점이 아니다. 중간값 전체의 실현이나 실제 원고별 대응은 확인하지 않았다.
+Each groups row gives type, status, reports, reports with comments and number of identical manuscripts. roster_shifts gives the rotations of synthetic reviewer labels. Of 233 reviewers, 75 review more than once, with 1–9 reports per person and no repeated reviewer on a manuscript. Both examples satisfy these constraints. The bounds 65 and 162 do not form a confidence interval. We did not verify every intermediate value or the actual manuscript links.
 
-## 재현과 검토
+## Reproduction and review
 
-이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 두 배치와 수치·범주 오류를 검사한다. JavaScript는 입력을 보고서 단위로 다시 펼쳐 대조한다. 색인은 id별로 원전과 위치, 조건과 단위, 출력 순서(expected), 미확인 항목(unknown)을 연결한다. 스키마는 색인의 형식을 확인한다. 예상 출력은 아래와 같다.
+Run here with the standard libraries of Python 3.12 and Node.js 24. Python checks both assignments and invalid counts and categories. JavaScript expands the input to individual reports for comparison. The index maps each id to a source and locator, condition and unit, ordered results (expected) and an unobserved quantity (unknown). The schema checks the index structure. Expected output follows.
 
 ```sh
 python -B check.py
@@ -60,6 +60,6 @@ EC-U EC-C EC-M OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [examples.json](examples.json) · [arrangements.py](arrangements.py) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-논문에서 안내한 자료 · [10.5281/zenodo.5128723](https://doi.org/10.5281/zenodo.5128723). 발행 논문은 CC0 1.0이다. 원 논문이 안내한 자료는 별도 인용하며 파일·권리·개별 행을 대조하지 않았다. 재현에는 그 자료나 유료 서비스가 필요 없다. 저장소의 이용 조건은 자체 해설과 코드에 적용한다.
+Data listed by the article · [10.5281/zenodo.5128723](https://doi.org/10.5281/zenodo.5128723). The published paper carries CC0 1.0. We cite the data named in the paper separately and did not verify their files, rights or individual rows. No paid service or original data file is needed to run the examples. Repository licenses here cover our text and code.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조·가상 배치·코드·다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 EC01.1의 집계와 경계를 확인했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 계산과 원전을 검토했다. EC01.2는 분류 단계와 표시값 차이를 본문에 반영했다. 이번 별도 Codex 대조 범위는 다섯 전문과 근거·코드다. 사람의 학술·번역 감수는 받지 않았다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the article, designed synthetic assignments, implemented the programs, wrote all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the counts and bounds in EC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier calculations and source analysis. EC01.2 incorporates the coding stages and the discrepancy in printed percentages. The separate Codex check for this version covers the five texts, evidence and code. No human academic or translation review has been performed.

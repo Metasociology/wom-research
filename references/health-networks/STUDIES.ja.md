@@ -1,6 +1,6 @@
 # 社会関係と健康の研究別の問いと規則
 
-[한국어](STUDIES.md) · [English](STUDIES.en.md) · **日本語** · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
+[English](STUDIES.md) · [한국어](STUDIES.ko.md) · **日本語** · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
 
 [社会関係と健康](README.ja.md) · [書誌](works.tsv) · [関数定義](portable/spec.py) · [検証例](portable/examples.txt)
 

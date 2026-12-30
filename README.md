@@ -1,34 +1,35 @@
 # wom-research
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-사회과학의 개념과 측정 규칙, 추론의 전제를 코드로 표현하고 어떤 판단을 기계적으로 검증할 수 있는지 연구한다.
+**When two situations look identical on paper, what else would we need to observe to tell them apart?**
 
-[전체 목록](INDEX.md) · [documents.tsv](documents.tsv)
+We express concepts, measurement rules and assumptions behind inferences in the social sciences as code to study which judgments can be checked mechanically.
 
-## Metasociology 연구 프로그램 · 1/4
+[Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
-1. **wom-research** · 사회과학 논문의 측정 규칙을 여러 언어로 구현하고 같은 입력에서 결과가 달라지는 조건을 확인한다.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.md) · 판단을 다시 검토할 수 있도록 측정과 추론의 전제, 결론과 근거를 함께 기록하는 언어를 설계한다.
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · 논문의 인용 관계와 의미 유사도를 비교하고, 인용 문맥에서 어떤 해석을 뒷받침할 수 있는지 연구한다.
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) · 사람이 말하고 쓰는 방식에 영향을 미치는 심리적·사회적 조건과 그 상호작용을 연구한다.
+## Metasociology research programme · 1/4
 
-[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+[Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md)
 
-## 연구 자료
+**wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-- [사회연결망의 측정과 추론](references/social-capital/README.md)
-- [사회적 관계와 건강](references/health-networks/README.md) · [빈 명단과 판정할 수 없는 응답](references/health-networks/README.md#input-boundaries)
-- [상위 논문의 조기 식별](references/citation-ranks/README.md)
-- [같은 입력을 몇 번 셌는가](references/input-checks/README.md) · [연구 기록과 AI 기여](RESEARCH.md#ko-input-checks)
-- [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md)
+[Connections between studies and scope of editorial review](RESEARCH.md#en)
+
+## Research
+
+- [Measurement and inference in social networks](references/social-capital/README.md)
+- [Social relationships and health](references/health-networks/README.md) · [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)
+- [Early identification of highly cited papers](references/citation-ranks/README.md)
+- [How often did we count the same input?](references/input-checks/README.md) · [Research record and AI contributions](RESEARCH.md#en-input-checks)
+- [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md)
 
 <details>
-<summary>입문 예제</summary>
+<summary>Introductory example</summary>
 
-조언을 구한 사람을 묻는 가상 조사에서 B는 아무도 지명하지 않았고 C는 응답하지 않았다. A는 B와 C를 모두 지명했다.
+In a simulated survey about seeking advice, B named no one and C did not respond. A named both of them.
 
-저장소 최상위에서 Python 3.12로 실행한다.
+Run from the repository root with Python 3.12.
 
 PowerShell
 
@@ -42,34 +43,34 @@ Bash
 python -B examples/01-advice/advice.py < examples/01-advice/responses.tsv
 ```
 
-B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다(`UNKNOWN`). C가 지명받은 횟수는 1회다.
+B made zero nominations. The number C made is unknown (`UNKNOWN`). C received one nomination.
 
-[설문 무응답과 명시적 비지명](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv)
+[Survey nonresponse and explicit non-nomination](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
 </details>
 
-## 기록과 기여
+## Credits and contributions
 
-[연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)
+[Research record and AI contributions](RESEARCH.md#en) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [Agent instructions](AGENTS.md)
 
 <details>
-<summary>전체 연구 기록</summary>
+<summary>All research records</summary>
 
-[01](RESEARCH.md#ko-01) · [02](RESEARCH.md#ko-02) · [03](RESEARCH.md#ko-03) · [04](RESEARCH.md#ko-04) · [05](RESEARCH.md#ko-05) · [06](RESEARCH.md#ko-06) · [07](RESEARCH.md#ko-07) · [08](RESEARCH.md#ko-08) · [09](RESEARCH.md#ko-09) · [10](RESEARCH.md#ko-10) · [11](RESEARCH.md#ko-11) · [12](RESEARCH.md#ko-12) · [13](RESEARCH.md#ko-13) · [14](RESEARCH.md#ko-14) · [15](RESEARCH.md#ko-15) · [16](RESEARCH.md#ko-16) · [17](RESEARCH.md#ko-17) · [18](RESEARCH.md#ko-18) · [저장소 이전](RESEARCH.md#ko-transfer)
+[01](RESEARCH.md#en-01) · [02](RESEARCH.md#en-02) · [03](RESEARCH.md#en-03) · [04](RESEARCH.md#en-04) · [05](RESEARCH.md#en-05) · [06](RESEARCH.md#en-06) · [07](RESEARCH.md#en-07) · [08](RESEARCH.md#en-08) · [09](RESEARCH.md#en-09) · [10](RESEARCH.md#en-10) · [11](RESEARCH.md#en-11) · [12](RESEARCH.md#en-12) · [13](RESEARCH.md#en-13) · [14](RESEARCH.md#en-14) · [15](RESEARCH.md#en-15) · [16](RESEARCH.md#en-16) · [17](RESEARCH.md#en-17) · [18](RESEARCH.md#en-18) · [Repository transfer](RESEARCH.md#en-transfer)
 
 [Apache-2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 </details>
 
 <details>
-<summary>기존 연구의 AI 기여</summary>
+<summary>AI contributions to prior work</summary>
 
-[기존 연구의 AI 기여](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`, `ultra`) · Anthropic Claude Code `claude-fable-5-2` (`max`, `medium`¹) · `claude-opus-5-6` (`high`)
+[AI contributions to prior work](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`, `ultra`) · Anthropic Claude Code `claude-fable-5-2` (`max`, `medium`¹) · `claude-opus-5-6` (`high`)
 
-¹ 중단된 작업의 정리에만 사용.
+¹ Only for summarizing interrupted work.
 
-[첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
+[README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
 
-연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
 
 </details>

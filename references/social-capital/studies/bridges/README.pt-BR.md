@@ -1,6 +1,6 @@
 # Direção das indicações e mudanças na composição da rede
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 

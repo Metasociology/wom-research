@@ -1,6 +1,6 @@
 # ¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Al restar las medias de cada campo y reunir todos los artículos, la correlación sigue siendo negativa. En contabilidad, los mismos resúmenes publicados admiten tanto una correlación positiva como una negativa.
 

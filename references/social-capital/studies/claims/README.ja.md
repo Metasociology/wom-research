@@ -1,6 +1,6 @@
 # 論文の主張と実行可能な反例
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← 社会ネットワークの測定と推論](../../README.ja.md) · [文献目録](../../CATALOGUE.md) · [TSV](index.tsv)
 

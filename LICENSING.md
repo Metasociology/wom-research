@@ -1,16 +1,6 @@
-# wom-research · 이용 조건 / Licensing
+# wom-research · Licensing / 이용 조건
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어
-
-- 직접 작성한 프로그램, 문서에 실린 실행용 코드, 가상 예시 데이터와 소프트웨어 메타데이터는 [Apache License 2.0](LICENSE)을 따릅니다. 재배포 시 라이선스 사본과 관련 고지를 보존하고 수정한 파일에는 변경 사실을 표시하세요. 원본에 NOTICE가 있다면 관련 고지도 포함하세요.
-- 직접 작성한 해설과 번역은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)을 따릅니다. 공유할 때는 저자와 원문, 라이선스를 밝히고 변경 사항을 표시하세요. 예를 들어 “출처 [wom contributors](https://github.com/Metasociology/wom-research), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 표를 번역함”이라고 쓸 수 있습니다.
-- 두 조건 모두 상업적 이용을 허용합니다. 논문, 패키지, 외부 데이터는 각 원본의 조건을 확인하세요. 링크로 소개한 자료의 권리까지 부여하지 않습니다. 학술 인용에는 [인용 정보](CITATION.cff)와 사용한 커밋을 참고하세요.
-
-[← wom-research](README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -20,7 +10,17 @@
 - Original prose and translations use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When sharing, credit the creator, link the source and license, and indicate changes. Example credit for an adaptation — “Table adapted from [wom contributors](https://github.com/Metasociology/wom-research) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).”
 - Both allow commercial use. Check the terms of external papers, packages and datasets separately. We grant no rights to linked resources. For scholarly citations see [CITATION.cff](CITATION.cff) and identify the commit used.
 
-[← wom-research](README.en.md)
+[← wom-research](README.md)
+
+<a name="ko"></a>
+
+## 한국어
+
+- 직접 작성한 프로그램, 문서에 실린 실행용 코드, 가상 예시 데이터와 소프트웨어 메타데이터는 [Apache License 2.0](LICENSE)을 따릅니다. 재배포 시 라이선스 사본과 관련 고지를 보존하고 수정한 파일에는 변경 사실을 표시하세요. 원본에 NOTICE가 있다면 관련 고지도 포함하세요.
+- 직접 작성한 해설과 번역은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)을 따릅니다. 공유할 때는 저자와 원문, 라이선스를 밝히고 변경 사항을 표시하세요. 예를 들어 “출처 [wom contributors](https://github.com/Metasociology/wom-research), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 표를 번역함”이라고 쓸 수 있습니다.
+- 두 조건 모두 상업적 이용을 허용합니다. 논문, 패키지, 외부 데이터는 각 원본의 조건을 확인하세요. 링크로 소개한 자료의 권리까지 부여하지 않습니다. 학술 인용에는 [인용 정보](CITATION.cff)와 사용한 커밋을 참고하세요.
+
+[← wom-research](README.ko.md)
 
 <a name="ja"></a>
 

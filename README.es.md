@@ -1,6 +1,8 @@
 # wom-research
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+**¿Qué más tendríamos que observar para distinguir dos situaciones que parecen idénticas en los registros?**
 
 Expresamos en código los conceptos, las reglas de medición y los supuestos de las inferencias en ciencias sociales para estudiar qué juicios se pueden verificar de forma automática.
 
@@ -8,10 +10,9 @@ Expresamos en código los conceptos, las reglas de medición y los supuestos de 
 
 ## Programa de investigación Metasociology · 1/4
 
-1. **wom-research** · Reproducir en varios lenguajes las reglas de medición de artículos de ciencias sociales e identificar cuándo los mismos datos producen resultados distintos.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · Diseñar un lenguaje que permita revisar el razonamiento al registrar los supuestos de la medición y la inferencia junto con las conclusiones y sus fundamentos.
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · Comparar las relaciones de citación entre artículos con su similitud semántica y examinar qué interpretaciones respalda el contexto de una cita.
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) · Investigar cómo interactúan las condiciones psicológicas y sociales que influyen en la manera de hablar y escribir.
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md)
+
+**wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
 [Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
 

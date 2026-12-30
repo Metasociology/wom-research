@@ -1,6 +1,12 @@
-# A coautoria e o acoplamento bibliográfico revelam se os leitores tiveram contato com um artigo?
+# As listas de autores e de referências permitem saber quem leu cada artigo?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+Uma **rede de coautoria** mostra quem escreveu artigos em conjunto. Uma **rede de acoplamento bibliográfico** mostra quais artigos citam as mesmas fontes.
+
+Na primeira rede, cada ponto representa uma pessoa. Ligamos duas pessoas quando elas assinam um mesmo artigo. Na segunda, cada ponto representa um artigo. Ligamos dois artigos quando eles têm pelo menos uma referência em comum.
+
+Dois artigos podem citar o mesmo livro sem que os autores de um conheçam o trabalho dos autores do outro. É preciso verificar separadamente quem teve a oportunidade de ler um artigo, quem de fato o leu e quem concordou com o que leu.
 
 O artigo H mantém as referências e os mesmos quatro vizinhos, mas sua centralidade de intermediação cai de 1/2 para 0. Basta que os vizinhos citem uma mesma obra. Seus autores podem nunca ter lido os trabalhos uns dos outros. O que esses vínculos permitem inferir sobre a leitura ou o reconhecimento individual?
 
@@ -62,7 +68,7 @@ Na rede de coautoria, os valores de (grau, proximidade, intermediação sem norm
 
 ### N4-B
 
-Na rede de acoplamento, H tem 2 vizinhos por referência nos dois casos. R, S e T podem substituir sua segunda referência por x separadamente. A tabela mostra as quatro combinações de intermediação normalizada e agrupamento. Não se observam a leitura nem a concordância com o texto.
+Nas duas versões da rede de acoplamento bibliográfico, H tem quatro vizinhos e duas referências. A razão entre esses números é 2. R, S e T podem substituir sua segunda referência por x separadamente. A tabela mostra as quatro combinações de intermediação normalizada e agrupamento. Não se observam a leitura nem a concordância com o texto.
 
 |Substituições|Intermediação normalizada|Agrupamento|Configurações|
 |---|---|---|---|

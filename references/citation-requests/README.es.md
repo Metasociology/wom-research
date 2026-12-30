@@ -1,6 +1,6 @@
 # ¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Sí, al contar solicitudes individuales. La comparación se invierte al contar por separado dos grupos entre los 373 manuscritos. En 72 se añadió al menos una obra del revisor (S) y en 102 se añadió al menos una obra clasificada en la otra categoría (I).
 

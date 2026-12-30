@@ -1,78 +1,78 @@
-# 지명 방향과 명단의 변화
+# Nomination direction and roster turnover
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회연결망의 측정과 추론](../../README.md)
+[← Measurement and inference in social networks](../../README.md)
 
-나는 지인을 한 명 골랐는데 세 사람이 나를 골랐다. 다음에도 같은 수의 이름을 적었다면 내 관계가 그대로라고 할 수 있을까? 아래 두 실험은 화살표의 방향, 명단의 길이와 실제 구성을 따로 살핀다.
+I named one person and three people named me. If I list the same number next time, have my ties stayed the same? Two experiments separate the direction of a nomination from the size and membership of a list.
 
-## 지명한 사람과 지명받은 사람
+## Naming someone and being named
 
 <a name="r23"></a>
 
-### [R23](../../CATALOGUE.md#r23) · 리더가 될 사람을 누가 고르는가?
+### [R23](../../CATALOGUE.md#r23) · Who picks the leaders?
 
 Emery, Calvard & Pierce (2013) · [10.1177/1368430212461835](https://doi.org/10.1177/1368430212461835)
 
-**초록에서 확인한 범위.** 학생 41명이 3개월에 걸쳐 3회 리더를 지명했다. 외향성과 개방성이 높은 사람은 과업 중심과 관계 중심 리더 양쪽으로 더 많이 지명받았다. 개방성이 낮은 사람은 관계 중심 리더를 덜 지명했다. 낮은 값에서 적다는 마지막 문장을 높은 값 기준으로 읽으면 발신과 양의 관련이다. 초록은 성실성도 함께 언급하며, 친화성과 신경증 성향에 따라 다른 사람을 지명하는 양상도 보고한다. 여기서는 종설과 방향을 대조할 수 있는 두 특성에 초점을 맞춘다.
+**Evidence from the abstract.** A group of 41 students nominated leaders 3 times over 3 months. Higher extraversion and openness went with more nominations received for both task and relationship leadership. Less open students made fewer relationship leader nominations. Expressed in the direction of higher openness, this last association is positive for outgoing nominations. The abstract also addresses conscientiousness and reports patterns in nominations made in relation to agreeableness and neuroticism. This comparison focuses on two traits for which the direction can be checked against the review.
 
-**종설과 대조.** [R22](../../CATALOGUE.md#r22)의 2017년 조판본 6쪽 표 2와 8쪽은 외향성의 수신 방향이 초록과 맞고 10쪽 요약은 방향이 뒤바뀐다. 개방성은 14쪽의 수신과 표의 발신이 각각 맞는다. 초록만으로 외향성 발신의 유의성이나 계수는 알 수 없다. 7쪽 주 c가 같은 자료를 썼다고 밝힌 [R27](../../CATALOGUE.md#r27)은 감정능력에 초점을 두므로 독립된 반복 검증으로 세지 않는다.
+**Comparison with the review.** In the 2017 article in press of [R22](../../CATALOGUE.md#r22), Table 2 on p. 6 and p. 8 agree with the abstract on nominations received for extraversion. The summary on p. 10 reverses the direction. For openness, p. 14 agrees on incoming nominations and the table on outgoing ones. The abstract cannot establish coefficients or significance for outgoing extraversion. Note c on p. 7 says [R27](../../CATALOGUE.md#r27) shares the data. Its focus on emotional abilities provides no independent replication.
 
-**가상 사례.** 세 차례 E를 고른 사람이 차례로 AB, AB, AC이고 E가 C, C, B를 골랐다. 받은 지명은 6건, 보낸 지명은 3건이지만 서로 다른 사람은 각각 3명과 2명이다. 화살표를 뒤집으면 두 수가 각각 맞바뀐다.
+**Hypothetical case.** Across three waves, E is named by AB, AB and AC, and names C, C and B. The 6 received and 3 sent nominations involve 3 distinct senders and 2 distinct recipients. Reversing the arrows swaps both pairs of counts.
 
 <a name="r24"></a>
 
-### [R24](../../CATALOGUE.md#r24) · 친구를 고르는 성격과 친구로 선택되는 성격이 같은가?
+### [R24](../../CATALOGUE.md#r24) · Who chooses friends and who gets chosen?
 
 Selfhout et al. (2010) · [10.1111/j.1467-6494.2010.00625.x](https://doi.org/10.1111/j.1467-6494.2010.00625.x)
 
-**본문과 표 2.** 10개 집단 205명을 5회 조사했다. [R22](../../CATALOGUE.md#r22) 8쪽의 초기 성격 측정 이후 지명 4회와 전체 조사 횟수를 구별한다. 우정 평정 1–6 중 3은 기준 미달, 4부터는 친구다. 예제에서 미응답은 미상으로 둔다. SIENA 선택 모형에서 ego는 고르는 쪽, alter는 선택받는 쪽의 성격이다. 리더 지명과는 질문이 다르다.
+**Text and Table 2.** The study followed 205 people in 10 groups across 5 waves. The 4 rounds of nominations after initial personality measurement in [R22](../../CATALOGUE.md#r22), p. 8, count a different interval. On the 1–6 friendship scale, 3 falls short and 4 qualifies. Our example leaves a missing rating unknown. In the SIENA selection model, ego describes the chooser and alter the person chosen. Naming a leader asks a different question.
 
-| 성격 | ego | alter |
+| Trait | ego | alter |
 | --- | ---: | ---: |
-| 외향성 | 0.10 (0.01) | 0.01 (0.03) |
-| 친화성 | 0.07 (0.04) | 0.14 (0.01) |
+| Extraversion | 0.10 (0.01) | 0.01 (0.03) |
+| Agreeableness | 0.07 (0.04) | 0.14 (0.01) |
 
-**검산.** 괄호는 표준오차다. 인쇄값을 그대로 쓰면 ego에서 alter를 뺀 값은 각각 +0.09와 −0.07이다. 추정량의 상관을 −1에서 +1까지 허용하면 차이의 표준오차는 각각 0.02–0.04와 0.03–0.05다. 특히 친화성은 차이의 절댓값을 표준오차로 나눈 값이 1.40–2.33이다. 정확한 검정에는 공분산이 필요하다. 계수는 친구 수의 증가분이 아니다.
+**Check.** Parentheses give standard errors. With printed values, ego minus alter is +0.09 and −0.07 respectively. Allowing estimator correlations from −1 to +1 gives standard errors for the differences of 0.02–0.04 and 0.03–0.05. For agreeableness the absolute difference divided by its standard error ranges from 1.40 to 2.33. An exact test needs the covariance. Coefficients do not count extra friends.
 
-## 명단 크기와 구성원의 변화
+## List size and changes in membership
 
 <a name="r25"></a>
 
-### [R25](../../CATALOGUE.md#r25) · 명단에 새로 등장한 사람은 언제부터 알았을까?
+### [R25](../../CATALOGUE.md#r25) · When did a newly listed contact become an acquaintance?
 
 Cornwell, Schumm, Laumann, Kim & Kim (2014) · [10.1093/geronb/gbu037](https://doi.org/10.1093/geronb/gbu037)
 
-**S75, S77–S81쪽.** 5년 뒤 두 번째 명단을 먼저 새로 쓰고 이전 명단과 대조했다. 새로 지명된 지인의 79.9%는 알고 지낸 지 6년을 넘었다(S80). 새로운 지명은 오래된 관계가 더 중요해졌다는 뜻일 수도 있다.
+**Pages S75, S77–S81.** After 5 years respondents drew up a fresh list before matching it to the earlier one. Of the newly listed contacts, 79.9% had been known for more than 6 years (S80). An old relationship may have become more salient.
 
-**S79 검산.** 2261명 중 자료가 완전한 2213명을 보면, 명단 크기가 같은 780명 중 627명(80.4%)의 구성원이 바뀌었다. 크기가 달라진 1433명까지 더하면 2060명(93.1%)이다. 빠진 48명에게도 같은 판정을 내릴 수 있다고 가정하면 전체 변경률의 양 끝은 91.11%와 93.23%다.
+**Check of S79.** Of 2261 respondents, 2213 had complete data. Among 780 whose list size was unchanged, 627 (80.4%) changed membership. Adding 1433 whose list size changed gives 2060 (93.1%). If the same outcome could be defined for the 48 missing cases, the full-sample endpoints would be 91.11% and 93.23%.
 
-**가상 사례.** 첫 명단이 AB이고 후보가 ABCD라면 두 명씩 적는 다음 명단은 여섯 가지다. 겹치는 이름이 0명, 1명, 2명인 경우는 각각 1, 4, 1가지다. 경우의 수만으로 확률을 정할 수 없다.
+**Hypothetical case.** With AB on the first list and ABCD as candidates, six two-name lists are possible next. The counts sharing 0, 1 or 2 names are 1, 4 and 1 respectively. Counting possibilities does not assign probabilities.
 
 <a name="r26"></a>
 
-### [R26](../../CATALOGUE.md#r26) · 다섯 명을 적었다면 더 떠올릴 사람이 없었을까?
+### [R26](../../CATALOGUE.md#r26) · Does filling all five slots exhaust the list?
 
 Cornwell, Schumm, Laumann & Graber (2009) · [10.1093/geronb/gbp042](https://doi.org/10.1093/geronb/gbp042)
 
-**i47–i49쪽.** 명단 A는 지난 12개월 중요한 일을 가장 자주 상의한 상대를 최대 5명 적는다. 다 채운 사람에게는 더 있는지 따로 물었다. i49 표 1에서 지명 수 0–5에 해당하는 응답자는 차례로 73, 334, 498, 570, 501, 1029명이다.
+**Pages i47–i49.** Roster A asks for up to 5 people with whom the respondent most often discussed important matters over the last 12 months. Those filling every slot were asked if there were others. For 0–5 names, Table 1 on i49 gives 73, 334, 498, 570, 501 and 1029 respondents respectively.
 
-**검산.** 응답자는 모두 3005명이다. 집단별 인원에 명단 길이를 곱해 합하면 10189건이다. 다섯 명을 적은 응답자는 1029/3005 ≈ 34.24%다. 보고된 가중 비율 36.8%보다 약 2.56퍼센트포인트 낮다. 개인별 가중치 없이는 가중 비율을 재현할 수 없다.
+**Check.** The 3005 respondents account for 10189 nominations after multiplying each group size by its list length. The share listing five is 1029/3005 ≈ 34.24%, about 2.56 percentage points below the reported weighted 36.8%. Reproducing that share requires individual weights.
 
-**두 연구를 연결한 가상 사례.** 후보는 A–F뿐이고 상의한 빈도순으로 정확히 적었다고 하자. 명단이 ABCDE에서 BCDEF로 바뀌면 상의 상대 조건을 새로 충족하거나 더 이상 충족하지 않는 사람은 모두 합해 0·1·2명 중 하나다. 추가 상대가 두 번 모두 있었다면 두 번 다 여섯 명으로 변동은 0명, 둘 다 없었다면 2명, 없다가 생겼다면 1명이다. 실제 조사에 후보가 여섯 명뿐이었다고 가정하지 않는다.
+**Hypothetical link between studies.** Assume exactly six candidates A–F and truthful reporting in order of frequency. If ABCDE becomes BCDEF, 0, 1 or 2 people could have gained or lost eligibility. With extra names both times, all six qualified twice, so 0 changed. With none either time, 2 changed. With none initially and an extra later, 1 changed. The real surveys need not have only six candidates.
 
-## 직접 계산해 보기
+## Try the calculations
 
-이 폴더에서 Python 3.9 이상과 Node.js 18 이상으로 실행한다. 추가 패키지는 필요 없다.
+Run this in the directory with Python 3.9 or later and Node.js 18 or later. No packages are required.
 
 ```sh
 python -B check.py
 ```
 
-리더 지명 결과에서 `true`는 초록과 방향·부호가 맞고 `false`는 어긋나며 `null`은 초록만으로 비교할 수 없다는 뜻이다. 각 성격에서 과업 수신, 관계 수신, 관계 발신 순으로 읽는다. 외향성이 먼저, 개방성이 다음이다.
+For leadership, `true` means agreement with the abstract on direction and sign, `false` means disagreement and `null` means insufficient evidence. Read task nominations received, relationship nominations received and relationship nominations made, first for extraversion and then for openness.
 
-[Python](check.py)이 [JavaScript](claims.mjs)의 출력을 읽어 네 실험의 구조와 값을 비교한다. 소수의 절대 오차는 10⁻¹²까지 허용한다. 미상은 0과 구분한다. 네 실험 모두 일치했다. 원자료에서 모형을 재추정하지 않았다.
+[Python](check.py) compares the structure and values of all four results with the output of [JavaScript](claims.mjs). The absolute tolerance for decimals is 10⁻¹². Unknown is distinct from 0. All four matched. The comparison starts with signs assigned from reading the sources. The models were not refitted to the original data.
 
-[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)
 
-[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

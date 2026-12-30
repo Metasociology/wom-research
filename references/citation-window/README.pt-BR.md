@@ -1,6 +1,6 @@
 # Descobrir citações mais tarde pode mudar qual previsão acerta mais?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Imagine 200 artigos de 2004. Encontramos citações de 13 artigos registrados como não citados. Dependendo de quais sejam esses 13, o modelo pode empatar com a regra de classificar todos como citados ou acertar 26 artigos a mais. A diferença depende da previsão inicial para cada artigo.
 

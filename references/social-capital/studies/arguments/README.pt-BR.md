@@ -1,6 +1,6 @@
 # Argumentos de 28 obras em regras e casos
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Argumentos e contraexemplos executáveis](../claims/README.pt-BR.md) · [TSV](items.tsv)
 

@@ -1,8 +1,8 @@
 # Arguments of 28 works as rules and cases
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Arguments and executable counterexamples](../claims/README.en.md) · [TSV](items.tsv)
+[← Arguments and executable counterexamples](../claims/README.md) · [TSV](items.tsv)
 
 This folder connects 120 arguments selected from 28 core works to rules and cases. It distinguishes definitions, assumptions, empirical findings, interpretations and our own operational choices. Next to a case that shows an author's argument stands one in which a similar observation arises for another reason. Inputs are synthetic unless stated otherwise. Wherever an author gives no equation, the formula is an assumption added by this project.
 
@@ -219,7 +219,7 @@ Rules · `C05.waves` · `C05.alone`
 
 김안나 · 함자영 (2019), 73–79
 
-The number of students who moved, the number of countries connected and the position of neighbouring countries are different quantities. Revision 07 adds no rule. The existing [`destinations`](../claims/networks/README.en.md#c06) distinguishes direction, flows of fewer than five and countries without data. The article leaves four countries with data on departures only out of the analysis of arrivals. This rule accepts only a matrix without gaps, so such data cannot be entered as they are. New checks cover cases where numbers and connections rank countries in opposite orders, and cases that differ only in the neighbours of neighbours.
+The number of students who moved, the number of countries connected and the position of neighbouring countries are different quantities. Revision 07 adds no rule. The existing [`destinations`](../claims/networks/README.md#c06) distinguishes direction, flows of fewer than five and countries without data. The article leaves four countries with data on departures only out of the analysis of arrivals. This rule accepts only a matrix without gaps, so such data cannot be entered as they are. New checks cover cases where numbers and connections rank countries in opposite orders, and cases that differ only in the neighbours of neighbours.
 
 <a name="c07"></a>
 

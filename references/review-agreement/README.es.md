@@ -1,6 +1,6 @@
 # ¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Depende del grupo de referencia. En el segundo ejercicio, el acuerdo en el grupo sin calificación concluyente fue mayor en seis de diez áreas al compararlo con el grupo de calificación definitiva y en cinco al compararlo con toda el área.
 

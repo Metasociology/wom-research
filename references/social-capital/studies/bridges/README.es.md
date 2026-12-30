@@ -1,6 +1,6 @@
 # Dirección de las nominaciones y cambios en la composición de la red
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Medición e inferencia en redes sociales](../../README.es.md)
 

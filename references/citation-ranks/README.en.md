@@ -1,6 +1,6 @@
 # How early can we identify the papers that finish near the top?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Knowing how many eventual leaders were found early leaves the accuracy comparison open. It also depends on how many papers were initially selected. We ask whether synthetic histories matching annual totals and top-group overlaps also reproduce rank correlations across all papers.
 
@@ -22,7 +22,7 @@ We preserve each year’s frequency distribution and prohibit decreases. Sorting
 
 With midranks the maximum falls short in 36 cases across 2006, 2010 and 2011. The two political science minima for 2007, 0.723990995865 and 0.723553827515, lie above the table interval but inside the text interval. Separate constructions reach 34/72 table targets or 36/72 text targets. They do not establish one history satisfying several years or preserving top-group shares as well.
 
-The 46 pairings indexed by history, year and target use 30 distinct calculation inputs. The 34 matches to Table 1 represent 18 inputs. The 36 matches using the 2007 values in the text represent 20. [How often did we count the same input?](../input-checks/README.en.md#ranks)
+The 46 pairings indexed by history, year and target use 30 distinct calculation inputs. The 34 matches to Table 1 represent 18 inputs. The 36 matches using the 2007 values in the text represent 20. [How often did we count the same input?](../input-checks/README.md#ranks)
 
 ## R-B · Ties and lower bounds
 

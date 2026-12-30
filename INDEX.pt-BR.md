@@ -1,8 +1,10 @@
 # wom-research · Índice completo
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [README](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Bibliografia](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes e saúde](references/health-networks/STUDIES.pt-BR.md)
+
+- [O problema wom](references/wom-problem/README.pt-BR.md)
 
 ## Respostas a questionários e mensuração
 
@@ -32,7 +34,7 @@
 ## Citações e avaliação da pesquisa
 
 - [As equipes que assinam em ordem alfabética são menores dentro da mesma área?](references/author-order/README.pt-BR.md) · [Registro da pesquisa 14](RESEARCH.md#pt-br-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
-- [A coautoria e o acoplamento bibliográfico revelam se os leitores tiveram contato com um artigo?](references/citation-networks/README.pt-BR.md) · [Registro da pesquisa 10](RESEARCH.md#pt-br-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
+- [As listas de autores e de referências permitem saber quem leu cada artigo?](references/citation-networks/README.pt-BR.md) · [Registro da pesquisa 10](RESEARCH.md#pt-br-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
 - [Pode haver mais artigos citados e, ao mesmo tempo, maior desigualdade entre eles?](references/citation-opportunities/README.pt-BR.md) · [Registro da pesquisa 09](RESEARCH.md#pt-br-09)
 - [Com que antecedência é possível identificar os artigos que terminarão no topo?](references/citation-ranks/README.pt-BR.md) · [Registro da pesquisa 18](RESEARCH.md#pt-br-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
 - [As citações solicitadas a trabalhos do próprio parecerista são incorporadas com mais frequência?](references/citation-requests/README.pt-BR.md) · [Registro da pesquisa 13](RESEARCH.md#pt-br-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)

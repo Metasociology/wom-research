@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Run public examples or check documentation from a clean repository root."""
 import argparse
-from collections import Counter
+import csv
 import json
 from pathlib import Path
 import posixpath
@@ -11,7 +11,8 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGUAGES = {"ko": "", "en": ".en", "ja": ".ja", "es": ".es", "pt-br": ".pt-BR"}
+LANGUAGES = {"en": "", "ko": ".ko", "ja": ".ja", "es": ".es", "pt-br": ".pt-BR"}
+LABELS = ("English", "한국어", "日本語", "Español", "Português (Brasil)")
 CORE = {
     "author-order", "citation-networks", "citation-requests", "citation-window",
     "editor-comments", "prestige-review", "review-agreement",
@@ -21,6 +22,31 @@ CORE = {
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def language_menu(path, text, targets, current=None):
+    menu = next((s for s in text.splitlines() if "English" in s and "한국어" in s), "")
+    menu = menu.replace("Português do Brasil", "Português (Brasil)")
+    # Some study guides mark the current edition in bold instead of linking to it.
+    items = re.findall(r"\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*", menu)
+    actual = [(label or bold, link or current) for label, link, bold in items]
+    require(actual == list(zip(LABELS, targets, strict=True)), f"Language menu: {path}")
+
+
+def document_routes(groups):
+    pending = {folder.rstrip("/") for folder, stem in groups if folder and stem == "README"}
+    columns = "document_id ko en ja es pt-BR claims_or_input local_check group".split()
+    with (ROOT / "documents.tsv").open(encoding="utf8", newline="") as stream:
+        rows = csv.DictReader(stream, delimiter="\t")
+        require(rows.fieldnames == columns, "Unexpected documents.tsv columns")
+        for row in rows:
+            folder = row["document_id"]
+            require(folder in pending, f"Unknown or duplicate document: {folder}")
+            pending.remove(folder)
+            for col in columns[1:6]:
+                expected = f"{folder}/README{LANGUAGES[col.lower()]}.md"
+                require(row[col] == expected, f"documents.tsv {col}: expected {expected}")
+    require(not pending, f"Missing documents.tsv entries: {sorted(pending)}")
 
 
 def indexed_studies():
@@ -100,27 +126,38 @@ def documents():
                 continue
             path = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(ref.path))) if ref.path else name
             require(path in files or path in directories, f"Missing destination in {name}: {path}")
+            require(not unquote(ref.path).endswith(".en.md"), f"Use the canonical English path in {name}: {link}")
             if ref.fragment:
                 require(unquote(ref.fragment) in anchors.get(path, set()), f"Missing anchor in {name}: {link}")
             local += 1
     require(docs["CLAUDE.md"].strip() == "@AGENTS.md" and "AGENTS.md" in docs, "Missing agreement")
 
     groups = set()
-    for path in docs:
-        match = re.fullmatch(r"(.*?)(README|STUDIES|INDEX)(?:\.(?:en|ja|es|pt-BR))?\.md", path)
+    for path, text in docs.items():
+        match = re.fullmatch(r"(.*/)?(README|STUDIES|INDEX)(?:\.(?:en|ko|ja|es|pt-BR))?\.md", path)
         if match:
-            groups.add(match.groups())
-    require(len(groups) >= 25, "Missing language group")
+            groups.add(match.groups(default=""))
+        sections = re.findall(r'<a (?:name|id)="(en|ko|ja|es|pt-br)">', text)
+        if sections or path in ("RESEARCH.md", "LICENSING.md", "CONTRIBUTING.md"):
+            require(sections == list(LANGUAGES), f"Language sections: {path}")
+            language_menu(path, text, ["#" + lang for lang in LANGUAGES])
+    require(len(groups) >= 25 and ("references/wom-problem/", "README") in groups,
+            "Missing language group")
+    document_routes(groups)
     for directory, stem in sorted(groups):
-        family = {stem + suffix + ".md" for suffix in LANGUAGES.values()}
+        family = [stem + suffix + ".md" for suffix in LANGUAGES.values()]
         for filename in family:
             path = directory + filename
-            require(path in docs and (family - {filename}) <= links[path], f"Incomplete language links: {path}")
+            require(path in docs and (set(family) - {filename}) <= links[path], f"Incomplete language links: {path}")
+            language_menu(path, docs[path], family, filename)
             require(docs[path].startswith("# ") and len(docs[path].splitlines()) >= 5, f"Empty page: {path}")
+        mirror = directory + stem + ".en.md"
+        require(mirror in docs and (ROOT / mirror).read_bytes() == (ROOT / (directory + stem + ".md")).read_bytes(),
+                f"Missing or stale English mirror: {mirror}")
     for lang, suffix in LANGUAGES.items():
         home, index = f"README{suffix}.md", f"INDEX{suffix}.md"
         require({index, "documents.tsv"} <= links[home], f"Missing index: {home}")
-        entries = {folder + home for folder, stem in groups if stem == "README"}
+        entries = {folder + stem + suffix + ".md" for folder, stem in groups if stem in ("README", "STUDIES")}
         require(entries | {"documents.tsv"} <= links[index], f"Incomplete index: {index}")
         for n in range(1, 17):
             require(f"{lang}-{n:02}" in anchors["RESEARCH.md"], f"Missing research record: {lang}-{n:02}")

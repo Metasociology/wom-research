@@ -1,8 +1,10 @@
 # wom-research · 一覧
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [README](README.ja.md) · [documents.tsv](documents.tsv) · [文献目録](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [ネットワークと健康](references/health-networks/STUDIES.ja.md)
+
+- [wom問題](references/wom-problem/README.ja.md)
 
 ## 調査回答と測定
 
@@ -32,7 +34,7 @@
 ## 引用と研究評価
 
 - [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [研究記録 14](RESEARCH.md#ja-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
-- [共著関係と書誌結合から読者が論文に接したか分かるか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
+- [著者名と参考文献の一覧から、誰がどの論文を読んだかわかるだろうか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
 - [引用された論文が多い集団で、その論文間の被引用数の格差も大きくなることはあるか](references/citation-opportunities/README.ja.md) · [研究記録 09](RESEARCH.md#ja-09)
 - [最終的な上位論文をどれほど早く見分けられるか](references/citation-ranks/README.ja.md) · [研究記録 18](RESEARCH.md#ja-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
 - [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · [研究記録 13](RESEARCH.md#ja-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)

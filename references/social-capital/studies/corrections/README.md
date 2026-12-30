@@ -1,47 +1,47 @@
-# 정정과 수치 해석
+# Corrections and interpretation of estimates
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회연결망의 측정과 추론](../../README.md)
+[← Measurement and inference in social networks](../../README.md)
 
-무엇을 설명한 수치인지, 언제부터 얼마나 기다렸는지, 누구와 어떤 조건에서 비교했는지 확인하면 인용할 수 있는 범위가 달라진다.
+Before citing a number, check which variables explain the outcome, whose time is measured and which groups and adjustments define a comparison.
 
 <a name="r31"></a>
 
-## [R31](../../CATALOGUE.md#r31) · 친구관계만으로 행복의 58%를 설명했을까?
+## [R31](../../CATALOGUE.md#r31) · Did friendship alone explain 58% of the variance in happiness?
 
-Demir와 Weitekamp(2007)의 초록은 친구관계가 이만큼 설명한 것으로 읽힐 수 있다. 저자 정정 [X03](../../CATALOGUE.md#x03) 213쪽에 따르면 58%는 **연구 변수 전체**가 설명한 행복 점수의 분산 비율이다.
+The abstract of Demir and Weitekamp (2007) can be read as attributing that share to friendship. The authors’ correction [X03](../../CATALOGUE.md#x03), p. 213, assigns 58% of the variance in happiness scores to **all study variables together**.
 
-**가상 검산.** 같은 사람과 결과변수로 절편이 있는 보통최소제곱 회귀를 비교한다. 친구관계 변수만 뺀 축소 모형의 R²가 0.40 또는 0.55이고 전체 모형이 0.58이라면 증가분은 0.18 또는 0.03이다. 두 값이 같으면 증가분은 0이다. 같은 표본에서 변수를 추가했는데 일반 R²가 낮아지는 입력은 거부한다. 논문의 실제 증가분은 해당 축소 모형이 있어야 안다.
+**Hypothetical check.** Compare ordinary least squares models with an intercept on identical people and outcomes. If removing only the friendship variables gives R² of 0.40 or 0.55 and the full model gives 0.58, the increments are 0.18 or 0.03. Equal fits give 0. We reject a drop in ordinary in-sample R² when adding variables. The actual increment requires the corresponding reduced model.
 
 <a name="r15"></a>
 
-## [R15](../../CATALOGUE.md#r15) · 사람의 가입과 단체별 소속은 어떻게 다를까?
+## [R15](../../CATALOGUE.md#r15) · Joining another group or staying in one?
 
-McPherson·Popielarz·Drobnic(1992) 159–165쪽. 1974–1989년 단체 이력은 회고로 조사했고 지인은 1989년에 최대 5명 적었다. 가입한 뒤 친해졌을 수도 있다. 표 1 모형 1에서 지인 한 명이 더 있으면 다음 가입까지 시간은 exp(−0.14) ≈ 0.869배다. 가입 확률이나 순간 위험비로 바꿔 읽을 수 없다.
+McPherson, Popielarz and Drobnic (1992), pp. 159–165. Participants recalled memberships for 1974–1989 and listed up to 5 contacts in 1989. They may have met after joining. In Table 1, model 1, one additional contact multiplies the wait until the next joining by exp(−0.14) ≈ 0.869. This time ratio gives neither a joining probability nor a hazard ratio.
 
-표 2 모형 1의 단체별 소속기간은 내부 지인 한 명을 더하면 exp(0.49) ≈ 1.632배, 외부 한 명은 exp(−0.06) ≈ 0.942배다. 다른 조건이 같을 때 한 명씩 더하면 1.537배, 외부 한 명을 내부로 바꾸면 1.733배다.
+For duration in a particular group, Table 2, model 1 gives exp(0.49) ≈ 1.632 for an additional insider and exp(−0.06) ≈ 0.942 for an additional outsider. Holding other conditions fixed, adding one of each gives 1.537. Replacing an outsider with an insider gives 1.733.
 
-**163쪽의 차이.** 40세에 표의 제곱항은 0.05 × (1600/1000) = 0.08이고 본문은 0.001 × 1600 = 1.6이다. 각각 4.76 − 0.06 × 40에 더하고 지수함수를 취하면 약 11.47개월과 52.46개월이다. 원래 예측식 확인 전에는 어느 쪽도 임의로 고치지 않는다.
+**Discrepancy on p. 163.** At age 40 the table gives 0.05 × (1600/1000) = 0.08 for the squared term and the text gives 0.001 × 1600 = 1.6. Add each to 4.76 − 0.06 × 40 and exponentiate to get about 11.47 and 52.46 months. The original prediction formula is needed to resolve this.
 
 <a name="r32"></a>
 
-## [R32](../../CATALOGUE.md#r32) · 그림의 사망 위험비는 무엇을 보정했을까?
+## [R32](../../CATALOGUE.md#r32) · What do the mortality ratios in the figures adjust for?
 
-House·Landis·Umberson(1988) 540–544쪽은 사회적 통합이 가장 낮은 집단의 사망률을 가장 높은 집단과 비교했다. 그림 1은 남성, 그림 2는 여성으로 **연령만 보정했다**. Alameda의 비는 각각 2.44와 2.81이다. 541쪽의 여러 조건을 보정한 요약 약 2.0을 성별 추정값으로 쓸 수 없다.
+House, Landis and Umberson (1988), pp. 540–544, compare mortality at the lowest versus highest social integration. Figures 1 and 2, for men and women, adjust **only for age**. Alameda ratios are 2.44 and 2.81 respectively. The multivariable summary of about 2.0 on p. 541 gives no separate estimates by sex.
 
-Tecumseh 여성은 그림에서 1.97이다. 본문 범위 1.5–2.0에서 이 값을 빼면 −0.47에서 +0.03이므로 보정하면 반드시 작아진다고 말할 수 없다. 범위를 신뢰구간으로 볼 근거도 없다.
+For Tecumseh women the figure gives 1.97. Subtracting this from the reported range of 1.5–2.0 gives −0.47 to +0.03. A decrease with adjustment is not guaranteed. The range is not identified as a confidence interval.
 
-**가상 사례.** Alameda 남성의 위험비를 적용하면 기준 위험 5%와 10%에서 비교 위험은 각각 12.2%와 24.4%다. 차이는 7.2와 14.4퍼센트포인트다. 이미 건강이 나빠서 만남이 줄었을 수도 있어 교류를 늘리는 개입의 효과는 여전히 미정이다.
+**Hypothetical case.** Applying only the ratio for Alameda men to baseline risks of 5% and 10% gives 12.2% and 24.4%, differences of 7.2 and 14.4 percentage points. Poor health may already have reduced contact. The effect of increasing contact remains uncertain.
 
-## 검산하기
+## Repeat the calculations
 
-이 폴더에서 Python 3.9 이상과 Node.js 18 이상으로 실행한다. [Python](check.py)이 [JavaScript](claims.mjs)의 결과와 비교한다. 계산 세 묶음이 절대 오차 10⁻¹² 안에서 일치했다. 두 프로그램 모두 잘못된 입력 10개를 거부했다. 원자료에서 모형을 재추정하지 않았다.
+Run in this directory with Python 3.9 or later and Node.js 18 or later. [Python](check.py) compares its results with [JavaScript](claims.mjs). All three sets agreed within an absolute tolerance of 10⁻¹². Both programs rejected 10 invalid inputs each. The models were not refitted to the original data.
 
 ```sh
 python -B check.py
 ```
 
-[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)
 
-[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

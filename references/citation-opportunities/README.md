@@ -1,52 +1,52 @@
-# 인용받은 논문이 더 많아도 그 논문들 사이의 격차가 더 클 수 있을까?
+# Can more papers receive citations while the gap among cited papers is also wider?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
 
-그렇다. 서로 다른 해에 발표된 논문을 네 편씩 골라 각각 같은 기간 동안 관찰한 가상의 예다. 두 집단은 총 네 건씩 인용됐다. 첫 집단에서 인용받은 두 편은 두 건씩 받았다. 둘째 집단에서 인용받은 세 편은 한 건, 한 건, 두 건을 받았다. **인용받은 논문끼리 비교하면 둘째 집단의 격차가 더 크지만, 네 편 전체로 보면 둘째 집단이 더 고르다.** 두 집단 모두 가장 많이 인용된 한 편의 몫은 절반이다.
+Yes. Consider two hypothetical groups of four papers published in different years, each observed for the same length of time. Each group receives four citations in total. In the first group the two cited papers get two each. In the second the three cited papers get one, one and two. **The second group shows greater inequality among cited papers and less inequality across all four papers.** The share of a single most cited paper is one half in both groups.
 
-|논문별 피인용 수|한 번 이상 받은 비율 p|전체 지니계수 G|한 번 이상 받은 논문만의 지니계수 G+|
+|Citations received per paper|Share cited at least once p|Gini coefficient for all papers G|Gini coefficient for cited papers G+|
 |---|---:|---:|---:|
 |0, 0, 2, 2|1/2|1/2|0|
 |0, 1, 1, 2|3/4|3/8|1/6|
 
-이 예에서는 0–1 척도의 모집단 지니계수를 쓴다. 모든 순서 있는 논문 쌍의 피인용 수 차이의 절댓값을 더해, 논문 수와 총 피인용 수를 곱한 값의 두 배로 나눈다. 각 피인용 수가 음이 아니고 총합이 양수이면 **G = (1 − p) + p × G+** 이다. 0회와 양수인 논문 사이의 차이가 첫 항에 해당한다. 전부 0회이면 여기서는 두 지니계수 모두 정의하지 않는다. 정수 횟수에서 한 번 이상은 양수라는 뜻이다. 비음수 실수로 일반화할 때는 x > 0인 값을 남긴다. 미상은 0회에 넣지 않는다.
+We use the population Gini coefficient on a 0–1 scale. Sum the absolute differences in counts over all ordered pairs of papers. Divide by twice the product of the number of papers and the total number of citations. For nonnegative counts with a positive total, **G = (1 − p) + p × G+**. The first term comes from pairs with one zero and one positive count. We leave both coefficients undefined if every count is zero. For integer counts, at least one means positive. With nonnegative real values, retain x > 0. An unknown count is missing.
 
-G+는 값이 양수인 논문(x > 0)만으로 계산한다. 전체 논문 중 이들이 차지하는 비율이 p다. 0인 값을 빼도 총합은 같다. 두 값이 모두 0인 쌍의 기여분은 0이고, 두 값이 모두 양수인 쌍이 전체 지니계수에 기여하는 몫은 p × G+다. 표는 한 가지 예다. p가 커진다는 사실만으로 두 계수가 각각 어느 쪽으로 변할지는 알 수 없다.
+Calculate G+ using only papers with a positive value (x > 0). Their share of all papers is p. Removing zeros leaves the sum unchanged. Pairs of zeros contribute nothing to G. Pairs of positive values contribute p × G+ to G. The table shows one possibility. A higher p alone does not determine the direction of either change.
 
-## 선행연구에서 관찰한 차이
+## What earlier studies found
 
-문헌 4의 주 분석은 인용을 보낸 연도를 기준으로 한다. 1998–2014년 각 해의 사회학·사회복지학 논문이 직전 10년(t−10부터 t−1까지)에 같은 분야에서 나온 영어 논문을 인용한 횟수를 셌다. 2014년 자료는 연중에 끝나며 수록 학술지도 달라졌다(6쪽 주 4, 7–8쪽). 같은 후보 논문이 여러 해에 다시 들어갈 수 있다. 1998–2011년 사회학 논문이 여러 분야에서 2년간 받은 인용은 별도 점검이다.
+The main analysis in reference 4 groups citations by the year they were made. For each year in 1998–2014, the authors counted citations from sociology and social work papers to English-language articles in the same field from the preceding ten years (t−10 to t−1). Coverage ended in mid-2014, and journal coverage changed (p. 6, note 4, pp. 7–8). A target article could appear in several years. A separate check tracked citations from any field over two years to sociology papers published in 1998–2011.
 
-문헌 4의 공개 초고는 사회학과 사회복지학에서 한 번 이상 인용된 논문 사이의 지니계수 G+가 오르고 전체 논문의 지니계수 G는 내려가는 경향을 보고했다(10–11쪽 그림 2–3). 저자들은 10쪽 주 11에서 연구자의 행동 변화와 논문 수·인용 수 증가 중 무엇이 이런 경향을 설명하는지 추가로 점검 중이라고 밝혔다. 같은 쪽 주 12에서는 그림 2의 상승 추세가 2005년 이후의 논문 수 급증과 무관하다고 보았다. 지니계수가 상대적 척도라는 이유에서다.
+The public draft in reference 4 reports a pattern in sociology and social work. The Gini coefficient rose among papers cited at least once (G+) and fell across all papers (G) (pp. 10–11, figures 2–3). In note 11 on p. 10 the authors say they were still checking whether changes in researchers’ behavior or growth in publication and citation counts could explain the pattern. In note 12 on the same page they argue that the rise in figure 2 was independent of rapid publication growth after 2005 because the Gini is a relative measure.
 
-여기서 G와 G+는 어느 논문을 포함했는지 구별하는 기호다. 초고의 계산 프로그램이나 보정 옵션은 확인되지 않았다. 저자들은 한두 번 인용된 논문이 늘어난 점도 두 추세의 차이를 일부 설명한다고 보았다(11–12쪽 그림 4).
+Here G and G+ distinguish the sets of papers included. The draft’s software and correction settings remain unknown. The authors also attributed part of the contrast to growth in the number of papers cited once or twice (pp. 11–12, figure 4).
 
-문헌 1의 기준은 인용받는 논문의 발행 연도다. 보건·사회과학·수학 및 컴퓨터과학·인문학에서 1996–2014년 영어 학술지에 실린 연구논문이 같은 분야에서 2년간 받은 인용을 셌다. 비연구 자료와 2004년 수학 및 컴퓨터과학의 극단값 한 편은 제외했다(317쪽).
+Reference 1 groups articles by the year the cited articles were published. Research articles in English-language journals in health, social sciences, mathematics and computer science, and humanities were followed for two years of within-field citations. Publication years span 1996–2014. Nonresearch items and one exceptionally highly cited 2004 mathematics and computer science article were excluded (p. 317).
 
-2020년에 출판된 문헌 1의 자료에서는 대체로 인용 수가 논문 수보다 빠르게 늘었다(315쪽). 저자들은 모의실험과 두 총수를 맞추는 재표집을 통해 1996–2014년 Web of Science 네 분야에서 관찰된 인용 불평등 하락의 대부분을 두 총수의 변화로 설명했다(314·317–321쪽, 주 11–13). 여기서 전체 지니계수에는 인용 0회인 논문도 포함된다.
+In the data examined in reference 1, published in 2020, citations generally grew faster than the number of papers (p. 315). Using simulations and resampling to match both totals, the authors attribute most of the decline in citation inequality observed across four Web of Science fields in 1996–2014 to changes in these totals (pp. 314, 317–321, notes 11–13). The overall Gini includes uncited papers.
 
-그림 3 아래쪽에는 관측 자료로 구한 지니계수(Obs)와 분야별로 논문 수와 인용 총수를 각각 1996년 수준에 맞춰 재표집한 뒤 구한 지니계수(Adj)가 함께 나온다. 두 선 모두 추세를 보여 주도록 평활화했다. 저자들은 보건 분야의 G 하락은 조정 후에도 실질적으로 보이지만 2005년 뒤에는 대체로 일정했다고 설명한다. 인문학의 1997–2002년 조정치는 인용 수가 부족해 생략했다(323–324쪽, 337쪽 주 12).
+The lower panel of figure 3 shows Gini coefficients calculated from observed data (Obs) alongside those calculated after resampling to match each field’s 1996 totals for articles and citations (Adj). Both curves are smoothed. In health, the authors reported that the drop in G appeared genuine even after adjustment, with little change after 2005. Limited citation counts led them to omit adjusted estimates for the humanities in 1997–2002 (pp. 323–324 and p. 337, note 12).
 
-- 문헌 2의 2.1–2.3절은 초고 공개와 학술지 게재를 구분한다. 둘 사이의 기간이 짧으면 게재 전 인용을 받을 시간도 짧다.
-- 문헌 3의 저자판 4–5·9쪽은 1980–2012년 출판물이 인용한 문헌을 그 문헌의 발행 연도별로 집계한다. 대상 연도는 1650–2012년이다.
+- Reference 2, sections 2.1–2.3, distinguishes posting a preprint from journal publication. A short interval leaves little time to attract citations before publication.
+- The author version of reference 3 (pp. 4–5, 9) counts references made by publications from 1980–2012 by the year the cited works appeared, from 1650 to 2012.
 
-## 우리의 해석과 한계
+## Our interpretation and its limits
 
-두 연구는 연도와 비교 대상을 다르게 정했다. 두 추세를 하나의 시계열로 이을 수 없다. 문헌 1은 이 초고를 직접 다루지 않는다. 전체 G의 하락을 설명한 결과만으로 초고가 보고한 G+의 상승 원인을 알 수는 없다. 다만 총수 변화가 지니계수에 영향을 줄 수 있으므로, 문헌 4의 초고 10쪽 주 12에서처럼 지니계수가 상대적 척도라는 이유만으로 그 영향을 배제하기는 어렵다고 본다. 두 총수가 증가할 때마다 G가 내려간다는 뜻도 아니다.
+The two studies index time and define their populations differently. Their trends cannot be joined into one time series. Reference 1 does not discuss the draft directly. Its account of the decline in G cannot establish why G+ rose in the draft. In our view, the totals can affect the Gini, so calling it a relative measure, as the draft in reference 4 does on p. 10, note 12, is insufficient to rule out their influence. Nor does G necessarily fall whenever both totals grow.
 
-총수가 같아도 검색 결과와 구독 조건은 다를 수 있다. 인용 0건으로 독자가 없었다고 단정할 수 없다. 후대의 인용 기록만으로는 인용된 문헌이 처음 나왔을 때의 검색 환경을 관찰할 수 없다.
+Search results and subscription terms can differ even when totals match. Zero citations cannot establish that nobody read a paper. Later citations do not let us observe the search tools available when the cited work first appeared.
 
-비교할 때는 분야와 관찰 기간을 맞추고, 인용을 고른 시점·서지 검색·온라인 전문 제공·무료 접근·실제 열람·데이터베이스 수록을 나눠 기록한다. 모르면 미상으로 둔다. 현재 공개된 파일을 근거로 과거에도 무료였다고 간주하지 않는다. 시기별 차이만으로 인터넷의 인과효과를 판단할 수 없다.
+Compare like fields and observation windows. Record separately when references were selected, whether records were searchable, whether full text was online, whether access was free, what was actually read and what the database covered. Leave unknowns explicit. A file available today need not have been free in the past. A difference between periods alone cannot establish a causal effect of the internet.
 
-## 참고문헌
+## References
 
 1. Lanu Kim, Christopher Adolph, Jevin D. West & Katherine Stovel (2020). [The Influence of Changing Marginals on Measures of Inequality in Scholarly Citations: Evidence of Bias and a Resampling Correction](https://doi.org/10.15195/v7.a13). *Sociological Science* 7, 314–341.
 2. Lanu Kim, Jason H. Portenoy, Jevin D. West & Katherine W. Stovel (2020). [Scientific Journals Still Matter in the Era of Academic Search Engines and Preprint Archives](https://doi.org/10.1002/asi.24326). *Journal of the Association for Information Science and Technology* 71(10), 1218–1226.
 3. Lutz Bornmann & Rüdiger Mutz (2015). [Growth rates of modern science: A bibliometric analysis based on the number of publications and cited references](https://doi.org/10.1002/asi.23329). *Journal of the Association for Information Science and Technology* 66(11), 2215–2222. [arXiv:1402.4578v3](https://arxiv.org/abs/1402.4578v3).
-4. Lanu Kim, Jevin West & Katherine Stovel. [Echo Chambers in Science?](https://jevinwest.org/papers/Kim2017asa.pdf) 미완성 공개 초고. 표지는 2016년 1월이지만 2017년 문헌이 수록돼 있어 이 판본의 실제 작성 시점은 미상이다.
+4. Lanu Kim, Jevin West & Katherine Stovel. [Echo Chambers in Science?](https://jevinwest.org/papers/Kim2017asa.pdf) Unfinished public draft. The cover says January 2016, but the bibliography includes a work dated 2017. The date of this version is unknown.
 
-두 논문의 자료 출처는 Clarivate의 Web of Science다(문헌 4, 5–8쪽과 문헌 1, 317쪽). 자료 추출본의 정확한 판본은 미상이다. 위 예시는 자체 구성했다.
+Both studies used Clarivate’s Web of Science (reference 4, pp. 5–8, and reference 1, p. 317). The exact data releases are unknown. The examples here are synthetic.
 
-## 기여와 확인 범위
+## Contributions and verification
 
-연구자는 시기와 문헌 접근 조건을 구분하자고 제안했다. OpenAI Codex(gpt-6.3-astra, ultra)가 원전 대조와 가상 예시, 집필·번역·검산을 맡았다. 같은 설정의 별도 Codex 검토자와 Anthropic Claude Code 2.1.358(claude-opus-5-6, high)이 보완 문안을 검토했다. [CN-04.3의 근거와 검토 범위](../../RESEARCH.md#ko-09)에서 판본별 차이를 확인할 수 있다.
+The researcher proposed separating historical periods from conditions of access. OpenAI Codex (gpt-6.3-astra, ultra) checked sources, constructed the example, wrote and translated the text and verified the calculations. A separate Codex reviewer with the same settings and Anthropic Claude Code 2.1.358 (claude-opus-5-6, high) reviewed the revised draft. See [evidence and review scope for CN-04.3](../../RESEARCH.md#en-09).

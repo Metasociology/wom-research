@@ -1,6 +1,6 @@
 # Relaciones sociales y salud · Preguntas y reglas por estudio
 
-[한국어](STUDIES.md) · [English](STUDIES.en.md) · [日本語](STUDIES.ja.md) · **Español** · [Português (Brasil)](STUDIES.pt-BR.md)
+[English](STUDIES.md) · [한국어](STUDIES.ko.md) · [日本語](STUDIES.ja.md) · **Español** · [Português (Brasil)](STUDIES.pt-BR.md)
 
 [Relaciones sociales y salud](README.es.md) · [Bibliografía](works.tsv) · [Definiciones](portable/spec.py) · [Casos de prueba](portable/examples.txt)
 

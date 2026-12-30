@@ -1,30 +1,30 @@
-# 사회적 관계와 건강 · 연구별 질문과 규칙
+# Social relationships and health · Questions and rules by study
 
-**한국어** · [English](STUDIES.en.md) · [日本語](STUDIES.ja.md) · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
+**English** · [한국어](STUDIES.ko.md) · [日本語](STUDIES.ja.md) · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
 
-[사회적 관계와 건강](README.md) · [서지](works.tsv) · [함수 정의](portable/spec.py) · [검증 사례](portable/examples.txt)
+[Social relationships and health](README.md) · [Bibliography](works.tsv) · [Definitions](portable/spec.py) · [Test cases](portable/examples.txt)
 
-조사 기준을 충족하는 자녀가 다섯 명이면 관계망의 크기에는 5를 더하고 역할 수에는 1을 더한다. 이처럼 같은 관측에서도 무엇을 세느냐에 따라 결과가 달라진다. 각 H 번호는 서지의 한 항목이다. 34건 중 33건에 계산 예를 두었다. 번호와 출력 부호는 이 프로젝트에서 정했다. H17은 초록에서 구성한 반례이고 H32는 서지만 있다.
+Five children who meet the study criteria add five to network size and one to role diversity. What we count changes the result even when the observations stay the same. Each H identifier refers to a bibliographic entry. We give worked examples for 33 of 34 entries and define the identifiers and output codes here. H17 is a counterexample based on an abstract. H32 has bibliographic details only.
 
-함수 이름 뒤 괄호에 입력 순서를 표시했다. 공통 함수는 0–10000의 정수만 받는다. 이 조건은 호출 전에 확인한다. 별도 설명이 없는 이진 지표는 아니오 0·예 1이며, 따로 명시하지 않은 규칙별 범위 오류는 99다. 출력 0의 의미는 규칙마다 다르다.
+Arguments appear in call order. Check for integers from 0 to 10000 before calling the shared functions. Unless specified otherwise, binary flags use no 0 and yes 1, and values outside a rule’s own range return 99. Output 0 has a different meaning in different rules.
 
 ## H01
 
-**자녀가 다섯 명이면 역할 수도 다섯 개 늘어날까?**
+**How much do five children add to role diversity?**
 
-`h01(other_roles, children)` · 9–11쪽
+`h01(other_roles, children)` · pp. 9–11
 
-다른 역할 수(0–10)에 동거나 접촉 요건을 충족한 자녀가 한 명이라도 있으면 1을 더한다. 자녀 수는 달라도 역할 수는 같을 수 있다. 이 값만으로 인지기능의 변화를 설명할 수 없다.
+Start with the count of other roles (0–10). Add 1 if at least one child meets the residence or contact criterion. Different numbers of children can yield the same role count. This count alone cannot explain cognitive change.
 
 `h01(3, 5) → 4`
 
 ## H02
 
-**교류와 외로움이 같은 사람에게서 줄었을까?**
+**Did contact and loneliness decline for the same people?**
 
-`h02(paired, people, first, second, common)` · 480–483쪽 · 표 2, 4
+`h02(paired, people, first, second, common)` · pp. 480–483 · Tables 2, 4
 
-개인별 연결 여부, 인원 N, 교류 감소 인원 A, 외로움 감소 인원 B, 두 집단의 공통 인원 C를 받는다. 아래 범위에 들면 1, 불가능하면 0이다. 개인 연결 실패, 빈 표본, N을 넘는 A·B는 99다. 평균 추세는 C를 정하지 못한다.
+Supply a person-level linkage flag, sample size N, counts with less contact A and less loneliness B, and overlap C. The bound below gives 1 if feasible, 0 otherwise. Failed linkage, an empty sample or A or B above N gives 99. Mean trends do not identify C.
 
 `max(0, A + B − N) ≤ C ≤ min(A, B)`
 
@@ -32,71 +32,71 @@
 
 ## H03
 
-**인지 점수의 척도를 확인했는가?**
+**Which cognitive score is being classified?**
 
-`h03(raw, score)` · 방법 · 표 2 · 주
+`h03(raw, score)` · Methods · Table 2 · Note
 
-원점수 여부와 점수를 받는다. MoCA-SA 원점수(0–20)는 환산 근거가 없어 0으로 보류한다. 추정 MoCA(0–30)만 18 미만, 18–22, 23 이상에 각각 1·2·3을 부여한다. 연구상 구분으로 진단할 수 없다.
+Enter the raw-score flag and score. Raw MoCA-SA (0–20) returns 0 because the conversion is unspecified. Only estimated MoCA (0–30) is grouped into below 18, 18–22 and 23 or above, coded 1, 2 and 3. These study categories cannot establish a diagnosis.
 
 `h03(1, 15) → 0` · `h03(0, 18) → 2`
 
 ## H04
 
-**현재 혼인 상태가 같으면 혼인 이력도 같을까?**
+**Does current marital status identify marital history?**
 
-`h04(events, cause, married)` · 방법 · 표 2
+`h04(events, cause, married)` · Methods · Table 2
 
-혼인 해소 횟수, 첫 사유(없음 0·이혼 1·사별 2), 현재 혼인 여부 순이다. 0–1회는 사유의 두 배, 2회 이상은 6에 현재 혼인 지표를 더한다. 횟수와 사유가 모순되면 99다. 반복 해소의 순서는 복원되지 않는다.
+Enter the number of marital dissolutions, first cause (none 0, divorce 1, widowhood 2) and current marriage status. Add the marriage flag to twice the cause for 0–1 events or to 6 for repeated events. Inconsistent count and cause yield 99. The order of repeated events is lost.
 
 `h04(2, 1, 1) → 7`
 
 ## H05
 
-**대면 접촉과 인지기능의 도구변수 추정치를 비율로 복원할 수 있을까?**
+**Can a ratio recover the instrumental-variable estimate for face-to-face contact and cognition?**
 
-`h05(rows_a, rows_b, same_sample, same_model, nonzero)` · 식 1–3 · 표 3, 4
+`h05(rows_a, rows_b, same_sample, same_model, nonzero)` · Equations 1–3 · Tables 3, 4
 
-두 관측행 수가 양수로 같고, 표본과 모형이 각각 일치하며 분모가 0이 아닐 때만 1이다. 그 외는 0, 빈 입력 표는 99다. 행 수만 같아서는 표 4의 추정치를 재현할 수 없다.
+The two row counts must be equal and positive. The next flags certify the same sample, the same specification and a nonzero denominator. Return 1 only if all hold, otherwise 0, with 99 for an empty table. Row counts alone cannot recover Table 4.
 
 `h05(4, 4, 0, 1, 1) → 0` · `h05(4, 4, 1, 1, 1) → 1`
 
 ## H06
 
-**방문 방향에 따라 예측확률이 다른가?**
+**Do predicted probabilities vary with the direction of visits?**
 
-`h06(incoming, outgoing)` · 598–599, 601–605쪽 · 표 2, 3 · 그림 1
+`h06(incoming, outgoing)` · pp. 598–599, 601–605 · Tables 2, 3 · Figure 1
 
-친족의 한국 방문, 자녀의 어머니 출신국 방문 순이다. 어머니의 자살생각에 관한 모형 예측확률을 0.1%포인트 단위로 반환한다. 21은 2.1%다. 조정된 집단 비교로 방문의 인과효과를 식별할 수 없다.
+Enter whether relatives visited Korea and whether children visited their mother's country of origin. Output is the model's predicted probability of maternal suicidal ideation in tenths of a percentage point. A code of 21 means 2.1%. Adjusted group comparisons cannot identify a causal effect of visits.
 
 `h06(1, 1) → 21`
 
 ## H07
 
-**의논 상대 수가 같아도 사람이 바뀔 수 있을까?**
+**Can a discussion network change while its size stays fixed?**
 
-`h07(linked, before_n, after_n, shared)` · 방법 · 표 2
+`h07(linked, before_n, after_n, shared)` · Methods · Table 2
 
-명단 연결 여부, 이전과 이후 인원, 양쪽에 있는 인원 순이다. 같은 명단은 1, 같은 규모에서 교체가 있으면 2, 규모가 바뀌면 3이다. 연결 실패나 불가능한 공통 인원은 0이다. 관계의 질은 별도로 측정해야 한다.
+Enter the roster linkage flag, counts before and after, then the shared count. Identical rosters give 1, turnover at constant size 2 and a size change 3. Failed linkage or impossible overlap gives 0. Tie quality requires a separate measure.
 
 `h07(1, 3, 3, 0) → 2`
 
 ## H08
 
-**설문지가 돌아오지 않은 경우와 문항 무응답을 어떻게 구분할까?**
+**How does nonreturn differ from item nonresponse?**
 
-`h08(interview, returned, eligible, answered)` · 표 2, 4, 6
+`h08(interview, returned, eligible, answered)` · Tables 2, 4, 6
 
-면접, 설문지 회수, 문항 응답 대상, 문항 응답 여부를 입력한다. 미회수는 3, 회수 후 대상 아님은 2, 대상자의 무응답은 4, 응답은 5다. 면접이 없거나 입력이 모순되면 0이다. 이 구분만으로 결측의 무작위성을 판단할 수 없다.
+Enter flags for interview, questionnaire return, item eligibility and response. Nonreturn gives 3. A returned form gives 2 if ineligible, 4 if eligible but unanswered and 5 if answered. No interview or inconsistent input gives 0. These states cannot establish random missingness.
 
 `h08(1, 1, 1, 0) → 4`
 
 ## H09
 
-**복합가구에서 누구를 추가 동거인으로 셀까?**
+**Who counts as an additional resident in a complex household?**
 
-`h09(partner, child, extra)` · 표 1 · 주 b–f
+`h09(partner, child, extra)` · Table 1 · Notes b–f
 
-배우자 P, 본인 자녀 C, 그 밖의 동거인 E(없음 0·어린 집단 1·성인 2·혼합 3) 순이다. 혼합은 98로 보류한다. P와 C가 모두 없으면 E가 1·2여도 한 유형 3으로 합친다. 18세 경계는 본문과 표가 달라 미리 정해야 한다.
+Enter partner P, own children C and other residents E (none 0, younger 1, adult 2, mixed 3). Mixed ages return 98. If neither a partner nor a child lives there, E of 1 or 2 maps to type 3. Specify how to treat age 18 first because the text and table differ.
 
 `P + C > 0, E ≤ 2 → 100P + 10C + E · P = C = E = 0 → 0`
 
@@ -104,21 +104,21 @@
 
 ## H10
 
-**파트너 문항은 언제 평균의 분모에 들어갈까?**
+**When does the partner item enter the denominator?**
 
-`h10(others, answered, linked)` · 방법 · 문항 1–13 · 표 1, 2
+`h10(others, answered, linked)` · Methods · Items 1–13 · Tables 1, 2
 
-다른 유효 문항 수(0–4)에 응답과 상대 연결이 모두 확인될 때만 1을 더한다. 분모 0이면 평균을 낼 수 없다. 결측을 0점으로 채우면 평균이 바뀐다.
+Start with the other valid items (0–4). Add 1 only when both response and partner linkage are confirmed. A zero denominator leaves the mean undefined. Scoring missing items as zero changes the mean.
 
 `h10(2, 1, 0) → 2` · `h10(2, 1, 1) → 3`
 
 ## H11
 
-**지지 기능 수로 조력자 수를 알 수 있을까?**
+**Does the number of support functions identify how many people help?**
 
-`h11(functions, helpers)` · 208–210쪽
+`h11(functions, helpers)` · pp. 208–210
 
-지지 기능 수 F(0–6)와 조력자 수 H를 비교한다. 기능마다 한 명씩 배정하고 중복을 허용하면 아래 조건에서 2, 불가능하면 1, F가 범위를 넘으면 0이다. 배정 조건은 가정이다.
+Compare supported functions F (0–6) and distinct helpers H. Assign one person per function, allowing reuse. The condition below returns 2 if feasible, 1 otherwise and 0 if F exceeds its range. The assignment is hypothetical.
 
 `F = H = 0 ∨ 1 ≤ H ≤ F ≤ 6`
 
@@ -126,21 +126,21 @@
 
 ## H12
 
-**일탈 행동의 종류가 정확히 일곱이면 어떻게 셀까?**
+**How should exactly seven types of delinquent behavior be coded?**
 
-`h12(kinds)` · 264–265쪽 · 표 1
+`h12(kinds)` · pp. 264–265 · Table 1
 
-경험한 유형 수 0–6은 유지하고 8–12는 6으로 묶는다. 원문의 ‘7 초과’로는 7이 정해지지 않아 98로 보류한다. 상단을 묶으면 방문 경험별 유형 수 차이가 가려질 수 있다.
+Keep counts of 0–6 and pool 8–12 at 6. The published condition above seven leaves 7 unresolved, coded 98. Top coding can conceal differences in counts by visit history.
 
 `h12(7) → 98`
 
 ## H13
 
-**상호작용항은 언제 중심화해야 할까?**
+**Does centering before multiplication change the interaction term?**
 
-`h13(x, y, a, b)` · 5–6쪽 · §4.4 · 표 2, 3
+`h13(x, y, a, b)` · pp. 5–6 · §4.4 · Tables 2, 3
 
-두 시점의 방문 지표 x·y, 가상 자존감 점수 a·b(0–10)를 넣는다. 첫 시점에서 곱을 중심화한 값 U와 각 변수를 중심화한 뒤 곱한 값 V를 비교한다. 앞뒤 두 자리에서 각각 25를 빼고 4로 나눈다. 오류는 9999다. 성별 차이 검정은 별개다.
+Enter visit flags x and y for two waves, then synthetic self-esteem scores a and b (0–10). Compare the centered product U at wave one with the product V of centered variables. Decode each two-digit block by subtracting 25 and dividing by 4. Error code 9999. A sex difference needs a separate test.
 
 `4U = 2(xa − yb) · 4V = (x − y)(a − b)`
 
@@ -148,11 +148,11 @@
 
 ## H14
 
-**일·가족 갈등에서 쉼 역량을 거쳐 우울로 가는 경로는 어떻게 읽을까?**
+**How is the path from work–family conflict through capacity for rest to depression encoded?**
 
-`h14(female, reverse)` · 39–42쪽 · 표 2–5
+`h14(female, reverse)` · pp. 39–42 · Tables 2–5
 
-여성 지표 F와 부호 반전 지표 R을 넣는다. 경로계수 곱에 10⁶을 곱해 100000을 더한다. 원문 구간이 0을 포함하는 여성 집단에는 1000000을 더한다. 오류는 9999999다. 부호 반전은 가상이며 303명은 부부 303쌍이 아니다.
+Enter the female indicator F and sign-reversal flag R. Multiply the path product by 10⁶ and add 100000. Add 1000000 for women, whose reported interval includes zero. Error code 9999999. Reversal is hypothetical. The sample comprises 303 people, not 303 couples.
 
 `100000 + 1000000F + (1 − 2R)(423 − 363F) × 135`
 
@@ -160,51 +160,51 @@
 
 ## H15
 
-**한 장소에서 세 가지 활동이 확인되면 누가 가까운 사이일까?**
+**Whose ties can be inferred from three activities at one site?**
 
-`h15(yes, unknown)` · 256–259쪽 · 주 2 · 표 2
+`h15(yes, unknown)` · pp. 256–259 · Note 2 · Table 2
 
-한 장소에서 여섯 종류 중 확인한 수와 미확인 수를 넣는다. 세 종류에 도달하면 2, 미확인을 모두 포함해도 미달이면 1, 나머지는 3이다. 합이 6을 넘으면 0이다. 장소의 활동 수로 개인 간 친밀도를 정할 수 없다.
+Enter the counts of confirmed and unknown activity types among six at one site. At least three confirmed gives 2. Fewer than three even counting all unknowns gives 1. Otherwise return 3. A sum above six gives 0. Site-level counts cannot identify close pairs.
 
 `h15(2, 1) → 3`
 
 ## H16
 
-**26세에 도달하면 보험 가입 여부도 정해질까?**
+**Does turning 26 determine insurance coverage?**
 
-`h16(months, enrolled)` · 4–7쪽 · 표 3, 4
+`h16(months, enrolled)` · pp. 4–7 · Tables 3, 4
 
-월령과 가입 여부를 받는다. 312개월 미만은 1·2, 이상은 3·4이며 짝수가 가입이다. 잘못된 가입 지표는 0이다. 자격 경계와 실제 가입을 분리해야 정신건강 서비스 이용을 분석할 수 있다.
+Enter age in months and coverage. Codes 1 and 2 indicate under 312 months, 3 and 4 at least 312. Even codes mean insured. An invalid flag gives 0. Analyses of mental health service use must distinguish the eligibility threshold from actual coverage.
 
 `h16(312, 0) → 3`
 
 ## H17
 
-**부부관계에서 지지와 요구가 동시에 높을 수 있을까?**
+**Can support and demands both be high in a couple?**
 
-`h17(support, demand)` · 제8장 · 초록
+`h17(support, demand)` · Chapter 8 · Abstract
 
-장 본문을 확인하지 못했다. 초록에 근거해 만든 반례에서 지지와 요구를 낮음 0·높음 1로 입력한다. 지지가 낮으면 4, 지지만 높으면 1, 둘 다 높으면 두 설명이 겹쳐 6이다. 이 부호는 원저자의 분류가 아니다.
+Only the abstract was available. This counterexample codes support and demands as low 0 or high 1. Low support gives 4, high support alone 1 and both high 6, where two descriptions overlap. These are our codes. The chapter's classification remains unverified.
 
 `h17(1, 1) → 6`
 
 ## H18
 
-**혼자 쉬는 사람은 혼자 쉬기를 원하는가?**
+**Do people who rest alone prefer to do so?**
 
-`h18(alone, prefers)` · 61–63쪽 · 표 1, 2
+`h18(alone, prefers)` · pp. 61–63 · Tables 1, 2
 
-주로 혼자 쉬는지, 혼자 쉬기를 선호하는지 입력한다. 미상은 2다. 동반 휴식은 0, 혼자 쉬지만 선호하지 않으면 1, 선호하면 2, 판정 불가는 98이다. 실제 동반자만으로 선호를 알 수 없다.
+Enter usual solitary rest and preference for it, with 2 for unknown. Return 0 for resting with others, 1 for resting alone without preferring it, 2 for doing so by preference and 98 if unresolved. Companionship alone cannot identify preference.
 
 `h18(1, 1) → 2`
 
 ## H19
 
-**쉼 역량을 통한 간접효과의 구간에 0이 들어가는가?**
+**Does the interval for an indirect effect through capacity for rest include zero?**
 
-`h19(lower, upper)` · 36–38, 51–52쪽 · 부표 1
+`h19(lower, upper)` · pp. 36–38, 51–52 · Supplementary table 1
 
-95% 부트스트랩 구간의 하한과 상한을 아래 정수로 바꿔 입력한다. 음수 구간 1, 0 포함 2, 양수 구간 3, 잘못된 구간 0이다. 횡단자료에서 시간 순서는 확인할 수 없다.
+Encode the lower and upper limits of the 95% bootstrap interval as integers below. Return 1 if negative, 2 if it includes zero, 3 if positive and 0 for an invalid interval. Cross-sectional data do not establish temporal order.
 
 `z = 1000x + 1000, −1 ≤ x ≤ 1`
 
@@ -212,25 +212,25 @@
 
 ## H20
 
-**사별 전후 우울의 성차를 어떤 시점과 비교하는가?**
+**Which period anchors the sex difference in depressive symptoms around widowhood?**
 
-`h20(direction, months)` · [`nested`](contrasts/limits/nested.py) · 1022–1030쪽 · 표 2, 3
+`h20(direction, months)` · [`nested`](contrasts/limits/nested.py) · pp. 1022–1030 · Tables 2, 3
 
-혼인 유지 0·사별 전 1·후 2와 사건까지 또는 이후의 개월 수를 받는다. 십의 자리는 방향, 일의 자리는 가까운 구간부터 1–4다. 혼인 유지와 0개월은 0, 사건 월은 98, 모순은 99다.
+Enter continuous marriage 0, before loss 1 or after loss 2, then months from the event. The tens digit gives direction and the units digit the interval from nearest 1 to farthest 4. Continuous marriage with zero months gives 0, the event month 98 and contradictions 99.
 
 `1–12 → 1 · 13–36 → 2 · 37–84 → 3 · ≥85 → 4`
 
 `h20(1, 36) → 12` · `h20(1, 37) → 13` · `h20(2, 84) → 23`
 
-저자는 사별 직전 1년의 시점 계수가 모형 1에서 2로 바뀔 때 변화가 유의하다고 보고했다(0.334 → −0.040, p < 0.05). 인쇄값으로 구한 절대비의 근삿값은 2.106이다. 모형 2→3의 사별 후 3년 초과 두 시점과 7년 초과 여성 상호작용의 변화는 저자 보고상 유의하지 않다. 여성의 7→8 비교에서는 사별 전 3년 초과 7년 이하를 본문에서 제외하면서 괄호에는 p < 0.05를 적었다. 2→3, 5→6, 7→8의 32개 비교는 인쇄식의 제곱근 안이 음수여서 검정값을 재현하지 못했다. 미재계산과 비유의는 구별한다. 남성의 5→6에서는 사별 전 7년 초과만 유의한 변화로 보고했다. 여성의 7→8에서는 사별 전 나머지 시점에 p < 0.001, 사별 후에는 첫 1년에만 p < 0.05를 보고했다.
+The authors report a significant change in the time coefficient for the year before loss from model 1 to 2 (0.334 → −0.040, p < 0.05). The printed values give an approximate absolute ratio of 2.106. For models 2→3 they report no significant changes for the two periods beyond three years after loss or the female interaction beyond seven years. For women in 7→8 the text excludes the period more than three through seven years before loss but gives p < 0.05 in parentheses. In 32 comparisons across 2→3, 5→6 and 7→8, the printed formula gives a negative radicand. We could not reproduce those test statistics. An unavailable test carries no significance judgment. For men in 5→6, the authors report a significant change only more than seven years before loss. For women in 7→8 they report p < 0.001 at the other pre-loss periods and significance after loss only in the first year (p < 0.05).
 
 ## H21
 
-**독거와 인지기능 변화율의 관련을 보려면 누구와 사는지 어떻게 나눌까?**
+**How is living alone coded when studying cognitive decline?**
 
-`h21(partner, extra)` · 97쪽 · 방법 · 표 2
+`h21(partner, extra)` · p. 97 · Methods · Table 2
 
-배우자 P와 그 밖의 동거인 E의 유무를 구분한다. 미상 2가 있으면 98이다. 독거는 0이다. 인지기능의 초기 수준 차이와 시간에 따른 변화율 차이는 서로 다른 추정 대상이다.
+Distinguish a co-resident partner P from other residents E. An unknown flag 2 gives 98. Living alone gives 0. Differences in initial cognitive level and rates of change are separate estimands.
 
 `2P + E`
 
@@ -238,21 +238,21 @@
 
 ## H22
 
-**손자녀의 나이만으로 동거 유형을 구분할 수 있을까?**
+**Is age enough to classify households with grandchildren?**
 
-`h22(child, youngest, oldest)` · 9–10, 14쪽 · 표 2
+`h22(child, youngest, oldest)` · pp. 9–10, 14 · Table 2
 
-손자녀 동거 가구에서 자녀 동거 여부, 손자녀 최저·최고 만 나이를 넣는다. 자녀가 없으면 0, 있으면 모두 18세 미만은 1, 모두 19세 이상은 2다. 18세나 혼합은 98로 보류한다. 나이가 역순이면 99다.
+For households with grandchildren, enter whether a child also resides there, then the youngest and oldest grandchild's ages in completed years. No child present gives 0. With a child, all under 18 gives 1 and all at least 19 gives 2. Age 18 or mixed groups remain unresolved at 98. Reversed ages give 99.
 
 `h22(1, 18, 18) → 98`
 
 ## H23
 
-**동의가 강할수록 쉼 역량 점수도 높아지는가?**
+**Does stronger agreement always raise the capacity-for-rest score?**
 
-`h23(item, choice)` · 90쪽 · 부록 1
+`h23(item, choice)` · p. 90 · Appendix 1
 
-부록 순번(1–19)과 인쇄 응답 c(1–5, 1이 가장 강한 동의)를 넣는다. 아래 여섯 부정 문항은 c, 나머지는 6−c다. 이미 변환된 점수에 다시 적용하면 방향이 달라질 수 있다.
+Enter appendix position (1–19) and printed response c (1–5, strongest agreement 1). Keep c for the six negatively worded items below and use 6−c elsewhere. Applying this to recoded data can reverse the intended direction.
 
 `7, 9, 11, 12, 15, 19`
 
@@ -260,11 +260,11 @@
 
 ## H24
 
-**쉼 역량의 네 차원을 어떻게 합산할까?**
+**How do four dimensions contribute to the overall rest score?**
 
-`h24(autonomy, detachment, anxiety, resources)` · 18–22, 47쪽 · 부록 2
+`h24(autonomy, detachment, anxiety, resources)` · pp. 18–22, 47 · Appendix 2
 
-같은 사람의 19문항 완전 응답에서 자율성 A, 일상과의 분리 D, 불안 X, 자원 접근성 R의 합계를 입력한다. 반환된 분자를 19로 나눈다. 합계만으로 동일인 여부나 결측을 검증할 수 없다.
+Supply item sums for autonomy A, detachment D, anxiety X and access to resources R from one person's 19 complete responses. Divide the returned numerator by 19. Sums alone cannot verify identity or completeness.
 
 `A + D + (18 − X) + R · 8 ≤ A ≤ 40 · 3 ≤ D, X ≤ 15 · 5 ≤ R ≤ 25`
 
@@ -272,101 +272,101 @@
 
 ## H25
 
-**기능 제한 집단의 보험 추정치는 모형에 따라 얼마나 달라질까?**
+**How sensitive are insurance estimates for people with functional limitations to model choice?**
 
-`h25(linear, quadratic, cubic, quartic, local_fit)` · 142쪽 · 표 8
+`h25(linear, quadratic, cubic, quartic, local_fit)` · p. 142 · Table 8
 
-선형·이차·삼차·사차·국소선형 추정치를 각각 10000배 한 정수로 입력한다. 같은 단위로 최댓값과 최솟값의 차이를 반환한다. 0도 추정치다. 이 범위는 신뢰구간이 아니다.
+Enter linear, quadratic, cubic, quartic and local linear estimates scaled by 10000. The result is the maximum minus the minimum in the same units. Zero is an estimate. This range has no confidence level attached.
 
 `h25(79, 450, 1090, 1252, 932) → 1173`
 
 ## H26
 
-**은퇴 후 지표가 높아지면 건강이 나아진 것일까?**
+**Does a higher score after retirement imply better health?**
 
-`h26(measure, sign_code)` · 12, 21–22쪽 · 표 5
+`h26(measure, sign_code)` · pp. 12, 21–22 · Table 5
 
-운동 0·우울 1·주관적 건강 2와 불변 0·증가 1·감소 2를 받는다. 불변 0·유리 1·불리 2를 반환한다. 운동과 달리 두 건강 척도는 상승이 불리하다. 방향만 비교한다.
+Enter exercise 0, depression 1 or self-rated health 2, followed by unchanged 0, increase 1 or decrease 2. Return unchanged 0, favorable 1 or unfavorable 2. Higher exercise is favorable. Higher scores on both health scales are unfavorable. Compare direction only.
 
 `h26(1, 1) → 2`
 
 ## H27
 
-**친족과 동거인의 범위는 어디서 갈라질까?**
+**When do kinship and household membership diverge?**
 
-`h27(kin, home)` · 208–213쪽
+`h27(kin, home)` · pp. 208–213
 
-친족 여부와 동거 여부를 넣는다. 따로 살면 1, 비친족이면 2를 더한다. 3이면 두 경계 밖이다. 서평을 바탕으로 만든 구분이며 가족의 실제 지원을 측정하지 않는다.
+Enter kinship and co-residence. Add 1 for separate residences and 2 for nonkin. Code 3 places the person outside both boundaries. This distinction is motivated by a book review. It does not measure actual family support.
 
 `h27(0, 1) → 2`
 
 ## H28
 
-**어떤 일상 접촉을 사회적 연결로 셀까?**
+**Which everyday contacts count toward social connectedness?**
 
-`h28(kin, home, business)` · 388쪽 · 그림 XII-19 · 주 2
+`h28(kin, home, business)` · p. 388 · Figure XII-19 · Note 2
 
-친족 여부, 동거 여부, 업무상 접촉만인지 입력한다. 뒤 두 지표의 미상은 2다. 비동거 친족은 1, 업무 외에도 만나는 비친족은 2, 제외는 0이다. 해당 분류에 필요한 정보가 없으면 99다. 접촉 여부와 고립감은 다를 수 있다.
+Enter kinship, co-residence and contact exclusively for work. The last two flags allow unknown 2. Return 1 for nonresident kin, 2 for nonkin with contact beyond work, 0 for exclusion or 99 if required information is missing. Contact and perceived isolation can diverge.
 
 `h28(0, 2, 1) → 0`
 
 ## H29
 
-**쉬었다는 보고와 쉴 수 있는 여건이 다르면 어떻게 나눌까?**
+**How does reported rest relate to the ability to rest?**
 
-`h29(enough, barrier, first, second)` · 240–241쪽 · 그림 VII-26 · 표 VII-2
+`h29(enough, barrier, first, second)` · pp. 240–241 · Figure VII-26 · Table VII-2
 
-충분히 쉼과 방해 경험은 0·1, 자율성과 자원 문항은 1–5이며 두 문항의 미응답만 0이다. 범위 오류 99를 먼저 거른다. 충분히 쉬었다면 1이다. 그렇지 않고 방해가 있으며 두 문항이 유효하면 4–5인 문항 수에 2를 더한다. 부족 2, 경계 3, 위험 4다. 판정 불가는 0이다.
+Sufficient rest and interference take 0 or 1. Autonomy and resources use 1–5, with 0 for missing items only. Reject out-of-range values first with 99. Sufficient rest gives 1. Otherwise, if interference is reported and both items are valid, add 2 to the number scored 4–5. Codes are insufficient 2, borderline 3 and at risk 4. Unclassified cases give 0.
 
 `h29(1, 0, 0, 3) → 1` · `h29(1, 0, 6, 3) → 99` · `h29(0, 1, 0, 3) → 0`
 
-충분히 쉬었다고 응답하고 방해 지표가 미상이라면 분류 순서를 따르는 [`printed`](contrasts/trends/contrasts.py)는 잘 쉼, 두 지표를 요구하는 입력 검사 [`diagnose`](portable/validation.py)는 결측으로 처리한다. 미상을 0으로 바꿔 공통 함수에 넣지 않는다.
+When sufficient rest is reported but interference is unknown, [`printed`](contrasts/trends/contrasts.py) follows the classification order and returns rested. The input check [`diagnose`](portable/validation.py) requires both flags and records a missing value. Do not substitute 0 for an unknown flag when calling the shared function.
 
 ## H30
 
-**의논 상대 중 가구 밖에 있는 사람은 몇 명일까?**
+**How many confidants live outside the household?**
 
-`h30(complete, named, home, shared)` · 69쪽 · 주 5 · 95, 110쪽
+`h30(complete, named, home, shared)` · p. 69 · Note 5 · pp. 95, 110
 
-관측 완결 여부, 지명 수(최대 5명), 동거인 수, 양쪽 공통 인원 순이다. 지명 수에서 공통 인원만 뺀다. 불완전한 명단이나 불가능한 겹침은 99다. 지명 상한 밖의 관계는 알 수 없다.
+Enter completeness, nominations (at most 5 people), co-resident count and overlap. Subtract only the overlap from nominations. Incomplete lists or impossible overlap give 99. Ties beyond the nomination cap remain unobserved.
 
 `h30(1, 4, 3, 2) → 2`
 
 ## H31
 
-**자율성과 자원이 모두 부족한 경우를 어떻게 가릴까?**
+**When do both autonomy and resources fall short?**
 
-`h31(autonomy, means)` · 133, 228–229쪽
+`h31(autonomy, means)` · pp. 133, 228–229
 
-자율성과 수단 접근성의 응답 번호(1–5)를 넣는다. 둘 다 4 이상이면 위험 2, 그 밖은 1이다. 5 초과는 오류 0, 미응답 0이 있으면 미정 3이다. H29와 분류 조건이 달라 인원수만으로 동일인을 연결할 수 없다.
+Enter printed responses for autonomy and access to means (1–5). Both at least 4 gives risk code 2, otherwise 1. Above 5 gives error 0. A missing item 0 gives unresolved 3. H29 uses different criteria. Counts cannot establish individual overlap.
 
 `h31(4, 4) → 2` · `h31(4, 3) → 1`
 
 ## H32
 
-**노화 연구에서 어떤 연결망 지표를 사용했는가?**
+**Which network measures does the chapter on aging use?**
 
-341–366쪽
+pp. 341–366
 
-서지와 수록 쪽수만 확인했다. 장 본문을 확인하지 못해 지표, 입력, 출력과 구현을 모두 보류한다.
+Only the bibliographic record and page range are available. Without the chapter text, the measures, inputs, outputs and implementation remain open.
 
 ## H33
 
-**동반자가 같으면 쉼의 의미도 같을까?**
+**Does the same companion imply the same meaning of rest?**
 
-`h33(companion, present, missing)` · 제2장 · 그림 2-1, 2-2
+`h33(companion, present, missing)` · Chapter 2 · Figures 2-1, 2-2
 
-주된 동반자 코드(1–6), 확인된 차원 수 P, 미확인 수 M을 넣는다. 여가·친밀한 소통·사회참여가 겹칠 수 있다. 십의 자리는 최소 P, 일의 자리는 최대 P+M이다. 합은 3 이하다. 동반자만으로 차원을 정하지 않는다.
+Enter main companion code (1–6), confirmed dimensions P and unknown dimensions M. Leisure, intimate communication and social participation may overlap. Tens give the minimum P and units the maximum P+M, at most 3. Companion identity alone cannot determine the dimensions.
 
 `h33(1, 2, 1) → 23`
 
 ## H34
 
-**가구원이 늘면 관계 구성도 달라질까?**
+**Does a larger household imply a different mix of relationships?**
 
-`h34(partner, child, other)` · 방법 · 표 10.2 · 부표 A10.2
+`h34(partner, child, other)` · Methods · Table 10.2 · Supplementary table A10.2
 
-파트너 P, 본인 자녀 C, 기타 동거인 O의 유무를 입력한다. 파트너가 있으면 1, 없으면 5에서 출발해 C와 2O를 더한다. 지표 오류는 0이다. 같은 유형 안에서도 인원이나 소득은 달라질 수 있다.
+Enter presence of a partner P, own children C and other residents O. Start at 1 with a partner or 5 without, then add C and twice O. Invalid flags give 0. Household size or income can vary within a type.
 
 `5 − 4P + C + 2O`
 
@@ -374,9 +374,9 @@
 
 ---
 
-[08 · 기여 기록](../../RESEARCH.md#ko-08)
+[08 · Contributions](../../RESEARCH.md#en-08)
 
-- 작성·번역 · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- 공개 전 연구 검토 · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- Writing and translation · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- Prepublication research review · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
-이번 번역은 아직 독립 감수를 받지 않았다.
+These translations await independent review.

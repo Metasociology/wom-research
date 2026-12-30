@@ -1,12 +1,12 @@
 # Measuring social capital and social networks
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Research on social networks](../../README.en.md)
+[← Research on social networks](../../README.md)
 
 If two contacts tell you about the same job opening, you have two sources and one opening. The answer depends on what you count. These questions draw on selected passages. We distinguish published figures from our hypothetical examples. Connections between works are our comparisons unless otherwise indicated.
 
-[Core propositions and counterexamples](../core/README.en.md) · F02, F08, F20, R08
+[Core propositions and counterexamples](../core/README.md) · F02, F08, F20, R08
 
 <a name="f02"></a>
 
@@ -136,7 +136,7 @@ Selden & Goodie (2018) · *Review of the effects of Five Factor Model personalit
 
 Initiating ties and being chosen may reflect different tendencies. Table 2 and p. 8 link extraversion positively with receiving leadership nominations and report no clear association with giving them. The summary on p. 10 reverses the direction. These measures also differ from personal network size in [R03](../../CATALOGUE.md#r03).
 
-**Reversing direction as a diagnostic.** We applied one summary to both leadership types and grouped nonsignificance with lack of evidence for an increase. Table 2 of the proof (p. 6) shows a nonsignificant association between openness and outgoing task leader nominations (out-degree, `8T` under `ns`, p. 7, note c). On p. 14 the review describes a positive association with incoming task leader nominations. Reversing direction brings 6 of 7 entries into agreement and leaves this 1 in conflict. In the abstract of their original study [R23](../../CATALOGUE.md#r23), Emery, Calvard and Pierce (2013) report more nominations received for both relationship-oriented and task-oriented leadership with higher extraversion and also with higher openness. This supports the incoming direction. Lower openness was also associated with sending fewer relationship-oriented nominations. The [direction check](../bridges/README.en.md#r23) leaves outgoing nominations for extraversion and outgoing task nominations for openness unresolved. We checked the abstract of [R27](../../CATALOGUE.md#r27). Neither study’s coefficient tables nor the review’s issue version were available for comparison.
+**Reversing direction as a diagnostic.** We applied one summary to both leadership types and grouped nonsignificance with lack of evidence for an increase. Table 2 of the proof (p. 6) shows a nonsignificant association between openness and outgoing task leader nominations (out-degree, `8T` under `ns`, p. 7, note c). On p. 14 the review describes a positive association with incoming task leader nominations. Reversing direction brings 6 of 7 entries into agreement and leaves this 1 in conflict. In the abstract of their original study [R23](../../CATALOGUE.md#r23), Emery, Calvard and Pierce (2013) report more nominations received for both relationship-oriented and task-oriented leadership with higher extraversion and also with higher openness. This supports the incoming direction. Lower openness was also associated with sending fewer relationship-oriented nominations. The [direction check](../bridges/README.md#r23) leaves outgoing nominations for extraversion and outgoing task nominations for openness unresolved. We checked the abstract of [R27](../../CATALOGUE.md#r27). Neither study’s coefficient tables nor the review’s issue version were available for comparison.
 
 <a name="r03"></a>
 

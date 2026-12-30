@@ -1,8 +1,8 @@
 # Brokerage, mobility and health
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Measurement and inference in social networks](../../README.en.md)
+[← Measurement and inference in social networks](../../README.md)
 
 Who is connected, and what actually passes between them? The first paragraph of each section describes the authors’ evidence and interpretation on the pages indicated. The next gives our calculation or a hypothetical case. Unless otherwise indicated, the comparisons with other studies are ours.
 

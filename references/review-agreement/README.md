@@ -1,41 +1,41 @@
-# 서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?
+# Do reviewers agree less when the bibliometric rating is inconclusive?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-비교 대상을 먼저 정해야 한다. 두 번째 평가에서 보류 집단의 심사자 간 일치도가 더 높은 분야는 확정 집단과 비교하면 10개 중 6개, 분야 전체와 비교하면 5개다.
+The answer depends on the reference group. In the second exercise, reviewer agreement in the inconclusive group was higher in six of ten areas when compared with the definite group and in five when compared with the whole area.
 
-**AM01.3** · [15](../../RESEARCH.md#ko-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**AM01.3** · [15](../../RESEARCH.md#en-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## AM-N · 두 평가의 표본과 결측
+## AM-N · Samples and missing assessments
 
 Alberto Baccini, Lucio Barabesi & Giuseppe De Nicolao (2020-11-18). [On the agreement between bibliometrics and peer review: Evidence from the Italian research assessment exercises](https://doi.org/10.1371/journal.pone.0242520). *PLOS ONE* 15(11), e0242520. § 1 ¶ 4, §§ 3–6. AM-K · § 5 ¶¶ 11–12 (3)–(4), ¶¶ 5, 8 (1)–(2).
 
-같은 논문에 서지계량 평가와 동료심사를 적용하고 두 심사자의 평가도 보고한 연구를 골랐다. 이탈리아 연구평가에 제출된 학술지 논문에서 분야별로 층화해 뽑았다. EXP1은 2004–2010년, EXP2는 2011–2014년 성과를 대상으로 한다. 각 논문의 인용이 누적된 기간은 이 연도만으로 알 수 없다.
+We chose a study that applied bibliometrics and peer review to the same papers and also reported agreement between two reviewers. It used stratified samples by research area of journal articles submitted to the Italian research assessment exercises. EXP1 covers outputs from 2004–2010 and EXP2 from 2011–2014. These years alone do not tell us how long citations accumulated for each paper.
 
-표 1의 첫 표본은 9,199편이다. 표 2의 두 번째 표본은 분야별로 더하면 7,559편, 기재된 총계는 7,667편이다. 차이 108편의 원인은 미상이다. 별도로 심사 결과가 빠진 논문은 503편이다. 게재 시기뿐 아니라 평가 등급 수, 실험 참여 인지 여부, 결측이 달라져 두 평가의 차이를 시간 효과로 볼 수 없다.
+The first sample in Table 1 contains 9,199 papers. In Table 2, the second sample sums to 7,559 across areas but the printed total is 7,667. The reason for the difference of 108 is unknown. Separately, 503 papers lack a peer assessment. Period, grade scale, awareness of the experiment and missingness changed together, so we cannot attribute the difference between exercises to time alone.
 
-## AM-R · 두 심사자의 일치도
+## AM-R · Agreement between two reviewers
 
-인용과 학술지 지표로 등급을 확정한 집단을 DBR, 판정을 보류한 집단을 IR, 그 분야 전체를 ALL로 쓴다. 분야 13은 학술지 분류만 써서 IR이 없으므로 두 비교에서 제외했다. 심사자는 가능한 경우 서지계량 정보도 받았다. 두 심사자의 개별 평정과 그 뒤 결정한 최종 심사 등급을 구분한다.
+DBR denotes papers with definite ratings based on citations and journal indicators, IR those with inconclusive ratings and ALL the whole area. Area 13 relied on journal classification alone and has no IR, so we omit it from both comparisons. Reviewers also received bibliometric information when available. The individual reviewers’ grades are distinct from the final peer grade assigned later.
 
-표 5·6에서 두 심사자의 등급이 모두 있는 경우의 가중 카파 κ₁ 점추정치를 비교한다. 각 칸은 IR 쪽이 더 높은 분야 수를 비교 가능한 분야 수로 나눈 값이다. 한 분야를 한 번씩 센다. 어느 열도 심사와 서지계량 두 방법 간의 일치도를 나타내지 않는다.
+We compare point estimates of weighted kappa κ₁ for the two reviewers where both grades are available in Tables 5–6. Each cell counts areas with a higher IR estimate over eligible areas, with each area counted once. Neither column measures agreement between the two evaluation methods.
 
-|평가|IR > DBR|IR > ALL|
+|Exercise|IR > DBR|IR > ALL|
 |---|---:|---:|
 |EXP1|2/9|2/9|
 |EXP2|6/10|5/10|
 
-EXP2 분야 2에서 DBR 19.50 < IR 20.29 < ALL 21.13이다. 값은 κ₁의 100배이며 같은 등급의 비율이 아니다. 두 비교에서 이 한 분야만 판정이 달라진다. 유의성이나 판정 보류의 인과효과는 검정하지 않았다.
+In EXP2 area 2, DBR 19.50 < IR 20.29 < ALL 21.13. The numbers are 100 times κ₁, distinct from percentages of identical grades. Only this area changes classification between the two comparisons. We test neither statistical significance nor a causal effect of an inconclusive rating.
 
-## AM-K · 빠진 등급을 모르면 생기는 차이
+## AM-K · What missing grades leave open
 
-이제 서지계량 등급과 최종 심사 등급을 비교한다. 두 등급이 모두 있는 논문에서 관측 일치를 o, 양쪽 주변분포를 독립으로 결합한 기대 일치를 e라 하면 κ=(o−e)/(1−e)다. e=1이거나 함께 관측한 사례가 없으면 정의되지 않는다. 원전의 등급 간 부분 일치 가중치와 표집 가중치 대신 가상 예에서는 두 등급, 정확히 같은 등급에만 1점, 논문별 동일 가중치를 썼다.
+We now compare the bibliometric and final peer grades. Among papers with both grades, let o denote observed agreement and e expected agreement under independent pairing of the margins. Then κ=(o−e)/(1−e), undefined if e=1 or there are no complete cases. We simplify the original partial agreement and sampling weights for a synthetic example with two grades, unit credit for an exact match only and equal paper weights.
 
-행은 서지계량 두 등급, 열은 최종 심사 두 등급과 결측이다. 두 행을 (3,1,0)과 (1,3,2)로 둔다. 완전한 8편 중 6편이 일치해 κ=1/2이다. 결측 2편 중 첫 등급을 받는 편수가 0, 1, 2라면 전체 10편의 κ는 각각 7/12, 2/5, 3/13이다. 결측을 채운 뒤 값이 커질 수도 작아질 수도 있다. 실제로 빠진 등급을 추정한 결과는 아니다.
+Rows denote bibliometric grades. Columns denote the two final peer grades followed by missing. With rows (3,1,0) and (1,3,2), six of eight complete cases agree and κ=1/2. Assign the first peer grade to zero, one or two of the missing cases. For all ten papers κ becomes 7/12, 2/5 or 3/13 respectively. Completion can raise or lower the result. These examples do not estimate the actual missing grades.
 
-## 재현과 검토
+## Reproduction and review
 
-이 폴더에서 Python 3.12와 Node.js 24 기본 기능으로 실행한다. Python은 정수와 분수로, JavaScript는 가상 등급의 모든 짝과 결측 배치를 세어 검산한다. 음수·소수 빈도 및 잘못된 표 모양은 Python에서 거부한다.
+Run in this directory with standard Python 3.12 and Node.js 24. Python uses integers and fractions. JavaScript enumerates grade pairings and assignments of missing grades. Python rejects negative or fractional counts and malformed table shapes.
 
 ```sh
 python -B check.py
@@ -51,6 +51,6 @@ AM-N AM-R AM-K OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-색인은 id, 원전 위치, 조건, 단위, 출력 순서(expected), 미상(unknown)을 연결한다. inputs는 표 2의 표본·결측 쌍과 총계, 비교 가능한 분야별 두 차이(IR−DBR, IR−ALL)를 κ의 1/10000 단위로 기록한다. 스키마는 판본·구조·지정 수치를 검사한다. 발행 논문은 CC BY 4.0이다. [논문이 밝힌 자료](https://doi.org/10.5281/zenodo.3727460)와 원래 추정 절차는 검증하지 않았다. 저장소 이용 조건은 자체 해설과 코드에 적용한다. 유료 서비스는 필요 없다.
+The index links each id to source locations, conditions, units, ordered outputs (expected) and gaps (unknown). The inputs field contains Table 2 sample and missing counts by area, the printed sample total and two gaps per eligible area (IR−DBR, IR−ALL) in units of 1/10000 of κ. The schema checks the version, structure and specified values. The article is under CC BY 4.0. We did not verify the [cited data](https://doi.org/10.5281/zenodo.3727460) or replicate the original estimation. Repository terms cover our commentary and code. No paid services are needed.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 예, 구현, 다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex가 AM01.1과 AM01.A05.1을 대조했다. Anthropic Claude Code `claude-opus-5-6` (high)는 선행 분석을 검토했다. AM01.3는 두 비교 기준과 가상 결측 예를 구분한다. 이번 별도 Codex 검토 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, designed examples, implemented calculations, wrote five texts and ran self-checks. A separate Codex reviewer with the same settings checked AM01.1 and AM01.A05.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. AM01.3 separates the two reference groups from the synthetic missing-grade example. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.

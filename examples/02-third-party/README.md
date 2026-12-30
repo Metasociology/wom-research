@@ -1,59 +1,53 @@
-# 제3자의 조정 시도와 매개중심성
+# Reported attempts to mediate and betweenness centrality
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-A, B, C는 서로 아는 사이다. 이 세 사람의 관계망에서 C의 매개중심성은 0이다. A와 B가 갈등을 겪었을 때 C가 두 사람이 스스로 합의에 이르도록 도우려 했다는 보고가 있다. 실제로 합의에 이르렀는지는 알 수 없다.
+A, B and C all know one another. In this three-person network, C’s betweenness centrality is zero. When a dispute arose between A and B, C reportedly tried to help them reach an agreement on their own. Whether they reached an agreement is unknown.
 
-이 사례는 가상입니다. 우리가 확인할 질문은 ‘관계망에서 계산한 점수만으로 조정 시도에 관한 보고를 항상 맞힐 수 있을까?’입니다. 실제로 조정이 얼마나 자주 일어나는지, 성공했는지는 이 실험으로 알 수 없습니다.
+This is a constructed example. We test one proposed rule for interpreting a number. We have no observations about the prevalence or success of mediation.
 
-## 짐멜이 쓴 내용과 우리가 덧붙인 가정
+## What Simmel wrote
 
-[짐멜의 1902년 논문 제2부](https://doi.org/10.1086/211128)에서 관련 대목 세 곳을 살펴봤습니다.
+In [Simmel’s 1902 article, part II](https://doi.org/10.1086/211128), a third party may strengthen an existing relationship (pp. 166–167). A nonpartisan may facilitate agreement while leaving the decision to the parties (pp. 167–169, 172–173). Even the way someone listens can matter (p. 170). A third party empowered to decide occupies a different role, though actual cases can blur this distinction.
 
-| 인쇄본 쪽수 | 원문에서 확인한 논점 |
-| --- | --- |
-| 166–167 | 제3자가 등장하면서 이미 있던 두 사람의 관계가 더 돈독해질 수도 있습니다. |
-| 167–169, 172–173 | 조정자는 두 당사자가 스스로 합의하도록 돕습니다. 판정을 맡은 제3자에게는 결정할 권한이 있습니다. 실제 생활에서는 두 역할이 섞이기도 합니다. |
-| 170 | 말을 하지 않아도 듣는 태도나 몸짓으로 갈등 당사자에게 영향을 줄 수 있습니다. |
+The journal confirms the bibliographic details. We read the passages in the [Brock University transcription](https://brocku.ca/MeadProject/Simmel/Simmel_1902b.html) and did not collate it with an original page scan. These passages give no shortest-path formula. **The proposed equivalence below is ours.**
 
-서지사항은 학술지에서, 본문은 쪽수가 표시된 [브록대학교 학술 전사본](https://brocku.ca/MeadProject/Simmel/Simmel_1902b.html)에서 확인했습니다. 초판 지면 이미지와 글자 단위로 대조하지는 못했습니다. 이 대목에 최단경로 공식은 없습니다. 아래에서 검사하는 규칙은 우리가 세운 비교용 가설입니다.
+## A position and a report
 
-## 서로 다른 두 가지를 기록합니다
+We deliberately keep two records separate.
 
-1. **다툼 전 30일 동안의 관계**를 그립니다. 서로 알고 지낸 두 사람을 선으로 잇습니다. 세 쌍의 관계를 모두 관측했다고 가정합니다. 선에는 방향이 없고 길이는 모두 1입니다. 세 사람 바깥의 관계는 고려하지 않습니다.
-2. **다툼이 일어난 뒤의 행동에 관한 보고**를 따로 기록합니다. C가 두 사람의 합의를 도우려 했다는 보고는 `yes`, 시도하지 않았다는 명시적 보고는 `no`, 확인할 수 없으면 `unknown`입니다. 보고 자체가 틀릴 수도 있습니다.
+1. **Before the dispute.** For the preceding 30 days, a line means two people knew each other. All three pairs are observed. Lines are undirected and have length one. This is a closed network of three people.
+2. **During the dispute.** A separate report says C tried to help A and B reach their own agreement (`yes`), explicitly says C did not (`no`), or leaves the matter unresolved (`unknown`). Reports can be wrong. A missing report stays unknown.
 
-매개중심성은 다른 사람들을 잇는 가장 짧은 경로에 특정 사람이 얼마나 자주 끼는지 나타냅니다. 여기서 C의 점수를 구할 때 남는 쌍은 A와 B뿐입니다. A에서 B까지 가는 최단경로 중 C를 지나는 경로의 비율을 계산합니다. 양 끝점은 빼고, 연결되지 않은 쌍의 기여는 0으로 둡니다. 점수를 별도로 정규화하지 않습니다.
+C’s score is the fraction of shortest paths from A to B that pass through C. We exclude endpoints, use the unnormalized score and assign zero to a disconnected pair. In a three-person network, A and B form the only pair left when C is excluded as an endpoint.
 
-| 다툼 전 서로 알던 쌍 | C의 조정 시도에 관한 보고 | C의 점수 | ‘점수가 양수일 때, 그리고 그때만 시도했다고 보고된다’는 규칙 |
+| Prior ties | Report about C | C’s score | Does “positive score if and only if yes” hold? |
 | --- | --- | ---: | --- |
-| AB, AC, BC | 시도함 | 0 | 깨집니다. 양수일 필요가 없습니다. |
-| AC, BC | 시도하지 않음 | 1 | 깨집니다. 양수만으로는 충분하지 않습니다. |
-| AB, AC, BC | 시도하지 않음 | 0 | 이 경우에는 맞습니다. |
-| AC, BC | 미확인 | 1 | 판단을 보류합니다. |
+| AB, AC, BC | Yes | 0 | No. A positive score is unnecessary. |
+| AC, BC | No | 1 | No. A positive score is insufficient. |
+| AB, AC, BC | No | 0 | Yes, for this case. |
+| AC, BC | Unknown | 1 | Cannot decide. |
 
-**첫째 줄과 셋째 줄이 핵심입니다.** 두 줄의 관계망은 완전히 같습니다. 관계망만 입력받아 언제나 같은 답을 내는 규칙은 서로 다른 두 보고를 동시에 맞힐 수 없습니다. 이 결론은 한 관계망에서 두 보고를 모두 허용했다는 가정에서 나옵니다. 특정 집단에서 매개중심성이 조정 행동을 얼마나 잘 예측하는지는 따로 조사해야 합니다.
+**Why the distinction matters.** The first and third rows have identical networks. Any rule that sees only that network must return the same answer for both. It cannot always recover opposite reports. This conclusion depends on allowing both reports for one network. It says nothing about how well a score predicts behavior in a particular population.
 
-조건을 더 좁혀도 결론은 같습니다. C가 A와 B를 모두 아는 경우만 남기고 미확인 보고는 뺍니다. AB가 있거나 없는 두 관계망에서 각각 “시도함”과 “시도하지 않음”을 허용합니다. 관계망마다 한 가지 답을 정하는 방법은 2 × 2 = 4가지입니다. 네 규칙을 모두 검사해도 각각 네 사례 중 두 사례에서는 틀립니다. 이 계산은 두 보고를 모두 허용했을 때, 관계망만으로 답을 하나로 정할 수 없음을 보여 줍니다.
+Restrict the comparison to C knowing both parties and exclude unknown reports. Two networks remain, with AB present or absent. Allow both yes and no on each. There are 2 × 2 = 4 ways to assign a fixed binary answer to the two networks. We checked every one. Each misses two of the four cases. The conclusion still depends on allowing both reports for each network.
 
-## 선의 길이를 바꾸면 어떻게 될까요?
+## What changes when the lines have lengths?
 
-삼각형과 조정 보고를 그대로 두고, AC와 BC를 거치는 데 각각 비용 1이 든다고 합시다. AB를 직접 지나는 비용을 1, 2, 3으로 바꾸면 C의 점수는 차례로 0, ½, 1이 됩니다. 비용이 2일 때는 두 경로의 길이가 같아서 C를 거치는 경로가 절반입니다. 여기서 비용은 가상의 값입니다. 친밀도를 거리로 바꿔 쓴다면 그 변환을 별도로 정당화해야 합니다.
+Hold the triangle and report fixed. Set AC and BC to one unit each. If AB costs one, two or three units to traverse, C’s score becomes 0, ½ or 1. At two, both paths tie. These are hypothetical costs. Treating friendship strength as distance would require a separate justification.
 
-## 직접 확인하기
+## Reproduce the check
 
-Python과 Node.js, NetworkX가 있는 환경에서 저장소 최상위 폴더를 열고 아래 명령을 실행하세요. SQLite는 Python에 포함된 기능을 씁니다.
+Run this from the repository root with Python, Node.js and NetworkX. Python supplies SQLite.
 
 ```sh
 python examples/02-third-party/check.py
 ```
 
-[Python](triad.py), [JavaScript](triad.mjs), [SQL](triad.sql)이 각각 8가지 관계망과 3가지 보고를 조합한 24건에서 같은 결과를 냈습니다. [NetworkX](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html)는 최단경로와 점수를 계산하고, [검사 코드](check.py)는 별도로 보고와의 일치 여부를 판정합니다.
+[Python](triad.py), [JavaScript](triad.mjs) and [SQL](triad.sql) agree on 8 networks × 3 reports. [NetworkX](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html) supplies the reference paths and scores. Our [runner](check.py) assigns the reference verdicts. Each implementation gives 8 agreements, 8 counterexamples and 8 unresolved cases. Even always predicting “no” gives the same counts by design. These are not estimates of accuracy. Seven additional distance checks cover four distinct weighted networks.
 
-구현마다 일치 8건, 반례 8건, 판단 보류 8건입니다. **모든 사례에서 무조건 ‘시도하지 않았다’고 예측해도 같은 집계가 나옵니다.** 각 관계망에 세 가지 보고를 하나씩 배치했기 때문입니다. 이 숫자를 현실의 정확도로 해석할 수 없습니다. 거리 비교는 네 가지 가중 관계망에 대해 보고 조건을 달리한 7건을 추가로 확인했습니다.
+**Next empirical question.** Among people with the same network position, who was asked to mediate, who tried, and who had authority to decide? Those are three different observations.
 
-**다음 실증 질문**은 같은 위치의 사람들 가운데 누가 조정을 부탁받았고, 누가 실제로 시도했으며, 누구에게 결정권이 있었는지입니다. 세 가지를 각각 관찰해야 합니다.
+[Sources, edition checks and AI contributions](SOURCES.md#en) · [Back to wom](../../README.md)
 
-[문헌·판본 대조와 AI 기여 기록](SOURCES.md#ko) · [wom 첫 화면](../../README.md)
-
-[구현과 검토](../../RESEARCH.md#ko-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · 주 세션과 보조 세션 5개
+[Implementation and review](../../RESEARCH.md#en-02) · OpenAI Codex · `gpt-6.3-astra` · `ultra` · the lead and five supporting sessions

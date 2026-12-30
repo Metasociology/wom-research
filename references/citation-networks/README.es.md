@@ -1,6 +1,12 @@
-# ¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?
+# ¿Podemos saber quién leyó qué artículos a partir de las listas de autores y de referencias?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+Una **red de coautoría** muestra quiénes escribieron artículos juntos. Una **red de acoplamiento bibliográfico** muestra qué artículos citan las mismas fuentes.
+
+En la primera red, cada punto representa a una persona. Unimos a dos personas si han escrito juntas un artículo. En la segunda, cada punto representa un artículo. Unimos dos artículos si tienen al menos una referencia en común.
+
+Dos artículos pueden citar el mismo libro sin que los autores de uno conozcan el trabajo de los del otro. Para saber si alguien tuvo ocasión de leer un artículo, si realmente lo leyó y si estuvo de acuerdo con su contenido, necesitamos pruebas distintas.
 
 El artículo H conserva sus referencias y los mismos cuatro vecinos, pero su centralidad de intermediación pasa de 1/2 a 0. Basta con que los vecinos citen una misma obra. Sus autores podrían no haberse leído entre sí. ¿Qué permiten inferir esos vínculos sobre la lectura o el reconocimiento individual?
 
@@ -62,7 +68,7 @@ En la red de coautoría, los valores de (grado, cercanía, intermediación sin n
 
 ### N4-B
 
-En la red de acoplamiento H tiene 2 vecinos por referencia en ambos casos. R, S y T pueden sustituir su segunda referencia por x por separado. La tabla muestra las cuatro combinaciones de intermediación normalizada y agrupamiento. No se observa la lectura ni la conformidad con lo leído.
+En ambas versiones de la red de acoplamiento bibliográfico, H tiene cuatro vecinos y dos referencias. El cociente es 2. R, S y T pueden sustituir su segunda referencia por x por separado. La tabla muestra las cuatro combinaciones de intermediación normalizada y agrupamiento. No se observa la lectura ni la conformidad con lo leído.
 
 |Sustituciones|Intermediación normalizada|Agrupamiento|Configuraciones|
 |---|---|---|---|

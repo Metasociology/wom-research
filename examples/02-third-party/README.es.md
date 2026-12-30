@@ -1,6 +1,6 @@
 # Intentos de mediación declarados y centralidad de intermediación
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A, B y C se conocen entre sí. En esta red de tres personas, la centralidad de intermediación de C es cero. Según se informó, cuando surgió un conflicto entre A y B, C intentó ayudar a ambas partes a llegar a un acuerdo por sí mismas. Se desconoce si llegaron a un acuerdo.
 

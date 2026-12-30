@@ -1,6 +1,6 @@
 # 社会ネットワークの測定と推論
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 この資料では、観測された紐帯が社会的資源、仲介機会、集団間の接触をどのような条件で捉えられるかを検討する。原著の主張と計算のために追加した仮定を区別する。
 

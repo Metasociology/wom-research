@@ -1,6 +1,6 @@
 # How often did we count the same input?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Several synthetic histories can use the same pairing. Calls can therefore outnumber distinct inputs. Even when two implementations compute the same values, they may accept different inputs. These three checks cover the existing synthetic examples.
 
@@ -14,13 +14,13 @@ The 46 pairings indexed by history, year and target use 30 distinct calculation 
 
 Ties receive midranks. Two inputs coincide when both targets and the ordered triples of early citations, final citations and paper counts coincide. We check that yearly margins hold and cumulative citations never decrease. Integer comparisons then test whether the correlation of centered ranks lies in the rounding interval. Some inputs match both readings. The 72 distinct fixed inputs give 0/72 under either reading. For separate assignments, 34/72 and 36/72 still count attainable comparisons out of 72 each. The 30 inputs do not constitute independent samples. Joint attainment in one history across years remains unverified.
 
-[Citation ranks and source](../citation-ranks/README.en.md) · [histories.json](../citation-ranks/histories.json) · [pairs.json](../citation-ranks/pairs.json)
+[Citation ranks and source](../citation-ranks/README.md) · [histories.json](../citation-ranks/histories.json) · [pairs.json](../citation-ranks/pairs.json)
 
 ## When the health change response is a list or an object
 
 Ages 779 and 780 months bracket the age-65 threshold. After the other checks passed, the earlier Python code raised an exception 63 times each for `[]`, `[1]` and `{}` in the last field. Across 28,224 calls the exception count fell from 189 to 0. The earlier 28,035 returns were unchanged. In the other 189 calls the first four fields followed their existing rules and the fifth was set to unknown. The third and fourth fields can also be unknown if their inputs are not booleans. The grid combines 6×14×7×3×16 options across five arguments. The script reconstructs the previous decision on this grid. We also checked the earlier public code directly. The separate 192 boundary examples, including roster checks, are counted separately.
 
-[Health inputs](../health-networks/README.en.md#input-boundaries) · [H25_cut](../health-networks/rules/c/rules.py)
+[Health inputs](../health-networks/README.md#input-boundaries) · [H25_cut](../health-networks/rules/c/rules.py)
 
 ## Agreement on values and differences in rejection
 
@@ -35,7 +35,7 @@ Both implementations returned matching results in 8,615 calls and rejected 7,434
 |C10|750|12|3|Negative participation threshold 12|
 |C16|750|89|37|Negative contacts 10 and symptom scores 11, loneliness outside 1–4 in 68|
 
-[Theory](../social-capital/studies/claims/theory/README.en.md) · [Networks](../social-capital/studies/claims/networks/README.en.md) · [Health](../social-capital/studies/claims/health/README.en.md) · [Counts for all 24 rules](network_counts.tsv) · [diagnostic.sql](diagnostic.sql)
+[Theory](../social-capital/studies/claims/theory/README.md) · [Networks](../social-capital/studies/claims/networks/README.md) · [Health](../social-capital/studies/claims/health/README.md) · [Counts for all 24 rules](network_counts.tsv) · [diagnostic.sql](diagnostic.sql)
 
 ## Reproduction and evidence
 

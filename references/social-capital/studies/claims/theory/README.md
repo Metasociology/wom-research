@@ -1,139 +1,139 @@
-# 관계와 자원에 관한 명제 10건
+# Ten arguments about ties and resources
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[관련 해설](../../theory/README.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
+[Study notes](../../theory/README.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
-친구 행동에 관한 보고가 달라졌을 때, 친구가 바뀐 것일까? R13의 세 사례에서는 보고된 인원수가 같아도 변화의 경로가 다르다. 각 절의 첫 문장은 문헌에 근거한 논점이다. 계산은 프로젝트가 만든 가상 사례의 조건부 귀결을 검사한다.
+A change in reported behavior need not imply a change of friends. R13 constructs three histories with identical counts. Each opening sentence identifies an argument from the cited work. The code checks conditional implications in synthetic examples designed for this project.
 
 <a name="f06"></a>
 
-## [F06](../../../CATALOGUE.md#f06) · 세대 간 폐쇄
+## [F06](../../../CATALOGUE.md#f06) · Intergenerational closure
 
 [Coleman (1988), S106–S107, S113](../../theory/README.md#f06)
 
-자녀의 친구 관계에 부모 사이의 관계가 더해지면 공동 감독의 여지가 생긴다.
+When the parents of friends are in contact, they may coordinate supervision.
 
-**작동 조건** · `closure(friend_parents, contacts)` · 자녀 한 명당 부모 한 명을 대응시킨다. 자녀들이 친구인 부모 쌍 가운데 서로 접촉하는 쌍을 센다.
+**Model assumptions** · `closure(friend_parents, contacts)` · Assign one parent per child. Among parent pairs linked by a friendship between their children, count pairs who communicate.
 
-**대조와 한계** · 부모 사이의 연락이 한 쌍에서만 관찰돼도 자녀 친구 관계와 겹치는 쌍은 0개일 수도, 1개일 수도 있다. 연락 여부를 조사하지 않았다면 미상이다. 폐쇄가 실제 제재나 학업 지속을 보장하지 않는다.
+**Contrast and limits** · One parental contact can close 0 or 1 eligible dyads. Unobserved contact data leave closure unknown. Closure guarantees neither sanctions nor school retention.
 
 <a name="r05"></a>
 
-## [R05](../../../CATALOGUE.md#r05) · 관계 강도와 지지 유형
+## [R05](../../../CATALOGUE.md#r05) · Tie strength and kinds of support
 
 [Wellman & Wortley (1990), 562, 566–567](../../theory/README.md#r05)
 
-도움의 유형에 따라 의존하는 관계가 달라진다.
+People turn to different ties for different forms of support.
 
-**작동 조건** · `support([[intimate, voluntary, contexts, helps], …])` · 친밀감, 자발성, 9개 맥락 중 3개 이상에서의 접촉 가운데 2개 이상을 충족하면 강한 관계다. 같은 3개 관계에서 도움의 종류만 바꾼다.
+**Model assumptions** · `support([[intimate, voluntary, contexts, helps], …])` · A strong tie meets at least 2 criteria among intimacy, voluntary association and contact in at least 3 of 9 settings. Vary the support type for the same 3 ties.
 
-**대조와 한계** · 정서적 지지를 제공한 비율은 강한 관계 중 1이고, 강한 관계의 비율은 지지를 제공한 관계 중 2/3이다. 금전적 도움은 강한 관계 밖에서만 나온다. 모집단의 비율을 추정하지 않는다.
+**Contrast and limits** · The emotional support rate among strong ties is 1. The strong-tie share among providers is 2/3. Financial support comes only from outside the strong ties. These are illustrative proportions.
 
 <a name="f10"></a>
 
-## [F10](../../../CATALOGUE.md#f10) · 원천과 결과
+## [F10](../../../CATALOGUE.md#f10) · Sources and outcomes
 
 [Portes (1998), 5 n. 2, 6, 19–21](../../theory/README.md#f10)
 
-도움을 받은 결과로 사회적 자본을 정의하고 그 결과를 설명하면 순환 논증에 빠진다.
+Inferring social capital from assistance received and then invoking it to explain that assistance risks circularity.
 
-**작동 조건** · `loan([[id, willing, means], …], received)` · 대출을 원하는 한 사람에게 각 지인의 대여 의사와 전액을 빌려줄 여력을 별도로 기록한다. 공동 대출은 제외한다.
+**Model assumptions** · `loan([[id, willing, means], …], received)` · For one borrower, record each potential lender’s willingness and means to provide the full amount separately. Exclude pooled loans.
 
-**대조와 한계** · 대출을 못 받았다는 결과는 아무도 원하지 않은 경우와 의사와 여력이 서로 다른 사람에게 있는 경우에 모두 나온다. 두 조건을 한 사람이 충족해도 대출이 실현됐는지는 별도 관측이다. 빌려줄 수 있는 사람이 명단에 없는데 대출을 받았다면 `unlisted`로 명단의 누락을 표시한다.
+**Contrast and limits** · No loan may mean that nobody was willing or that willingness and means resided in different people. Even when one lender has both, receipt requires a separate observation. If a loan was received although nobody listed could give it, `unlisted` marks the gap in the list.
 
 <a name="f11"></a>
 
-## [F11](../../../CATALOGUE.md#f11) · 접근과 동원
+## [F11](../../../CATALOGUE.md#f11) · Access and mobilization
 
 [Lin (1999), 471–473, 480](../../theory/README.md#f11)
 
-일반적 관계망에서 접근 가능한 지위와 구직에 실제 동원한 조력자의 지위는 구분된다.
+Reachable positions in a network can differ from the position of the contact mobilized in a job search.
 
-**작동 조건** · `resources([[id, status], …], used)` · 지인의 지위를 가상의 0–100점으로 표시한다. 최고 지위와 실제로 동원한 한 사람의 지위를 비교한다.
+**Model assumptions** · `resources([[id, status], …], used)` · Use a synthetic 0–100 scale. Compare the highest accessible score with the score of one contact actually used.
 
-**대조와 한계** · 접근 가능한 최댓값이 80으로 같아도 지위가 80인 지인 또는 40인 지인에게 도움을 청하거나 누구에게도 의지하지 않을 수 있다. 이 값으로 취업 결과를 결정할 수 없다.
+**Contrast and limits** · With access to a maximum of 80, a job seeker may use a contact scoring 80 or 40, or none. Access does not determine job attainment.
 
 <a name="f12"></a>
 
-## [F12](../../../CATALOGUE.md#f12) · 경로 간 비교와 경로 내 비교
+## [F12](../../../CATALOGUE.md#f12) · Between and within job search channels
 
 [Lin (2001), 92–93](../../theory/README.md#f12)
 
-구직 과정에서 지인을 이용하는지와 어떤 자원을 동원하는지는 서로 다른 질문이다. 이 장의 독립 원문 대조는 보류 중이다.
+Using a personal contact and the resources available through that contact raise distinct questions. Independent source comparison for this chapter is pending.
 
-**작동 조건** · `attainment([[route, status], …])` · 취업자만 대상으로 공식 경로와 지인 경로를 배타적으로 구분한다. 지인 경로를 조력자의 지위에 따라 나눈다.
+**Model assumptions** · `attainment([[route, status], …])` · Restrict the example to employed people using mutually exclusive formal and personal channels. Split the latter by the status of the helper.
 
-**대조와 한계** · 조력자 지위가 높은 집단과 낮은 집단의 평균 차이는 +30점으로 일정해도 구성에 따라 지인 경로와 공식 경로의 차이는 −5점에서 +2.5점으로 바뀐다. 취업 확률이나 인과효과를 추정하지 않는다.
+**Contrast and limits** · The high-minus-low status contrast stays at +30 points. Changing the mix of helpers moves the personal-minus-formal contrast from −5 to +2.5. These are descriptive differences among employed people.
 
 <a name="f17"></a>
 
-## [F17](../../../CATALOGUE.md#f17) · 결속과 교량
+## [F17](../../../CATALOGUE.md#f17) · Bonding and bridging
 
 [Putnam (2000), ch. 1, web ed., 14](../../theory/README.md#f17)
 
-한 모임에서 결속과 교량 기능이 정도를 달리하며 공존할 수 있다.
+The two dimensions can coexist to varying degrees within a group.
 
-**작동 조건** · `dimensions([[same_area, cross_job], …])` · 같은 동네인지, 직군이 다른지를 각 관계에서 기록한다. 두 조건은 프로젝트가 선택한 대리 지표다.
+**Model assumptions** · `dimensions([[same_area, cross_job], …])` · Record shared neighborhood and different occupations for each pair. These are our proxies.
 
-**대조와 한계** · 관계 3개 중 같은 동네 2개, 다른 직군 1개여도 두 조건을 동시에 충족하는 관계는 0개 또는 1개다. 실제 신뢰나 정보 전달은 측정하지 않는다.
+**Contrast and limits** · Among 3 ties, 2 can be local and 1 cross occupations, with either 0 or 1 meeting both conditions. Trust and information flow remain unmeasured.
 
 <a name="r13"></a>
 
-## [R13](../../../CATALOGUE.md#r13) · 세계관과 친구 구성
+## [R13](../../../CATALOGUE.md#r13) · Worldviews and friendship composition
 
 [Vaisey & Lizardo (2010), 1602–1605](../../theory/README.md#r13)
 
-세계관과 맞지 않는 행동을 하는 친구와의 관계가 더 빨리 사라진다는 가설이다.
+The authors hypothesize that friendships at odds with one’s worldview dissolve faster.
 
-**작동 조건** · `change(before, after) · [id, behavior, report]` · 미국 청소년이 최대 5명의 친구에 대해 보고한 행동을 다룬다. 가상 자료에서만 친구 식별자, 실제 행동과 세계관에 부합하는지를 추가한다.
+**Model assumptions** · `change(before, after) · [id, behavior, report]` · US adolescents reported behavior for up to 5 friends. We add synthetic identities, actual behavior and compatibility with a worldview.
 
-**대조와 한계** · 보고된 인원수가 1에서 0으로 줄어도 친구 교체, 행동 변화, 보고 변화가 모두 가능하다. 세계관과의 부합 여부를 바꾸면 같은 보고에서 명단 이탈률 차이의 부호가 뒤집힌다. 명단 이탈로 관계 해체가 확정되지 않는다.
+**Contrast and limits** · A reported count can fall from 1 to 0 through replacement, behavior change or reporting change. Reassigning compatibility can reverse the exit-rate contrast with reports held fixed. Leaving the roster need not mean the friendship ended.
 
 <a name="r07"></a>
 
-## [R07](../../../CATALOGUE.md#r07) · 단기간의 친밀감과 교환
+## [R07](../../../CATALOGUE.md#r07) · Intimacy and exchange in short-lived ties
 
 [Desmond (2012), 1311, 1316–1318, 1328–1329](../../theory/README.md#r07)
 
-밀워키에서 관찰한 관계에서는 짧은 지속 기간과 집중적인 교류가 공존할 수 있었다.
+Brief ties observed in Milwaukee sometimes involved intensive interaction.
 
-**작동 조건** · `exchange(events) · A>B, B>A` · 새로 만난 두 사람의 한 일화에서 친밀감과 함께 보낸 시간이 두드러졌다는 질적 부호, 자원 이전 방향, 약속과 철회, 관찰된 종결을 순서대로 남긴다.
+**Model assumptions** · `exchange(events) · A>B, B>A` · For one episode between new acquaintances, preserve the order of codes for closeness, substantial time together, directed transfers, promises, withdrawals and observed termination.
 
-**대조와 한계** · 약속을 철회하면 반대 방향의 이전으로 세지 않는다. 관찰이 끝났다고 관계가 끝난 것은 아니다. 양방향 이전은 가치의 등가를 뜻하지 않으며 이 부호로 관계의 유형을 자동 판정하지 않는다.
+**Contrast and limits** · A withdrawn promise supplies no reverse transfer. Observation may stop before the tie ends. Flows in both directions need not have equal value, and these codes cannot classify the tie on their own.
 
 <a name="r22"></a>
 
-## [R22](../../../CATALOGUE.md#r22) · 성격, 관계 방향과 지각
+## [R22](../../../CATALOGUE.md#r22) · Personality, direction and perception
 
 [Selden & Goodie (2017 proof), 1–2, 6–8, 17](../../theory/README.md#r22)
 
-성격이 연결망 위치와 관련되는 경로와 구조를 지각하는 방식에 관련되는 경로는 다를 수 있다.
+Personality may relate differently to network position and perception of structure.
 
-**작동 조건** · `perception(ego, nominations, perceived)` · 한 집단의 지명 기록과 개인이 지각한 화살표를 대조한다. 가상의 성격 특성 수준이 높은 A의 지명 수에서 수준이 낮은 B·C의 지명 수 평균을 뺀다.
+**Model assumptions** · `perception(ego, nominations, perceived)` · Compare directed nominations with a perceived graph. Contrast A, assigned a high trait level, with the mean of B and C, assigned low levels.
 
-**대조와 한계** · 화살표를 뒤집으면 집단 간 발신·수신 차이가 (−1, +2)에서 (+2, −1)로 바뀐다. 지각한 화살표는 그대로 둘 수 있다. 지명 기록은 비교 기준이며 성격의 인과효과를 입증하지 않는다.
+**Contrast and limits** · Transposing the arrows moves the outgoing and incoming contrasts from (−1, +2) to (+2, −1). Perceptions can be held fixed. The nomination record is a reference for comparison. No causal effect of personality follows.
 
 <a name="r03"></a>
 
-## [R03](../../../CATALOGUE.md#r03) · 개인 연결망의 구성
+## [R03](../../../CATALOGUE.md#r03) · Composition of personal networks
 
 [Brashears, Brashears & Harder (2020), 367–369, 375](../../theory/README.md#r03)
 
-명단의 다양성은 응답자와 지인의 차이를 재는지, 지인끼리의 차이를 재는지에 따라 달라진다. 06판 검토에서 본문 전체를 원문과 대조했다.
+Diversity depends on whose differences are measured. The review of revision 06 checked the full text.
 
-**작동 조건** · `composition(ego, alters)` · 범주가 X, X, X, Y인 의논 상대를 고정한다. 응답자 기준 비율과 지인 쌍 기준 비율을 구한다. 후자는 비교를 위해 추가한 지표다.
+**Model assumptions** · `composition(ego, alters)` · Hold the discussion partners’ categories fixed at X, X, X, Y. Compare differences from ego with differences within pairs of alters. The second measure is our contrast.
 
-**대조와 한계** · 응답자가 X에서 Y로 바뀌면 다른 범주의 지인 비율은 1/4에서 3/4로 바뀌고 서로 다른 지인 쌍의 비율은 1/2로 같다. 이 결과는 회상 능력이나 전체 연결망의 다양성을 판정하지 않는다.
+**Contrast and limits** · Changing ego from X to Y raises the unlike-ego share from 1/4 to 3/4. The unlike-pair share remains 1/2. Neither recall ability nor diversity in the entire network can be inferred.
 
-## 실행 방법
+## Reproduction
 
-각 행은 문헌 ID, 사례명, 함수 인자, 예상 결과 순이다. 문헌별로 사례 3건과 잘못된 입력 1건을 두 언어로 검사한다. 추가로 R05, F12, R22의 조건을 바꾼 99건을 대조한다. 비율을 구할 때 분모가 0이면 미정이다. 수치의 절대 허용 오차는 10⁻¹²이다.
+Each row contains the reference ID, case name, function arguments and expected result. Both languages check 3 scenarios and 1 invalid input per work, plus 99 perturbations for R05, F12 and R22. A proportion with a zero denominator is undefined. The absolute numerical tolerance is 10⁻¹².
 
 ```sh
 python -B references/social-capital/studies/claims/theory/check.py
 ```
 
-- [06판 구현·해설·번역·자체 검사](../../../../../RESEARCH.md#ko-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- [06판 검토와 07판 구현](../../../../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [07판 독립 검토](../../../../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Implementation, commentary, translation and internal checks for 06](../../../../../RESEARCH.md#en-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Review of 06 and implementation of 07](../../../../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../../../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

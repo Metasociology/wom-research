@@ -1,28 +1,6 @@
-# 관계망과 건강을 해석하는 세 가지 질문
+# Three questions about interpreting networks and health / 관계망과 건강을 해석하는 세 가지 질문
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어
-
-### 1. 나를 도와주는 사람이 부담도 줄 수 있을까?
-
-부모 45명의 관계망 지도와 면담에서 같은 관계에 도움과 부담이 공존했다([N43](CATALOGUE.md#n43) 초록). 미국 흑인 여성 28명의 임신 중 의사소통에 관한 면담에서는 원치 않은 조언이 스트레스로 언급됐다([N44](CATALOGUE.md#n44) 초록). 한 사람을 ‘도움’과 ‘부담’ 중 한쪽에만 넣으면 이런 경험을 놓친다. 두 항목을 따로 기록하고 당사자가 그 상황을 어떻게 설명했는지 함께 남겨 보자.
-
-부정적 건강 영향을 검토한 [N16](CATALOGUE.md#n16) 초록은 Portes의 분류([F10](CATALOGUE.md#f10))를 사용했고 연구 44편을 선별했다고 밝힌다. 이 숫자로 해로운 관계의 비율을 구할 수는 없다. 무엇을 검색했는지도 중요하다. 별도로 [N17](CATALOGUE.md#n17) 본문 §3.1이 살핀 리뷰 20편은 모두 보건 분야 데이터베이스를 검색했고, 사회과학 데이터베이스까지 검색한 리뷰는 11편이었다.
-
-### 2. 연결 점수가 2점이면 지인이 두 명일까?
-
-집단을 잇는 ‘교량형 사회자본’을 연구마다 다르게 측정한다([N15](CATALOGUE.md#n15) 초록). 한국의 결혼이주 여성을 조사한 [N53](CATALOGUE.md#n53) 본문 §2.2는 같은 출신국 사람과의 관계, 한국인과의 관계를 나눠 각각 세 항목을 확인했다. 유형별 점수는 0~3점이다. 가령 2점이면 두 항목에 표시했다는 뜻이다. 몇 명과 연결됐는지는 알 수 없다. §4가 지적하듯 한 시점의 조사로 인과 방향을 정하기도 어렵다.
-
-### 3. 개인에게서 보인 관계가 지역에서도 나타날까?
-
-서울 25개 구의 2,742가구 5,482명을 조사한 연구에서 도움을 받을 수 있다는 인식과 단체 참여는 개인의 더 좋은 주관적 건강과 관련됐다. 구 수준에서는 같은 연관성을 확인하지 못했다([N49](CATALOGUE.md#n49) 초록).
-
-유럽 35개국 연구는 질문을 바꿨다. 타인을 덜 신뢰하는 사람들은 국가 평균 신뢰가 높은 곳에서 자신의 건강을 더 나쁘게 평가했다([N13](CATALOGUE.md#n13) 초록). 개인의 신뢰와 건강 사이의 연관성이 국가 맥락에 따라 달라지는 상호작용이다. 계산할 때 개인의 응답과 국가 평균을 따로 보존하자. 국가의 높은 신뢰가 건강을 해쳤다고 단정할 수는 없다.
-
-[← 목록으로](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
 
 <a name="en"></a>
 
@@ -44,7 +22,29 @@ A Seoul study covered 5,482 people in 2,742 households across 25 districts. Perc
 
 A study across 35 European countries asked a different question. Individuals with low trust reported worse health where national average trust was higher ([N13](CATALOGUE.md#n13), abstract). This interaction means the link between personal trust and health varied by national context. Keep individual responses and national averages separate. The result cannot establish that higher national trust harmed health.
 
-[← Back to the guide](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+[← Back to the guide](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+
+<a name="ko"></a>
+
+## 한국어
+
+### 1. 나를 도와주는 사람이 부담도 줄 수 있을까?
+
+부모 45명의 관계망 지도와 면담에서 같은 관계에 도움과 부담이 공존했다([N43](CATALOGUE.md#n43) 초록). 미국 흑인 여성 28명의 임신 중 의사소통에 관한 면담에서는 원치 않은 조언이 스트레스로 언급됐다([N44](CATALOGUE.md#n44) 초록). 한 사람을 ‘도움’과 ‘부담’ 중 한쪽에만 넣으면 이런 경험을 놓친다. 두 항목을 따로 기록하고 당사자가 그 상황을 어떻게 설명했는지 함께 남겨 보자.
+
+부정적 건강 영향을 검토한 [N16](CATALOGUE.md#n16) 초록은 Portes의 분류([F10](CATALOGUE.md#f10))를 사용했고 연구 44편을 선별했다고 밝힌다. 이 숫자로 해로운 관계의 비율을 구할 수는 없다. 무엇을 검색했는지도 중요하다. 별도로 [N17](CATALOGUE.md#n17) 본문 §3.1이 살핀 리뷰 20편은 모두 보건 분야 데이터베이스를 검색했고, 사회과학 데이터베이스까지 검색한 리뷰는 11편이었다.
+
+### 2. 연결 점수가 2점이면 지인이 두 명일까?
+
+집단을 잇는 ‘교량형 사회자본’을 연구마다 다르게 측정한다([N15](CATALOGUE.md#n15) 초록). 한국의 결혼이주 여성을 조사한 [N53](CATALOGUE.md#n53) 본문 §2.2는 같은 출신국 사람과의 관계, 한국인과의 관계를 나눠 각각 세 항목을 확인했다. 유형별 점수는 0~3점이다. 가령 2점이면 두 항목에 표시했다는 뜻이다. 몇 명과 연결됐는지는 알 수 없다. §4가 지적하듯 한 시점의 조사로 인과 방향을 정하기도 어렵다.
+
+### 3. 개인에게서 보인 관계가 지역에서도 나타날까?
+
+서울 25개 구의 2,742가구 5,482명을 조사한 연구에서 도움을 받을 수 있다는 인식과 단체 참여는 개인의 더 좋은 주관적 건강과 관련됐다. 구 수준에서는 같은 연관성을 확인하지 못했다([N49](CATALOGUE.md#n49) 초록).
+
+유럽 35개국 연구는 질문을 바꿨다. 타인을 덜 신뢰하는 사람들은 국가 평균 신뢰가 높은 곳에서 자신의 건강을 더 나쁘게 평가했다([N13](CATALOGUE.md#n13) 초록). 개인의 신뢰와 건강 사이의 연관성이 국가 맥락에 따라 달라지는 상호작용이다. 계산할 때 개인의 응답과 국가 평균을 따로 보존하자. 국가의 높은 신뢰가 건강을 해쳤다고 단정할 수는 없다.
+
+[← 목록으로](README.ko.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="ja"></a>
 

@@ -1,6 +1,6 @@
 # Medición de las oportunidades de intermediación, el estatus y la movilidad
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Intermediación, movilidad y salud](../../applied/README.es.md)
 

@@ -1,6 +1,6 @@
 # Medición e inferencia en redes sociales
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Esta colección examina en qué condiciones los vínculos observados sirven como indicadores de recursos sociales, oportunidades de intermediación o contactos entre grupos. Se distinguen las afirmaciones de las obras originales de los supuestos añadidos para el cálculo.
 

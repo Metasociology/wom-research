@@ -1,6 +1,6 @@
 # Os pareceristas concordam menos quando a avaliação bibliométrica é inconclusiva?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Depende do grupo de referência. No segundo exercício, a concordância no grupo inconclusivo foi maior em seis de dez áreas na comparação com o grupo de classificação definitiva e em cinco na comparação com toda a área.
 

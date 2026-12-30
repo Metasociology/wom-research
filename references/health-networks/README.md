@@ -1,40 +1,40 @@
-# 사회적 관계와 건강
+# Social relationships and health
 
-**한국어** · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-혼자 산다는 사실로 사회적 고립을 판정할 수 있을까? 동거인, 의논 상대, 도움을 청할 수 있는 사람은 서로 다른 질문으로 측정한다. 이 자료는 각 연구에서 어떤 사람을 세고, 응답이 없을 때 어떤 판단을 유보하는지 비교한다.
+Can living alone establish social isolation? A household roster, a list of discussion partners and a question about whom one can ask for help measure different relationships. This collection compares whom each study counts and which inferences it suspends when an answer is missing.
 
-[연구별 질문과 규칙](STUDIES.md) · [서지 34건](works.tsv) · [인용 대조](citation-map.tsv) · [08](../../RESEARCH.md#ko-08)
+[Questions and rules by study](STUDIES.md) · [34 sources](works.tsv) · [Citation checks](citation-map.tsv) · [08](../../RESEARCH.md#en-08)
 
-34건 중 32건은 본문 또는 해당 지면을 확인했다. H17은 초록만으로 결론을 도출할 때의 반례를 제시한다. H32는 서지만 기록했다. H28·H29·H32에는 별도의 인용 행 집계가 없다. 연구 결과를 재현하려면 원자료와 추정 절차가 추가로 필요하다.
+We checked the text or relevant pages of 32 of 34 works. H17 illustrates a limit of inference from an abstract. H32 is a bibliographic record only. H28, H29 and H32 have no separate citation tally here. Replicating empirical findings would also require the underlying data and estimation procedures.
 
 <a name="input-boundaries"></a>
 
-## 빈 명단과 판정할 수 없는 응답
+## Empty rosters and indeterminate responses
 
-동거인 한 명이 있는 사람이 의논 상대를 한 명도 적지 않았다고 하자. 추가 지명이 없다고 답했다면 가구 밖 의논 상대는 **0명**이다. 이름 자리에 공백만 입력했다면 몇 명인지 알 수 없다. 공백을 한 사람으로 세거나 그 행을 지우면 조사 응답의 뜻이 달라진다.
+Suppose a respondent lives with one other person, lists no discussion partners and reports no further nominations. The count of discussion partners outside the household is **zero**. If a name consists entirely of blank characters, the count is unknown. Counting that entry as one person or dropping it would change what the response means.
 
-| 입력 | 판정 |
+| Input | Decision |
 |---|---|
-| 건강 변화 답변이 배열이나 객체인 경우 | 다른 조건이 유효하면 다섯째 결과만 `null`이다. 779개월은 65세 미만이고 780개월부터 65세 이상이다. |
-| 도움을 주는 사람의 명단에 빈 이름이 있는 경우 | 가족·동거인 명단이 유효하면 한쪽 명단에만 있는 인원은 각각 그대로 세고 지원자 수에 관한 세 값만 미상으로 둔다. |
-| 가족·동거인, 하루 접촉자 또는 의논 상대를 식별할 수 없는 경우 | 해당 규칙의 결과 전체가 `null`이다. |
+| An array or object for the change in health | If the other conditions hold, only the fifth result is `null`. Age 779 months is below 65 years. The threshold is 780 months. |
+| A blank name among support providers | With valid family and household rosters, retain both set differences and leave the three support counts unknown. |
+| An unidentified family member, household member, daily contact or discussion partner | The entire result of that rule is `null`. |
 
-빈 문자열과 [목록의 30개 코드 포인트](rules/input-boundaries.json)로만 이루어진 문자열을 빈 이름으로 판정한다. U+FEFF, U+0085, U+001C가 포함된다. U+200B는 이 목록 밖에 있다. 다른 문자가 섞이면 원래 문자열을 보존한다. 예컨대 `"p"`와 `" p"`는 다르게 센다. 이 처리 방식은 이 비교를 위해 정한 규칙이다. 실제로 같은 사람인지 판별하거나 누락된 응답을 복원할 수는 없다.
+An empty string or a string consisting solely of the [30 listed code points](rules/input-boundaries.json) counts as a blank name. The list includes U+FEFF, U+0085 and U+001C. It excludes U+200B. If any other character occurs, the original string is preserved. For instance, `"p"` and `" p"` count separately. This convention serves the comparison. It cannot establish a person's identity or recover missing responses.
 
-[건강보험과 주관적 건강](STUDIES.md#h25) 127–132쪽과 137쪽 표 5, [가족 연구 서평](STUDIES.md#h27) 208–213쪽, [하루 접촉](STUDIES.md#h28) 388쪽 그림 XII-19 주 2, [가구 밖 관계](STUDIES.md#h30) 69쪽 주 5와 95·110쪽에서 측정 대상을 구분했다. [서지](works.tsv)와 [규칙별 위치](rules/coverage.tsv)를 함께 본다.
+The measures draw on [health insurance and self-rated health](STUDIES.md#h25), pp. 127–132 and Table 5 on p. 137, the [book review on families](STUDIES.md#h27), pp. 208–213, [daily contacts](STUDIES.md#h28), p. 388, Figure XII-19, note 2, and [ties outside the household](STUDIES.md#h30), p. 69, note 5 and pp. 95 and 110. See the [bibliography](works.tsv) and [locations by rule](rules/coverage.tsv).
 
-저장소 루트에서 Python과 Node.js로 실행한다. 기존 87개 규칙의 가상 예 573건과 별도 경계 예 192건을 두 구현에서 확인한다. 경계 예는 빈 문자열과 30개 문자를 각각 여섯 자리에 넣은 186건, 건강 변화 답변 3건, 공백 목록 밖 문자와 문자열 보존 사례 3건이다.
+Run from the repository root with Python and Node.js. Both implementations check 573 existing synthetic cases across 87 rules and 192 separate boundary cases. The latter comprise 186 checks of the empty string and 30 characters in six positions, three health response cases and three cases covering a character outside the list and preservation of identifiers.
 
 ```sh
 python -B references/health-networks/rules/check.py
 ```
 
-각 예는 규칙명, 인자 배열, 기대 결과 순이다. [입력 명세](rules/input-boundaries.schema.json) · [검사 코드](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [변경 근거와 검토 범위](../../RESEARCH.md#ko-input-boundaries)
+Each example gives the rule name, argument array and expected result, in that order. [Input schema](rules/input-boundaries.schema.json) · [Check script](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [Reason for the change and review scope](../../RESEARCH.md#en-input-boundaries)
 
-## [H29](STUDIES.md#h29) · 쉼에 관한 응답이 빠졌을 때
+## [H29](STUDIES.md#h29) · When a response about rest is missing
 
-H29는 충분히 쉬었다는 보고와 쉼을 방해받았다는 보고, 역량 문항 두 개의 응답 번호를 받는다. 역량 문항에는 1부터 5까지의 번호를 쓴다. 0은 미응답이다.
+H29 takes an indicator of sufficient rest, an indicator of interference with rest and two item responses about the capacity to rest. The items use printed response codes 1 through 5. Zero denotes an unanswered item.
 
 ```python
 from runpy import run_path
@@ -45,57 +45,57 @@ assert h29(0, 1, 0, 3) == 0
 assert h29(1, 0, 6, 3) == 99
 ```
 
-첫째는 충분히 쉬었다는 보고로 분류된다. 둘째는 필요한 응답이 없어 판단을 유보한다. 셋째는 범위를 벗어나므로 분류 전에 거부한다. 침해 여부 자체가 미상일 때는 원자료 진단기가 결측을 반환하지만, 논문의 분류 순서에 따르면 첫째처럼 충분히 쉬었다는 보고만으로도 분류할 수 있다.
+The first case is classified from the report of sufficient rest. The second lacks a required response. The third is rejected before classification because a response is out of range. If the interference indicator itself is unknown, the input diagnostic reports missing data, while the published classification can still use a report of sufficient rest.
 
 [`printed`](contrasts/trends/contrasts.py) · [`diagnose`](portable/validation.py)
 
-## [H20](STUDIES.md#h20) · 모형 간 계수의 변화
+## [H20](STUDIES.md#h20) · A change in coefficients across models
 
-사별 전 1년 이내의 계수는 모형 1에서 0.334, 모형 2에서 −0.040이다. 저자는 변화가 유의하다고 보고했다. 두 모형에서 별표가 달라지는 것만으로는 이 결론을 내릴 수 없다. 인쇄된 식으로 40개 비교를 계산하면 32개는 반올림 범위를 고려해도 제곱근 안이 음수다. 여성의 사별 전 3–7년 구간에는 본문의 제외 표현과 괄호 속 유의확률이 엇갈린다.
+For the year immediately preceding spousal loss, the coefficient is 0.334 in model 1 and −0.040 in model 2. The authors report a significant change. A change in the significance markers alone cannot establish this. In 32 of 40 comparisons, the expression under the square root in the printed formula stays negative even after allowing for rounding. For women three to seven years before spousal loss, the exclusion in the prose conflicts with the parenthetical p-value.
 
 [H20-tests.tsv](contrasts/limits/H20-tests.tsv) · [check.py](contrasts/limits/check.py)
 
-## 같은 입력으로 검사하기
+## Run the checks on the same inputs
 
-저장소 최상위에서 Python 3.10 이상과 Node.js 18 이상으로 실행한다. 기본 검사는 Python·JavaScript·SQLite를 실행하고, 별도 도구를 쓰는 일부 검사는 저장된 결과를 대조한다.
+Run these commands from the repository root with Python 3.10 or later and Node.js 18 or later. The default checks run Python, JavaScript and SQLite. Some checks for additional tools compare stored results.
 
 ```sh
 python -B references/health-networks/check.py
 python -B references/health-networks/contrasts/limits/check.py --study H20
 ```
 
-## 프로그램과 검증 범위
+## Programs and scope of verification
 
-- [Python, JavaScript, SQL, R, Julia, Rust, C#, Java](portable/) · 33건에서 하나씩 고른 규칙을 여덟 언어에 옮겼다. 언어별 1,171건 중 281건의 기대값을 직접 정했다. 원식이 같으므로 여러 언어에서 같은 답이 나와도 원문 해석의 타당성이 보장되지는 않는다. [281](portable/examples.txt) · [check.py](portable/check.py) · [run.json](portable/run.json)
-- [Python, JavaScript](rules/coverage.tsv) · Python과 JavaScript로 별도 작성한 규칙 87개와 공통 사례 573건이다. 각 규칙을 만들 때 사용한 근거와 이후에 확인한 판본을 구분한다. 후속 검사에는 논문별 모형과 원응답의 경계 사례도 들어 있다. [573](rules/examples.jsonl) · [H01–H34](STUDIES.md)
-- [Rattle](ports/) · [Lean](proofs/) · Rattle은 저장된 실행 기록을 대조한다. 선택 검사로 Rust 호환 부분을 실행할 수 있다. Lean의 정리는 명시된 정의와 가정 아래에서만 성립한다. `python -B references/health-networks/check.py --rust`
+- [Python, JavaScript, SQL, R, Julia, Rust, C#, Java](portable/) · One rule from each of 33 works is implemented in eight languages. Of the 1,171 cases per language, 281 have hand-specified expectations. The translations share a source expression, so agreement alone cannot validate the interpretation of a study. [281](portable/examples.txt) · [check.py](portable/check.py) · [run.json](portable/run.json)
+- [Python, JavaScript](rules/coverage.tsv) · Separate Python and JavaScript implementations cover 87 rules and 573 shared cases. The evidence used to develop a rule can differ from the edition checked later. Further comparisons cover study-specific models and boundary cases for individual responses. [573](rules/examples.jsonl) · [H01–H34](STUDIES.md)
+- [Rattle](ports/) · [Lean](proofs/) · The default check verifies stored Rattle runs. An optional check executes the Rust-compatible subset. The Lean theorems hold under the stated definitions and assumptions. `python -B references/health-networks/check.py --rust`
 
-### 추가 실행에 필요한 도구
+### Optional runs and prerequisites
 
-아래 명령은 이 폴더에서 실행한다. 꺾쇠괄호 부분은 이미 준비한 도구의 실제 경로로 바꾼다. 각 행을 따로 실행할 수 있다.
+Run each command separately from this directory. Replace the placeholders in angle brackets with paths to existing tools.
 
-| 검사 명령 | 확인한 환경 |
+| Command | Tested environment |
 |---|---|
-| `python -B portable/check.py --julia <julia>` | Julia 1.10.14 실행 파일 |
-| `python -B portable/check.py --webr <npm-project>` | webR 0.6.1이 설치된 npm 프로젝트 폴더와 Node.js 24 |
-| `python -B portable/check.py --native` | Windows에서 Rust stable과 .NET Framework 4의 C# 컴파일러 |
-| `python -B portable/check.py --java` | 검사 코드에 지정된 JDK 21 이미지가 로컬에 있는 Docker |
-| `python -B proofs/check.py --lean <lean>` | Lean 4.8.0 실행 파일. 정리 26개, 계산 사례 566개와 오류를 넣은 변형 5개를 검사한다. |
-| `python -B ports/check.py --stage0 <rattle> --program main.rt` | Linux에서 지정 리비전의 소스와 빌드된 AnTT가 필요하다. 이 명령은 148개 사례를 컴파일해 실행하며 계약을 증명하지 않는다. |
+| `python -B portable/check.py --julia <julia>` | Julia 1.10.14 executable |
+| `python -B portable/check.py --webr <npm-project>` | An npm project containing webR 0.6.1 and Node.js 24 |
+| `python -B portable/check.py --native` | Rust stable and the .NET Framework 4 C# compiler on Windows |
+| `python -B portable/check.py --java` | Docker with the exact local JDK 21 image specified by the checker |
+| `python -B proofs/check.py --lean <lean>` | Lean 4.8.0 executable. Checks 26 theorems, 566 computations and five deliberately incorrect variants. |
+| `python -B ports/check.py --stage0 <rattle> --program main.rt` | Linux with the specified source revision and a built AnTT. This compiles and runs 148 cases without proving contracts. |
 
 [Lean](proofs/run.json) · [Rattle](ports/run.json) · [stage0](ports/check.py) `--unproved`
 
-## 인용 위치와 저작 식별
+## Citation locations and work identity
 
-인쇄 목록 1,545행에서 같은 연구 안의 중복 두 쌍을 합치면 1,543항목이다. 사용 맥락을 확정하지 못한 137행에는 잠정 후보 9행이 포함된다. 번호는 각 목록 안의 위치를 식별한다. DOI가 비어 있거나 사용 메모가 없더라도 인용하지 않았다고 단정할 수 없다.
+The 1,545 printed entries yield 1,543 keys after two duplicate pairs within a study are merged. The 137 entries without a confirmed use include nine tentative matches. Each ID identifies a position within a list. Missing identifiers or notes do not establish that a work was never cited.
 
-H01-001은 H01의 목록에서 첫 항목이다. DOI나 PMID가 있는 행은 653개다. 중복을 합친 뒤에도 서로 다른 연구에서 같은 문헌이 다시 등장할 수 있다.
+H01-001 is the first item in the list for H01. A DOI or PMID is available for 653 entries. The same work can occur in different studies even after duplicates are merged within each study.
 
 [citation-map.tsv](citation-map.tsv) · [citation-counts.tsv](citation-counts.tsv)
 
-## [wom · 08](../../RESEARCH.md#ko-08)
+## [wom · 08](../../RESEARCH.md#en-08)
 
-- 구현·번역·자체 검사 · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- 공개 전 독립 검토 세 차례 · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- Implementation, translation and internal checks · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- Three independent reviews before release · Anthropic Claude Code · `claude-opus-5-6` · `high`
 
-세 번째 검토 뒤 저자의 검정 결과와 반례를 보완했다. 공개용 구성과 번역은 자체 검사를 거쳤다. 사람의 학술 검토나 번역 감수는 아직 없다.
+We added reported tests and counterexamples after the third review. The release package and translations received internal checks. No human scholarly or translation review is on record.

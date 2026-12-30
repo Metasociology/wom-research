@@ -1,6 +1,6 @@
 # 引用の見落としの費用でモデルの選択は変わるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 引用表記の見落としの費用を誤検出の半分にしても、公表値だけでは最適なモデルは決まらない。六つのモデルで投票する場合には、どの文で誤りが重なるかも重要になる。
 

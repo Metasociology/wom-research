@@ -1,54 +1,54 @@
-# 최종 상위 논문을 얼마나 일찍 알아볼 수 있을까?
+# How early can we identify the papers that finish near the top?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-최종 상위권 중 몇 편을 일찍 찾았는지 알아도, 일찍 상위권으로 분류한 전체 편수에 따라 정확도의 우열이 바뀐다. 연도별 인용 총수와 상위권의 중복 비율을 맞춘 가상 이력이 논문 전체의 순위상관까지 재현하는지도 조사했다.
+Knowing how many eventual leaders were found early leaves the accuracy comparison open. It also depends on how many papers were initially selected. We ask whether synthetic histories matching annual totals and top-group overlaps also reproduce rank correlations across all papers.
 
-## R-G · 상위 20%와 정답 수
+## R-G · The top 20% and correct predictions
 
-Stern(2014) 3–4쪽의 설명과 표 1, 8–9쪽의 설명과 표 11·12를 따랐다. 2006년 출판한 경제학 184개 학술지 8715편과 정치학 79개 학술지 2983편이 대상이다. 원전의 학술지 지표 요건을 적용한 일반 논문만 쓰며 리뷰와 1999년 집단은 제외한다. 2006–2012년 누적 피인용은 첫해 인용도 포함한다.
+We follow Stern (2014), pp. 3–4 and 8–9, Tables 11 and 12. The 2006 cohorts comprise 8715 economics articles in 184 journals and 2983 political science articles in 79 journals. We retain the study’s journal indicator requirements and article type, excluding reviews and the 1999 cohort. Cumulative citations in 2006–2012 include the first year.
 
-2012년 상위 D편 중 앞선 해 상위 E편과 겹친 K편의 비율은 K/D다. 전부 비상위로 예측한 경우보다 더 맞힌 편수는 2K−E다. 인용 수가 같으면 고정한 가상 학술지 순위로 가르고 그래도 같으면 전원 포함한다. 상위 1·2·5·10·20%의 명목 인원과 소수 셋째 자리 비율은 절반부터 올린다. 최종 집단은 명목 크기, K가 여럿이면 최솟값을 쓴다.
+Of D leaders in 2012, K were among the E early leaders. The reported share is K/D. The gain in correct predictions over always predicting outside the top group is 2K−E. Break citation ties by fixed synthetic journal priority, including everyone still tied. Round nominal sizes for the top 1, 2, 5, 10 and 20% and three-decimal shares half up. Keep final sizes nominal and use the smallest compatible K.
 
-논문별 비감소와 연도별 총수, 비율 60개를 유지했다. 2006년 20% 경계의 동점 집단에 주는 인용을 바꾼 세 경우를 만들고, 상위 일부에 인용을 나눠 준 세 경우를 더했다. 경제학 D=1743, K=889에서 차이는 +35, 0, −1편이다. 정치학 D=597, K=302에서 +7, 0, −1편이다. 경제학 2009년 37586/95771은 계산하면 39.2%이고 표 1에는 39.5%로 인쇄됐다. 총수를 유지했고 불일치의 원인은 미상이다.
+We preserve nondecreasing counts per paper, annual totals and 60 shares. Three cases vary citations around the 2006 top 20% cutoff. Three more spread citations over a leading subset. For economics, D=1743 and K=889 give gains of +35, 0, −1 papers. For political science, D=597 and K=302 give +7, 0, −1 papers. For economics in 2009, 37586/95771 rounds to 39.2% while Table 1 prints 39.5%. We retain the totals. The cause is unknown.
 
-## R-F · 원래 배정과 두 지면
+## R-F · Fixed assignments and two printed sources
 
-연도별 인용 수의 동점에 평균순위를 주고 순위 간 피어슨 상관을 구했다. 분야마다 가상 계열 6개에서 2006–2011년을 각각 2012년과 비교했다. 원전에 비교값은 12개다. 2007년 경제학·정치학 순서로 4쪽 표 1은 0.729와 0.723, 5쪽 본문은 0.723과 0.724다. 원래 가상 배정의 일치는 어느 쪽이든 0/72다. 표시값 p의 구간은 [p−0.0005, p+0.0005)이다.
+We assign midranks to tied citation counts and compute Pearson correlations of ranks. In each field we compare each year from 2006–2011 with 2012 in six synthetic panels. The paper supplies 12 comparison values. For 2007, in economics and political science respectively, Table 1 on p. 4 gives 0.729 and 0.723, while the text on p. 5 gives 0.723 and 0.724. The original assignments match 0/72 under either reading. The interval for a printed value p is [p−0.0005, p+0.0005).
 
-## R-P · 두 시점씩 다시 짝지으면
+## R-P · Matching two years at a time
 
-두 해의 도수를 각각 유지하며 누계가 줄지 않게 짝지었다. 같은 순서로 정렬하면 상관이 최대다. 최종 수가 작은 것부터 허용되는 가장 큰 초기 수를 붙이면 최소다. 더 작은 초기 수가 먼저 붙은 경우 두 짝을 바꿔도 누계 조건을 지키며 내적은 커지지 않는다.
+We preserve each year’s frequency distribution and prohibit decreases. Sorting both lists alike maximizes correlation. For the minimum, process final counts from smallest up and take the largest eligible early count. If a smaller early count was assigned first, swapping those partners preserves eligibility and cannot increase the dot product.
 
-평균순위에서 2006·2010·2011년의 36건은 최댓값도 낮다. 정치학 2007년의 두 최솟값 0.723990995865와 0.723553827515는 표의 구간 위에 있고 본문 구간 안에 있다. 개별 배정으로 확인한 도달 수는 표 기준 34/72, 본문 기준 36/72다. 여러 해를 동시에 만족하거나 상위권 비율도 유지하는 한 이력이라는 보장은 없다.
+With midranks the maximum falls short in 36 cases across 2006, 2010 and 2011. The two political science minima for 2007, 0.723990995865 and 0.723553827515, lie above the table interval but inside the text interval. Separate constructions reach 34/72 table targets or 36/72 text targets. They do not establish one history satisfying several years or preserving top-group shares as well.
 
-이력과 연도, 목표값으로 구분한 짝짓기 46회에 서로 다른 계산 입력은 30종이다. 표 1에 일치한 34회는 18종, 2007년 본문 값을 적용해 일치한 36회는 20종이다. [같은 입력을 몇 번 셌는가](../input-checks/README.md#ranks)
+The 46 pairings indexed by history, year and target use 30 distinct calculation inputs. The 34 matches to Table 1 represent 18 inputs. The 36 matches using the 2007 values in the text represent 20. [How often did we count the same input?](../input-checks/README.md#ranks)
 
-## R-B · 동점과 하한
+## R-B · Ties and lower bounds
 
-작은 값부터 평균순위·첫 자리·끝 자리·밀집순위로 점수를 주면 최댓값 미달은 각각 36, 48, 12, 12건이다. 최솟값 초과는 표 기준 2, 12, 0, 0건, 본문 기준 0, 12, 0, 0건이다. 처음과 끝은 양쪽 정렬을 뒤집으면 서로 바뀐다. 이 검사는 평균순위만 개별 배정까지 확인한다.
+In ascending order, use midranks, the first tied slot, the last tied slot or dense ranks. Maxima fall short in 36, 48, 12, 12 cases respectively. Minima overshoot in 2, 12, 0, 0 cases for the table and 0, 12, 0, 0 for the text. Reversing both sorts interchanges first and last. This check verifies individual constructions only for midranks.
 
-평균순위에서 초기 미인용 z편의 점수가 묶인다. 중심화한 최종 순위의 제곱합을 B, 가장 낮은 z개의 합과 제곱합을 C와 Q로 둔다. 이 구간을 평균으로 바꾸면 최대 내적은 유지된다. 아래 코시–슈바르츠 상한을 적용하면 고정한 가상 최종 분포에서 2006년 피인용은 경제학 최소 244편, 정치학 최소 92편이 필요하다. 충분조건은 아니다. 실제 논문 배정과 저자의 동점 처리 함수는 미상이다.
+The z initially uncited papers tie. For centered final midranks let B be the sum of squares and C and Q the sum and sum of squares of the lowest z scores. Averaging that block preserves the maximum dot product. The Cauchy–Schwarz bound below requires at least 244 cited economics papers and 92 cited political science papers in 2006 for these fixed synthetic final distributions. This condition is insufficient by itself. Actual assignments and the author’s tie function remain unknown.
 
 `ρ ≤ √((B−Q+C²/z)/B)   (B>0, z>0)`
 
-## 재현과 범위
+## Reproduction and scope
 
-저장소 루트에서 Python 3.10 이상 표준 라이브러리로 실행한다. 소수점은 점으로 쓴다. 누계 감소와 주변 도수 변경을 거부한다. 연도별 배정은 초기 횟수, 최종 횟수, 논문 수 순이다. 실제 자료 검증에는 논문별 이력과 저자의 동점 규칙이 필요하다.
+Run from the repository root with the Python 3.10+ standard library. A point marks decimals. Decreases and changed margins are rejected. Each match records early count, final count and number of papers. Empirical verification needs paper histories and the author’s tie rules.
 
-Python은 전체 예와 오류 입력을 검사한다. Node.js 18 이상은 같은 가상 이력에서 원래 순위상관, 개별 배정과 배점별 배제를 검산한다.
+Python checks the full examples and invalid inputs. Node.js 18+ checks the original rank comparisons, pairings and exclusions by score on the same synthetic histories.
 
 ```sh
 python -B references/citation-ranks/check.py
 node references/citation-ranks/crosscheck.cjs
 ```
 
-예상 출력 (Python) — `R-G +35/+7 0 -1 | R-F 0/72 | R-P [34, 36] | R-B … | tiny 276`
+Expected output (Python) — `R-G +35/+7 0 -1 | R-F 0/72 | R-P [34, 36] | R-B … | tiny 276`
 
 [panels.py](panels.py) · [extrema.py](extrema.py) · [inputs.json](inputs.json) · [histories.json](histories.json) · [pairs.json](pairs.json) · [check.py](check.py) · [crosscheck.cjs](crosscheck.cjs)
 
-## 원전
+## Sources
 
 Stern, D. I. (2014). [High-Ranked Social Science Journal Articles Can Be Identified from Early Citation Information](https://doi.org/10.1371/journal.pone.0112520). *PLOS ONE*, 9(11), e112520.
 
-R1.0 · [주장 색인](claims.json) · [스키마](schema.json) · [연구 기록](../../RESEARCH.md#ko-18) · [이용 조건](../../LICENSING.md#ko)
+R1.0 · [Claims](claims.json) · [Schema](schema.json) · [Research record](../../RESEARCH.md#en-18) · [Terms](../../LICENSING.md#en)

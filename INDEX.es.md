@@ -1,8 +1,10 @@
 # wom-research · Índice completo
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [README](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
+
+- [El problema wom](references/wom-problem/README.es.md)
 
 ## Respuestas a encuestas y medición
 
@@ -32,7 +34,7 @@
 ## Citas y evaluación de la investigación
 
 - [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [Registro de investigación 14](RESEARCH.md#es-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
-- [¿Permiten la coautoría y el acoplamiento bibliográfico saber si los lectores vieron un artículo?](references/citation-networks/README.es.md) · [Registro de investigación 10](RESEARCH.md#es-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
+- [¿Podemos saber quién leyó qué artículos a partir de las listas de autores y de referencias?](references/citation-networks/README.es.md) · [Registro de investigación 10](RESEARCH.md#es-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
 - [¿Puede haber más artículos citados y a la vez más desigualdad entre ellos?](references/citation-opportunities/README.es.md) · [Registro de investigación 09](RESEARCH.md#es-09)
 - [¿Con cuánta antelación se pueden identificar los artículos que acabarán en cabeza?](references/citation-ranks/README.es.md) · [Registro de investigación 18](RESEARCH.md#es-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
 - [¿Se incorporan con mayor frecuencia las citas solicitadas a trabajos del propio revisor?](references/citation-requests/README.es.md) · [Registro de investigación 13](RESEARCH.md#es-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)

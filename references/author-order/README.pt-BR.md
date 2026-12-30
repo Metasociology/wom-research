@@ -1,6 +1,6 @@
 # As equipes que assinam em ordem alfabética são menores dentro da mesma área?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Depois de subtrair as médias de cada área e reunir todos os artigos, a correlação continua negativa. Na contabilidade, os mesmos resumos publicados admitem uma correlação tanto positiva quanto negativa.
 

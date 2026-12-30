@@ -1,6 +1,6 @@
 # Relaciones sociales y salud
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
 
 ¿Vivir a solas basta para determinar si una persona está socialmente aislada? Preguntar con quién convive, con quién habla de asuntos importantes y a quién puede pedir ayuda permite observar vínculos distintos. Comparamos a quién cuenta cada estudio y qué conclusiones quedan en suspenso cuando falta una respuesta.
 

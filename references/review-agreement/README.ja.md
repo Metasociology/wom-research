@@ -1,6 +1,6 @@
 # 計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 比較対象によって答えが変わる。第2回の評価で保留群の査読者間一致度がより高い分野は、確定群と比べると10分野中6分野、各分野全体と比べると5分野だった。
 

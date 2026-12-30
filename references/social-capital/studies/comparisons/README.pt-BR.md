@@ -1,6 +1,6 @@
 # Processos compatíveis com as mesmas observações
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
@@ -14,9 +14,18 @@ O resumo sobre obtenção de status ocupacional abrange 399 homens com emprego. 
 
 <a name="r28"></a>
 
-## [R28](../../CATALOGUE.md#r28)
+## [R28](../../CATALOGUE.md#r28) · O que veio primeiro, fazer uma amizade ou se sentir à vontade para falar?
 
-O resumo trata dos laços e da percepção de segurança psicológica em uma equipe. Representamos a amizade e a percepção de segurança alta por variáveis binárias e observamos (0,0) e depois (1,1). Se cada variável muda uma vez em momentos diferentes, o estado intermediário pode ser (1,0) ou (0,1). Os extremos deixam a ordem em aberto.
+Schulte e seus colegas estudaram pessoas que moravam juntas e trabalhavam em projetos comunitários nos Estados Unidos. O tema desse estudo nos inspirou a criar o seguinte exemplo hipotético. [Schulte, Cohen & Klein (2012)](https://doi.org/10.1287/orsc.1100.0582)
+
+Imagine que, em duas ocasiões, façamos as mesmas duas perguntas a uma pessoa do grupo. Você considera alguém do grupo seu amigo? Você sente que pode admitir um erro ou discordar dos colegas sem que isso lhe traga prejuízos? A segunda pergunta ilustra o que entendemos por segurança psicológica.
+
+Anotamos as respostas nessa ordem, usando 0 para “não” e 1 para “sim”. Na primeira pesquisa, as duas respostas foram negativas, `(0, 0)`. Na segunda, ambas foram afirmativas, `(1, 1)`. Se cada resposta mudou uma única vez e em momentos distintos, há duas sequências possíveis.
+
+- `(0, 0) → (1, 0) → (1, 1)` A pessoa já tinha feito uma amizade, mas ainda hesitava em falar.
+- `(0, 0) → (0, 1) → (1, 1)` A pessoa já se sentia à vontade para falar, mas ainda não tinha feito amizade com ninguém do grupo.
+
+As pesquisas só mostram o início e o fim. Falta o registro intermediário que permitiria saber em que ordem as mudanças ocorreram. Mesmo que soubéssemos qual veio primeiro, isso não bastaria para demonstrar que uma causou a outra.
 
 <a name="r29"></a>
 

@@ -1,6 +1,6 @@
 # Artigos de autores de prestígio têm maior probabilidade de aceitação?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Suponha que, de 10 artigos aceitos, 6 tenham autores de prestígio na avaliação simples-cega e 4 na duplo-cega. Alterar apenas os denominadores das submissões pode inverter a ordem das taxas de aceitação com os mesmos 6 e 4 artigos.
 

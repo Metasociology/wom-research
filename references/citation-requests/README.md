@@ -1,44 +1,44 @@
-# 심사자의 저작을 인용해 달라는 요청은 더 자주 반영되는가?
+# Are requests to cite the reviewer’s own work incorporated more often?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-요청을 한 건씩 세면 심사자 저작(S)의 반영률이 더 높다. 분석 대상 373편에서 유형별로 따로 세면 S 문헌을 하나 이상 추가한 원고는 72편, 그 밖으로 분류된 문헌(I)을 하나 이상 추가한 원고는 102편이다. 분모를 바꾸면 비교의 방향이 뒤집힌다.
+Yes for individual requests. Counting separately across all 373 manuscripts reverses the comparison. Of these, 72 added at least one work by a reviewer (S) and 102 added at least one work classified as other (I).
 
-**RC01.3** · [13](../../RESEARCH.md#ko-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**RC01.3** · [13](../../RESEARCH.md#en-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## CR-U · 원전과 관측 단위
+## CR-U · Source and units
 
 Erin Peebles, Marissa Scandlyn & Blair R. Hesp (2020-08-20). [A retrospective study investigating requests for self-citation during open peer review in a general medicine journal](https://doi.org/10.1371/journal.pone.0237804). *PLOS ONE* 15(8), e0237804. `sec006–009`.
 
-심사 중에 추가 요청된 문헌을 게재본에서 확인하고, 단서가 부족할 때의 분류 규칙까지 밝힌 연구를 골랐다. BMC Medicine에서 2017–2018년에 게재한 466편 중 373편을 포함했다. 동료 심사를 받지 않았거나 게재 후 철회된 논문, 심사 보고서에 한 건이라도 접근할 수 없는 논문을 제외했다. 제외한 93편의 사유별 수는 미상이다. 거절된 투고 전체를 추적하지 않았다.
+We selected a study that checked references requested during review against published versions and stated a rule for incomplete identification. Of 466 papers published in BMC Medicine in 2017–2018, 373 were included. The study excluded papers that had not undergone peer review, had been retracted after publication or had at least one inaccessible review report. Counts by reason for the 93 exclusions are unknown. The study did not follow all rejected submissions.
 
-sec006–007과 표 1에서 같은 심사자가 한 원고를 여러 번 심사하면 보고서 한 건으로 합친다. 최초 투고 원고에 이미 인용된 문헌을 제외하고 심사 보고서에 언급된 모든 문헌을 인용 요청으로 센다. 명시적으로 인용을 요구하지 않은 경우도 포함한다. S는 심사자 본인이 쓰거나 함께 쓴 문헌의 인용 요청이다. 나머지로 분류된 I에는 식별 단서가 부족한 경우도 포함된다. 보고서 932건 중 241건에 요청이 있고 이 중 107건에 S가 있다. 보고서 수를 사람 수로 읽지 않는다.
+In sec006–007 and Table 1, multiple rounds by the same reviewer on one manuscript count as one report. Except for works already cited in the initial submission, every reference mentioned in a review report counts as a request, even without an explicit recommendation to cite it. S requests concern works written or coauthored by the reviewer. I covers those classified as other, including cases with insufficient identifying information. Of 932 reports, 241 contain requests and 107 of these contain S. Reports do not count distinct people.
 
-|단위|S|I|
+|Unit|S|I|
 |---|---:|---:|
-|개별 요청|127/195|201/386|
-|해당 유형이 요청된 원고|72/94|102/149|
-|분석 대상 전체|72/373|102/373|
+|Individual requests|127/195|201/386|
+|Manuscripts receiving that type|72/94|102/149|
+|All included manuscripts|72/373|102/373|
 
-반영률은 항상 S−I 방향으로 비교한다. 요청 581건의 차이는 약 +13.06%포인트다. 원고별로는 해당 유형의 요청을 받은 원고 중 적어도 한 건을 반영한 비율을 센다. 두 분모에 59편이 함께 들어간다. 전체 373편을 각각 분모로 쓰면 차이는 −30/373이다. 원문에서 원고 단위의 세 집단 사이 연관을 검정한 것으로 두 조건부 비율의 차이까지 직접 검정했다고 보지 않는다.
+We compare incorporation rates as S−I. Among 581 requests the difference is about +13.06 percentage points. For manuscripts, we count incorporation of at least one request of that type among those receiving it. The two denominators overlap by 59 papers. Using all 373 papers for each gives a difference of −30/373. The article’s test of association across three manuscript groups does not directly test the difference between the two conditional rates.
 
-## CR-S · 요청 단위의 가상 정정
+## CR-S · Hypothetical changes to requests
 
-원래 S 기록은 유지한다. 실제로 반영된 요청을 I에서 더 많이 놓치면 I의 반영률이 낮아져 S−I가 커 보일 수 있다. I의 미반영 한 건이 실제 반영이었다면 차이는 1/386만큼 줄어든다. 단서 부족 자체로 방향이 정해지지 않는다. 실제 미상 건수·구성·반영 여부는 확인되지 않았다.
+Keep the original S records fixed. Missing more true incorporations in I could depress the I rate and inflate S−I. Correcting one I from unincorporated to incorporated would reduce the gap by 1/386. Incomplete identification alone does not determine direction. The number, composition and outcomes of ambiguous cases remain unknown.
 
-원래 I에서 최대 k건의 분류나 반영 여부 또는 둘 다 바뀔 수 있고 그 구성을 모른다고 하자. q건을 S로 옮긴다. 두 양의 분모를 곱해 얻은 차이의 하한은 아래 식이다. S의 반영은 최소 127건이고 I의 반영은 최대 201+k−q건이다. 이 값은 퍼센트가 아니다.
+Suppose up to k original I records can change classification, incorporation or both, with unknown composition. Move q to S. The expression below bounds the difference from below after multiplication by the two positive denominators. S has at least 127 incorporations and I has at most 201+k−q. The expression is not a percentage.
 
 `127(386−q) − (201+k−q)(195+q) = 9827 − 328q − (195+q)(k−q)`
 
-0 ≤ q ≤ k ≤ 30에서 최솟값은 q=k다. 미반영 I만 골라 미반영 S로 옮기면 된다. 한도가 29건이면 최솟값은 +315, 30건이면 −13이다. 정확히 30건을 바꾸되 원래 반영된 I가 적어도 하나라면 최솟값은 +212다. 같은 조건에서 분류만 바꾸면 +568이다. 실제 오분류 규모나 발생 확률을 추정하지 않는다.
+For 0 ≤ q ≤ k ≤ 30 the minimum occurs at q=k. Move only unincorporated I to unincorporated S. With a limit of 29 the minimum is +315 and with 30 it is −13. If exactly 30 change and at least one was originally incorporated, the minimum is +212. Under that constraint with classification changes alone it is +568. We do not estimate error frequencies or probabilities.
 
-## CR-M · 원고 단위의 반례
+## CR-M · A manuscript-level counterexample
 
-서로 다른 원고 7편이 각각 미반영 I 한 건만 요청받았다고 가정한다. 이 일곱 요청을 미반영 S로 옮기면 조건부 비율은 72/101과 102/142가 되어 차이의 부호가 음수로 바뀐다. 반대로 원래 두 유형이 있던 한 편에서만 같은 수를 옮기고 I가 남으면 분모는 그대로다. 실제로 어느 원고에 오류가 몰렸는지, 심사자의 의도나 강제성이 있었는지 알 수 없다.
+Suppose each of 7 distinct manuscripts has just one request, an unincorporated I. Moving these seven to unincorporated S gives conditional rates of 72/101 and 102/142 and reverses the sign. If instead all moves occur on one paper already containing both types and an I remains, the denominators stay fixed. The actual location of errors, reviewer intent and possible coercion are unknown.
 
-## 재현과 검토
+## Reproduction and review
 
-이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 하한식과 범위 밖 입력을 확인하고 JavaScript는 이동 수와 반영 여부의 조합을 별도로 열거한다. 예상 출력은 아래와 같다.
+Run here with the standard libraries of Python 3.12 and Node.js 24. Python checks the bound and invalid inputs. JavaScript separately enumerates transfers and incorporation outcomes. Expected output follows.
 
 ```sh
 python -B check.py
@@ -54,6 +54,6 @@ CR-U CR-S CR-M OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-색인은 id, 원전과 위치, 조건과 단위, 출력 순서(expected), 미확인 항목(unknown)을 연결한다. 스키마는 구조를 검사한다. 발행 논문은 CC BY 4.0이다. 개별 기록과 별첨은 검증하거나 수록하지 않았다. 저장소의 이용 조건은 자체 해설과 코드에 적용한다. 실행에 유료 서비스가 필요 없다.
+The index links id to source and locator, condition and unit, ordered results (expected) and the unmeasured quantity (unknown). The schema checks structure. The published article is CC BY 4.0. We did not verify or include individual records or supplements. Repository licenses here apply to our text and code. No paid service is needed.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 정정, 계산, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 CR01.1과 RC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 원전과 계산을 검토했다. RC01.3는 요청 단위와 원고 단위, 변경 한도와 누락의 방향을 함께 명시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, designed hypothetical changes, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked CR01.1 and RC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and calculations. RC01.3 specifies the request and manuscript units, change limits and direction of missed incorporations together. The separate Codex check for this version covers the five texts, evidence links and code. No human academic or translation review has been performed.

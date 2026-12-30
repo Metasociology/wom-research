@@ -1,33 +1,4 @@
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 설문으로 어떤 관계를 파악할 수 있을까? 세 가지 질문
-
-[N23](CATALOGUE.md#n23)과 [N27](CATALOGUE.md#n27)은 아래에 표시한 본문을, 나머지 연구는 초록을 근거로 삼았다.
-
-### 1. 같은 질문에 같은 답을 하면 무엇을 알 수 있을까?
-
-주변 사람을 통해 필요한 자원을 얻을 수 있는지 묻는 영국판 설문은 집단 토의와 전문가 검토를 거쳤다. 인지면접으로 응답자가 문항을 어떻게 이해하는지도 살폈다. [N18](CATALOGUE.md#n18)
-
-브라질에서는 281명에게 7–14일 뒤 다시 물었다. 각 응답이 얼마나 흔한지 보정한 카파 계수로 두 차례 응답의 일치도를 측정했다. **자원을 얻을 수 있는지**는 0.54–0.97, **누가 제공하는지**는 0.45–0.86이었다. [N20](CATALOGUE.md#n20) 답이 일관되더라도 인과 방향은 따로 살펴야 한다. 일본 연구는 자원 접근성과 자기평가 건강을 한 시점에 조사했다. 건강 상태가 자원을 얻기 쉬운 정도에 영향을 줬을 수도 있다. [N19](CATALOGUE.md#n19)
-
-### 2. 질문 수와 한 질문에 적을 이름 수를 줄이면 무엇이 달라질까?
-
-지명 인원을 고정하면 조사 방식을 통일하고 결과를 비교하기 쉽다는 견해가 있다. [N21](CATALOGUE.md#n21)은 이 장점을 논한 의견글이다. 어떤 질문을 남길지는 별개다. 참여시키기 쉬운 의사 25명을 모은 연구에서는 연구진이 살피려던 차이를 구분하는 데 8개 질문 중 5개가 필요했다. [N22](CATALOGUE.md#n22)
-
-인도 농촌 75개 마을에서는 12개 질문마다 최대 8명을 적게 했다. 연구진이 고른 7개 질문만으로도 전체 연결 80,838건 중 71,795건, 약 89%가 남았다. 어떤 조사에서나 7개면 충분하다는 뜻으로 일반화할 수 없다. [N23](CATALOGUE.md#n23) 2.1절, 4.2절의 표 1 논의.
-
-### 3. 이름을 하나만 적었다면 나머지는 모두 관계가 없을까?
-
-전체 관계 수도 함께 묻는 설계에서 착안한 가상 사례다. [N27](CATALOGUE.md#n27) 2.1·5절. 본인을 뺀 후보가 A·B·C이고 한 명만 적을 수 있어 A를 적었다. 두 질문에서 관계의 기준이 같고 정직하게 답하며 순위 제약이 없다고 하자.
-
-- 가능한 실제 관계 집합은 **4가지**다. {A}, {A, B}, {A, C}, {A, B, C}.
-- 총 2명이라고도 답하면 **2가지**가 남는다. {A, B}, {A, C}.
-
-명단에 못 적은 경우, 관계가 없다고 답한 경우, 응답이 없는 경우를 구분한다. 명시적 거절에는 응답자의 의사도 담겨 있다. [N24](CATALOGUE.md#n24) 반복 조사에서는 어느 시점에 한 사람의 기록이 빠졌는지, 특정 관계만 관측되지 않았는지 구별한다. [N26](CATALOGUE.md#n26) 모의실험에서는 연결망, 결측 유형, 구하려는 지표에 따라 빠진 값을 가장 잘 추정하는 방법이 달랐다. [N25](CATALOGUE.md#n25)
-
-[← 한국어](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -56,7 +27,36 @@ Consider a fictional example inspired by asking for the total number of ties too
 
 Distinguish an omitted name, an explicit report of no ties and a missing response. Respect deliberate refusal as a choice. [N24](CATALOGUE.md#n24) At each survey wave, distinguish a missing person’s record from a missing tie observation. [N26](CATALOGUE.md#n26) In simulations, the best method for estimating missing values varied with the network, the missingness pattern and the measure of interest. [N25](CATALOGUE.md#n25)
 
-[← English](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+[← English](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+
+<a name="ko"></a>
+
+## 설문으로 어떤 관계를 파악할 수 있을까? 세 가지 질문
+
+[N23](CATALOGUE.md#n23)과 [N27](CATALOGUE.md#n27)은 아래에 표시한 본문을, 나머지 연구는 초록을 근거로 삼았다.
+
+### 1. 같은 질문에 같은 답을 하면 무엇을 알 수 있을까?
+
+주변 사람을 통해 필요한 자원을 얻을 수 있는지 묻는 영국판 설문은 집단 토의와 전문가 검토를 거쳤다. 인지면접으로 응답자가 문항을 어떻게 이해하는지도 살폈다. [N18](CATALOGUE.md#n18)
+
+브라질에서는 281명에게 7–14일 뒤 다시 물었다. 각 응답이 얼마나 흔한지 보정한 카파 계수로 두 차례 응답의 일치도를 측정했다. **자원을 얻을 수 있는지**는 0.54–0.97, **누가 제공하는지**는 0.45–0.86이었다. [N20](CATALOGUE.md#n20) 답이 일관되더라도 인과 방향은 따로 살펴야 한다. 일본 연구는 자원 접근성과 자기평가 건강을 한 시점에 조사했다. 건강 상태가 자원을 얻기 쉬운 정도에 영향을 줬을 수도 있다. [N19](CATALOGUE.md#n19)
+
+### 2. 질문 수와 한 질문에 적을 이름 수를 줄이면 무엇이 달라질까?
+
+지명 인원을 고정하면 조사 방식을 통일하고 결과를 비교하기 쉽다는 견해가 있다. [N21](CATALOGUE.md#n21)은 이 장점을 논한 의견글이다. 어떤 질문을 남길지는 별개다. 참여시키기 쉬운 의사 25명을 모은 연구에서는 연구진이 살피려던 차이를 구분하는 데 8개 질문 중 5개가 필요했다. [N22](CATALOGUE.md#n22)
+
+인도 농촌 75개 마을에서는 12개 질문마다 최대 8명을 적게 했다. 연구진이 고른 7개 질문만으로도 전체 연결 80,838건 중 71,795건, 약 89%가 남았다. 어떤 조사에서나 7개면 충분하다는 뜻으로 일반화할 수 없다. [N23](CATALOGUE.md#n23) 2.1절, 4.2절의 표 1 논의.
+
+### 3. 이름을 하나만 적었다면 나머지는 모두 관계가 없을까?
+
+전체 관계 수도 함께 묻는 설계에서 착안한 가상 사례다. [N27](CATALOGUE.md#n27) 2.1·5절. 본인을 뺀 후보가 A·B·C이고 한 명만 적을 수 있어 A를 적었다. 두 질문에서 관계의 기준이 같고 정직하게 답하며 순위 제약이 없다고 하자.
+
+- 가능한 실제 관계 집합은 **4가지**다. {A}, {A, B}, {A, C}, {A, B, C}.
+- 총 2명이라고도 답하면 **2가지**가 남는다. {A, B}, {A, C}.
+
+명단에 못 적은 경우, 관계가 없다고 답한 경우, 응답이 없는 경우를 구분한다. 명시적 거절에는 응답자의 의사도 담겨 있다. [N24](CATALOGUE.md#n24) 반복 조사에서는 어느 시점에 한 사람의 기록이 빠졌는지, 특정 관계만 관측되지 않았는지 구별한다. [N26](CATALOGUE.md#n26) 모의실험에서는 연결망, 결측 유형, 구하려는 지표에 따라 빠진 값을 가장 잘 추정하는 방법이 달랐다. [N25](CATALOGUE.md#n25)
+
+[← 한국어](README.ko.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="ja"></a>
 

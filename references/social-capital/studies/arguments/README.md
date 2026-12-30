@@ -1,333 +1,333 @@
-# 28편의 논증을 규칙과 사례로
+# Arguments of 28 works as rules and cases
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 논문의 주장과 실행 가능한 반례](../claims/README.md) · [TSV](items.tsv)
+[← Arguments and executable counterexamples](../claims/README.md) · [TSV](items.tsv)
 
-이 폴더는 핵심 28편에서 고른 논증 120개를 규칙과 사례에 연결한다. 정의, 가정, 경험적 결과, 해석, 우리의 조작화를 구별한다. 저자의 논증을 보여 주는 사례 옆에, 비슷한 관찰이 다른 까닭으로 생기는 사례를 둔다. 별도 표시가 없는 입력은 가상이다. 저자가 식을 제시하지 않은 곳의 수식은 모두 이 프로젝트가 붙인 가정이다.
+This folder connects 120 arguments selected from 28 core works to rules and cases. It distinguishes definitions, assumptions, empirical findings, interpretations and our own operational choices. Next to a case that shows an author's argument stands one in which a similar observation arises for another reason. Inputs are synthetic unless stated otherwise. Wherever an author gives no equation, the formula is an assumption added by this project.
 
-## 120개 논증의 상태
+## Status of the 120 arguments
 
-| 상태 | 수 | 뜻 |
+| Status | Number | Meaning |
 |---|---:|---|
-| `new` | 84 | 07판에서 규칙을 새로 썼다. |
-| `kept` | 33 | 기존 규칙이 논증을 바르게 옮겨 그대로 두었다. 검사는 더했다. |
-| `explained` | 1 | 계산할 대상이 아니어서 해설에서만 다룬다. R07의 사례가 가난한 가족 전체를 대표하지 않는다는 점이다. |
-| `held` | 2 | 원문을 확인하지 못해 판정을 보류한다. F12의 6장과 C09의 경로다. |
+| `new` | 84 | A rule was written for revision 07. |
+| `kept` | 33 | The existing rule represents the argument correctly and stays. Checks were added. |
+| `explained` | 1 | Not a matter for calculation and treated in the notes only. The people observed in R07 do not represent all poor families. |
+| `held` | 2 | Judgement is on hold because the text could not be checked. These are chapter 6 of F12 and the path in C09. |
 
-항목마다 쪽, 규칙, 사례 이름을 [items.tsv](items.tsv)에 적었다. 원문은 23편에서 표시한 판본 전체를 확인했다. F20은 재수록본, F17은 1장 웹본, F12는 1장, C12는 저자 원고로 확인했다. C09는 서지와 인용 문헌만 확인했다.
+[items.tsv](items.tsv) gives pages, rule and case names for each argument. For 23 works the entire stated edition was checked. F20 was checked in a reprint, F17 in a web copy of chapter 1, F12 in chapter 1 and C12 in the author manuscript. For C09 only the bibliographic record and cited works were checked.
 
-한 항목을 따라가는 예는 F17의 c다. [해설](#f17)에서 저자의 구분을 읽고, `items.tsv`에서 규칙 `F17.reciprocity`와 사례 이름을 찾는다. 사례와 기댓값은 [classics.json](classics.json)에, 규칙은 [classics.py](classics.py)와 [classics.mjs](classics.mjs)에 있다. 도울 때 무엇을 기대했는지와 나중에 누가 도왔는지는 따로 기록한다. 기대가 기록되지 않았으면 실제로 답례가 있었어도 `unknown`이다.
+To follow one entry, take F17 c. Read the distinction in the [notes](#f17), then find the rule `F17.reciprocity` and the case names in `items.tsv`. Cases and expected results are in [classics.json](classics.json), and the rule is in [classics.py](classics.py) and [classics.mjs](classics.mjs). What was expected when helping and who helped later are recorded separately. If the expectation was not recorded, the answer is `unknown` even when help was returned.
 
 <a name="f06"></a>
 
-## [F06](../../CATALOGUE.md#f06) · 혼자 또는 함께 제재할 수 있는가
+## [F06](../../CATALOGUE.md#f06) · Sanctioning alone or together
 
 Coleman (1988), S102, S105–S107, S110, S116–S118
 
-어떤 행동으로 피해를 입은 사람들은 서로 이어져 있으면 힘을 모아 제재할 수 있다. 한 사람이 혼자 제재할 수 있으면 폐쇄는 필요 없다. 의무의 쓸모는 상대가 얼마나 믿을 만한지에 달려 있고, 부모의 인적 자본은 자녀와의 관계를 통해 전해진다. 힘을 더하는 방식, 할 일을 나누는 방식, 곱과 최솟값은 우리가 붙인 식이다. 저자가 추정한 모형은 가산형이며 주 4에서 상호작용과 구별한다. 계산은 제재의 가능성만 말한다.
+People harmed by an action can combine to sanction it if they are connected. If one of them can do so alone, closure is not needed. Obligations are worth what the other person's trustworthiness makes of them, and parents' human capital reaches a child through their relation. Adding up strength, dividing tasks, the product and the minimum are formulas of ours. The author estimated an additive model and distinguishes it from an interaction in note 4. The calculation speaks only of the possibility of a sanction.
 
-규칙 · `F06.sanction` · `F06.credit` · `F06.family` · `F06.invest`
+Rules · `F06.sanction` · `F06.credit` · `F06.family` · `F06.invest`
 
 <a name="f02"></a>
 
-## [F02](../../CATALOGUE.md#f02) · 강한 유대만 남으면 무엇이 끊기는가
+## [F02](../../CATALOGUE.md#f02) · What falls apart when only strong ties remain
 
 Granovetter (1973), 1361–1366, 1373–1376
 
-금지된 삼자관계가 없으면, 이웃한 강한 유대가 있는 강한 유대는 국소 다리가 될 수 없다. 저자는 모든 유대가 강하거나 없다고 놓으면 연결망이 파벌로 나뉜다고 본다(1373–1375). 삼자관계를 닫는 셋째 유대까지 강하다는 전제가 있는 말이다. 셋째 유대가 약하면 강한 유대만 남겼을 때 파벌이 되지 않을 수 있다. `structure`는 조건이 깨진 곳과 그로 인한 예외를 세고, 강한 유대만 남긴 망에서 다시 센다. `transmission`은 모든 유대가 같은 확률로 소식을 전한다고 놓고 유대 하나를 지웠을 때의 손실을 비교한다. 약한 유대의 손실이 더 큰 사례와 강한 유대가 다리여서 결과가 뒤집히는 사례를 함께 둔다. 이 모형에서 손실을 정하는 것은 위치다.
+Without forbidden triads, a strong tie that is next to another strong tie cannot be a local bridge. The author supposes that every tie is strong or absent, and the network then splits into cliques (1373–1375). This presumes that the third tie closing each triad is strong as well. If it is weak, keeping only strong ties need not leave cliques. `structure` counts where the condition fails and the exceptions that follow, and counts again among strong ties alone. `transmission` lets every tie pass on news with the same probability and compares the loss when one tie is removed. One case shows a greater loss for weak ties. In another a strong tie is the bridge and the result reverses. In this model position determines the loss.
 
-규칙 · `F02.structure` · `F02.transmission`
+Rules · `F02.structure` · `F02.transmission`
 
-증명 · [Bridge](../ports/granovetter/src/Bridge.antt) · [Clique](../ports/granovetter/src/Clique.antt)
+Proofs · [Bridge](../ports/granovetter/src/Bridge.antt) · [Clique](../ports/granovetter/src/Clique.antt)
 
 <a name="f08"></a>
 
-## [F08](../../CATALOGUE.md#f08) · 동료 수인가, 동료 수가 가리키는 것인가
+## [F08](../../CATALOGUE.md#f08) · Peers, or what peers indicate
 
 Burt (1997), 341–347, 355–356
 
-저자는 같은 일을 하는 동료가 많을수록 중개의 가치가 낮아지는 까닭을 경쟁과 정당성에서 찾는다. 동료 수는 그 둘의 지표다. `contingency`는 경쟁과 정당성이 같은 직무끼리 비교했을 때 동료 수의 차이가 남는지 본다. 차이가 사라지는 사례와 남는 사례를 모두 두었다. 저자는 인적 자본의 차이를 고정한 뒤 직무 범주 안에서 나타나는 제약과 성과의 상관을 중개의 가치로 잰다(355). 음의 상관이 예상되고 그 크기가 가치다. 한 사람의 이득이 아니다. `brokerage`는 중개할 기회와 실제로 이어 준 일을 따로 센다.
+The author attributes the lower value of brokerage among many peers to competition and legitimacy. The number of peers indicates both. `contingency` asks whether a difference by number of peers remains among jobs with equal competition and legitimacy. The cases include one where it disappears and one where it remains. The author measures the value of brokerage as the correlation of constraint and success within a job category, with differences in human capital held constant (355). A negative correlation is expected, and its magnitude is the value. It is not one person's gain. `brokerage` counts opportunities separately from the connections actually made.
 
-규칙 · `F08.contingency` · `F08.category` · `F08.brokerage`
+Rules · `F08.contingency` · `F08.category` · `F08.brokerage`
 
 <a name="f20"></a>
 
-## [F20](../../CATALOGUE.md#f20) · 인정, 유지, 늘어나는 수익
+## [F20](../../CATALOGUE.md#f20) · Recognition, upkeep and growing returns
 
 Bourdieu (1986, repr.), 21–24
 
-관계망의 자본은 서로 인정하고 교환을 이어 가는 사람에게서만 끌어 쓸 수 있다. `network`는 인정이 한쪽뿐이거나 교환이 오래 끊긴 지인을 뺀다. 얼마 동안을 유지로 볼지는 입력으로 정한다. 저자는 이미 많이 가진 사람의 사교 노동이 더 많은 수익을 낸다고 본다. `accumulate`에서 수익이 자본에 비례하면 같은 노동이 많이 가진 사람에게 더 많이 돌아온다. 격차가 벌어지는지는 남아 있는 자본의 비율에도 달려 있다. 두 식은 우리가 만들었다. 저자는 합산식을 제시하지 않는다. 집단이 대표자에게 자본을 맡기는 경우(23–24)는 다루지 않는다.
+The capital in a network can be drawn on only through people who recognise each other and keep up exchange. `network` leaves out contacts whose recognition is one-sided or whose exchange lapsed long ago. An input sets how long counts as upkeep. The author holds that the labour of sociability yields more to those who already have more. In `accumulate`, returns proportional to capital give the same labour a larger yield for those with more. Whether the gap widens also depends on the share of capital that lasts. Both equations are ours. The author gives no formula for adding capital up. Capital that a group delegates to its representative (23–24) is not covered.
 
-규칙 · `F20.network` · `F20.accumulate`
+Rules · `F20.network` · `F20.accumulate`
 
 <a name="f10"></a>
 
-## [F10](../../CATALOGUE.md#f10) · 원천, 결과, 순환 논증
+## [F10](../../CATALOGUE.md#f10) · Sources, consequences and circular argument
 
 Portes (1998), 5–9, 15–21
 
-자원을 얻는 능력, 자원을 주는 사람, 자원 자체는 서로 다르다. `loan`은 빌려줄 사람이 없는데 대출을 받은 기록을 명단의 누락으로 본다. 명단이 완전하다고 했으면 모순이므로 거부한다. `motives`는 네 가지 원천을 기록과 대조하고, 정보가 모자라면 가능한 원천을 모두 남긴다. 상환 일정과 공동체의 보증이 함께 있으면 보증을 앞세운다. 이 순서는 원문에 없으며 이 구현에서 정했다. `hiring`에서는 구성원을 돕는 폐쇄가 외부인을 배제한다. `claim`은 결과로 자본을 정의한 주장을 걸러낸다. 네 조건을 통과해도 인과효과가 증명되지는 않는다.
+The ability to obtain resources, the people who give them and the resources themselves are different things. `loan` reads a loan without a possible lender as a gap in the list. If the list was declared complete, the record contradicts itself and is rejected. `motives` compares four sources with the record and keeps every possible one when information is missing. If there is both a repayment schedule and a community guarantee, the guarantee comes first. That order is our choice and is not in the text. In `hiring`, the closure that helps members excludes outsiders. `claim` rejects a definition of capital by its result. Passing its four conditions does not prove a causal effect.
 
-규칙 · `F10.loan` · `F10.motives` · `F10.hiring` · `F10.claim`
+Rules · `F10.loan` · `F10.motives` · `F10.hiring` · `F10.claim`
 
 <a name="f11"></a>
 
-## [F11](../../CATALOGUE.md#f11) · 세 명제와 부호가 있는 경로
+## [F11](../../CATALOGUE.md#f11) · Three propositions and routes with signs
 
 Lin (1999), 470–473, 481–482
 
-지위가 높은 사람을 아는 것과 그 사람을 구직에 이용하는 것은 다르다. `propositions`는 사회적 자원, 출신 지위, 유대의 강도에 관한 세 명제를 따로 검사한다. 비공식 경로를 이용했는지와 접촉한 사람의 지위도 나눈다. `routes`는 그림 1의 화살표를 따라 부호를 곱한다. 그림에는 크기가 없으므로 총효과를 계산하지 않는다.
+Knowing someone of high status is not the same as using that person in a job search. `propositions` tests three propositions separately, on social resources, on original position and on the strength of ties. It also separates the use of an informal route from the status of the contact. `routes` multiplies the signs along the arrows of Figure 1. The figure gives no sizes, so no total effect is computed.
 
-규칙 · `F11.access` · `F11.routes` · `F11.propositions`
+Rules · `F11.access` · `F11.routes` · `F11.propositions`
 
 <a name="f12"></a>
 
-## [F12](../../CATALOGUE.md#f12) · 투자와 동원
+## [F12](../../CATALOGUE.md#f12) · Investment and mobilization
 
 Lin (2001), 3
 
-1장은 사회자본을 수익을 바라고 투자하고 동원한 자원으로 본다(3쪽). `process`는 투자와 동원이 모두 있을 때만 자본으로 센다. 수익이 없었거나 관찰되지 않아도 이 판정은 바뀌지 않는다. 6장과 표 6.1의 원문은 확인하지 못했다. 접근한 자본과 동원한 자본의 실증 비교는 보류한다.
+Chapter 1 treats social capital as a resource invested and mobilized in expectation of a return (p. 3). `process` counts capital only when both have taken place. An absent or unobserved return does not change that. The text of chapter 6 and Table 6.1 could not be checked. The empirical comparison of accessed and mobilized capital is on hold.
 
-규칙 · `F12.process`
+Rules · `F12.process`
 
 <a name="f17"></a>
 
-## [F17](../../CATALOGUE.md#f17) · 혜택은 누구에게 가고, 도움은 누가 갚는가
+## [F17](../../CATALOGUE.md#f17) · Who benefits, and who returns the help
 
 Putnam (2000), ch. 1
 
-한 사람의 연결은 연결이 적은 이웃에게도 영향을 줄 수 있다. `spillover`의 사적 몫과 공유 몫은 우리가 정한 가중치이며 공유 몫은 음수일 수 있다. 저자가 구별하는 두 호혜성은 도울 때 무엇을 기대하는가에 있다. 상대가 갚기를 기대하면 특정한 호혜성이고, 언젠가 누군가 도우리라 믿으면 일반화된 호혜성이다. `reciprocity`는 이 기대와 나중에 실제로 도운 사람을 따로 적는다. `membership`에서는 탈퇴율이 그대로여도 가입이 줄면 회원 수가 늘다가 준다. 이 곡선으로 실제 감소의 원인을 가려낼 수 없다. 쪽 번호가 없는 1장 웹본을 근거로 삼았다.
+One person's connections can also affect neighbours who have few. The private and shared parts in `spillover` are weights of ours, and the shared part can be negative. The two kinds of reciprocity that the author distinguishes lie in what a person expects when helping. Expecting a return from the person helped is specific reciprocity. Trusting that somebody will help some day is generalized reciprocity. `reciprocity` records this expectation apart from who actually helped later. In `membership`, the number of members rises and then falls when fewer join, even at a constant rate of leaving. The curve cannot identify the cause of an actual decline. The source is a web copy of chapter 1 without page numbers.
 
-규칙 · `F17.spillover` · `F17.reciprocity` · `F17.membership`
+Rules · `F17.spillover` · `F17.reciprocity` · `F17.membership`
 
 <a name="r08"></a>
 
-## [R08](../../CATALOGUE.md#r08) · 누구까지를 만날 수 있는 사람으로 볼 것인가
+## [R08](../../CATALOGUE.md#r08) · Who counts as someone one could have met
 
 McPherson, Smith-Lovin & Cook (2001), 419, 429–438
 
-닮은 사람끼리의 연결이 기준보다 많아도 선호의 증거는 아니다. `baselines`는 같은 연결을 전체 인구와 한 조직 안에서 각각 평가한다. 이 예에서는 조직이 나뉘어 생긴 초과분이 조직 안의 기준에서 사라진다. `turnover`에서는 관계가 생길 때의 차이와 끝날 때의 차이가 같은 단면을 만든다. `consolidation`은 한 속성의 유사성이 다른 속성에서 왔는지 본다.
+More ties among similar people than the baseline are not evidence of preference. `baselines` evaluates the same ties against the whole population and within one unit. In this example, the excess that comes from separate units disappears against the baseline within units. In `turnover`, differences when ties form and differences when they end produce the same cross-section. `consolidation` asks whether similarity on one attribute came from another.
 
-규칙 · `R08.baselines` · `R08.turnover` · `R08.consolidation`
+Rules · `R08.baselines` · `R08.turnover` · `R08.consolidation`
 
-증명 · [Homophily](../ports/granovetter/src/Homophily.antt)
+Proofs · [Homophily](../ports/granovetter/src/Homophily.antt)
 
 <a name="r13"></a>
 
-## [R13](../../CATALOGUE.md#r13) · 세계관이 먼저인가, 친구가 먼저인가
+## [R13](../../CATALOGUE.md#r13) · Worldview first, or friends first
 
 Vaisey & Lizardo (2010), 1602–1610, Tables 1–2
 
-저자들은 두 방향을 모두 묻는다. 표 1은 이전 세계관으로 나중의 친구를 설명하는 포아송 모형이고, 표 2는 이전의 친구로 나중의 세계관을 설명하는 다항 로짓이다. 표 2에서 친구의 행동 세 가지는 나중의 세계관을 유의하게 예측하지 않았다. 주변 어른들의 관계가 촘촘할수록 개인주의적 응답은 적었다(1609). `second`는 표 2의 계수를 옮기고, `published`는 표 1의 계수를 다른 기준 응답에 맞추어 바꾼다. `forward`와 `reverse`는 출발점이 같은 사람끼리 비교하는 가상 사례이며 논문의 모형이 아니다. 두 계수 차이의 표준오차가 실리지 않은 쌍은 유의성을 판정하지 않는다.
+The authors ask about both directions. Table 1 is a Poisson model of later friends on earlier worldview, and Table 2 a multinomial logit of later worldview on earlier friends. In Table 2, none of the three behaviours of friends significantly predicted the later worldview. Denser ties among the adults around a teenager went with fewer individualist responses (1609). `second` transcribes the coefficients of Table 2, and `published` re-expresses those of Table 1 against another reference response. `forward` and `reverse` are synthetic comparisons of people with the same starting point and not the models of the article. For pairs without a published standard error of the difference, significance is left undecided.
 
-규칙 · `R13.forward` · `R13.reverse` · `R13.published` · `R13.second`
+Rules · `R13.forward` · `R13.reverse` · `R13.published` · `R13.second`
 
 <a name="r07"></a>
 
-## [R07](../../CATALOGUE.md#r07) · 청하지 않은 것과 거절당한 것
+## [R07](../../CATALOGUE.md#r07) · Not asking and being refused
 
 Desmond (2012), 1306–1318, 1327–1329
 
-친족의 도움이 없었다면 그런 친족이 없었는지, 청하지 않았는지, 거절당했는지를 나누어 적는다. 청하지 않은 일을 거절로 세면 청하지 못한 까닭이 가려진다. `disposable`은 새로움, 친밀감, 함께 있음, 교환, 신뢰를 따로 기록한다. 친밀하지만 신뢰하지 않는 관계도 그대로 남는다. 각 항목은 현장 기록을 읽은 사람의 판단이며 계산이 대신하지 못한다. 저자는 이 사례를 대표 표본이 아닌 결정적 사례로 제시한다(1327).
+When no help came from kin, the record separates having no such relative, not asking and being refused. Counting a request never made as a refusal hides why it was not made. `disposable` records newness, intimacy, time together, exchange and trust separately. A relationship that is intimate without trust stays visible. Each entry is the judgement of someone who has read the field record, and calculation cannot replace it. The author presents the case as a critical case and not as a representative sample (1327).
 
-규칙 · `R07.kin` · `R07.disposable`
+Rules · `R07.kin` · `R07.disposable`
 
 <a name="r22"></a>
 
-## [R22](../../CATALOGUE.md#r22) · 유의하지 않은 것과 조사하지 않은 것
+## [R22](../../CATALOGUE.md#r22) · Not significant and not assessed
 
 Selden & Goodie (2017 proof), 1–2, 7–8, 16–17, Table 2
 
-성격과 연결망에 관한 결과를 특성, 측정값, 연구별로 따로 둔다. 한 연구가 한 칸에 양의 결과와 유의하지 않은 결과를 함께 낸 경우도 있다(표 2, 연구 4). `synthesis`는 양, 음, 유의하지 않음, 조사하지 않음을 구별하고 연구를 투표처럼 합치지 않는다. 조사하지 않았다는 답은 표 전체를 넣었을 때만 뜻이 있다. `formation`은 새로 생긴 지명과 이어진 지명을 나눈다. 관계를 더 많이 만드는 사람이 더 오래 유지한다고 볼 수는 없다.
+Results on personality and networks are kept apart by trait, measure and study. One study can report both a positive result and one that was not significant in the same cell (Table 2, study 4). `synthesis` distinguishes positive, negative, not significant and not assessed, and does not add studies up like votes. An answer of not assessed has meaning only when the whole table is given. `formation` separates new nominations from those that lasted. People who form more ties cannot be assumed to keep them longer.
 
-규칙 · `R22.synthesis` · `R22.formation`
+Rules · `R22.synthesis` · `R22.formation`
 
 <a name="r03"></a>
 
-## [R03](../../CATALOGUE.md#r03) · 기회, 선호, 능력
+## [R03](../../CATALOGUE.md#r03) · Opportunity, preference and ability
 
 Brashears, Brashears & Harder (2020), 356–359, 367–371, Table 2
 
-누구를 만날 수 있는가, 누구를 원하는가, 관계를 얼마나 다룰 수 있는가를 한 자료에서 함께 비교한다. 결과마다 유의한 예측 변수가 다르며 `related`는 표 2의 부호를 옮긴다. 별표 없이 실린 개방성과 밀도의 계수 −0.05(0.007)는 따로 표시한다. 지인끼리의 관계를 모른다는 응답은 결측이며 관계가 없다는 뜻이 아니다. 처치 전에 나타난 차이는 처치의 효과일 수 없다. `available`은 집단의 크기에서 기대되는 다양성을 기준으로 삼는다. 관찰된 다양성이 같아도 다수 집단과 소수 집단은 기준과의 차이가 다르다.
+Whom one can meet, whom one wants and how well one can handle relationships are compared in one design. Different outcomes have different significant predictors, and `related` transcribes the signs of Table 2. The coefficient of openness on density, −0.05 (0.007), is printed without an asterisk and is marked separately. Not knowing how contacts relate to each other is a missing answer and does not mean that they have no tie. A difference that appears before the treatment cannot be its effect. `available` takes the diversity expected from group sizes as the baseline. With the same observed diversity, members of the majority and of the minority differ from that baseline by different amounts.
 
-규칙 · `R03.together` · `R03.related` · `R03.density` · `R03.order` · `R03.available`
+Rules · `R03.together` · `R03.related` · `R03.density` · `R03.order` · `R03.available`
 
 <a name="r05"></a>
 
-## [R05](../../CATALOGUE.md#r05) · 강한 유대인가, 부모와 자녀인가
+## [R05](../../CATALOGUE.md#r05) · Strong ties, or parents and children
 
 Wellman & Wortley (1990), 559–567, 573, 580
 
-가상 사례에서는 강한 유대와 부모·자녀 관계가 함께 나타나도록 구성했다. `explain`은 나머지 요인이 같은 관계끼리 비교해 강도, 부모·자녀 관계, 여성 여부의 차이를 나눈다. 앞의 둘은 관계의 속성이고 셋째는 구성원의 속성이다. `supply`는 돕는 비율에 유대의 수를 곱한다. 도울 가능성이 가장 큰 종류와 도움을 가장 많이 주는 종류는 다를 수 있다. 가상 자료는 논문의 비율을 재현하지 않는다.
+The synthetic cases are built so that strong ties and ties between parents and adult children go together. `explain` compares relationships that are equal on the remaining factors and separates strength, parent-child ties and being a woman. The first two are traits of the relationship and the third of the network member. `supply` multiplies the share who help by the number of ties. The kind most likely to help and the kind that supplies the most help can differ. The synthetic data do not reproduce the proportions in the article.
 
-규칙 · `R05.explain` · `R05.supply`
+Rules · `R05.explain` · `R05.supply`
 
 <a name="f15"></a>
 
-## [F15](../../CATALOGUE.md#f15) · 사이에 있는 것과 이어 주는 것
+## [F15](../../CATALOGUE.md#f15) · Being between and bringing together
 
 Katherine Stovel & Lynette Shaw (2012), 141, 144–146, 149–154
 
-두 사람 사이에 있다는 위치만으로 중개가 일어나지는 않는다. `act`는 무언가를 전한 중간자와 둘을 소개해 간격을 닫은 촉매를 구별한다. 소개한 기록 없이 둘이 이어졌다면 촉매로 부르지 않는다. 저자들은 응집적인 집단이 외부인을 경계한다고 적고(144), 눈에 띄는 이득이 의심을 산다고 적는다(146). `trust`는 이 둘을 한 표에 놓는다. 이 결합은 우리가 했으며 저자들이 한 예측으로 묶어 말한 것은 아니다. `depend`는 우회로가 있을 때 약해지는 의존을 잰다. `sides`는 집단 쌍마다 중개자를 거친 교환과 중개자 없는 직접 관계를 센다. 교환으로 이어진 두 집단이 직접 관계 없이 남을 수 있다.
+A position between two people is not yet brokerage. `act` separates a middleman who passes something on from a catalyst who introduces the two and closes the gap. If the two became connected without a record of an introduction, the broker is not called a catalyst. The authors write that cohesive groups are wary of outsiders (144) and that visible gain invites suspicion (146). `trust` sets the two side by side. This combination is ours, and the authors do not state it as one prediction. `depend` measures how reliance weakens when there is a detour. For each pair of groups, `sides` counts exchanges through a broker and direct ties without one. Two groups joined by exchange can remain without direct ties.
 
-규칙 · `F15.act` · `F15.depend` · `F15.trust` · `F15.sides`
+Rules · `F15.act` · `F15.depend` · `F15.trust` · `F15.sides`
 
 <a name="c01"></a>
 
-## [C01](../../CATALOGUE.md#c01) · 정점 너머에 기업이 있는가
+## [C01](../../CATALOGUE.md#c01) · Are there companies beyond the peak
 
 노혜령 · 황용석 (2018), 258–268, 272–278, 287–288
 
-투자·배급사는 함께 일한 영화인을 통해 연결된다. `project`는 3년 동안의 작품으로 연결망을 만들어 고유벡터 중심성을 구하고, 이 값을 다음 해의 관객 수와 짝짓는다. `stages`는 표 6과 표 7의 모형 3을 옮긴다. 중심성과 그 제곱항의 계수(표준오차)는 전반기 2.58(1.96)과 −1.64(1.11), 후반기 2.15(1.22)와 −2.54(1.38)다. 후반기의 두 계수는 p < 0.10 수준이다. 저자들은 시장 초기에는 중심에 있는 것이 유리하고 나중에는 지나친 중심성이 부담이 된다고 해석한다. 후반기 계수가 만드는 정점은 0.423이다. 정점보다 중심성이 높은 회사는 둘이며 회사와 연도로 세면 12건이다. 중심성의 최댓값은 전체 기간에 0.861, 2011–2016년에 0.750이다.
+Investment and distribution companies are connected through the film workers they share. `project` builds a network from three years of films, derives eigenvector centrality and pairs it with admissions in the following year. `stages` transcribes model 3 of Tables 6 and 7. The coefficients (standard errors) of centrality and its square are 2.58 (1.96) and −1.64 (1.11) in the earlier period and 2.15 (1.22) and −2.54 (1.38) in the later one. Both later coefficients are at the level p < 0.10. The authors read this as an advantage of central companies early in the market and a burden of excessive centrality later. The later coefficients put the peak at 0.423. Two companies had a centrality above 0.423, in 12 company years. The highest centrality is 0.861 over all years and 0.750 in 2011–2016.
 
-규칙 · `C01.project` · `C01.curve` · `C01.stages`
+Rules · `C01.project` · `C01.curve` · `C01.stages`
 
 <a name="c02"></a>
 
-## [C02](../../CATALOGUE.md#c02) · 지위는 누구에게서 오는가
+## [C02](../../CATALOGUE.md#c02) · From whom status comes
 
 Rossman, Esparza & Bonacich (2010), 34–39, 43–47
 
-출연진 명단에서 뒤에 놓인 배우는 앞선 배우에게 존대를 표한다고 본다. `status`는 존대하는 사람의 지위까지 반영하므로 그 수가 같아도 점수가 달라진다. `record`는 그해 이전에 같은 직무로 지명된 동료만 센다. `mediated`는 경험의 차이가 지위를 거치는지, `within`은 같은 배우가 좋은 팀에서 더 지명되는지 본다. 로그 오즈에서 더하는 모형은 확률의 증가분이 각각의 합보다 커도 상호작용을 뜻하지 않는다. 경쟁이 팀의 이점을 상쇄한다는 해석은 확인하지 못한 온라인 부록에 근거하므로 계산하지 않았다.
+Actors listed later in the credits are taken to defer to those listed before them. `status` also reflects the status of those who defer, so equal numbers can give different scores. `record` counts only team members nominated before that year in the same craft. `mediated` asks whether the difference by experience passes through status. `within` asks whether the same actor is nominated more often with an acclaimed team. In a model that is additive in log odds, a joint gain in probability above the sum of the separate ones does not indicate an interaction. The reading that rivalry offsets the advantage of a team rests on an online appendix that could not be checked, so it is not computed.
 
-규칙 · `C02.status` · `C02.record` · `C02.mediated` · `C02.within` · `C02.chances`
+Rules · `C02.status` · `C02.record` · `C02.mediated` · `C02.within` · `C02.chances`
 
 <a name="c04"></a>
 
-## [C04](../../CATALOGUE.md#c04) · 누가 나를 가깝다고 하는가
+## [C04](../../CATALOGUE.md#c04) · Who says that they are close to me
 
 이연주 · 최승원 (2021), 33–42
 
-가깝다고 지목받는 것과 남을 지목하는 것은 방향이 반대다. `directions`는 두 합을 나누어 세고, 응답하지 않은 학생이 있으면 받은 합을 최솟값으로만 본다. 논문에서는 가깝다고 지목받은 정도만 학업 중단과 유의한 관계를 보였다(표 2, 계수 −0.103, p 0.025). 남을 지목한 정도(p 0.075), 상의할 사람으로 지목받은 정도(0.052)와 지목한 정도(0.141), 본인이 느끼는 친밀(0.400)과 상의(0.777), 대화(0.526)와 만남(0.966)의 빈도는 유의하지 않았다. `foretell`은 표 2–4의 이 결과를 옮긴다.
+Being named as close and naming others run in opposite directions. `directions` counts the two sums separately. If a student did not respond, the sums received are only lower bounds. In the article, only being named as close was significantly related to interrupting one's studies (Table 2, coefficient −0.103, p 0.025). Naming others as close (p 0.075), being named for advice (0.052) and naming others for it (0.141), the closeness (0.400) and readiness to consult (0.777) that one reports, and the frequency of conversations (0.526) and meetings (0.966) were not significant. `foretell` transcribes these results of Tables 2–4.
 
-규칙 · `C04.directions` · `C04.foretell`
+Rules · `C04.directions` · `C04.foretell`
 
 <a name="c05"></a>
 
-## [C05](../../CATALOGUE.md#c05) · 고민마다 다른 중심
+## [C05](../../CATALOGUE.md#c05) · A different centre for each problem
 
 김정은 · 이한주 (2021), 923–938
 
-`waves`는 고민의 종류와 조사 시점마다 방향이 있는 연결망을 따로 만든다. 화살표는 도움을 받은 학생에게서 도움을 준 학생으로 향한다. 세 시점의 연결 수는 교과 고민에서 46, 56, 52, 친구 고민에서 34, 25, 24, 이성 고민에서 48, 19, 29였다(표 1). 물었으나 아무도 지목하지 않은 경우와 묻지 않은 경우는 다르다. 한 고민에서만 중심이 바뀔 수도 있다. 저자들은 연결이 없는 학생을 면담에서 다시 살폈다(935, 937). `alone`은 고민이 없었던 학생과 고민이 있었으나 이 학급의 연결망에 없는 학생을 나눈다. 학급 밖에서 도움을 받았는지는 알 수 없다.
+`waves` builds a separate directed network for each kind of problem and each wave. An arrow runs from the student who was helped to the one who helped. Over the three waves the number of ties was 46, 56 and 52 for study, 34, 25 and 24 for friends, and 48, 19 and 29 for romantic problems (Table 1). A question that nobody answered with a name differs from one that was not asked. The centre can change for one problem alone. The authors looked again at students without ties in interviews (935, 937). `alone` separates students who had no problem from those who had one but no tie in the network of this class. Whether they had help from outside is unknown.
 
-규칙 · `C05.waves` · `C05.alone`
+Rules · `C05.waves` · `C05.alone`
 
 <a name="c06"></a>
 
-## [C06](../../CATALOGUE.md#c06) · 인원과 위치
+## [C06](../../CATALOGUE.md#c06) · Numbers and position
 
 김안나 · 함자영 (2019), 73–79
 
-이동한 학생 수, 연결된 나라 수, 이웃 나라의 위치는 서로 다른 양이다. 07판에서는 규칙을 더하지 않았다. 기존의 [`destinations`](../claims/networks/README.md#c06)가 방향, 5명 미만의 흐름, 자료가 없는 나라를 구별한다. 논문은 유출 자료만 있는 4개국을 유입 분석에서 뺀다. 이 규칙은 빈칸이 없는 행렬만 받으므로 그런 자료를 그대로 넣을 수 없다. 새 검사는 인원과 연결 수의 순서가 서로 어긋나는 경우와 이웃의 이웃만 다른 경우를 확인한다.
+The number of students who moved, the number of countries connected and the position of neighbouring countries are different quantities. Revision 07 adds no rule. The existing [`destinations`](../claims/networks/README.md#c06) distinguishes direction, flows of fewer than five and countries without data. The article leaves four countries with data on departures only out of the analysis of arrivals. This rule accepts only a matrix without gaps, so such data cannot be entered as they are. New checks cover cases where numbers and connections rank countries in opposite orders, and cases that differ only in the neighbours of neighbours.
 
 <a name="c07"></a>
 
-## [C07](../../CATALOGUE.md#c07) · 많이 사는 곳과 많이 움직이는 곳
+## [C07](../../CATALOGUE.md#c07) · Where many live and where many move
 
 변미리 · 민보경 · 박민진 (2019), 93, 97–115
 
-혼자 사는 가구가 많은 구와 이동이 많은 구는 다를 수 있다. `position`은 가구 수, 한 해의 전입, 전출로 각각 순위를 낸다. `moves`는 나이별 순이동을 따로 본다. 젊은 층의 유입과 고령층의 유출은 전체 합계에서 상쇄될 수 있다. 구 안의 이동은 제외한다. 이동 사유도 나이에 따라 다르다. 서울 안 이동에서 주택을 든 비율은 20–39세 42.7%, 40–64세 61.3%, 65세 이상 74.9%이고, 직업은 31.3%, 19.7%, 4.9%다(표 6). 신고된 이동이 실제 거주 형태를 모두 보여 주지는 않는다.
+Districts with many people living alone can differ from districts with many moves. `position` ranks districts separately by households, by arrivals and by departures of one year. `moves` looks at net moves by age. Arrivals of younger people and departures of older people can cancel out in the total. Moves within a district are left out. Reasons for moving differ by age as well. Among moves within Seoul, housing was given by 42.7% at ages 20–39, 61.3% at 40–64 and 74.9% at 65 or above, and work by 31.3%, 19.7% and 4.9% (Table 6). Reported moves do not show every actual living arrangement.
 
-규칙 · `C07.moves` · `C07.position`
+Rules · `C07.moves` · `C07.position`
 
 <a name="c09"></a>
 
-## [C09](../../CATALOGUE.md#c09) · 지역의 특성과 주민의 특성
+## [C09](../../CATALOGUE.md#c09) · Traits of places and traits of residents
 
 C09 · C21, 1190 · C22, 1496
 
-지역 사이의 건강 차이는 그곳에 사는 사람들의 차이에서 올 수 있다. `composition`은 개인 특성이 같은 사람끼리 비교한 뒤 남는 차이를 본다. 남은 차이는 맥락 효과의 후보다. 재지 않은 개인 특성 때문일 수도 있다. `pathway`는 이 장이 인용한 [C22](../../CATALOGUE.md#c22) 1496쪽의 상관으로 불평등, 불신, 사망률의 경로를 계산한다. 주 단위의 관계이므로 개인에게 적용할 수 없다. 이 장 자체의 원문은 확인하지 못했으며 경로에 관한 판정은 보류한다.
+Differences in health between places can come from differences between the people who live there. `composition` looks at what remains when people with equal personal traits are compared. The remainder is a candidate for a contextual effect. It may also come from personal traits that were not measured. `pathway` uses the correlations on p. 1496 of [C22](../../CATALOGUE.md#c22), which this chapter cites, to compute a path from inequality through distrust to mortality. They relate states and cannot be applied to individuals. The text of the chapter itself could not be checked, and the judgement on this path is on hold.
 
-규칙 · `C09.composition` · `C09.pathway`
+Rules · `C09.composition` · `C09.pathway`
 
 <a name="c23"></a>
 
-## [C23](../../CATALOGUE.md#c23) · 촘촘한 관계와 통제
+## [C23](../../CATALOGUE.md#c23) · Dense ties and control
 
 Sampson (2012), ch. 7, 150–161, 174–178
 
-이웃과 촘촘히 이어져 있어도 함께 나서리라는 기대는 없을 수 있다. `control`은 두 요인을 서로 같게 맞추어 비교한다. 효능감은 과업에 따라 다르다. 사건은 주민이 사는 곳이 아니라 일어난 곳에서 센다. `feedback`은 불이익이 효능감을 거쳐 폭력에 닿고 폭력이 다시 효능감을 낮추는 선형 모형이다. 이 식은 우리가 붙였으며 계수는 책의 추정치가 아닌 입력값이다. 책에서는 이전의 살인율(표준화 계수 −0.12)과 집중된 불이익(−0.36)이 이후의 효능감과 음의 관계를 보였다(174–178).
+Neighbours can be densely connected without expecting each other to act. `control` compares each factor with the other held equal. Efficacy differs by task. Events are counted where they happen and not where the residents involved live. `feedback` is a linear model in which disadvantage reaches violence through efficacy and violence lowers efficacy in turn. The equation is ours, and its coefficients are inputs and not estimates from the book. In the book, earlier homicide (standardized coefficient −0.12) and concentrated disadvantage (−0.36) were negatively related to later efficacy (174–178).
 
-규칙 · `C23.control` · `C23.tasks` · `C23.places` · `C23.feedback`
+Rules · `C23.control` · `C23.tasks` · `C23.places` · `C23.feedback`
 
 <a name="c10"></a>
 
-## [C10](../../CATALOGUE.md#c10) · 결속과 교량을 따로 읽기
+## [C10](../../CATALOGUE.md#c10) · Reading bonding and bridging separately
 
 Kim, Subramanian & Kawachi (2006), Table 5
 
-두 지수를 한 모형에 넣으면 결속의 계수는 −0.151(95% 구간 −0.220 ~ −0.082), 교량은 −0.053(−0.129 ~ 0.023)이다. 교량의 구간은 차이가 없음을 뜻하는 값을 포함한다. 그 값은 로그 오즈에서 0, 오즈비에서 1이다. 결속과 건강의 관련성은 인종에 따라 다르다. 모형 6에서 백인 응답자의 계수는 −0.196이고, 흑인 응답자의 상호작용 계수는 +0.296(0.107)이다. `race`는 인쇄된 상호작용 계수와 두 계수의 합을 함께 낸다. `levels`는 지역의 결속과 본인의 결속을 나눈다.
+With both indices in one model, the coefficient is −0.151 for bonding (95% interval −0.220 to −0.082) and −0.053 for bridging (−0.129 to 0.023). The interval for bridging includes the value of no difference, which is 0 in log odds and 1 as an odds ratio. The association between bonding and health differs by race. In model 6 the coefficient for white respondents is −0.196, and the interaction for Black respondents is +0.296 (0.107). `race` gives the printed interaction together with the sum of the two coefficients. `levels` separates bonding in the community from one's own.
 
-규칙 · `C10.association` · `C10.race` · `C10.levels`
+Rules · `C10.association` · `C10.race` · `C10.levels`
 
 <a name="c12"></a>
 
-## [C12](../../CATALOGUE.md#c12) · 함께 끊었는가, 따라 끊었는가
+## [C12](../../CATALOGUE.md#c12) · Quitting together or quitting after another
 
 Christakis & Fowler (2008), 2249–2258, Table S8
 
-`clustering`은 연결망과 흡연자 수를 고정한 채 흡연자의 자리를 바꾼 모든 경우를 기준으로 삼는다. 비슷한 사람의 선택, 같은 환경, 영향은 모두 같은 군집을 만들 수 있다. `explanations`는 셋이 서로 다른 개입에서 갈리는 가장 작은 가상 모형이다. `direction`은 지목한 방향과 금연 시점을 나눈다. 저자들은 방향의 차이가 영향을 시사한다고 본다. 부록 표 S8에서 상대의 현재 흡연 계수(표준오차)는 본인이 지목한 친구 0.51(0.19), 서로 지목한 친구 0.66(0.33), 상대만 본인을 지목한 친구 0.21(0.27), 배우자 1.19(0.12)다. `collective`와 `position`은 군집이 통째로 금연했는지와 흡연자가 연결망의 가장자리에 있는지를 잰다.
+`clustering` keeps the network and the number of smokers fixed and takes every reallocation of the smokers as the baseline. Selection of similar people, a shared environment and influence can all produce the same cluster. `explanations` is a minimal synthetic model in which the three part ways under different interventions. `direction` separates who named whom and when each quit. The authors regard the difference by direction as suggestive of influence. In Table S8 of the supplement, the coefficient (standard error) of the other person's current smoking is 0.51 (0.19) for a friend named by the ego, 0.66 (0.33) for mutual friends, 0.21 (0.27) for a friend who alone named the ego, and 1.19 (0.12) for a spouse. `collective` and `position` measure whether whole clusters quit and whether smokers are at the edge of the network.
 
-규칙 · `C12.clustering` · `C12.direction` · `C12.collective` · `C12.position` · `C12.explanations`
+Rules · `C12.clustering` · `C12.direction` · `C12.collective` · `C12.position` · `C12.explanations`
 
 <a name="c16"></a>
 
-## [C16](../../CATALOGUE.md#c16) · 덜 만나면서 덜 외로운 사람
+## [C16](../../CATALOGUE.md#c16) · Less contact and less loneliness
 
 Juyeon Kim & Jungtaek Lee (2024), 476–483, Table 4
 
-접촉이 줄면서 외로움도 함께 줄 수 있다. `apart`는 두 변화를 같은 사람에게서 확인한다. 외로움 문항이 우울 점수에 들어 있으면 둘의 상관이 저절로 커지므로 `items`는 그 문항을 뺀 값도 계산한다. `periods`는 표 4를 옮긴다. 외로움과 우울의 관련성은 팬데믹 전과 중에 45–64세에서 0.409와 0.705, 65–74세에서 0.633과 0.607, 75세 이상에서 0.865와 0.777이었다. 저자들은 가장 젊은 집단에서 관련성이 커졌고 나머지에서는 비슷하거나 줄었다고 적는다(481). 한 사람을 한 번만 관찰했다면 `fixed`는 개인 내 기울기를 계산하지 않는다.
+Loneliness can fall while contact falls. `apart` checks both changes in the same people. If the depression score contains the item on loneliness, their correlation grows by construction, so `items` also computes it without that item. `periods` transcribes Table 4. Before and during the pandemic, the coefficient of loneliness on depressive symptoms was 0.409 and 0.705 at ages 45–64, 0.633 and 0.607 at 65–74, and 0.865 and 0.777 at 75 or above. The authors write that the link grew in the youngest group and stayed similar or fell in the others (481). When people were observed only once, `fixed` computes no slope within persons.
 
-규칙 · `C16.items` · `C16.apart` · `C16.fixed` · `C16.periods`
+Rules · `C16.items` · `C16.apart` · `C16.fixed` · `C16.periods`
 
 <a name="c15"></a>
 
-## [C15](../../CATALOGUE.md#c15) · 새 역할인가, 더 많은 사람인가
+## [C15](../../CATALOGUE.md#c15) · A new role or more people
 
 김주연 (2017), 4–17
 
-연락하는 자녀가 셋이어도 역할은 하나다. `network`는 규모와 다양성을 따로 센다. 지적 자극을 강조하는 설명은 새 역할이 더해질 때 인지 점수가 높아진다고 예상한다. 스트레스 완화를 강조하는 설명은 음의 관계나 무관을 예상한다. `added`는 역할이 늘어난 사람과 같은 역할의 사람만 늘어난 이를 나눈다. 표 2 모형 7에서 점수가 가장 높은 역할 수는 첫 시점의 3.35에서 6년 뒤 5.76으로 올라간다. 인쇄된 계수로 구한 예측값이며 개인에게 권하는 수가 아니다.
+Three children in contact are still one role. `network` counts size and diversity separately. An account that stresses intellectual stimulation expects cognitive scores to rise when a new role is added. An account that stresses relief of stress expects a negative relation or none. `added` separates people who gained a role from those who gained only more people in the same roles. In Table 2, model 7, the number of roles with the highest score rises from 3.35 at the start to 5.76 after six years. These are predictions from printed coefficients and not a number recommended to individuals.
 
-규칙 · `C15.network` · `C15.added` · `C15.trajectory`
+Rules · `C15.network` · `C15.added` · `C15.trajectory`
 
 <a name="c11"></a>
 
-## [C11](../../CATALOGUE.md#c11) · 신뢰가 높은 곳에서 격차는 어떻게 보이는가
+## [C11](../../CATALOGUE.md#c11) · How a gap looks where trust is high
 
 김형용 (2010), 61, 71–73, 79–85
 
-지역의 신뢰는 그곳 응답자의 답을 평균한 값이다. `pooled`는 본인을 뺀 평균도 함께 낸다. `composition`은 개인 구성을 맞춘 뒤 지역 차이가 남는지 본다. 표 5의 교육×신뢰 계수는 −0.272다. 저자는 신뢰가 높은 곳에서 교육의 영향이 더 작다고 적고(83), 그림 1에서는 확률로 보여 준다. `gap`은 같은 계수를 로그 오즈와 확률로 각각 나타낸다.
+The trust of a place is the average of the answers of its respondents. `pooled` also gives the average without the person concerned. `composition` asks whether places still differ once personal composition is equal. The coefficient of education × trust in Table 5 is −0.272. The author writes that education matters less where trust is high (83) and shows this as probabilities in Figure 1. `gap` expresses the same coefficients in log odds and in probability.
 
-규칙 · `C11.composition` · `C11.gap` · `C11.pooled`
+Rules · `C11.composition` · `C11.gap` · `C11.pooled`
 
-## 검사
+## Checks
 
-첫 명령은 손으로 적은 기댓값 381개를 Python과 JavaScript에서 각각 비교하고, 120개 항목의 연결을 확인한 뒤 문헌별 검사를 실행한다. 두 번째 명령은 있을 법한 오독 72개를 하나씩 심는다. 외부 패키지는 필요 없다.
+The first command compares 381 hand-written results with Python and with JavaScript, confirms the links of the 120 arguments and runs the checks for each work. The second plants 72 plausible misreadings one at a time. No external packages are required.
 
 ```sh
 python -B references/social-capital/studies/arguments/check.py
 python -B references/social-capital/studies/arguments/test_mutations.py
 ```
 
-- [properties.py](properties.py)는 저작마다 무엇이 바뀌어야 하고 무엇이 그대로여야 하는지를 여러 입력으로 묻는다. 두 언어와 기댓값이 똑같이 틀려도 찾아내려는 검사다. 이전 규칙도 함께 검사한다.
-- [constants.tsv](constants.tsv)는 논문에 인쇄된 수치를 한곳에 두고 여러 폴더에서 쓰는 값과 비교한다. `read` 열은 구현자와 검토자 중 누가 원문에서 읽었는지 적는다. 둘 다인 행만 두 번 따로 읽은 값이다. 검토자만 읽은 행은 기록해 두고 규칙에는 쓰지 않는다.
-- [test_mutations.py](test_mutations.py)는 심은 오독을 해당 저작의 검사가 반박할 때만 찾은 것으로 센다.
+- [properties.py](properties.py) asks of each work, over varied inputs, what must change and what must stay the same. It is meant to notice a mistake shared by both languages and the expected results. It also covers the earlier rules.
+- [constants.tsv](constants.tsv) keeps numbers printed in the works in one place and compares them with the values used in several folders. The column `read` tells whether the implementer or the reviewer read them in the text. Only rows marked both were read twice independently. Rows read by the reviewer alone are kept as a record and not used in the rules.
+- [test_mutations.py](test_mutations.py) counts a planted misreading as found only when a check of that work contradicts it.
 
-해설문의 뜻이 뒤집힌 오류는 이 검사로 찾을 수 없다. 규칙, 사례, 검사를 같은 구현자가 썼으므로 같은 오독이 셋 모두에 남을 수 있다. 실제로 07판의 독립 검토에서 이런 오독이 나와 고쳤다.
+These checks cannot notice a note whose meaning has been reversed. The same implementer wrote the rules, cases and checks, so one misreading can remain in all three. The independent review of revision 07 did find such misreadings, and they were corrected.
 
 [classics.py](classics.py) · [ties.py](ties.py) · [fields.py](fields.py) · [health.py](health.py) · [classics.mjs](classics.mjs) · [ties.mjs](ties.mjs) · [fields.mjs](fields.mjs) · [health.mjs](health.mjs)
 
-## 구현과 검토
+## Implementation and review
 
-| 판 | 담당 | 도구 · 모델 · 추론 수준 |
+| Revision | Role | Tool · model · reasoning effort |
 |---|---|---|
-| 06 | 구현 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
-| 06 | 검토 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | 규칙, 사례, 검사, 해설, 번역, 자체 검사 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
-| 07 | 독립 검토 세 번 | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
-| 07 | 검토 반영 | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 06 | Implementation | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 06 | Review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Rules, cases, checks, notes, translation and self-checks | Anthropic Claude Code · `claude-opus-5-6` · `high` |
+| 07 | Three independent reviews | OpenAI Codex · `gpt-6.3-astra` · `ultra` |
+| 07 | Changes after the review | Anthropic Claude Code · `claude-opus-5-6` · `high` |
 
-같은 Claude가 이전 판을 검토하고 이번 판을 구현했다. Codex는 07판을 세 번 검토했다. 첫 번째는 120개 항목 전체를, 나머지는 일부 쟁점을 다루었다.
+The same Claude reviewed the previous revision and implemented this one. Codex reviewed revision 07 three times. The first review covered all 120 entries and the others selected points.
 
-세 번째 검토 뒤 Opus가 수정하고 R08의 Rattle 구현을 추가했다. 공개판 `03535d7`에서 Codex 주 세션과 보조 세션 1개가 일부 계산과 문서, R08의 Rust 호환 코드를 점검했다. 이때 Rattle을 다시 컴파일하거나 원문 전체를 재검토하지 않았다. [판본별 기여 기록](../../../../RESEARCH.md#ko-07)
+After the third review, Opus made corrections and added the Rattle implementation of R08. On published revision `03535d7`, the lead Codex session and one supporting session checked selected calculations, documentation and the Rust-compatible code for R08. They did not recompile Rattle or repeat the full source review. [Contributions by revision](../../../../RESEARCH.md#en-07)

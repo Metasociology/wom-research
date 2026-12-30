@@ -1,49 +1,49 @@
-# 저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?
+# Are teams smaller on papers with alphabetical bylines within the same field?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-분야별 평균을 뺀 뒤 모든 논문을 모으면 음의 상관이 남는다. 하지만 회계 분야 안에서만 보면 같은 요약 통계와 양립하는 양의 상관과 음의 상관을 모두 만들 수 있다.
+The pooled correlation remains negative after subtracting field means. Yet the same published summaries allow either a positive or a negative correlation within accounting.
 
-**FC01.3** · [14](../../RESEARCH.md#ko-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**FC01.3** · [14](../../RESEARCH.md#en-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## FC-Q · 우연히 알파벳순이 될 가능성
+## FC-Q · Alphabetical order by chance
 
 Steven T. Joanis & Vivek H. Patil (2021-05-05). [Alphabetical ordering of author surnames in academic publishing: A detriment to teamwork](https://doi.org/10.1371/journal.pone.0251176). *PLOS ONE* 16(5), e0251176. `sec009–011, sec013–014`.
 
-공저자 수, 명단 순서, 분야 구성을 함께 보고한 연구를 골랐다. 1999–2018년 네 경영학 분야에서 해마다 SJR 순위 1–4위와 11–14위 학술지를 골랐다. 해당 유형의 논문이 없는 학술지는 다음 순위로 대체했다. 31,512건을 문서 유형과 규모로 걸러 26,720편이 남았다. 단독 저작 5,358편을 빼면 공저 논문 21,362편이다. 규모 제외 기준이 sec009에서는 공저자 8명 초과, sec013에서는 7명 초과 61편으로 다르다. 표 1의 최종 표본을 쓰며 61편을 다시 빼지 않는다.
+We selected a study that reports both team size and byline order alongside field composition. The authors sampled journals ranked 1–4 and 11–14 by SJR each year in four business fields in 1999–2018, substituting the next journal when no eligible articles appeared. Filtering 31,512 records by document type and size left 26,720 papers. Removing 5,358 single-author papers left 21,362 coauthored papers. The exclusion threshold differs between sec009 (more than eight coauthors) and sec013 (61 papers with more than seven). We use the final sample in Table 1 without subtracting 61 again.
 
-논문의 전체 명단이 성의 알파벳순이면 A=1, 아니면 0이다. 관측 비율은 56.0%다. 단독 저작을 제외했고 표 1의 공저자 수 C가 1–7이어서 C=저자 수−1로 해석한다. 원래 변수 생성 코드는 확인하지 못했다. 이름의 순위가 모두 다르고 모든 순열의 확률이 같다면 C=c일 때 정렬될 확률은 1/(c+1)!이다. 두 명이면 1/2, 세 명이면 1/6이다.
+A equals 1 if the entire byline is alphabetized by surname and 0 otherwise. The observed share is 56.0%. Since single-author papers were excluded and the coauthor count C ranges from 1 to 7 in Table 1, we interpret C as team size minus one. The original variable coding is unverified. With distinct name ranks and equiprobable permutations, the probability of alphabetical order for C=c is 1/(c+1)!, giving 1/2 for two authors and 1/6 for three.
 
-크기별 확률을 편수로 가중한다. 표 1의 크기별 지표와 C의 평균·표준편차에 ±0.0005를 허용하고, 분산의 분모로 n과 n−1을 각각 적용해 가능한 정수 편수를 열거했다. 이 모형의 기대 비율은 약 30.7421–30.7652%다. 약 30.8%로 요약해도 하단은 한 자리에서 30.7%가 된다. 실제 정렬 논문 중 우연히 정렬된 비율은 알 수 없다.
+We weight the probabilities by paper counts. We enumerate integer counts compatible with the Table 1 means and standard deviations of the size indicators and C within ±0.0005, using n and n−1 in turn as variance divisors. The expected share is about 30.7421–30.7652% in this model. Even though 30.8% is a rough summary, the low end rounds to 30.7% at one decimal. The fraction of observed alphabetical bylines produced by chance is unknown.
 
-## FC-P · 네 분야의 평균을 뺀 결과
+## FC-P · Removing four field means
 
-표 2의 단순상관 r(A,C)는 −0.307이다. 아래 p는 최종 표본의 비중, a와 c는 분야 지표와 A 및 C의 상관이다. 같은 논문에 동일한 가중치를 주고 각 논문이 한 분야에만 속한다고 가정한다. 두 변수 모두 분야 평균을 뺀 뒤에도 변동이 남아야 한다.
+Table 2 reports a simple correlation r(A,C) of −0.307. Here p is the final sample share and a and c correlate the field indicator with A and C respectively. Assume the same equally weighted papers, each in exactly one field. Both variables must retain variation after field means are removed.
 
-|분야|p|a|c|
+|Field|p|a|c|
 |---|---:|---:|---:|
-|회계|0.284|0.454|−0.067|
-|조직행동|0.188|−0.129|0.056|
-|경영기술|0.268|−0.150|0.015|
-|마케팅|0.260|−0.200|0.003|
+|Accounting|0.284|0.454|−0.067|
+|Organizational behavior|0.188|−0.129|0.056|
+|Business technology|0.268|−0.150|0.015|
+|Marketing|0.260|−0.200|0.003|
 
-전체 표준화한 A의 분야별 평균은 a√((1−p)/p)다. 분야 지표와의 공분산이 p에 이 평균을 곱한 값이기 때문이다. C도 같은 방식으로 계산한다. 두 평균의 곱을 p로 가중해 합친 B를 빼고 두 잔차의 표준편차를 곱한 값으로 나눈다.
+The field mean of globally standardized A is a√((1−p)/p) because its covariance with the field indicator equals p times that mean. Repeat for C. Subtract B, the sum of products of the two means weighted by p, and divide by the product of the residual standard deviations.
 
 `B = Σ(1−p)ac`
 
 `ρ = (r−B) / √[(1−Σ(1−p)a²)(1−Σ(1−p)c²)]`
 
-표기값을 대입하면 ρ ≈ −0.312315다. p, a, c, r 각각에 ±0.0005를 허용하고 항별 구간의 양 끝 조합을 따져 보수적으로 감싸면 −0.314 < ρ < −0.311이다. 표본오차를 나타내는 신뢰구간이나 정확한 극값은 아니다. 분야별 상관을 단순평균하지 않았다. 표 3 모형 2에서 연도를 포함한 포아송 회귀의 반응은 C−1이고 A의 계수는 −0.731이다. 이 계수와 ρ는 척도가 다르다.
+The printed inputs give ρ ≈ −0.312315. Allowing ±0.0005 separately for p, a, c and r and bounding each term at the interval corners gives the conservative enclosure −0.314 < ρ < −0.311. It supplies neither a sampling confidence interval nor sharp extrema. The field correlations are not averaged. In Table 3, Model 2, the year-adjusted Poisson regression uses C−1 as the response. Its coefficient of −0.731 for A is on a different scale from ρ.
 
-## FC-W · 회계 분야의 부호가 뒤집히는 두 가상 표
+## FC-W · Two synthetic tables with opposite signs in accounting
 
-각각 21,362편인 가상 표 I과 II를 만들었다. 회계에서 C=1인 비정렬 논문 200편을 정렬로, C=2인 정렬 논문 200편을 비정렬로 바꿨다. 조직행동에서는 반대로 바꿨다. 표 1의 일부 요약값과 표 2의 변수 여섯 개 사이 상관 15개에 모두 맞는다. 두 표의 전체 잔차 상관은 −0.31232433으로 같지만 회계 안에서는 +0.04364에서 −0.16462로 바뀐다.
+We construct two tables of 21,362 papers each. Going from I to II in accounting, we change 200 unsorted bylines at C=1 to sorted and 200 sorted bylines at C=2 to unsorted. We reverse both changes in organizational behavior. Both tables fit selected summaries in Table 1 and all 15 correlations among six variables in Table 2 at printed precision. The pooled residual correlation stays at −0.31232433 while the accounting correlation moves from +0.04364 to −0.16462.
 
-분야별 크기와 정렬 여부를 교차 집계하면 해당 분야의 상관을 계산할 수 있다. 분산이 양수일 때 부호만 보려면 그 분야에서 정렬과 비정렬 두 집단의 평균 공저자 수를 비교해도 된다. 분야 안에서도 작은 팀은 우연히 정렬되기 쉽다. 저자 순서 규칙이 협업을 줄였다고 결론 내리려면 명단이 정해지기 전의 규정과 참여 결정에 관한 근거가 더 필요하다.
+A cross-tabulation of size and order by field suffices to compute the field correlations. With positive variances, comparing the mean coauthor counts of sorted and unsorted papers in a field suffices for the sign. Even within a field, smaller teams are more likely to be alphabetized by chance. To infer that ordering rules deter collaboration, we would need further evidence about rules and participation decisions before bylines were finalized.
 
-## 재현과 검토
+## Reproduction and review
 
-이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 유리수로 범위를 확인하고 두 정수표를 만든다. JavaScript는 크기를 다시 열거하고 칸 사이 차이에 빈도를 곱해 상관을 확인한다. 두 검사 모두 음수 빈도와 잔차 변동이 없는 예를 거부한다.
+Run in this directory with standard Python 3.12 and Node.js 24. Python uses rational bounds and constructs the two integer tables. JavaScript enumerates the size distributions again and checks correlations from frequency-weighted differences between cells. Both reject examples with negative counts or zero residual variation.
 
 ```sh
 python -B check.py
@@ -59,6 +59,6 @@ FC-Q FC-P FC-W OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-색인은 id를 원전 위치, 조건, 단위, 예상값 순서(expected)와 미상 항목(unknown)에 연결한다. 스키마는 판본과 구조, 지정 출력값을 확인한다. 발행 논문은 CC BY 4.0이다. [원 논문이 밝힌 데이터셋](https://doi.org/10.17026/dans-z72-4qp3)은 검증하거나 수록하지 않았다. 자체 해설과 코드에는 저장소의 이용 조건이 적용된다. 유료 서비스는 필요 없다.
+The index links each id to source locations, conditions, units, ordered outputs (expected) and gaps (unknown). The schema checks version, structure and designated outputs. The article is under CC BY 4.0. We neither examined nor included the [dataset cited in the paper](https://doi.org/10.17026/dans-z72-4qp3). Repository terms cover our commentary and code. No paid services are needed.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 원전 대조, 가상 표, 구현, 다섯 언어와 자체검사를 맡았다. 같은 설정의 별도 Codex가 FC01.1을 검산했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 분석을 검토했다. FC01.3는 팀 크기 해석과 우연 정렬 범위, 잔차 변동 조건을 함께 제시한다. 이번 별도 Codex 대조 범위는 다섯 언어, 근거 연결과 코드다. 사람의 학술·번역 감수는 없었다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the source, constructed examples, implemented the calculations, wrote the five texts and ran self-checks. A separate Codex reviewer with the same settings checked FC01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed earlier analysis. FC01.3 combines the team size interpretation, chance range and residual variation condition. The separate Codex check for this version covers the five texts, evidence links and code. There has been no human academic or translation review.

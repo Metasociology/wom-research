@@ -1,45 +1,54 @@
-# 같은 관측값을 낳는 과정들
+# Processes compatible with the same observations
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← 사회연결망의 측정과 추론](../../README.md)
+[← Measurement and inference in social networks](../../README.md)
 
-아래 계산은 우리가 만든 예다. 가정을 바꿨을 때 결론이 달라지는지 확인한다.
+We invented these examples to test how conclusions depend on assumptions.
 
 <a name="f04"></a>
 
 ## [F04](../../CATALOGUE.md#f04)
 
-지위 획득 연구의 초록은 취업 중인 남성 399명을 다룬다. 같은 크기의 명단을 하나 더 가정하자. 중복을 모르면 두 명단에 든 사람은 최소 399명, 최대 798명이다. 표본 크기가 같다는 이유로 같은 사람으로 간주하거나 독립 표본으로 합산할 수 없다.
+The occupational attainment abstract covers 399 employed men. Imagine a second list of the same size. Without knowing the overlap we count between 399 and 798 distinct people. Equal counts establish neither identical membership nor independent samples.
 
 <a name="r28"></a>
 
-## [R28](../../CATALOGUE.md#r28)
+## [R28](../../CATALOGUE.md#r28) · Which came first, making a friend or feeling safe enough to speak up?
 
-팀 내 관계와 심리적 안전감에 관한 초록에서 출발한다. 친구 관계와 높은 안전감을 각각 0과 1로 기록해 처음 (0,0)과 나중 (1,1)만 관찰했다고 하자. 둘이 한 번씩 다른 시각에 바뀌었다면 중간은 (1,0) 또는 (0,1)이다. 두 시점만으로 선후를 결정할 수 없다.
+Schulte and colleagues studied people who lived and worked together on community service projects in the United States. We drew on the topic of their study to construct the following hypothetical example. [Schulte, Cohen & Klein (2012)](https://doi.org/10.1287/orsc.1100.0582)
+
+Suppose we ask a participant the same two questions on two occasions. Is anyone in your group a friend? Do you feel you can admit a mistake or disagree with others without it being held against you? The second question illustrates what we mean by psychological safety.
+
+We record the answers in that order, using 0 for no and 1 for yes. Both answers are no at first, `(0, 0)`, and yes by the second survey, `(1, 1)`. If each answer changed once, at a different time, there are two possible sequences.
+
+- `(0, 0) → (1, 0) → (1, 1)` The participant made a friend but was still hesitant to speak up.
+- `(0, 0) → (0, 1) → (1, 1)` The participant felt safe speaking up but had yet to make a friend.
+
+The surveys give us only the endpoints. The missing observation in the middle would distinguish the two sequences. Even if we knew which change came first, that alone would not tell us whether it caused the other.
 
 <a name="r29"></a>
 
 ## [R29](../../CATALOGUE.md#r29)
 
-소득 단위는 여러 사람으로 구성될 수 있다. 각 단위를 다른 단위와 짝지어 두 소득의 합에서 자기 몫이 차지하는 비율을 평균한다. 이 평균과 0.5의 차이를 제곱해 모든 단위에 걸쳐 평균한 값이 Q다. 저자들은 한 단위가 소득 전부를 벌면 Q = 0.25라고 명시한다(가구 내 소득 분포 절).
+An income unit may include several people. For each unit, take the mean of its share of combined income across pairings with every other unit. Square the difference between that mean and 0.5, then average across units to obtain Q. The authors explicitly assign Q = 0.25 when one unit earns all the income (section on intrahousehold income distribution).
 
-**가상 사례** · 소득이 (10, 20, 40)일 때와 모두 두 배일 때 Q는 약 0.03630이다. (0, 0, 10)에서는 Q = 0.25다. 양의 소득이 하나라도 있으면 0/0이 되는 쌍을 제외하거나 양쪽 몫을 0으로 두어도 무소득 단위의 평균 몫은 0이다. 모든 소득이 0이면 이 예제에서는 Q를 미정으로 둔다. 이 지표만으로 돌봄과 주거 제공을 서로 교환했는지는 알 수 없다.
+**Hypothetical case** · Q is about 0.03630 for incomes of (10, 20, 40) and remains the same if all incomes double. For (0, 0, 10), Q = 0.25. If any income is positive, a unit with no income has a mean share of 0 whether we omit pairs that yield 0/0 or assign both units a share of 0 in those pairs. We leave Q undefined when all incomes are 0. The index alone cannot establish whether care was exchanged for housing.
 
 <a name="r30"></a>
 
 ## [R30](../../CATALOGUE.md#r30)
 
-초록에서 성격에 동기를 더하면 사회적 역량 예측이 개선됐다고 보고한다. 같은 세 사람의 가상 오차가 (1,−1,1)에서 (0,0,2.5)로 바뀌면 절대오차의 합은 3에서 2.5로 줄지만 제곱오차의 합은 3에서 6.25로 커진다. 두 기준은 우리가 정했다.
+The abstract reports better predictions of social competence when motivation is added to personality traits. For the same three people, change illustrative errors from (1,−1,1) to (0,0,2.5). Total absolute error falls from 3 to 2.5 while total squared error rises from 3 to 6.25. We chose these scoring rules.
 
 ### [Python](check.py) · [JavaScript](claims.mjs)
 
-두 구현을 같은 기댓값과 대조한다. 이 폴더에서 실행한다.
+Compare both implementations against the same expectations. Run in this folder.
 
 ```sh
 python -B check.py
 ```
 
-[OpenAI Codex · `gpt-6.3-astra` · `ultra` · 판본별 검토와 AI 기여](../../../../RESEARCH.md#ko)
+[OpenAI Codex · `gpt-6.3-astra` · `ultra` · Review scope and AI contributions](../../../../RESEARCH.md#en)
 
-[05판 전체의 검토 단계](../../../../RESEARCH.md#ko-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (초기 대조), `medium` (작업 중단·상태 정리) · `claude-opus-5-6` · `high` (추가 대조·최종 판정)
+[Review stages for revision 05 as a whole](../../../../RESEARCH.md#en-05) · Anthropic Claude Code · `claude-fable-5-2` · `max` (initial comparison), `medium` (stopping work and recording progress) · `claude-opus-5-6` · `high` (further comparisons and final assessment)

@@ -1,6 +1,6 @@
 # O custo de deixar passar uma citação muda a escolha do modelo?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Mesmo quando uma omissão custa metade de um falso positivo, as métricas publicadas deixam em aberto qual é o melhor modelo. Na votação entre seis modelos, também importa em quais frases os erros coincidem.
 

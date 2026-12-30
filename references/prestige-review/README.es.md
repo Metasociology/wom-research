@@ -1,6 +1,6 @@
 # ¿Se aceptan con más frecuencia los artículos de autores de prestigio?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Supongamos que, de 10 artículos aceptados, 6 tienen autores de prestigio con revisión de anonimato simple y 4 con anonimato doble. Basta cambiar los denominadores de los envíos para invertir el orden de las tasas de aceptación con esos mismos 6 y 4 artículos.
 

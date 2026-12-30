@@ -1,6 +1,6 @@
 # 28編の議論を規則と事例へ
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← 論文の主張と実行可能な反例](../claims/README.ja.md) · [TSV](items.tsv)
 

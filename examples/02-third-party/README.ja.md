@@ -1,6 +1,6 @@
 # 仲介の試みに関する報告と媒介中心性
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 A、B、Cの3人は互いに面識がある。この3人からなるネットワークで、Cの媒介中心性は0である。AとBの間に対立が生じた際、当事者同士で合意に至れるようCが手助けを試みたとの報告がある。実際に合意に至ったかどうかは不明である。
 

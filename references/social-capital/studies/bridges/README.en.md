@@ -1,8 +1,8 @@
 # Nomination direction and roster turnover
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[← Measurement and inference in social networks](../../README.en.md)
+[← Measurement and inference in social networks](../../README.md)
 
 I named one person and three people named me. If I list the same number next time, have my ties stayed the same? Two experiments separate the direction of a nomination from the size and membership of a list.
 

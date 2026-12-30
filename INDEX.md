@@ -1,45 +1,47 @@
-# wom-research · 전체 목록
+# wom-research · Full index
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.md) · [documents.tsv](documents.tsv) · [원문 서지](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [연결망과 건강](references/health-networks/STUDIES.md)
+[README](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
-## 조사 응답과 측정
+- [The wom problem](references/wom-problem/README.md)
 
-- [설문 무응답과 명시적 비지명](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
-- [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md) · [check.py](examples/02-third-party/check.py)
-- [같은 입력을 몇 번 셌는가](references/input-checks/README.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
+## Survey responses and measurement
 
-## 연결망 이론과 측정
+- [Survey nonresponse and explicit non-nomination](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
+- [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md) · [check.py](examples/02-third-party/check.py)
+- [How often did we count the same input?](references/input-checks/README.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
-- [사회연결망의 측정과 추론](references/social-capital/README.md)
-- [중개, 이동과 건강](references/social-capital/studies/applied/README.md)
-- [28편의 논증을 규칙과 사례로](references/social-capital/studies/arguments/README.md) · [check.py](references/social-capital/studies/arguments/check.py)
-- [지명 방향과 명단의 변화](references/social-capital/studies/bridges/README.md) · [check.py](references/social-capital/studies/bridges/check.py)
-- [논문의 주장과 실행 가능한 반례](references/social-capital/studies/claims/README.md) · [index.tsv](references/social-capital/studies/claims/index.tsv) · [check.py](references/social-capital/studies/claims/check.py)
-- [중개 기회, 지위와 이동의 측정](references/social-capital/studies/claims/networks/README.md) · [check.py](references/social-capital/studies/claims/networks/check.py)
-- [관계와 자원에 관한 명제 10건](references/social-capital/studies/claims/theory/README.md) · [check.py](references/social-capital/studies/claims/theory/check.py)
-- [같은 관측값을 낳는 과정들](references/social-capital/studies/comparisons/README.md) · [check.py](references/social-capital/studies/comparisons/check.py)
-- [관계의 강도, 제약, 자원과 접촉 기회](references/social-capital/studies/core/README.md) · [check.py](references/social-capital/studies/core/check.py)
-- [정정과 수치 해석](references/social-capital/studies/corrections/README.md) · [check.py](references/social-capital/studies/corrections/check.py)
-- [사회적 자본과 관계망의 측정](references/social-capital/studies/theory/README.md)
+## Network theory and measurement
 
-## 연결망과 건강
+- [Measurement and inference in social networks](references/social-capital/README.md)
+- [Brokerage, mobility and health](references/social-capital/studies/applied/README.md)
+- [Arguments of 28 works as rules and cases](references/social-capital/studies/arguments/README.md) · [check.py](references/social-capital/studies/arguments/check.py)
+- [Nomination direction and roster turnover](references/social-capital/studies/bridges/README.md) · [check.py](references/social-capital/studies/bridges/check.py)
+- [Arguments and executable counterexamples](references/social-capital/studies/claims/README.md) · [index.tsv](references/social-capital/studies/claims/index.tsv) · [check.py](references/social-capital/studies/claims/check.py)
+- [Measuring brokerage opportunities, status and mobility](references/social-capital/studies/claims/networks/README.md) · [check.py](references/social-capital/studies/claims/networks/check.py)
+- [Ten arguments about ties and resources](references/social-capital/studies/claims/theory/README.md) · [check.py](references/social-capital/studies/claims/theory/check.py)
+- [Processes compatible with the same observations](references/social-capital/studies/comparisons/README.md) · [check.py](references/social-capital/studies/comparisons/check.py)
+- [Tie strength, constraint, resources and opportunities for contact](references/social-capital/studies/core/README.md) · [check.py](references/social-capital/studies/core/check.py)
+- [Corrections and interpretation of estimates](references/social-capital/studies/corrections/README.md) · [check.py](references/social-capital/studies/corrections/check.py)
+- [Measuring social capital and social networks](references/social-capital/studies/theory/README.md)
 
-- [사회적 관계와 건강](references/health-networks/README.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
-- [지역, 사회적 관계와 건강](references/social-capital/studies/claims/health/README.md) · [check.py](references/social-capital/studies/claims/health/check.py)
+## Networks and health
 
-## 인용과 학술 평가
+- [Social relationships and health](references/health-networks/README.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
+- [Place, social relations and health](references/social-capital/studies/claims/health/README.md) · [check.py](references/social-capital/studies/claims/health/check.py)
 
-- [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.md) · [연구 기록 14](RESEARCH.md#ko-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
-- [공저망과 서지결합망은 독자의 노출을 보여 주는가?](references/citation-networks/README.md) · [연구 기록 10](RESEARCH.md#ko-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
-- [인용받은 논문이 더 많아도 그 논문들 사이의 격차가 더 클 수 있을까?](references/citation-opportunities/README.md) · [연구 기록 09](RESEARCH.md#ko-09)
-- [최종 상위 논문을 얼마나 일찍 알아볼 수 있을까?](references/citation-ranks/README.md) · [연구 기록 18](RESEARCH.md#ko-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
-- [심사자의 저작을 인용해 달라는 요청은 더 자주 반영되는가?](references/citation-requests/README.md) · [연구 기록 13](RESEARCH.md#ko-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)
-- [인용 표시를 놓칠 때의 비용이 모형 선택을 바꿀까?](references/citation-votes/README.md) · [연구 기록 17](RESEARCH.md#ko-17) · [claims.json](references/citation-votes/claims.json) · [check.py](references/citation-votes/check.py)
-- [뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?](references/citation-window/README.md) · [연구 기록 16](RESEARCH.md#ko-16) · [claims.json](references/citation-window/claims.json) · [check.py](references/citation-window/check.py)
-- [편집자 전용란이 비어 있으면 두 의견이 일치한 것인가?](references/editor-comments/README.md) · [연구 기록 12](RESEARCH.md#ko-12) · [claims.json](references/editor-comments/claims.json) · [check.py](references/editor-comments/check.py)
-- [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.md) · [연구 기록 11](RESEARCH.md#ko-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
-- [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.md) · [연구 기록 15](RESEARCH.md#ko-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
+## Citations and research evaluation
 
-[연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)
+- [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.md) · [Research record 14](RESEARCH.md#en-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
+- [Can lists of authors and references tell us who read which papers?](references/citation-networks/README.md) · [Research record 10](RESEARCH.md#en-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
+- [Can more papers receive citations while the gap among cited papers is also wider?](references/citation-opportunities/README.md) · [Research record 09](RESEARCH.md#en-09)
+- [How early can we identify the papers that finish near the top?](references/citation-ranks/README.md) · [Research record 18](RESEARCH.md#en-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
+- [Are requests to cite the reviewer’s own work incorporated more often?](references/citation-requests/README.md) · [Research record 13](RESEARCH.md#en-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)
+- [Can the cost of missing a citation marker change model choice?](references/citation-votes/README.md) · [Research record 17](RESEARCH.md#en-17) · [claims.json](references/citation-votes/claims.json) · [check.py](references/citation-votes/check.py)
+- [Can discovering citations later change which prediction does better?](references/citation-window/README.md) · [Research record 16](RESEARCH.md#en-16) · [claims.json](references/citation-window/claims.json) · [check.py](references/citation-window/check.py)
+- [Does a blank confidential field mean that comments agree?](references/editor-comments/README.md) · [Research record 12](RESEARCH.md#en-12) · [claims.json](references/editor-comments/claims.json) · [check.py](references/editor-comments/check.py)
+- [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.md) · [Research record 11](RESEARCH.md#en-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
+- [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.md) · [Research record 15](RESEARCH.md#en-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
+
+[Research record and AI contributions](RESEARCH.md#en) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [Agent instructions](AGENTS.md)

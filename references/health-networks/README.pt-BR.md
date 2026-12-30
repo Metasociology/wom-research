@@ -1,6 +1,6 @@
 # Relações sociais e saúde
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português (Brasil)**
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português (Brasil)**
 
 Morar só é suficiente para identificar o isolamento social? Perguntar com quem a pessoa mora, com quem conversa sobre assuntos importantes e a quem pode pedir ajuda permite observar vínculos distintos. Comparamos quem entra na contagem de cada estudo e quais conclusões ficam em aberto quando falta uma resposta.
 

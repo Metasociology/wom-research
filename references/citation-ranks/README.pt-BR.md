@@ -1,6 +1,6 @@
 # Com que antecedência é possível identificar os artigos que terminarão no topo?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Saber quantos líderes finais foram identificados cedo deixa em aberto a comparação de acurácia. Também importa quantos artigos entraram na seleção inicial. Verificamos se trajetórias sintéticas que respeitam os totais anuais e a sobreposição dos grupos superiores reproduzem a correlação de postos de todos os artigos.
 

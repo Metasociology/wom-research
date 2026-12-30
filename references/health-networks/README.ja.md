@@ -1,6 +1,6 @@
 # 社会関係と健康
 
-[한국어](README.md) · [English](README.en.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 一人暮らしという事実から社会的孤立を判断できるだろうか。同居者、相談相手、援助を求められる相手は、それぞれ異なる設問で把握する。本資料では、各研究が誰を数え、回答が欠けたときにどの判断を保留するかを比較する。
 

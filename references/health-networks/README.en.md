@@ -1,10 +1,10 @@
 # Social relationships and health
 
-[한국어](README.md) · **English** · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Can living alone establish social isolation? A household roster, a list of discussion partners and a question about whom one can ask for help measure different relationships. This collection compares whom each study counts and which inferences it suspends when an answer is missing.
 
-[Questions and rules by study](STUDIES.en.md) · [34 sources](works.tsv) · [Citation checks](citation-map.tsv) · [08](../../RESEARCH.md#en-08)
+[Questions and rules by study](STUDIES.md) · [34 sources](works.tsv) · [Citation checks](citation-map.tsv) · [08](../../RESEARCH.md#en-08)
 
 We checked the text or relevant pages of 32 of 34 works. H17 illustrates a limit of inference from an abstract. H32 is a bibliographic record only. H28, H29 and H32 have no separate citation tally here. Replicating empirical findings would also require the underlying data and estimation procedures.
 
@@ -22,7 +22,7 @@ Suppose a respondent lives with one other person, lists no discussion partners a
 
 An empty string or a string consisting solely of the [30 listed code points](rules/input-boundaries.json) counts as a blank name. The list includes U+FEFF, U+0085 and U+001C. It excludes U+200B. If any other character occurs, the original string is preserved. For instance, `"p"` and `" p"` count separately. This convention serves the comparison. It cannot establish a person's identity or recover missing responses.
 
-The measures draw on [health insurance and self-rated health](STUDIES.en.md#h25), pp. 127–132 and Table 5 on p. 137, the [book review on families](STUDIES.en.md#h27), pp. 208–213, [daily contacts](STUDIES.en.md#h28), p. 388, Figure XII-19, note 2, and [ties outside the household](STUDIES.en.md#h30), p. 69, note 5 and pp. 95 and 110. See the [bibliography](works.tsv) and [locations by rule](rules/coverage.tsv).
+The measures draw on [health insurance and self-rated health](STUDIES.md#h25), pp. 127–132 and Table 5 on p. 137, the [book review on families](STUDIES.md#h27), pp. 208–213, [daily contacts](STUDIES.md#h28), p. 388, Figure XII-19, note 2, and [ties outside the household](STUDIES.md#h30), p. 69, note 5 and pp. 95 and 110. See the [bibliography](works.tsv) and [locations by rule](rules/coverage.tsv).
 
 Run from the repository root with Python and Node.js. Both implementations check 573 existing synthetic cases across 87 rules and 192 separate boundary cases. The latter comprise 186 checks of the empty string and 30 characters in six positions, three health response cases and three cases covering a character outside the list and preservation of identifiers.
 
@@ -32,7 +32,7 @@ python -B references/health-networks/rules/check.py
 
 Each example gives the rule name, argument array and expected result, in that order. [Input schema](rules/input-boundaries.schema.json) · [Check script](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [Reason for the change and review scope](../../RESEARCH.md#en-input-boundaries)
 
-## [H29](STUDIES.en.md#h29) · When a response about rest is missing
+## [H29](STUDIES.md#h29) · When a response about rest is missing
 
 H29 takes an indicator of sufficient rest, an indicator of interference with rest and two item responses about the capacity to rest. The items use printed response codes 1 through 5. Zero denotes an unanswered item.
 
@@ -49,7 +49,7 @@ The first case is classified from the report of sufficient rest. The second lack
 
 [`printed`](contrasts/trends/contrasts.py) · [`diagnose`](portable/validation.py)
 
-## [H20](STUDIES.en.md#h20) · A change in coefficients across models
+## [H20](STUDIES.md#h20) · A change in coefficients across models
 
 For the year immediately preceding spousal loss, the coefficient is 0.334 in model 1 and −0.040 in model 2. The authors report a significant change. A change in the significance markers alone cannot establish this. In 32 of 40 comparisons, the expression under the square root in the printed formula stays negative even after allowing for rounding. For women three to seven years before spousal loss, the exclusion in the prose conflicts with the parenthetical p-value.
 
@@ -67,7 +67,7 @@ python -B references/health-networks/contrasts/limits/check.py --study H20
 ## Programs and scope of verification
 
 - [Python, JavaScript, SQL, R, Julia, Rust, C#, Java](portable/) · One rule from each of 33 works is implemented in eight languages. Of the 1,171 cases per language, 281 have hand-specified expectations. The translations share a source expression, so agreement alone cannot validate the interpretation of a study. [281](portable/examples.txt) · [check.py](portable/check.py) · [run.json](portable/run.json)
-- [Python, JavaScript](rules/coverage.tsv) · Separate Python and JavaScript implementations cover 87 rules and 573 shared cases. The evidence used to develop a rule can differ from the edition checked later. Further comparisons cover study-specific models and boundary cases for individual responses. [573](rules/examples.jsonl) · [H01–H34](STUDIES.en.md)
+- [Python, JavaScript](rules/coverage.tsv) · Separate Python and JavaScript implementations cover 87 rules and 573 shared cases. The evidence used to develop a rule can differ from the edition checked later. Further comparisons cover study-specific models and boundary cases for individual responses. [573](rules/examples.jsonl) · [H01–H34](STUDIES.md)
 - [Rattle](ports/) · [Lean](proofs/) · The default check verifies stored Rattle runs. An optional check executes the Rust-compatible subset. The Lean theorems hold under the stated definitions and assumptions. `python -B references/health-networks/check.py --rust`
 
 ### Optional runs and prerequisites

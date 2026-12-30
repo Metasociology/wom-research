@@ -1,52 +1,52 @@
-# 인용 표시를 놓칠 때의 비용이 모형 선택을 바꿀까?
+# Can the cost of missing a citation marker change model choice?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-인용 표시가 있는 문장을 놓치는 비용을 오탐 비용의 절반으로 잡아도 최선의 모형은 정해지지 않는다. 여섯 모형의 출력을 모아 투표할 때는 어느 문장에서 오류가 겹치는지도 중요하다.
+Even when a miss costs half as much as a false alarm, the reported scores leave the best model undetermined. For a vote across six models, it also matters which sentences they misclassify together.
 
-## V-L · 같은 점수에서 갈리는 선택
+## V-L · Different decisions at the same reported scores
 
-Gosangi 등(2021) 4541쪽과 4542쪽 표 2의 ACL-cite 여섯 행을 썼다. 문서 단위로 나눈 시험 문장 542081개에서 인용 문자열로 얻은 표지를 예측한다. 이 표지로 학술적 인용 의무를 판단할 수 없다. 다른 자료와 선행 연구 행, 절별 집계는 제외했다. 표 3 총수보다 분할의 합이 문서 2편, 문장 358개 작다. 원인은 미상이며 시험 수를 유지했다.
+We use p. 4541 and the six ACL-cite rows of Table 2 on p. 4542 in Gosangi et al. (2021). The document split yields 542081 test sentences labelled from citation strings. The label cannot establish a scholarly obligation to cite. We exclude other datasets, earlier studies and section aggregates. The split totals fall short of Table 3 by 2 documents and 358 sentences. The cause is unknown. We retain the printed test size.
 
-모형 순서는 SC, SPC, 4·8·16문장 SSM, 절 제목을 쓰는 16문장 SSM(H, 4543쪽)이다. 같은 정답에서 양성 수 m을 60932–61041로 한정한다. 양성 정밀도·재현율·F1과 실제 범주별 건수로 가중한 F1이 인쇄값과 0.0005 이하로 차이 나는 정수표를 탐색한다. 이 구간 밖은 검사하지 않는다.
+Model order is SC, SPC, the 4-, 8- and 16-sentence SSMs and the 16-sentence SSM with section headings (H, p. 4543). For shared labels we restrict the positive count m to 60932–61041. We enumerate integer confusion tables within ±0.0005 inclusive of the printed positive precision, recall and F1 and the F1 weighted by true class counts. We do not search beyond this range.
 
-오탐 비용을 1, 누락 비용을 x≥0으로 두면 손실은 FP+x·FN이다. H가 다른 각 모형 i보다 참양성이 많으므로 단독 최저 조건은 x가 아래 T를 초과하는 것이다. 여섯 모형에 공통인 m과 그에 맞는 표를 함께 바꾸면 일부 배치에서 단독 최저일 필요충분조건은 x > 797/1706, 모든 배치에서는 x > 896/1621이다. 경계의 동률은 뺀다. m=60945, x=1/2에서 4문장 모형 손실에서 H 손실을 빼면 +111/2 또는 −171/2다.
+With false alarms costing 1 and misses costing x≥0, loss is FP+x·FN. H has more true positives than each competitor i, so it wins outright exactly when x exceeds T below. Varying the tables subject to a common m, a strict win is possible iff x > 797/1706 and guaranteed iff x > 896/1621. Ties at the boundaries do not count. At m=60945 and x=1/2 the loss of the four-sentence model minus H can be +111/2 or −171/2.
 
 `F1_weighted = (m·F1₊ + (542081−m)·F1₋)/542081`
 
 `T = maxᵢ (FP_H − FPᵢ)/(TP_H − TPᵢ)`
 
-## V-K · 몇 표부터 인용으로 볼까?
+## V-K · How many votes suffice?
 
-앞의 +111/2 배치에서 각 모형의 참양성과 오탐 수를 고정한다. 실제 범주별로 n문장 중 모형별 양성 예측이 cᵢ건일 때 k표 이상인 문장 y개의 필요충분조건은 아래 두 부등식이다. 각 모형의 표를 당선 문장에 먼저 최대한 놓고 남은 표는 나머지 문장에 둔다. 두 집단에서 각각 원을 따라 이어서 배치하면 문장별 표 수가 한 표 이내로 고르게 분배된다.
+Fix each model’s true positives and false positives in the +111/2 example. Within each true class of n sentences let cᵢ be model i’s positive predictions. Exactly y sentences can collect at least k votes iff both inequalities below hold. Give the winning group as many votes per model as possible and allocate the rest to the other group. In each group, filling consecutive positions around a circle keeps vote totals within one of each other.
 
-H의 손실은 39083/2다. 4표 이상이면 가능한 손실의 양 끝은 2650과 73705/2, 3표 이상이면 0과 70451/2다. 동수인 3표를 포함하는지가 다르다.
+H has loss 39083/2. With at least 4 votes the loss endpoints are 2650 and 73705/2. With at least 3 they are 0 and 70451/2. Only the latter rule accepts a three-to-three tie.
 
 `Σ min(cᵢ,y) ≥ k·y`
 
 `Σ max(cᵢ−y,0) ≤ (k−1)(n−y)`
 
-## V-J · 다섯 모형씩의 결합표로 충분할까?
+## V-J · Do all five-model margins suffice?
 
-실제 범주별로 어느 다섯 모형까지 골라도 결합표가 같은 두 가상 예를 만들었다. 양성 문장에 여섯 비트 중 1이 홀수 개인 패턴 또는 짝수 개인 패턴을 하나씩 더한다. 한 비트만 빼도 두 경우가 같아진다. 여섯 모형 모두 양성인 참양성 문장은 21851개와 21852개다. 4표 이상일 때 참양성은 21857개와 21867개, 오탐은 모두 0이다. 투표 손실에서 H 손실을 빼면 +5/2와 −5/2다. 실제 공동 예측과 비용은 미상이다. 모형 재학습이나 문맥의 인과효과 추정은 하지 않았다.
+Two synthetic tables agree within each true class on the joint predictions of every subset of up to five models. For positive sentences, add one of each six-bit pattern with odd parity in one case and even parity in the other. Dropping any bit erases the difference. All six identify 21851 versus 21852 actual positives. At least 4 votes yield 21857 versus 21867 true positives and 0 false positives in both cases. Voting loss minus H is +5/2 versus −5/2. Actual joint predictions and costs are unknown. We did not retrain models or estimate a causal effect of context.
 
-## 재현과 범위
+## Reproduction and scope
 
-저장소 루트에서 Python 3.10 이상 표준 라이브러리로 실행한다. 소수점은 점으로 쓴다. 범위를 벗어난 표 수와 정수가 아닌 입력을 거부한다. 실제 투표 결과를 알려면 문장별 공동 예측이 필요하다.
+Run from the repository root with the Python 3.10+ standard library. A point marks decimals. Invalid vote counts and nonintegers are rejected. Actual voting performance requires joint sentence-level predictions.
 
-Python은 전체 예와 오류 입력을 검사한다. Node.js 18 이상은 비용 경계·투표 범위·공동 예측 두 표를 별도 계산한다.
+Python checks the full examples and invalid inputs. Node.js 18+ independently checks the cost thresholds, voting bounds and both joint tables.
 
 ```sh
 python -B references/citation-votes/check.py
 node references/citation-votes/crosscheck.cjs
 ```
 
-예상 출력 (Python) — `V-L 797/1706 896/1621 | V-K 4 and 3 | V-J +5/2 -5/2 | tiny 1059`
+Expected output (Python) — `V-L 797/1706 896/1621 | V-K 4 and 3 | V-J +5/2 -5/2 | tiny 1059`
 
 [loss.py](loss.py) · [vote.py](vote.py) · [overlap.py](overlap.py) · [results.json](results.json) · [check.py](check.py) · [crosscheck.cjs](crosscheck.cjs)
 
-## 원전
+## Sources
 
 Gosangi, R., Arora, R., Gheisarieha, M., Mahata, D., & Zhang, H. (2021). [On the Use of Context for Predicting Citation Worthiness of Sentences in Scholarly Articles](https://doi.org/10.18653/v1/2021.naacl-main.359). *NAACL-HLT*, 4539–4545. [ACL-cite](https://doi.org/10.5281/zenodo.4651554) (p. 4541, n. 5).
 
-V1.0 · [주장 색인](claims.json) · [스키마](schema.json) · [연구 기록](../../RESEARCH.md#ko-17) · [이용 조건](../../LICENSING.md#ko)
+V1.0 · [Claims](claims.json) · [Schema](schema.json) · [Research record](../../RESEARCH.md#en-17) · [Terms](../../LICENSING.md#en)

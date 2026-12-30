@@ -1,6 +1,12 @@
-# Do coauthorship and bibliographic coupling reveal reader exposure?
+# Can lists of authors and references tell us who read which papers?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+A **coauthorship network** shows who wrote papers together. A **bibliographic coupling network** shows which papers cite the same sources.
+
+In the first network, each dot represents a person. A line joins two people if they wrote a paper together. In the second, each dot represents a paper. A line joins two papers if they have at least one reference in common.
+
+Two papers might cite the same book even if neither author knows about the other paper. Did someone have a chance to see the paper? Did they read it? Did they agree with it? Each question requires evidence of its own.
 
 Paper H keeps the same references and the same four neighbors, yet its betweenness falls from 1/2 to 0. The neighbors need only cite the same work. They need never read one another. What can network ties tell us about readership or individual credit?
 
@@ -62,7 +68,7 @@ In the coauthor graph, (degree, closeness, raw betweenness) is (3, 1/2, 8) for A
 
 ### N4-B
 
-In the coupling graph H has 2 neighbors per reference in both cases. Each of R, S and T may replace its second reference with x. The four possible pairs of normalized betweenness and clustering appear below. Reading and agreement remain unobserved.
+In both versions of the bibliographic coupling network, H has four neighbors and two references. The ratio is 2. Each of R, S and T may replace its second reference with x. The four possible pairs of normalized betweenness and clustering appear below. Reading and agreement remain unobserved.
 
 |Replacements|Normalized betweenness|Clustering|Configurations|
 |---|---|---|---|

@@ -1,78 +1,78 @@
-# 관계의 강도, 제약, 자원과 접촉 기회
+# Tie strength, constraint, resources and opportunities for contact
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-[문헌 안내](../../README.md) · [관련 해설과 수치 검산](../theory/README.md)
+[Catalogue guide](../../README.md) · [Related readings and numerical checks](../theory/README.md)
 
-같은 집단에 속한 친구가 절반이면 동류성이 강하다고 할 수 있을까? 만날 수 있는 사람 중 같은 집단이 차지하는 비율을 바꾸면, 친구 명단은 그대로여도 비교 결과가 뒤집힌다. 아래 네 사례는 각 논문의 명제와 이를 계산하기 위해 추가한 조건을 구분한다. 지면의 수치와 그림을 대조하는 경우를 제외하면 모두 가상 자료다.
+Does having half your friends in your own group indicate strong homophily? The same friendships can yield opposite conclusions as the pool of potential contacts changes. Each case separates a published claim from the assumptions needed to compute an example. Inputs are synthetic except where we check published numbers or reconstruct a diagram.
 
 <a name="f02"></a>
 
-## [F02](../../CATALOGUE.md#f02) · 유대의 강도와 국소 다리
+## [F02](../../CATALOGUE.md#f02) · Tie strength and local bridges
 
-Granovetter(1973), 1361–1365쪽. 강한 유대일수록 두 사람의 지인이 더 많이 겹치리라는 가설이다. 두 사람을 제외한 지인의 합집합에서 공통 지인이 차지하는 비율을 계산한다. 지인이 더 없으면 비율은 미정이다. 두 유대가 모두 강한데 나머지 한 쌍은 연결되지 않은 ‘금지된 삼자관계’가 전혀 없다는 조건은 저자가 논증을 위해 도입한 강한 가정이다.
+Granovetter (1973), pp. 1361–1365. The hypothesis predicts greater overlap in the acquaintances of people with stronger ties. We divide the number of shared acquaintances by the number known to either person, excluding the pair themselves. The ratio is undefined if the denominator is zero. For the argument, the author makes the stronger assumption that a “forbidden triad” never occurs. Such a triad consists of two strong ties sharing an endpoint and no tie between the other two people.
 
-`bridge(edges, a, b)`에서 각 행은 `[사람, 사람, 강도]`다. 한 시점의 무방향 관계를 빠짐없이 관찰했다고 가정한다. 약한 유대는 1, 강한 유대는 2로 표시하고 누락된 쌍은 관계가 없는 것으로 간주한다. 미응답이 섞인 자료에 그대로 적용할 수 없다. 대상 유대를 지운 뒤 두 끝점을 잇는 최단경로가 2단계를 넘으면 국소 다리다. 대체 경로가 전혀 없으면 다리이며 그 거리는 무한대다. 원래 관계가 없는 쌍의 다리 판정은 `null`이다.
+Each row for `bridge(edges, a, b)` is `[person, person, strength]`. We assume complete observation of undirected ties at one point in time. A weak tie is 1, a strong tie 2 and an omitted pair has no tie. Unresolved nonresponse violates this assumption. If removing a tie leaves a shortest path of more than 2 steps between its endpoints, it is a local bridge. A bridge has no alternative path and its span is infinite. For an initially absent tie, bridge status is `null`.
 
-- 금지된 삼자관계가 없고 강한 유대의 한쪽 끝에 다른 강한 유대가 있으면, 두 끝점은 그 제삼자를 통해 연결된다. 따라서 해당 유대는 국소 다리가 될 수 없다.
-- 두 사람만 강하게 연결된 경우 그 유대는 다리다. 반대로 삼각형의 약한 유대는 국소 다리가 아니다. 사각형에 대각선이 없으면 어느 변을 지워도 대체 경로의 길이는 3이다.
+- In the absence of forbidden triads, a strong tie with another strong tie at either end admits a path through the third person. The focal tie cannot be a local bridge.
+- A strong tie in an isolated dyad is a bridge. A weak tie in a triangle is not a local bridge. In a square with no diagonals, removing any side leaves a path of length 3.
 
-4명 사이의 각 쌍에 부재·약함·강함을 부여한 729개 연결망에서 4,374쌍을 조사했다. 위 조건을 충족한 468쌍에서 반례가 없었다. 이 열거로 실제 유대의 강도와 겹침 사이의 연관성을 추정할 수는 없다.
+Coding each pair of 4 people as absent, weak or strong gives 729 networks and 4,374 pair checks. None of the 468 pairs meeting the stated conditions violated the implication. This enumeration cannot estimate the empirical association between strength and overlap.
 
-**두 명제의 구분** · 1362쪽의 겹침 가설은 강도가 커질수록 지인이 더 많이 겹친다는 경험적 예상이다. 이를 검토하기 위해 다섯 사람의 모든 쌍에서 겹침을 산출하고 부재·약함·강함별로 평균을 냈다. 이 평균 비교는 프로젝트의 조작화다. 유대 2–3과 2–4의 강도만 맞바꾸면 평균은 (1/3, 2/3, 5/6)에서 (1/3, 11/15, 2/3)로 바뀐다. 두 경우 모두 금지된 삼자관계가 없고 모든 강한 유대에는 인접한 강한 유대가 있다. 강한 유대가 국소 다리가 될 수 없다는 조건부 결론은 유지되지만, 두 번째 연결망에서는 약한 유대 쪽의 겹침이 더 크다. 따라서 폐쇄 조건만으로 평균의 순서는 정해지지 않는다. 현실의 경향은 관측 자료로 검토해야 한다.
+**Two distinct claims.** The overlap hypothesis on p. 1362 predicts greater overlap as ties become stronger. We operationalize this tendency by averaging dyadic overlap for absent, weak and strong ties in a five-person network. Exchanging only the strengths of ties 2–3 and 2–4 changes the means from (1/3, 2/3, 5/6) to (1/3, 11/15, 2/3). Both networks lack forbidden triads, and every strong tie has an adjacent strong tie. In both, no strong tie is a local bridge. Yet weak ties have higher mean overlap in the second network. Closure alone does not imply an ordering of the means. The empirical tendency requires observational evidence.
 
 [`overlap_contrast()`](check.py)
 
-### 유대 하나를 끊으면 소식이 어디까지 닿을 수 있을까?
+### How far can news travel after the loss of a tie?
 
-Granovetter(1365–1366쪽, 주 8·11)는 평균적으로 약한 유대 하나를 제거할 때 전달 확률이 더 크게 줄어들 것이라고 예측한다. 경로가 많고 짧을수록 전달 가능성이 높다는 가정에는 경험적 근거가 부족하다고 덧붙인다. 1361쪽에서 언급한 시간, 정서적 강도, 친밀성, 호혜적 도움을 어떤 비중으로 합칠지도 정하지 않는다. 여기서는 유대 강도를 입력으로 받는다.
+Granovetter (pp. 1365–1366, notes 8 and 11) predicts a greater average reduction in transmission probability upon removal of a weak tie. He notes the scarcity of evidence for the assumption that more numerous, shorter paths facilitate transmission. He leaves the weights of time, emotional intensity, intimacy and reciprocal services unspecified (p. 1361). We take strength as an input.
 
-`reach_loss(edges, hops)`는 한 단계에 관계 하나를 거칠 수 있다고 가정한다. 각 유대를 원래 연결망에서 하나씩 제거한 뒤 정해진 단계 안에 더는 서로 닿을 수 없는 사람 쌍을 센다. 한 쌍은 한 번만 센다. 유대별 감소량은 입력 순서로, 평균은 강도별로 반환한다. 해당 강도의 유대가 없으면 평균은 미정이다.
+`reach_loss(edges, hops)` allows one edge per step. Starting from the original network each time, it removes a single tie and counts previously reachable unordered pairs that can no longer reach one another within the allotted steps. It returns losses in input order and means by tie strength. The mean is undefined for a strength with no ties.
 
-세 명씩 두 집단을 구성해 집단 안에서는 모두 강하게 연결하고 집단 사이에는 약한 유대를 두 개 둔다. 두 단계 안에 닿던 14쌍 중 약한 유대 하나를 끊으면 평균 3쌍, 강한 유대 하나를 끊으면 평균 2/3쌍이 빠진다. 세 단계까지 허용하면 어느 유대를 끊어도 15쌍 모두 연결된다. 처음부터 집단 사이 유대가 하나뿐이라면 이를 끊을 때 9쌍이 단절된다. 이 비교는 전달 기회가 시간과 대체 경로에 어떻게 의존하는지 보여 준다. 실제 전달 확률과 경로 수는 계산하지 않는다.
+Two groups of three have strong ties within each group and two weak ties between groups. Of 14 pairs within two steps, deleting a weak tie costs 3 pairs on average, compared with 2/3 of a pair for a strong tie. Allow three steps and all 15 pairs remain reachable after any single deletion. If only one tie initially connects the groups, removing it disconnects 9 pairs. This measure captures the dependence of potential reach on time and alternative routes. It estimates neither transmission probabilities nor path counts.
 
 <a name="f08"></a>
 
-## [F08](../../CATALOGUE.md#f08) · 연결망 제약과 같은 일을 하는 동료 수
+## [F08](../../CATALOGUE.md#f08) · Network constraint and the number of peers
 
-Burt(1997), 341쪽 그림 1, 345–347쪽, 355쪽, 358–361쪽. 직접 접촉 상대에게 투입한 관계의 비중을 `p(i,j)`로 쓴다. `constraint(edges, ego)`는 각 사람의 양의 가중치를 그 사람의 전체 가중치로 나눈 뒤 직접 및 간접 비중을 합해 제곱한다. 직접 지인에 걸쳐 합산하며 고립자는 `null`로 둔다.
+Burt (1997), p. 341, Figure 1, pp. 345–347, 355 and 358–361. Let `p(i,j)` be the share of person i’s relational investment allocated to j. In `constraint(edges, ego)`, each positive weight is divided by the sum of weights for that person. Direct and indirect shares are added before squaring. We sum over direct contacts and return `null` for an isolate.
 
 `C(i) = Σⱼ (p(i,j) + Σ[q ≠ i,j] p(i,q) × p(q,j))²`
 
-그림을 읽어 본인과 직접 지인 5명만 남기고 모든 무방향 유대에 같은 가중치를 주었다. 지인 사이에 관계가 없으면 제약은 1/5이다. 지인 사이에 1–3, 2–3, 3–5, 4–5를 추가하면 1931/3600이다. 100을 곱한 값은 각각 20.0과 53.6이다. 지인 간 연결 방식 1,024개 가운데 60개가 53.6으로 표시되므로 점수만으로 관계를 복원할 수 없다.
+Our reading of the diagram retains only ego and 5 direct contacts, with equal weights on undirected ties. With no ties among the contacts, constraint is 1/5. Adding 1–3, 2–3, 3–5 and 4–5 gives 1931/3600. Multiplying by 100 yields displayed scores of 20.0 and 53.6. Of the 1,024 possible labelled configurations among the contacts, 60 display 53.6. The score alone cannot identify the ties.
 
-같은 일을 하는 사람이 많을수록 제약과 상대적 성과의 음의 상관이 약해진다는 것이 저자의 예측이다. 동료 수는 경쟁과 정당성의 대리 지표다. `peer_curve(N, a, b)`는 직무 범주별 상관의 크기를 `a × Nᵇ`로 계산한다. 곡선 C에서 N이 24에서 276으로 늘면 본문의 식(8.40, −0.76)은 0.750에서 0.117로, 그림의 표기(8.40, −0.78)는 0.704에서 0.105로 달라진다. 1을 넘는 외삽값은 상관으로 해석할 수 없다고 표시한다. 이 계산으로 개인의 승진 확률이나 동료 수의 인과효과를 알 수는 없다.
+Burt predicts a weaker negative correlation between constraint and relative success when more people do the same work. The number of peers proxies competition and legitimacy. For a job category, `peer_curve(N, a, b)` predicts the magnitude of the correlation as `a × Nᵇ`. As N rises from 24 to 276, curve C falls from 0.750 to 0.117 using the text (8.40, −0.76) and from 0.704 to 0.105 using the figure label (8.40, −0.78). Extrapolations above 1 are flagged as inadmissible correlations. These calculations do not identify an individual’s promotion probability or a causal effect of peer count.
 
 <a name="f20"></a>
 
-## [F20](../../CATALOGUE.md#f20) · 동원 가능한 관계와 각자가 보유한 자본
+## [F20](../../CATALOGUE.md#f20) · Mobilizable ties and the capital of each contact
 
-Bourdieu(1986), 영문 재수록본 21쪽. 서지상 [Ball 편(2004)](https://doi.org/10.4324/9780203464106)과 일치하는 판본으로 추정한다. 해당 문장의 초판 쪽수는 이 대조에서 확인하지 못했다. 저자는 사회자본의 양이 실제로 동원할 수 있는 관계망의 규모와 각 지인이 가진 자본의 양에 함께 달려 있다고 본다. 집계 공식은 제시하지 않는다.
+Bourdieu (1986), English reprint, p. 21. The bibliographic evidence suggests [Ball, ed. (2004)](https://doi.org/10.4324/9780203464106). The corresponding page in the first edition was not verified in this comparison. The volume of social capital depends jointly on the size of the network one can actually mobilize and the capital held by each contact. The author specifies no aggregation formula.
 
-`capital(contacts)`의 각 행은 `[지인 ID, 동원 가능 여부, 한 종류의 자원량]`이다. 동일한 단위로 측정한 자원만 다루고, 동원 가능 여부가 불명이면 입력을 거부한다. 두 지인이 각각 1과 9를 보유한 경우와 5와 5를 보유한 경우는 합계가 10으로 같지만 개인별 보유량의 최댓값은 9와 5로 다르다. 3명이 각 1을 보유하면 합계는 3이다. 합계와 최댓값은 이 사례에서 비교하는 두 가설적 요약값이다. 실제 지원이나 자본 형태 간 전환율은 관찰하지 않았다.
+Each row for `capital(contacts)` is `[contact ID, mobilizable, amount of one resource]`. We require a common unit and reject unknown availability. Two contacts holding 1 and 9 units or 5 and 5 units have the same total of 10. The largest holding is 9 in one case and 5 in the other. With 3 contacts holding 1 each, the total falls to 3. The sum and the maximum are alternative illustrative summaries. Actual transfers and conversion rates between forms of capital remain unobserved.
 
-세 지인의 보유량을 1, 9, 30으로 고정하고 세 번째 지인의 자원도 동원할 수 있게 바꾸면 합계는 10에서 40으로 늘어난다. 지인 수는 여전히 세 명이다.
+Hold the three amounts at 1, 9 and 30. Making the last contact’s resources accessible raises the sum from 10 to 40 with the same three contacts.
 
 <a name="r08"></a>
 
-## [R08](../../CATALOGUE.md#r08) · 기저 동류성과 기회를 넘어서는 동류성
+## [R08](../../CATALOGUE.md#r08) · Baseline and inbreeding homophily
 
-McPherson, Smith-Lovin & Cook(2001), 419쪽과 주 5, 420쪽, 433쪽. 기저 동류성(*baseline homophily*)은 접촉 기회의 구성에서 생긴다. 그 기준을 넘는 동류성(*inbreeding homophily*)에는 개인의 선호 외에 조직의 구성과 속성 간 연관도 작용할 수 있다.
+McPherson, Smith-Lovin & Cook (2001), p. 419 and note 5, pp. 420 and 433. Baseline homophily arises from the composition of the opportunity set. Inbreeding homophily measures similarity beyond that baseline. Organizational structure and correlations between attributes can contribute alongside individual preferences.
 
-`homophily(같은 집단 후보 수, 다른 집단 후보 수, 같은 집단 친구 수, 다른 집단 친구 수)`에서 본인은 제외한다. 후보마다 친구가 될 기회가 같다고 가정하고, 같은 집단 비율의 관측값에서 후보 집단의 비율을 뺀다. 친구가 각 집단에 1명씩일 때 후보 구성이 (2, 6)이면 차이는 +25%포인트, (6, 2)이면 −25%포인트다. 이 차이는 여기서 선택한 지표다. 친구가 없으면 관측 비율과 차이는 미정이다.
+`homophily(same_pool, other_pool, same_ties, other_ties)` excludes ego. Assuming equal chances of friendship for each candidate, we subtract the same-group share in the pool from the observed share among friends. With 1 friend in each group, a pool of (2, 6) yields +25 percentage points and a pool of (6, 2) yields −25 percentage points. This difference is our choice of measure. With no friends, both the observed proportion and the difference are undefined.
 
-## 재현
+## Reproduction
 
 [cases.json](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs) · [SQLite](homophily.sql) · [check.py](check.py)
 
-저장소 최상위에서 Python과 Node.js로 실행한다. 식별자와 수량은 음이 아닌 정수다. 그래프의 가중치는 양의 정수다. 입력과 기댓값을 따로 두고 두 구현에서 42개 사례를 검사한다. R08의 유효한 5개 사례는 SQLite로도 계산한다. 수치의 절대 허용 오차는 `1e-12`다.
+Run from the repository root with Python and Node.js. Identifiers and counts are nonnegative integers. Graph weights are positive integers. Each implementation is checked against the specified outputs for 42 cases. SQLite also evaluates the 5 valid R08 cases. The absolute tolerance is `1e-12`.
 
 ```sh
 python -B references/social-capital/studies/core/check.py
 ```
 
-선택 검사인 [networkx_check.py](networkx_check.py)는 NetworkX 3.6.1에서 F02의 유대 2,916개와 F08의 연결망 1,024개를 대조했다. 유대의 강도는 경로 길이에 반영하지 않았다. 프로그램이 일치해도 문헌 해석이나 측정의 타당성은 별도 검토가 필요하다.
+The optional [networkx_check.py](networkx_check.py) compared 2,916 F02 edges and 1,024 F08 networks with NetworkX 3.6.1. Path length ignores tie strength. Agreement between programs leaves source interpretation and measurement validity open to review.
 
-- [06판 구현·해설·번역·자체 검사](../../../../RESEARCH.md#ko-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-- [06판 검토와 07판 구현](../../../../RESEARCH.md#ko-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
-- [07판 독립 검토](../../../../RESEARCH.md#ko-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Implementation, commentary, translation and internal checks for 06](../../../../RESEARCH.md#en-06) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+- [Review of 06 and implementation of 07](../../../../RESEARCH.md#en-06) · Anthropic Claude Code · `claude-opus-5-6` · `high`
+- [Independent review of 07](../../../../RESEARCH.md#en-07) · OpenAI Codex · `gpt-6.3-astra` · `ultra`

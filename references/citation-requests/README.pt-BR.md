@@ -1,6 +1,6 @@
 # As citações solicitadas a trabalhos do próprio parecerista são incorporadas com mais frequência?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Sim, na contagem dos pedidos individuais. A comparação se inverte quando contamos separadamente os resultados nos 373 manuscritos. Em 72 houve inclusão de pelo menos uma obra do parecerista (S) e em 102 houve inclusão de pelo menos uma obra classificada na outra categoria (I).
 

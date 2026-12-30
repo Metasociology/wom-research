@@ -1,46 +1,46 @@
-# 뒤늦게 확인한 인용은 예측 성능의 비교를 바꿀까?
+# Can discovering citations later change which prediction does better?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-2004년 논문 200편을 가정해 보자. 처음에 미인용으로 기록한 13편에서 인용이 확인됐다. 어느 13편이었는지에 따라 모형은 모두 피인용으로 답한 방법과 동률이 되거나 26편을 더 맞힌다. 이 차이는 처음에 모형이 그 논문들을 어떻게 분류했는지에 달려 있다.
+Imagine 200 papers from 2004. Citations come to light for 13 papers previously counted as uncited. Depending on which 13 they are, the model can tie the rule that labels every paper cited or get 26 more papers right. What matters is how the model originally classified those papers.
 
-**CT01.3** · [16](../../RESEARCH.md#ko-16) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**CT01.3** · [16](../../RESEARCH.md#en-16) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## CT-W · 인용이 발생한 때와 확인한 때
+## CT-W · When a citation occurred and when it was found
 
 Dani Yogatama, Michael Heilman, Brendan O’Connor, Chris Dyer, Bryan R. Routledge & Noah A. Smith (2011). [Predicting a Scientific Community’s Response to an Article](https://aclanthology.org/D11-1055/). *Proceedings of EMNLP*, 594–604. D11-1055. §2.2 (595), Fig. 3 (599), §5.3 (600).
 
-표 1과 §2.2의 대상은 1980–2006년 ACL·EACL·HLT·NAACL 논문 4026편이다. 부록 논문집의 단편·시연·학생 논문을 포함하고 학술지·워크숍과 이 자료의 EMNLP를 제외했다. 출판 뒤 3년 안에 이들 학회 논문에서 자기인용을 제외한 인용을 한 번이라도 받았는지가 정답이다. 전체 미인용 비율 54%는 각 연도의 다수 범주를 알려 주지 않는다.
+Table 1 and §2.2 cover 4026 papers from ACL, EACL, HLT and NAACL in 1980–2006. The authors included short papers, demonstrations and student research in companion volumes and excluded journals, workshops and EMNLP in this collection. A paper counted as cited if it received at least one citation from these conferences within three years of publication, excluding self-citations. The overall uncited share of 54% does not identify each year’s majority class.
 
 §2.2 → D. R. Radev, M. T. Joseph, B. Gibson & P. Muthukrishnan (2009a). *A bibliometric and network analysis of the field of computational linguistics*. JASIST. D. R. Radev, P. Muthukrishnan & V. Qazvinian (2009b). *The ACL Anthology Network corpus*. ACL Workshop on Natural Language Processing and Information Retrieval for Digital Libraries.
 
-그림 3과 §5.3에서 저자들은 최근 학습 연도의 불완전한 관측을 외삽했다. 아래에서는 표 4의 연도별 예측 결과를 읽고 평가 정답의 민감도를 따로 계산했다. 3년 안에 발생한 인용은 나중에 확인해도 포함한다. 3년이 지난 뒤 새로 일어난 인용은 제외한다. 실제 누락이 있었다는 증거는 없다.
+In Figure 3 and §5.3 the authors extrapolated incomplete outcomes for recent training years. After reading their annual forecasting scores in Table 4, we examined the sensitivity of the test labels. A citation made within three years counts even if found later. A citation made after that window is excluded. We have no evidence that citations were actually missed.
 
-## CT-J · 모형이 앞서지 못하게 되는 조건
+## CT-J · When the model loses its lead
 
-한 해의 같은 평가 논문 n편에 같은 가중치를 두고 예측은 고정한다. 처음 피인용은 P편, 본문과 메타데이터를 쓴 시계열 모형의 정답은 T편이다. T > max(P, n−P)를 가정한다. 처음 미인용이던 k편만 피인용으로 고친다. 이 중 모형이 미인용을 맞혔던 j편에서는 정답을 잃고, 나머지 k−j편에서는 정답을 얻는다.
+Hold predictions fixed for the same n equally weighted test papers in one year. Initially P papers are cited and the time series model using text and metadata gets T right. Assume T > max(P, n−P). Change only k uncited labels to cited. The model loses j correct predictions on papers it had rightly labeled uncited and gains k−j on the rest.
 
-모형 정답은 T+k−2j다. 모두 피인용으로 고른 경우와의 차이는 T−P−2j이고, 모두 미인용으로 고른 경우와의 차이는 T−(n−P)+2(k−j)다. 후자는 줄지 않는다. 따라서 정정 뒤 더 잘 맞히는 상수 예측과 비교해 우위가 사라지는 첫 지점은 j=⌈(T−P)/2⌉다. 원래 맞힌 미인용은 T−P 이상이라 이만큼 고르는 가상 구성이 가능하다. T−P가 짝수이면 동률, 홀수이면 한 편 열세다.
+The updated model score in papers is T+k−2j. The margins over always predicting cited and always predicting uncited are T−P−2j and T−(n−P)+2(k−j), respectively. The latter cannot fall. The first loss of a strict lead over the better constant after correction occurs at j=⌈(T−P)/2⌉. At least T−P uncited papers were correctly classified, so that many corrections are feasible in a hypothetical allocation. The result is a tie for even T−P and a one-paper deficit for odd T−P.
 
-표의 M은 학습 다수 범주만 예측한 정답률이다. 그 범주가 피인용이면 P/n=M, 미인용이면 P/n=1−M이다. 두 인쇄 정답률에 각각 ±0.5%포인트를 허용했다. 두 범위는 각각의 가정에서 정수로 올리기 전 (T−P)/(2n)의 백분율이다. 마지막 열은 인쇄값을 그대로 쓴 가상 200편의 j다.
+M is the accuracy of predicting the training majority for every paper. If that class was cited, P/n=M. If it was uncited, P/n=1−M. Allow ±0.5 percentage points around each printed accuracy. The two ranges give (T−P)/(2n) as a percentage before the integer ceiling under the two assumptions. The last column gives j for 200 synthetic papers at the printed scores.
 
-| 연도 | M | T/n | 학습 다수 피인용 | 학습 다수 미인용 | j 순서 |
+| Year | M | T/n | Cited majority in training | Uncited majority in training | j in that order |
 |---|---:|---:|---:|---:|---:|
 |2004|56%|69%|6–7%|12–13%|13 · 25|
 |2005|60%|70%|4.5–5.5%|14.5–15.5%|10 · 30|
 |2006|50%|72%|10.5–11.5%|10.5–11.5%|22 · 22|
 
-필요한 최소 비중의 보수적 하한은 차례로 전체 평가 논문의 6%, 4.5%, 10.5%다. 실제로 정정된 비율은 미상이다. 원래 학습 다수가 미인용이고 그 방법을 계속 고정한다면 모형과 그 방법의 격차는 줄지 않는다.
+Conservative lower bounds on the required share of all test papers are 6%, 4.5% and 10.5%, respectively. Actual correction rates are unknown. Against a fixed rule that continues to predict uncited because this was the training majority, the model’s margin cannot shrink.
 
-## CT-P · 같은 수를 고쳐도 다른 결과
+## CT-P · Same number corrected, different outcomes
 
-가상 2004년 예에서 피인용 112편을 모두 맞히고 미인용 88편 중 26편을 맞혔다. 모형의 정답은 138편이다. 맞혔던 26편 중 13편을 고치면 모형과 두 상수의 정답 수는 125·125·75다. 틀렸던 62편에서만 13편을 고치면 151·125·75다. 뒤의 두 수는 각각 모두 피인용과 모두 미인용의 결과다.
+In the synthetic 2004 example the model correctly classifies all 112 cited papers and 26 of 88 uncited papers, for 138 correct. Change 13 labels among those 26 and the counts are 125, 125 and 75. Change 13 among the 62 errors instead and the counts are 151, 125 and 75. The order is model, always cited, always uncited.
 
-이 결론은 같은 평가 집합과 예측, 미인용에서 피인용으로만 가는 정정을 전제로 한다. 논문을 더하거나 빼거나, 반대 방향의 정정을 허용하거나, 재학습하면 다시 계산해야 한다. 실제 비교에는 논문별 예측·인용 발생일·확인일·관찰 종료일과 학습 다수 범주가 필요하다.
+These results require a fixed test set, fixed predictions and only uncited-to-cited corrections. Adding or removing papers, allowing corrections in the opposite direction or retraining calls for a new calculation. An empirical comparison requires article-level predictions, citation dates, discovery dates, the end of observation and the training majority class.
 
-## 검산과 한계
+## Reproduction and limits
 
-`check.py`는 이 해설의 본문과 표를 직접 읽거나 검증하지 않는다. 이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 식과 정수 경계, 전후 한 편, 잘못된 입력 4개를 검사한다. JavaScript는 200편의 정답과 예측을 한 편씩 구성한다. 아래는 순서대로 두 명령의 출력이다.
+`check.py` does not read or verify the text or tables in this README. Run both commands here with standard Python 3.12 and Node.js 24. Python checks the formulas, the integer thresholds, one paper on either side and four invalid inputs. JavaScript constructs labels and predictions for 200 individual papers. Output follows in command order.
 
 ```sh
 python -B check.py
@@ -56,6 +56,6 @@ CT-J 13 25 10 30 22 22 OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-색인의 forecast는 연도·M·T/n 순이며 두 점수는 %다. fields가 출력 단위와 순서, unknown이 미확인을 표시한다. 스키마는 이 판의 구조와 지정값을 고정한다. 출처의 수치와 가상 예를 구분한다. 원자료 판본과 개별 예측은 검증하지 않았고 재학습도 하지 않았다. 외부 논문과 말뭉치의 권리는 각 원출처에 따른다.
+The index lists forecast rows as year, M and T/n, with both scores in percent. The fields entry describes units and output order. The unknown field records missing information. The schema fixes the structure and specified values for this edition. Reported scores and hypothetical examples are separate. We did not verify the original data release or individual predictions or retrain the models. Rights to the article and corpus remain with their respective holders.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조·식 유도·예시·코드·다섯 언어 집필과 자체검사를 맡았다. 같은 설정의 별도 Codex는 CT01.1과 시점 한정 CT01.2를 검토했다. Anthropic Claude Code `claude-opus-5-6` (high)는 앞선 분석을 검토했다. CT01.3에서 관찰창과 두 비교 기준을 한 예제로 연결했다. 이번 편집·번역과 두 구현은 작성자가 검사했다. 사람의 학술·번역 감수는 없었다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked the literature, derived the formulas, built the examples and code, wrote the five language versions and ran internal checks. A separate Codex with the same settings reviewed CT01.1 and the timing clarification CT01.2. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the preceding analyses. CT01.3 links the observation window and both benchmarks in one example. The preparing Codex checked this edition’s editing, translations and implementations. There was no human academic or translation review.

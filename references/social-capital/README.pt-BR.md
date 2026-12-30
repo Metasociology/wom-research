@@ -1,6 +1,6 @@
 # Mensuração e inferência em redes sociais
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Esta coleção examina em que condições os laços observados podem indicar recursos sociais, oportunidades de intermediação ou contatos entre grupos. Distinguem-se as afirmações das obras originais dos pressupostos introduzidos para o cálculo.
 

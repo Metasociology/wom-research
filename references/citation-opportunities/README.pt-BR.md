@@ -1,6 +1,6 @@
 # Pode haver mais artigos citados e, ao mesmo tempo, maior desigualdade entre eles?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
 
 Sim. Imagine dois grupos de quatro artigos publicados em anos diferentes, observados por períodos de mesma duração. Cada grupo recebeu quatro citações ao todo. No primeiro, os dois artigos citados receberam duas citações cada. No segundo, os três artigos citados receberam uma, uma e duas. **No segundo grupo, a desigualdade é maior entre os artigos citados e menor no conjunto dos quatro artigos.** Nos dois grupos, um artigo com o maior número de citações reúne metade do total.
 

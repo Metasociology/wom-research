@@ -1,8 +1,8 @@
 # Social relationships and health · Questions and rules by study
 
-[한국어](STUDIES.md) · **English** · [日本語](STUDIES.ja.md) · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
+**English** · [한국어](STUDIES.ko.md) · [日本語](STUDIES.ja.md) · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
 
-[Social relationships and health](README.en.md) · [Bibliography](works.tsv) · [Definitions](portable/spec.py) · [Test cases](portable/examples.txt)
+[Social relationships and health](README.md) · [Bibliography](works.tsv) · [Definitions](portable/spec.py) · [Test cases](portable/examples.txt)
 
 Five children who meet the study criteria add five to network size and one to role diversity. What we count changes the result even when the observations stay the same. Each H identifier refers to a bibliographic entry. We give worked examples for 33 of 34 entries and define the identifiers and output codes here. H17 is a counterexample based on an abstract. H32 has bibliographic details only.
 

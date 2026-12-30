@@ -1,6 +1,6 @@
 # Procesos compatibles con las mismas observaciones
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [← Medición e inferencia en redes sociales](../../README.es.md)
 
@@ -14,9 +14,18 @@ El resumen sobre logro ocupacional estudia a 399 hombres con empleo. Imaginemos 
 
 <a name="r28"></a>
 
-## [R28](../../CATALOGUE.md#r28)
+## [R28](../../CATALOGUE.md#r28) · ¿Qué ocurrió primero, hacer una amistad o sentir la confianza necesaria para hablar?
 
-El resumen trata los vínculos y la seguridad psicológica percibida en un equipo. Codificamos como binarias la amistad y la percepción de seguridad alta. Observamos (0,0) y después (1,1). Si cada variable cambia una vez en momentos distintos, el estado intermedio puede ser (1,0) o (0,1). Los extremos dejan abierto el orden.
+Schulte y sus colegas estudiaron a personas que convivían y trabajaban juntas en proyectos de servicio comunitario en Estados Unidos. A partir del tema de su investigación construimos el siguiente ejemplo hipotético. [Schulte, Cohen & Klein (2012)](https://doi.org/10.1287/orsc.1100.0582)
+
+Supongamos que en dos ocasiones hacemos las mismas dos preguntas a una persona del grupo. ¿Consideras que tienes algún amigo en el grupo? ¿Sientes que puedes admitir un error o expresar una opinión distinta sin que eso te perjudique? La segunda pregunta ilustra lo que entendemos por seguridad psicológica.
+
+Anotamos las respuestas en ese orden, con un 0 para «no» y un 1 para «sí». Al principio las dos respuestas fueron negativas, `(0, 0)`, y en la segunda encuesta ambas fueron afirmativas, `(1, 1)`. Si cada respuesta cambió una sola vez y en momentos distintos, hay dos secuencias posibles.
+
+- `(0, 0) → (1, 0) → (1, 1)` La persona ya tenía una amistad en el grupo, pero aún dudaba en hablar.
+- `(0, 0) → (0, 1) → (1, 1)` Ya se sentía libre de hablar, pero todavía no tenía amigos en el grupo.
+
+Las encuestas solo muestran el principio y el final. Falta la observación intermedia que permitiría distinguir las dos secuencias. Aun si supiéramos qué cambio ocurrió primero, eso no bastaría para demostrar que fue la causa del otro.
 
 <a name="r29"></a>
 

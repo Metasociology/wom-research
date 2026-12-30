@@ -1,6 +1,6 @@
 # ¿Significa un campo confidencial en blanco que los comentarios coinciden?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 De 86 informes que recomendaban el rechazo, 48 tenían comentarios para autores y editores. Contar los 38 campos en blanco como coincidencias da 69/86. Comparar solo los casos con ambos textos da 31/48. Las tasas responden a preguntas distintas.
 

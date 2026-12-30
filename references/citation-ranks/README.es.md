@@ -1,6 +1,6 @@
 # ¿Con cuánta antelación se pueden identificar los artículos que acabarán en cabeza?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Conocer cuántos líderes finales se detectaron pronto deja abierta la comparación de exactitud. También importa cuántos artículos se seleccionaron al principio. Examinamos si las trayectorias sintéticas que respetan los totales anuales y el solapamiento de los grupos superiores reproducen la correlación de rangos de todos los artículos.
 

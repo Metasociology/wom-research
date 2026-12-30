@@ -1,6 +1,6 @@
 # 査読者自身の著作を引用してほしいという要請は反映されやすいか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 要請を1件ずつ数えると査読者自身の著作（S）のほうが追加される割合が高い。対象の373編について種類別に数えると、Sの文献を少なくとも1件追加した原稿は72編、その他に分類された文献（I）を少なくとも1件追加した原稿は102編で、比較の向きが逆転する。
 

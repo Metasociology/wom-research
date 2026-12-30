@@ -1,6 +1,6 @@
 # 紐帯の強さ、制約度、資源と接触機会
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 [文献案内](../../README.ja.md) · [関連する解説と数値の検算](../theory/README.ja.md)
 

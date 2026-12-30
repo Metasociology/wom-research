@@ -1,6 +1,8 @@
 # wom-research
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+**記録の上ではまったく同じに見える二つの状況を見分けるには、さらに何を観測すればよいだろうか？**
 
 社会科学の概念、測定規則、推論の前提をコードで表現し、どのような判断を機械的に検証できるかを研究する。
 
@@ -8,10 +10,9 @@
 
 ## Metasociology 研究プログラム · 1/4
 
-1. **wom-research** · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md)
+
+**wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
 [研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 

@@ -1,35 +1,35 @@
-# 유명 저자의 논문은 더 잘 채택되는가?
+# Are papers by prominent authors more likely to be accepted?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-채택된 논문 10편 가운데 유명 저자가 있는 논문이 한쪽 익명 심사에서 6편, 양쪽 익명 심사에서 4편이었다고 하자. 투고 단계의 분모를 바꾸면 같은 6편과 4편으로도 어느 쪽의 채택률이 높은지 뒤집힌다.
+Suppose prominent authors appear on 6 of 10 accepted papers under single-anonymous review and 4 of 10 under double-anonymous review. Changing only the submission denominators can reverse the order of the acceptance rates for those same 6 and 4 papers.
 
-**PV01.2** · [11](../../RESEARCH.md#ko-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
+**PV01.2** · [11](../../RESEARCH.md#en-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)
 
-## 왜 두 연구를 함께 읽었는가
+## Why compare these studies?
 
-F는 채택된 논문에서 저자 명성을 분류했다. S는 투고작이 심사자의 저작을 인용했는지와 최초 평점을 연결했다. 두 연구를 고른 이유는 저자 이름이 보이는 것, 자기 저작을 인용했다는 단서가 있는 것, 평가 전에 이를 알아차리는 것이 어떻게 다른지 비교할 수 있어서다. 두 연구의 결과를 합산하지 않았다.
+F classifies author prestige among accepted papers. S relates citations of a reviewer’s work to initial scores. We chose them to distinguish a visible author name, a reference to the reviewer’s work and recognition of either cue before scoring. We do not pool the estimates.
 
 - **F** · Eitan Frachtenberg & Kelly S. McConville (2022-02-25). [Metrics and methods in the evaluation of prestige bias in peer review: A case study in computer systems conferences](https://doi.org/10.1371/journal.pone.0264131). *PLOS ONE* 17(2), e0264131.
 - **S** · Ivan Stelmakh, Charvi Rastogi, Ryan Liu, Shuchi Chawla, Federico Echenique & Nihar B. Shah (2023-07-07). [Cite-seeing and reviewing: A study on citation bias in peer review](https://doi.org/10.1371/journal.pone.0283980). *PLOS ONE* 18(7), e0283980.
 
 ### F
 
-F의 표 1과 그림 5·6에서 2017년 학회 56곳의 채택작 2439편을 비교했다. 한쪽 익명(SB)은 심사자를, 양쪽 익명(DB)은 저자도 가린다. 공저자 중 한 명이라도 출판 편수 문턱 이상이면 포함할 때 약 100편을 넘는 문턱에서 SB의 비중이 더 컸다. h 지수가 문턱을 초과하는 기준에서는 DB가 약 5–10%포인트 높았다. 탈락한 투고의 저자 명성은 알 수 없다.
+F, Table 1 and Figures 5–6, compares 2439 accepted papers at 56 conferences in 2017. Single-anonymous review (SB) conceals reviewer identity. Double-anonymous review (DB) also conceals author identity. When any coauthor’s publication count met or exceeded a threshold above about 100 papers, SB had the larger share. When the h-index had to exceed a threshold, DB was ahead by about 5–10 percentage points. Prestige among rejected submissions is unknown.
 
-F의 sec004·sec019와 그림 3·4 설명은 평균 비교에 Welch와 Student, 다른 비교에 Wilcoxon 부호순위와 양측 비대응 검정을 달리 적었다. 표 1에서 값이 있는 행만 쌍별로 골라 피어슨 상관을 양측 검정하면 6쌍 중 2쌍은 p < 0.01을 충족하지 않는다. 사용한 행과 명령을 모르므로 모두 유의하다는 설명을 채택하지 않았다.
+F, sec004 and sec019, and the captions to Figures 3–4 differ on Welch versus Student for means and on a Wilcoxon signed-rank test versus a two-sided unpaired test for another comparison. With pairwise available rows in Table 1, two-sided Pearson tests for 2 of 6 pairs fail to meet p < 0.01. The original rows and commands are unknown. We set aside the claim of significance for every pair.
 
-두 쌍은 투고 수와 학회 연혁(54곳, p ≈ 0.0479), 투고 수와 과거 논문당 인용(40곳, p ≈ 0.2804)이다. 독립 대조는 표 1의 채택률·투고 수·연혁·과거 논문당 인용 중 각 쌍의 완전한 행에 SciPy 1.17.1의 `pearsonr`를 적용했다.
+The pairs are submissions with conference age (54 venues, p ≈ 0.0479) and submissions with historical citations per paper (40 venues, p ≈ 0.2804). We applied `pearsonr` in SciPy 1.17.1 to complete rows for each pair among acceptance rate, submissions, age and historical citations per paper in Table 1.
 
 ### S · EC 2021 / ICML 2020
 
-S의 sec009–016과 표 1·2는 두 학회의 철회하지 않은 투고에서 시작했다. EC에서는 인용된 심사자 배정을 늘렸고 ICML에서는 그 기준으로 배정을 바꾸지 않았다. 인용 자체는 무작위가 아니다. EC의 모수 분석은 투고 283편, 평가 840쌍에서 인용된 쪽과 아닌 쪽의 최초 평점 차이를 5점 척도에서 +0.23으로 추정했다. 남은 투고의 점수가 제외군보다 높았다(sec021). 저득점 투고나 최종 채택으로 일반화하기 어렵다.
+S, sec009–016 and Tables 1–2, starts from submissions still active at the end of initial review at two conferences. EC increased assignments to cited reviewers. ICML did not adjust assignments on that basis. Citations were not randomized. With 283 submissions and 840 reviewer–submission pairs, the EC parametric analysis estimated an initial score difference of +0.23 on a 5-point scale, cited minus uncited. Retained submissions had higher scores than those excluded (sec021). Generalization to low-scoring work or final acceptance is uncertain.
 
-마땅한 인용이 빠져 비인용 쪽이 감점하면 차이가 커질 수 있다. 인용된 쪽이 다른 누락으로 감점하면 반대도 가능하다. ICML 모수 분석은 이 누락을 따로 보정하지 않았다. 3/63은 비모수 대조의 확인값이다. sec020의 인용 판정 오류 1/50, 비인용 판정 오류 0/50은 각각 관측된 분류에서 따로 뽑은 결과다.
+If an uncited reviewer deducts points for a justified omission complaint, the gap may widen. A cited reviewer penalizing another omission can reverse this direction. The ICML parametric analysis made no separate adjustment for this channel. The 3/63 observation belongs to the nonparametric comparison. In sec020 the 1/50 errors among matches and 0/50 among nonmatches came from separate samples conditioned on the observed classification.
 
-## PV-A · 분모를 바꾸면
+## PV-A · Changing the denominator
 
-정책마다 20편을 받아 10편을 채택한다. 유명 저자가 있는 투고작은 두 정책에서 합쳐 20편이다. 그중 SB로 들어간 수를 x라 하면 가능한 정수는 6–16이다. 채택작 중 비중 차이는 1/5지만 유명 저자가 있는 투고의 채택률 차이는 6/x − 4/(20−x)다. x가 10, 12, 14이면 1/5, 0, −5/21이다. 실제 학회별 투고 구성은 추정하지 않았다.
+Each policy receives 20 papers and accepts 10. Across policies 20 submissions have a prominent author. If x of these enter SB, feasible integers run from 6 to 16. The share gap among accepted papers is 1/5. The acceptance rate gap among submissions with a prominent author is 6/x − 4/(20−x). At x equal to 10, 12 and 14 the gaps are 1/5, 0 and −5/21. We do not estimate actual conference composition.
 
 |x|SB|DB|SB − DB|
 |---:|---:|---:|---:|
@@ -37,19 +37,19 @@ S의 sec009–016과 표 1·2는 두 학회의 철회하지 않은 투고에서 
 |12|6/12|4/8|0|
 |14|6/14|4/6|−5/21|
 
-## PV-B · 오류 한 건의 위치
+## PV-B · Which match is wrong?
 
-투고 50편마다 인용됐다고 분류한 심사자와 반대쪽의 점수를 짝지었다. 첫 두 쌍은 (5,1)과 (1,3), 나머지 48쌍은 (3,3)이다. 평균 차이는 1/25다. 인용으로 잘못 분류한 한 건을 정정하면 해당 투고에 인용된 심사자가 없어 비교에서 빠진다. 첫째, 둘째, 그 밖의 한 편을 뺀 평균은 −2/49, 4/49, 2/49다. S의 별도 표본에서 이런 짝을 복원한 것은 아니다.
+For each of 50 submissions we pair the scores from a reviewer classified as cited and one classified as uncited. The first two pairs are (5,1) and (1,3). The remaining 48 are (3,3). The mean gap is 1/25. Correcting one false match leaves that submission without a cited reviewer, removing it from the comparison. Dropping the first, second or any other paper yields −2/49, 4/49 or 2/49. The separate samples in S do not establish this pairing.
 
-## PV-C · 인지한 사례 수만 안다면
+## PV-C · What if only the count of noticed citations is known?
 
-인지 표시 1은 심사자가 인용을 알아차렸을 때, 0은 알아차리지 못했을 때다.
+A flag of 1 means the reviewer noticed the citation and 0 means they did not.
 
-같은 점수에서 모든 연결이 정확하다고 하자. 심사자가 인용을 알아차린 사례 25건은 서로 다른 사람 25명일 필요가 없다. 인지한 25건과 나머지 25건 사이에서 투고 내 평점 차이의 평균을 비교한다. 처음 두 건의 인지 여부가 00·01·10·11일 때 그 차이는 −2/25·−6/25·6/25·2/25다. 전체 배치는 126410606437752가지다. 실제 인지 효과를 알려면 판단 전 인지와 점수의 관계, 전문성 등 다른 설명을 구별할 근거가 필요하다.
+Keep the same scores with all links correct. The 25 instances of a reviewer noticing a citation need not involve 25 different people. Compare mean within-submission gaps for the 25 noticed and 25 other instances. With flags 00, 01, 10 and 11 for the first two cases, the differences are −2/25, −6/25, 6/25 and 2/25. There are 126410606437752 assignments. Estimating an effect requires evidence on recognition before scoring and on competing explanations such as expertise.
 
-## 재현과 검토
+## Reproduction and review
 
-세 예제는 모두 가상이다. 이 폴더에서 Python 3.12와 Node.js 24의 기본 기능으로 실행한다. Python은 불가능한 분모, 인지 표식과 점수 오류도 검사한다. JavaScript는 집단 크기와 점수 합으로 배치 수를 별도 집계한다. 아래 순서로 출력된다.
+All three examples are synthetic. Run in this directory with the standard libraries of Python 3.12 and Node.js 24. Python also rejects infeasible counts, invalid flags and invalid scores. JavaScript independently counts assignments by group size and score sum. Expected output follows.
 
 ```sh
 python -B check.py
@@ -65,6 +65,6 @@ PV-A PV-B PV-C OK
 
 [claims.json](claims.json) · [schema.json](schema.json) · [check.py](check.py) · [crosscheck.mjs](crosscheck.mjs)
 
-색인은 id별로 source·locator에 원전과 위치, condition·unit에 전제와 단위, expected에 출력 순서, unknown에 관측하지 못한 값을 둔다. 스키마는 형식과 식별자를 확인한다. 원자료 수집과 모형 재추정은 하지 않았다. 발행 논문 F·S는 CC BY 4.0이다. 저장소의 이용 조건은 자체 해설과 코드에 적용한다. 유료 서비스는 필요 없다.
+For each id the index gives source and locator, condition and unit, ordered output in expected and the unobserved quantity in unknown. The schema checks structure and identifiers. We did not collect the raw records or refit the models. The published articles F and S are CC BY 4.0. Repository licenses here apply to our text and code. No paid services are needed.
 
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 문헌 대조·계산·반례·다섯 언어 작성과 자체검사를 맡았다. 같은 설정의 별도 Codex 검토자가 앞선 PV01.1의 표와 계산을 대조했고 Anthropic Claude Code `claude-opus-5-6` (high)가 앞선 원전·가상 사례를 검토했다. PV01.2는 검정 표기의 불일치, 제외군, 인용 누락의 방향과 인지 단위를 명시했다. 이번 별도 Codex 대조 범위는 다섯 언어와 근거·코드의 연결이다. 사람의 학술·번역 감수는 없었다.
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) compared sources, calculated examples, designed counterexamples, drafted all five texts and ran self-checks. A separate Codex reviewer with the same settings checked the tables and calculations in PV01.1. Anthropic Claude Code `claude-opus-5-6` (high) reviewed the earlier source analysis and examples. PV01.2 clarifies conflicting test descriptions, exclusions, the direction of omission bias and the unit of recognition. The separate Codex check of this version covers the five texts and links to evidence and code. No human academic or translation review has been performed.

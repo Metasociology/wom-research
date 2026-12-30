@@ -1,6 +1,6 @@
 # 編集者専用欄が空白なら意見は一致したといえるか
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 不採択を勧めた査読報告86件のうち、著者向けと編集者向けの両方の意見があるのは48件だった。編集者欄が空白の38件を一致とすると69/86、双方に記載がある場合に限ると31/48になる。二つの割合は異なる問いに答える。
 

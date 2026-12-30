@@ -1,20 +1,6 @@
-# wom-research · 함께 연구하기 / Contributing
+# wom-research · Contributing / 함께 연구하기
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어
-
-**주제 하나로 시작하세요.** [이슈](https://github.com/Metasociology/wom-research/issues/new)에 궁금한 주장, 출처와 쪽수(알면), 해석이 갈릴 가상의 상황을 적어 주세요. 수업 자료나 실제 응답은 첨부하지 마세요.
-
-1. 원문과 후대 해석을 구분하고 사람·관계·시점·누락된 정보와 가정을 표시합니다.
-2. 기존 도구가 계산하는 부분을 먼저 대조합니다. 같은 가상 자료를 여러 언어로 옮겨 결과가 갈리는 조건과 판단이 필요한 부분을 설명합니다.
-3. 제안·결정·구현·번역·검토·검증을 누가 맡았고 무엇을 확인했는지 [판본별로 기록](RESEARCH.md#ko)합니다. AI가 참여했다면 주 세션과 보조 세션별로 제공사, 도구, 정확한 모델 ID와 실제 추론 수준을 기록합니다. 역할이나 설정이 바뀌면 구간을 나눕니다. 실행 기록이나 검토 보고서로 확인할 수 없는 항목은 이유와 함께 미확인으로 표시합니다.
-
-권리가 있는 자료만 [해당 이용 조건](LICENSING.md#ko)에 따라 기여해 주세요. 다른 언어로 설명하는 데도 참여할 수 있습니다.
-
-[← wom-research](README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -28,7 +14,21 @@
 
 Only contribute material you can share under the [applicable terms](LICENSING.md#en). Translations are welcome.
 
-[← wom-research](README.en.md)
+[← wom-research](README.md)
+
+<a name="ko"></a>
+
+## 한국어
+
+**주제 하나로 시작하세요.** [이슈](https://github.com/Metasociology/wom-research/issues/new)에 궁금한 주장, 출처와 쪽수(알면), 해석이 갈릴 가상의 상황을 적어 주세요. 수업 자료나 실제 응답은 첨부하지 마세요.
+
+1. 원문과 후대 해석을 구분하고 사람·관계·시점·누락된 정보와 가정을 표시합니다.
+2. 기존 도구가 계산하는 부분을 먼저 대조합니다. 같은 가상 자료를 여러 언어로 옮겨 결과가 갈리는 조건과 판단이 필요한 부분을 설명합니다.
+3. 제안·결정·구현·번역·검토·검증을 누가 맡았고 무엇을 확인했는지 [판본별로 기록](RESEARCH.md#ko)합니다. AI가 참여했다면 주 세션과 보조 세션별로 제공사, 도구, 정확한 모델 ID와 실제 추론 수준을 기록합니다. 역할이나 설정이 바뀌면 구간을 나눕니다. 실행 기록이나 검토 보고서로 확인할 수 없는 항목은 이유와 함께 미확인으로 표시합니다.
+
+권리가 있는 자료만 [해당 이용 조건](LICENSING.md#ko)에 따라 기여해 주세요. 다른 언어로 설명하는 데도 참여할 수 있습니다.
+
+[← wom-research](README.ko.md)
 
 <a name="ja"></a>
 

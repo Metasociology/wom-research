@@ -1,30 +1,6 @@
-# 사회자본을 계산하기 전에 무엇을 구별할까?
+# What should we distinguish before measuring social capital? / 사회자본을 계산하기 전에 무엇을 구별할까?
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어
-
-### 1. 부탁할 수 있던 사람과 실제로 도운 사람은 같을까?
-
-Lin과 Dumin은 지인을 통해 어떤 직업군에 접근할 수 있는지 살핀다([F05](CATALOGUE.md#f05), 368–369쪽). Lin은 평소에 접근 가능한 자원과 특정 구직에서 실제로 동원한 자원을 구분한다([F11](CATALOGUE.md#f11), 471–473쪽, 그림 1).
-
-[F12](CATALOGUE.md#f12) 93쪽의 논점을 가상 사례로 생각해 보자. 지인의 도움으로 취업한 두 사람이 얻은 직업의 위신 점수는 20과 60이다. 공식 경로로 취업한 한 사람은 50이다. 경로별로 비교하면 두 사람의 평균 40은 50보다 10점 낮다. 그런데 두 사람 중 직업 위신이 더 높은 지인의 도움을 받은 사람이 60을 얻었다면, 같은 경로 안의 차이는 40점이다. 비교 대상이 달라지면 두 결과가 함께 나올 수 있다. 공식 지원 기록만 있다면 지인도 도왔는지는 미상으로 남긴다.
-
-### 2. 중개할 위치에 있으면 실제로 중개했을까?
-
-Burt의 그림에서 두 사람은 각각 지인이 다섯 명이다. 관계망 제약 점수는 20.0과 53.6이다. 각 지인에게 직접 연결되는 비중과 다른 지인을 거쳐 연결되는 비중이 점수에 반영된다([F08](CATALOGUE.md#f08), 341쪽 그림 1, 347쪽).
-
-Stovel 등은 두 사람을 소개해 주는 일과 거래할 때마다 정보를 전하는 일을 구분한다([F13](CATALOGUE.md#f13), 21326–21328쪽). 소개가 잘되어 두 사람이 직접 연락하면 중개자는 경로에서 사라질 수 있다. 관계도만으로는 소개가 있었는지 알기 어렵다. 누가 언제 누구를 소개했고 이후 누가 직접 연락했는지 기록해야 한다.
-
-### 3. 전학 횟수로 부모 사이의 관계를 알 수 있을까?
-
-Coleman은 이사 때문에 5학년 이후 학교를 옮긴 횟수를 썼다. 0·1·2회일 때 예측 중퇴율은 각각 11.8%, 16.7%, 23.1%였다. 부모끼리 계속 연락했는지는 직접 측정하지 않았다([F06](CATALOGUE.md#f06), S111쪽 주 5, S113쪽, S114쪽 주 6, S119쪽 표 A1).
-
-Portes는 지역의 좋은 성과를 보고 사회자본이 풍부하다고 정한 뒤 그 사회자본으로 성과를 설명하는 순환을 지적한다([F10](CATALOGUE.md#f10), 19–21쪽). 학교 사례에 적용하면 중퇴 여부를 알기 전에 부모 간 연락을 별도로 조사할 수 있다. 전학 뒤에도 연락이 이어진 가정이 중요한 비교 대상이다.
-
-[← 목록으로](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português do Brasil](#pt-br)
 
 <a name="en"></a>
 
@@ -48,7 +24,31 @@ Coleman counted school changes due to residential moves since fifth grade. Predi
 
 Portes identifies circular reasoning when good local outcomes define high social capital, which then explains those outcomes ([F10](CATALOGUE.md#f10), pp. 19–21). In the school example, we could measure parental contact separately before learning who drops out. Families who stayed in touch after a school change provide a useful comparison.
 
-[← Back to the guide](README.en.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+[← Back to the guide](README.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#en-03)
+
+<a name="ko"></a>
+
+## 한국어
+
+### 1. 부탁할 수 있던 사람과 실제로 도운 사람은 같을까?
+
+Lin과 Dumin은 지인을 통해 어떤 직업군에 접근할 수 있는지 살핀다([F05](CATALOGUE.md#f05), 368–369쪽). Lin은 평소에 접근 가능한 자원과 특정 구직에서 실제로 동원한 자원을 구분한다([F11](CATALOGUE.md#f11), 471–473쪽, 그림 1).
+
+[F12](CATALOGUE.md#f12) 93쪽의 논점을 가상 사례로 생각해 보자. 지인의 도움으로 취업한 두 사람이 얻은 직업의 위신 점수는 20과 60이다. 공식 경로로 취업한 한 사람은 50이다. 경로별로 비교하면 두 사람의 평균 40은 50보다 10점 낮다. 그런데 두 사람 중 직업 위신이 더 높은 지인의 도움을 받은 사람이 60을 얻었다면, 같은 경로 안의 차이는 40점이다. 비교 대상이 달라지면 두 결과가 함께 나올 수 있다. 공식 지원 기록만 있다면 지인도 도왔는지는 미상으로 남긴다.
+
+### 2. 중개할 위치에 있으면 실제로 중개했을까?
+
+Burt의 그림에서 두 사람은 각각 지인이 다섯 명이다. 관계망 제약 점수는 20.0과 53.6이다. 각 지인에게 직접 연결되는 비중과 다른 지인을 거쳐 연결되는 비중이 점수에 반영된다([F08](CATALOGUE.md#f08), 341쪽 그림 1, 347쪽).
+
+Stovel 등은 두 사람을 소개해 주는 일과 거래할 때마다 정보를 전하는 일을 구분한다([F13](CATALOGUE.md#f13), 21326–21328쪽). 소개가 잘되어 두 사람이 직접 연락하면 중개자는 경로에서 사라질 수 있다. 관계도만으로는 소개가 있었는지 알기 어렵다. 누가 언제 누구를 소개했고 이후 누가 직접 연락했는지 기록해야 한다.
+
+### 3. 전학 횟수로 부모 사이의 관계를 알 수 있을까?
+
+Coleman은 이사 때문에 5학년 이후 학교를 옮긴 횟수를 썼다. 0·1·2회일 때 예측 중퇴율은 각각 11.8%, 16.7%, 23.1%였다. 부모끼리 계속 연락했는지는 직접 측정하지 않았다([F06](CATALOGUE.md#f06), S111쪽 주 5, S113쪽, S114쪽 주 6, S119쪽 표 A1).
+
+Portes는 지역의 좋은 성과를 보고 사회자본이 풍부하다고 정한 뒤 그 사회자본으로 성과를 설명하는 순환을 지적한다([F10](CATALOGUE.md#f10), 19–21쪽). 학교 사례에 적용하면 중퇴 여부를 알기 전에 부모 간 연락을 별도로 조사할 수 있다. 전학 뒤에도 연락이 이어진 가정이 중요한 비교 대상이다.
+
+[← 목록으로](README.ko.md) · [03 · OpenAI Codex · `gpt-6.3-astra` · `ultra`](../../RESEARCH.md#ko-03)
 
 <a name="ja"></a>
 

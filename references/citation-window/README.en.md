@@ -1,6 +1,6 @@
 # Can discovering citations later change which prediction does better?
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Imagine 200 papers from 2004. Citations come to light for 13 papers previously counted as uncited. Depending on which 13 they are, the model can tie the rule that labels every paper cited or get 26 more papers right. What matters is how the model originally classified those papers.
 

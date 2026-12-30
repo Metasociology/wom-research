@@ -16,7 +16,7 @@ SOURCES = {"F": "foundations.tsv", "R": "relationships.tsv",
            "C": "contexts.tsv", "N": "inference.tsv", "X": "notices.tsv"}
 HEADER = "id year authors title venue url level locator".split()
 LEVELS = {"abstract", "body", "tables", "record"}
-LANGUAGES = ("[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · "
+LANGUAGES = ("[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · "
              "[Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)")
 DOI = "https://doi.org/"
 # Match the entire public record URL, including its path and allowed query fields.
@@ -228,7 +228,7 @@ def catalogue(rows, review):
                 check = review[key]
                 blocks.append(f"[05 · {check['level']} · {check['status']}](studies/review-05.tsv) · "
                               f"{md(check['version'])} · {md(check['locator'])} · "
-                              f"{md(check['method'])} · [scope](studies/claims/README.en.md#coverage)")
+                              f"{md(check['method'])} · [scope](studies/claims/README.md#coverage)")
             if key in {"F18", "F19"}:
                 blocks.append("↳ [F15](#f15)")
             if key == "F15":
