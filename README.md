@@ -2,11 +2,29 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-사회과학 논문에서 사용한 측정 규칙과 추론의 전제를 코드로 옮기고, 같은 입력에 대해 언어별 결과를 비교한다.
+사회과학의 개념과 측정 규칙, 추론의 전제를 코드로 표현하고 어떤 판단을 기계적으로 검증할 수 있는지 연구한다.
 
-[전체 목록](INDEX.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
+[전체 목록](INDEX.md) · [documents.tsv](documents.tsv)
 
-## 예제
+## Metasociology 연구 프로그램 · 1/4
+
+1. **wom-research** · 사회과학 논문의 측정 규칙을 여러 언어로 구현하고 같은 입력에서 결과가 달라지는 조건을 확인한다.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.md) · 판단을 다시 검토할 수 있도록 측정과 추론의 전제, 결론과 근거를 함께 기록하는 언어를 설계한다.
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · 논문의 인용 관계와 의미 유사도를 비교하고, 인용 문맥에서 어떤 해석을 뒷받침할 수 있는지 연구한다.
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) · 사람이 말하고 쓰는 방식에 영향을 미치는 심리적·사회적 조건과 그 상호작용을 연구한다.
+
+[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+
+## 연구 자료
+
+- [사회연결망의 측정과 추론](references/social-capital/README.md)
+- [사회적 관계와 건강](references/health-networks/README.md) · [빈 명단과 판정할 수 없는 응답](references/health-networks/README.md#input-boundaries)
+- [상위 논문의 조기 식별](references/citation-ranks/README.md)
+- [같은 입력을 몇 번 셌는가](references/input-checks/README.md) · [연구 기록과 AI 기여](RESEARCH.md#ko-input-checks)
+- [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md)
+
+<details>
+<summary>입문 예제</summary>
 
 조언을 구한 사람을 묻는 가상 조사에서 B는 아무도 지명하지 않았고 C는 응답하지 않았다. A는 B와 C를 모두 지명했다.
 
@@ -28,12 +46,7 @@ B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다
 
 [설문 무응답과 명시적 비지명](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
-## 연구 자료
-
-- [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md)
-- [사회연결망의 측정과 추론](references/social-capital/README.md)
-- [사회적 관계와 건강](references/health-networks/README.md)
-- [상위 논문의 조기 식별](references/citation-ranks/README.md)
+</details>
 
 ## 기록과 기여
 
@@ -55,8 +68,8 @@ B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다
 
 ¹ 중단된 작업의 정리에만 사용.
 
-</details>
-
 [첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
+</details>

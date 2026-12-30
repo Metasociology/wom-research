@@ -8,6 +8,7 @@
 
 - [설문 무응답과 명시적 비지명](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
 - [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.md) · [check.py](examples/02-third-party/check.py)
+- [같은 입력을 몇 번 셌는가](references/input-checks/README.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 ## 연결망 이론과 측정
 

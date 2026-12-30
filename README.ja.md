@@ -2,11 +2,29 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-社会科学の論文で用いられた測定規則と推論の前提をコードで表し、同じ入力に対する各言語の実装結果を比較する。
+社会科学の概念、測定規則、推論の前提をコードで表現し、どのような判断を機械的に検証できるかを研究する。
 
-[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
 
-## 実行例
+## Metasociology 研究プログラム · 1/4
+
+1. **wom-research** · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+
+[研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
+
+## 研究資料
+
+- [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
+- [社会関係と健康](references/health-networks/README.ja.md) · [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)
+- [高被引用論文の早期識別](references/citation-ranks/README.ja.md)
+- [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [研究記録とAIの貢献](RESEARCH.md#ja-input-checks)
+- [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md)
+
+<details>
+<summary>入門例</summary>
 
 誰に助言を求めたかを尋ねる架空の調査で、Bは「誰もいない」と答え、Cは回答しなかった。AはBとCを挙げた。
 
@@ -28,12 +46,7 @@ Bが挙げた人数は0人で、Cが挙げた人数は不明（`UNKNOWN`）で�
 
 [調査の無回答と「該当者なし」という回答](examples/01-advice/README.ja.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
-## 研究資料
-
-- [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md)
-- [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
-- [社会関係と健康](references/health-networks/README.ja.md)
-- [高被引用論文の早期識別](references/citation-ranks/README.ja.md)
+</details>
 
 ## 記録と貢献
 
@@ -55,8 +68,8 @@ Bが挙げた人数は0人で、Cが挙げた人数は不明（`UNKNOWN`）で�
 
 ¹ 中断した作業の要約にのみ使用。
 
-</details>
-
 [トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
+
+</details>

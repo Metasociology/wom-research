@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "SPDX-License-Identifier: Apache-2.0",
+  "title": "Synthetic input boundaries, 2026-12-29",
+  "description": "Locations identify the studies behind each measure. The checks implement an input convention chosen for this comparison.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "locations",
+    "blank_codepoints",
+    "examples"
+  ],
+  "properties": {
+    "version": {
+      "const": "2026-12-29"
+    },
+    "locations": {
+      "type": "object",
+      "required": [
+        "H25.cut",
+        "H27.providers",
+        "H28.daily",
+        "H30.outside"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "H25.cut": {
+          "type": "string",
+          "minLength": 1
+        },
+        "H27.providers": {
+          "type": "string",
+          "minLength": 1
+        },
+        "H28.daily": {
+          "type": "string",
+          "minLength": 1
+        },
+        "H30.outside": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "blank_codepoints": {
+      "type": "array",
+      "description": "Only the listed code points count as blanks. Preserve a nonblank identifier exactly.",
+      "uniqueItems": true,
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1114111
+      }
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "prefixItems": [
+          {
+            "enum": [
+              "H25.cut",
+              "H27.providers",
+              "H28.daily",
+              "H30.outside"
+            ]
+          },
+          {
+            "type": "array",
+            "description": "Positional arguments to the named rule."
+          },
+          {
+            "type": [
+              "array",
+              "null"
+            ],
+            "description": "Expected result. A null field is unavailable. A null result makes the entire rule indeterminate.",
+            "items": {
+              "type": [
+                "integer",
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

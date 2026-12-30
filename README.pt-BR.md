@@ -2,11 +2,29 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-O acervo reúne regras de mensuração e pressupostos de inferência de artigos de ciências sociais. Compara implementações em diferentes linguagens a partir dos mesmos dados de entrada.
+Expressamos em código os conceitos, as regras de mensuração e os pressupostos das inferências em ciências sociais para estudar quais julgamentos podem ser verificados automaticamente.
 
-[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
+[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
-## Exemplo
+## Programa de pesquisa Metasociology · 1/4
+
+1. **wom-research** · Implementar em várias linguagens as regras de mensuração de artigos de ciências sociais e identificar quando os mesmos dados geram resultados diferentes.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · Projetar uma linguagem que registre os pressupostos da mensuração e da inferência junto com as conclusões e seus fundamentos para permitir a revisão do raciocínio.
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · Comparar as relações de citação entre artigos com sua semelhança semântica e examinar quais interpretações o contexto de uma citação sustenta.
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md) · Investigar como interagem as condições psicológicas e sociais que influenciam a maneira de falar e escrever.
+
+[Relações entre os estudos e alcance da revisão editorial](RESEARCH.md#pt-br)
+
+## Estudos
+
+- [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
+- [Relações sociais e saúde](references/health-networks/README.pt-BR.md) · [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)
+- [Identificação precoce de artigos muito citados](references/citation-ranks/README.pt-BR.md)
+- [Quantas vezes contamos a mesma entrada?](references/input-checks/README.pt-BR.md) · [Registro da pesquisa e contribuições da IA](RESEARCH.md#pt-br-input-checks)
+- [Relatos de tentativas de mediação e centralidade de intermediação](examples/02-third-party/README.pt-BR.md)
+
+<details>
+<summary>Exemplo introdutório</summary>
 
 Em uma pesquisa simulada sobre a quem se recorre em busca de orientação, B respondeu que não procurou ninguém. C não respondeu. A indicou B e C.
 
@@ -28,12 +46,7 @@ B não fez nenhuma indicação. Não se sabe quantas indicações C fez (`UNKNOW
 
 [Ausência de resposta e declaração explícita de que ninguém foi indicado](examples/01-advice/README.pt-BR.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
-## Estudos
-
-- [Relatos de tentativas de mediação e centralidade de intermediação](examples/02-third-party/README.pt-BR.md)
-- [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
-- [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
-- [Identificação precoce de artigos muito citados](references/citation-ranks/README.pt-BR.md)
+</details>
 
 ## Créditos e contribuições
 
@@ -55,8 +68,8 @@ B não fez nenhuma indicação. Não se sabe quantas indicações C fez (`UNKNOW
 
 ¹ Apenas para resumir o trabalho interrompido.
 
-</details>
-
 [Página inicial e índice](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
 
 Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
+
+</details>

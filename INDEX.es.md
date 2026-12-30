@@ -8,6 +8,7 @@
 
 - [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
 - [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md) · [check.py](examples/02-third-party/check.py)
+- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 ## Teoría y medición de redes
 

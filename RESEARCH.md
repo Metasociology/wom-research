@@ -1,10 +1,32 @@
-# wom-research · 연구 기록 / Research log · 2026-12-28
+# wom-research · 연구 기록 / Research log · 2026-12-30
 
 [한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="ko"></a>
 
 ## 한국어
+
+### [Metasociology 연구 프로그램](README.md) · 2026-12-30
+
+측정 규칙을 다른 언어로 옮길 때는 입력으로 허용하는 값과 응답을 판정하는 조건도 재현해야 한다. 이를 계산 결과와 함께 표현하는 방법이 다음 연구의 설계 과제다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
+<a name="ko-input-checks"></a>
+
+### [같은 입력을 몇 번 셌는가](references/input-checks/README.md) · 2026-12-30
+
+연구자는 세 주제의 검토 의견을 반영하도록 했다. 가상 이력을 구별하는 표지와 실제 계산 입력을 구분해 중복을 바로잡았다. 건강 변화 응답의 중단을 고쳤고 SQLite가 범위 밖에서도 값을 내는 조건은 비교용으로 보존했다. 선행 연구에 대한 결론은 바꾸지 않았다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 코드 작성, 직접 재계산, 다섯 언어 편집과 자체 검사를 맡았다. 같은 설정의 별도 담당자가 판본을 편성했다. 같은 설정의 검토자가 앞선 건강망 결합과 입력 경계 예시·번역을 확인했다. Anthropic Claude Code `claude-opus-5-6` (`high`)는 앞선 자료에서 계산 중복과 거절 조건 차이를 지적하고 Python 결합판을 대조했다. 앞선 검토에 참여했고 이번 구현자는 그 결과를 참고했다. 이 검토는 새 합본과 번역을 포함하지 않았다. 이번에는 원전을 새로 확인하지 않았으며 사람의 학술·번역 감수도 없었다.
+
+<a name="ko-input-boundaries"></a>
+
+### [응답 형식과 사람 수의 측정](references/health-networks/README.md#input-boundaries) · 2026-12-30
+
+연구자는 같은 입력을 여러 언어에서 비교하도록 했다. Python에서 건강 변화 답변이 배열이나 객체이면 계산이 중단될 수 있었고, 두 언어가 공백만 있는 이름을 다르게 셌다. 답변의 자료형을 먼저 확인하고 세 명단 규칙에 같은 문자 목록을 적용했다. 기존 573건의 결과는 유지됐다. 새 경계 192건은 응답 처리만 검증한다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 처리 기준 제안, 구현, 다섯 언어 집필과 자체 검사를 맡았다. 같은 모델과 설정의 별도 검토자가 앞선 수정과 Python 결합판을 확인했다. Anthropic Claude Code `claude-opus-5-6` (`high`)의 두 차례 검토는 앞선 구현의 예외와 적용 누락을 다뤘다. 이번 예제와 번역은 자체 점검 범위이며 사람의 감수는 없었다. 먼저 작성한 답과 검토 의견을 참고했다. 이 예시로 논문의 추정 결과를 재현할 수는 없다.
 
 ### 저장소 이전 · 2026-12-28
 
@@ -240,6 +262,28 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## English
 
+### [Metasociology research programme](README.en.md) · 2026-12-30
+
+Reproducing a measurement rule across languages requires stating which inputs are admissible and how responses are classified. The next design question is how to express these conditions alongside the result.
+
+The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
+
+<a name="en-input-checks"></a>
+
+### [How often did we count the same input?](references/input-checks/README.en.md) · 2026-12-30
+
+The researcher requested follow-up on reviews of the three topics. We separated history labels from calculation inputs to correct the count of distinct examples. We fixed an exception in health change responses and retained the SQLite queries to show where they return values outside the domain. The findings about the cited studies are unchanged.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) wrote the code, recomputed the results, edited all five languages and performed the self-checks. A separate contributor with the same settings assembled the revisions. A reviewer with the same settings checked the earlier combined health changes, boundary examples and translations. Anthropic Claude Code `claude-opus-5-6` (`high`) identified duplicate inputs and differences in rejection and checked the combined Python version. That reviewer had seen earlier rounds, and the implementer used the findings. That review did not cover the new compilation or its translations. No new article reading or human review of the research or translations took place.
+
+<a name="en-input-boundaries"></a>
+
+### [Response formats and counts of people](references/health-networks/README.en.md#input-boundaries) · 2026-12-30
+
+The researcher requested comparisons across languages on identical inputs. In Python, an array or object for the change in health could interrupt processing. The two languages also counted blank names differently. A type check now precedes the lookup, and three roster rules share a character list. All 573 existing results were preserved. The 192 new cases test response handling only.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) proposed the convention, implemented it, wrote the five language versions and checked the work. A separate reviewer using the same model and setting checked the earlier fixes and the combined Python version. Two reviews by Anthropic Claude Code `claude-opus-5-6` (`high`) addressed exceptions and gaps in the earlier implementations. The new examples and translations have undergone author checks. There was no human review. Prior results and review comments were available. These examples cannot reproduce the empirical estimates.
+
 ### Repository transfer · 2026-12-28
 
 The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
@@ -473,6 +517,28 @@ The researcher chose to retain the research archive and its history here, with l
 <a name="ja"></a>
 
 ## 日本語
+
+### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
+
+測定規則を別の言語で再現するには、入力として許容する値と回答の判定条件も明示する必要がある。これらの条件を計算結果とともにどう表すかが次の設計課題である。
+
+研究者が読む順序を定めた。OpenAI Codex `gpt-6.3-astra`（`ultra`）の別々のセッションが、問いの関係の整理、5言語の編集と版管理、最終稿の独立した照合を分担した。照合の対象は事例と記述の対応、各言語の意味、リンクであり、新たな実証結果の検証は含まない。
+
+<a name="ja-input-checks"></a>
+
+### [同じ入力を何回数えたか](references/input-checks/README.ja.md) · 2026-12-30
+
+研究者の要請により三つの主題の検討結果を反映した。仮想履歴の識別子と計算入力を区別して重複を訂正した。健康変化への回答で生じる例外を修正し、範囲外でも値を返す条件を示すために SQLite のクエリを残した。先行研究についての結論に変更はない。
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) が実装・再計算・5言語の編集と自己点検を担当した。同設定の別担当が版を取りまとめ、同設定の検討者が先の健康研究の統合版、境界例と翻訳を確認した。Anthropic Claude Code `claude-opus-5-6` (`high`) は先の資料で入力の重複と棄却条件の違いを指摘し、Python 統合版を照合した。以前の検討にも参加しており、実装担当はその結果を参照した。この検討には今回の統合版と翻訳を含まない。原論文の再読および人による学術・翻訳の確認は行っていない。
+
+<a name="ja-input-boundaries"></a>
+
+### [回答形式と人数の測定](references/health-networks/README.ja.md#input-boundaries) · 2026-12-30
+
+研究者の提案で同じ入力を言語間で比較した。健康状態の変化に配列やオブジェクトを入力すると、Pythonで計算が中断する場合があった。空白の氏名の扱いにも言語差があった。値の参照前に型を調べ、名簿に関する3規則で同じ文字一覧を使うようにした。既存573件の結果は変わらず、追加192件の検証範囲は回答処理に限られる。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が処理基準の提案、実装、5言語での執筆と自己点検を担当した。同じモデルと設定の別の検討者が先行修正とPython統合版を確認した。Anthropic Claude Code `claude-opus-5-6`（`high`）による2回の検討は先行実装の例外と適用漏れを扱った。今回の例と翻訳は執筆者が点検した。人による監修は受けていない。 既存の回答と検討意見を参照した。この例から論文の推定結果を再現することはできない。
 
 ### リポジトリの移管 · 2026-12-28
 
@@ -708,6 +774,28 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
+
+Para reproducir una regla de medición en otro lenguaje hay que especificar qué valores se admiten y cómo se clasifican las respuestas. El siguiente problema de diseño es cómo expresar esas condiciones junto con el resultado.
+
+La persona responsable de la investigación fijó el orden de lectura. Distintas sesiones de OpenAI Codex `gpt-6.3-astra` (`ultra`) se repartieron la descripción de los vínculos, la edición en cinco idiomas y el control de versiones, y la revisión independiente del texto final. Se contrastaron los ejemplos, el sentido de las traducciones y los enlaces. Esta revisión editorial no validó resultados empíricos nuevos.
+
+<a name="es-input-checks"></a>
+
+### [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · 2026-12-30
+
+A petición de la persona responsable de la investigación, se incorporaron las observaciones sobre los tres temas. Al distinguir las etiquetas de las trayectorias de las entradas de cálculo, corregimos el recuento de entradas distintas. Corregimos una excepción en la respuesta sobre el cambio de salud y conservamos las consultas SQLite para mostrar cuándo devuelven valores fuera del dominio. Se mantienen las conclusiones sobre los estudios citados.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) programó, repitió los cálculos, editó las cinco versiones lingüísticas y realizó las comprobaciones propias. Otra instancia con la misma configuración reunió las versiones. Una instancia revisora con la misma configuración comprobó la integración previa de salud, los ejemplos de límites y sus traducciones. Anthropic Claude Code `claude-opus-5-6` (`high`) señaló las entradas repetidas y las diferencias de rechazo y cotejó la versión integrada de Python. Había participado en revisiones anteriores y quien implementó el código conocía los resultados. Esa revisión no incluyó la nueva compilación ni sus traducciones. No hubo una nueva lectura de los artículos ni una revisión humana académica o lingüística.
+
+<a name="es-input-boundaries"></a>
+
+### [Formato de las respuestas y recuento de personas](references/health-networks/README.es.md#input-boundaries) · 2026-12-30
+
+La persona responsable de la investigación pidió comparar los lenguajes con entradas idénticas. Un arreglo o un objeto en la respuesta sobre el cambio de salud podía interrumpir el cálculo en Python. Los dos lenguajes contaban de forma distinta los nombres en blanco. Ahora se comprueba el tipo antes de consultar el valor y tres reglas comparten la lista de caracteres. Los 573 resultados previos se mantuvieron. Los 192 casos nuevos solo evalúan el tratamiento de las respuestas.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) propuso la convención, la implementó, redactó las cinco versiones lingüísticas y realizó las comprobaciones propias. Otra instancia con el mismo modelo y ajuste revisó las correcciones previas y la versión integrada en Python. Dos revisiones de Anthropic Claude Code `claude-opus-5-6` (`high`) abordaron las excepciones y omisiones de las implementaciones previas. El equipo de redacción comprobó los nuevos ejemplos y las traducciones. No hubo revisión humana. Se consultaron los resultados y comentarios previos. Estos ejemplos no reproducen las estimaciones empíricas.
+
 ### Traslado del repositorio · 2026-12-28
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
@@ -941,6 +1029,28 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
+
+Para reproduzir uma regra de mensuração em outra linguagem, é preciso explicitar quais valores são aceitos e como as respostas são classificadas. A questão de projeto seguinte é como expressar essas condições junto com o resultado.
+
+A pessoa responsável pela pesquisa definiu a ordem de leitura. Sessões distintas do OpenAI Codex `gpt-6.3-astra` (`ultra`) dividiram a descrição dos vínculos, a edição nos cinco idiomas e o controle de versões, e a revisão independente do texto final. A revisão abrangeu a correspondência com os exemplos, o sentido das traduções e os links. Não houve validação de novos resultados empíricos nessa revisão editorial.
+
+<a name="pt-br-input-checks"></a>
+
+### [Quantas vezes contamos a mesma entrada?](references/input-checks/README.pt-BR.md) · 2026-12-30
+
+A pedido da pessoa responsável pela pesquisa, incorporamos os pareceres sobre os três temas. Ao distinguir os identificadores das trajetórias das entradas de cálculo, corrigimos a contagem das entradas distintas. Corrigimos uma exceção nas respostas sobre mudança na saúde e mantivemos as consultas SQLite para mostrar quando retornam valores fora do domínio. As conclusões sobre os estudos citados não mudaram.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) implementou o código, refez os cálculos, editou as cinco versões linguísticas e realizou as verificações próprias. Outra instância com a mesma configuração reuniu as versões. Uma instância revisora com a mesma configuração verificou a integração anterior da pesquisa sobre saúde, os exemplos de limites e suas traduções. Anthropic Claude Code `claude-opus-5-6` (`high`) apontou as entradas repetidas e as diferenças de rejeição e conferiu a versão integrada em Python. Já havia participado de revisões anteriores e a implementação levou esses resultados em conta. Essa revisão não incluiu a nova coletânea nem suas traduções. Não houve nova leitura dos artigos nem revisão acadêmica ou linguística humana.
+
+<a name="pt-br-input-boundaries"></a>
+
+### [Formato das respostas e contagem de pessoas](references/health-networks/README.pt-BR.md#input-boundaries) · 2026-12-30
+
+A pedido do pesquisador, compararam-se as linguagens com entradas idênticas. Um vetor ou objeto na resposta sobre a mudança no estado de saúde podia interromper o cálculo em Python. As duas linguagens também tratavam nomes em branco de maneiras diferentes. Agora o tipo é verificado antes da consulta ao valor, e três regras de listas usam os mesmos caracteres. Os 573 resultados anteriores foram preservados. Os 192 novos casos avaliam apenas o tratamento das respostas.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) propôs a convenção, implementou as mudanças, redigiu as cinco versões linguísticas e fez a própria verificação. Outra instância com o mesmo modelo e a mesma configuração revisou as correções anteriores e a versão integrada em Python. Duas revisões do Anthropic Claude Code `claude-opus-5-6` (`high`) abordaram exceções e omissões nas implementações anteriores. Os novos exemplos e as traduções passaram pela verificação de quem os elaborou. Não houve revisão humana. Os resultados e comentários anteriores estavam disponíveis. Esses exemplos não reproduzem as estimativas empíricas.
 
 ### Transferência do repositório · 2026-12-28
 

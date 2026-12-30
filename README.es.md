@@ -2,11 +2,29 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-El archivo recoge reglas de medición y supuestos de inferencia de artículos de ciencias sociales. Compara implementaciones en distintos lenguajes con los mismos datos de entrada.
+Expresamos en código los conceptos, las reglas de medición y los supuestos de las inferencias en ciencias sociales para estudiar qué juicios se pueden verificar de forma automática.
 
-[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
+[Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
-## Ejemplo
+## Programa de investigación Metasociology · 1/4
+
+1. **wom-research** · Reproducir en varios lenguajes las reglas de medición de artículos de ciencias sociales e identificar cuándo los mismos datos producen resultados distintos.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · Diseñar un lenguaje que permita revisar el razonamiento al registrar los supuestos de la medición y la inferencia junto con las conclusiones y sus fundamentos.
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · Comparar las relaciones de citación entre artículos con su similitud semántica y examinar qué interpretaciones respalda el contexto de una cita.
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) · Investigar cómo interactúan las condiciones psicológicas y sociales que influyen en la manera de hablar y escribir.
+
+[Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
+
+## Estudios
+
+- [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
+- [Relaciones sociales y salud](references/health-networks/README.es.md) · [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)
+- [Identificación temprana de artículos muy citados](references/citation-ranks/README.es.md)
+- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [Registro de investigación y aportes de la IA](RESEARCH.md#es-input-checks)
+- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
+
+<details>
+<summary>Ejemplo introductorio</summary>
 
 En una encuesta simulada sobre a quién se pide consejo, B indicó que no había recurrido a nadie. C no respondió. A mencionó a ambos.
 
@@ -28,12 +46,7 @@ B no hizo ninguna nominación. Se desconoce cuántas hizo C (`UNKNOWN`). C recib
 
 [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md) · [responses.tsv](examples/01-advice/responses.tsv)
 
-## Estudios
-
-- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
-- [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
-- [Relaciones sociales y salud](references/health-networks/README.es.md)
-- [Identificación temprana de artículos muy citados](references/citation-ranks/README.es.md)
+</details>
 
 ## Créditos y contribuciones
 
@@ -55,8 +68,8 @@ B no hizo ninguna nominación. Se desconoce cuántas hizo C (`UNKNOWN`). C recib
 
 ¹ Solo para resumir el trabajo interrumpido.
 
-</details>
-
 [Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
+
+</details>

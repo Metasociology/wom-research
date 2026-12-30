@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Input checks 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "revision",
+    "method",
+    "rank_inputs",
+    "health_rule",
+    "previous_revision",
+    "diagnostic",
+    "counts",
+    "ranks",
+    "health",
+    "network",
+    "violations"
+  ],
+  "properties": {
+    "revision": {
+      "const": "1.0"
+    },
+    "method": {
+      "const": "check.py"
+    },
+    "rank_inputs": {
+      "const": [
+        "../citation-ranks/inputs.json",
+        "../citation-ranks/histories.json",
+        "../citation-ranks/pairs.json"
+      ]
+    },
+    "health_rule": {
+      "const": "../health-networks/rules/c/rules.py"
+    },
+    "previous_revision": {
+      "const": "ade6926bd554a8a6eb7dcc5d78ba5fa09752ee7f"
+    },
+    "diagnostic": {
+      "const": "diagnostic.sql"
+    },
+    "counts": {
+      "const": "network_counts.tsv"
+    },
+    "ranks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "R-F",
+        "R-P"
+      ],
+      "properties": {
+        "R-F": {
+          "$ref": "#/$defs/rankCounts"
+        },
+        "R-P": {
+          "$ref": "#/$defs/rankCounts"
+        }
+      }
+    },
+    "health": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "calls",
+        "unchanged",
+        "previous_type_errors",
+        "current_errors"
+      ],
+      "properties": {
+        "calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unchanged": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "previous_type_errors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current_errors": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_value",
+        "original_reject",
+        "attempts",
+        "no_integer",
+        "both_value",
+        "both_reject",
+        "sqlite_only",
+        "python_only",
+        "distinct",
+        "distinct_sqlite_only"
+      ],
+      "properties": {
+        "original_value": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "original_reject": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "no_integer": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "both_value": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "both_reject": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sqlite_only": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "python_only": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distinct": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distinct_sqlite_only": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "violations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "C02.peers",
+        "C02.writers",
+        "C02.years",
+        "C10.threshold",
+        "C16.contact",
+        "C16.loneliness",
+        "C16.symptoms",
+        "R13.binary_action",
+        "R13.binary_report"
+      ],
+      "properties": {
+        "C02.peers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C02.writers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C02.years": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C10.threshold": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C16.contact": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C16.loneliness": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "C16.symptoms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "R13.binary_action": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "R13.binary_report": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rankCounts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "calls",
+        "distinct"
+      ],
+      "properties": {
+        "calls": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "n",
+            "table",
+            "prose"
+          ],
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "table": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "prose": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "distinct": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "n",
+            "table",
+            "prose"
+          ],
+          "properties": {
+            "n": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "table": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "prose": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

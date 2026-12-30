@@ -8,6 +8,7 @@
 
 - [Survey nonresponse and explicit non-nomination](examples/01-advice/README.en.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
 - [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.en.md) · [check.py](examples/02-third-party/check.py)
+- [How often did we count the same input?](references/input-checks/README.en.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 ## Network theory and measurement
 

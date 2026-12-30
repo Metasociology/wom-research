@@ -22,6 +22,14 @@ def vector(x, n, ok=num):
     return type(x) is list and len(x) == n and all(ok(v) for v in x)
 
 
+_blank_codes = frozenset([9,10,11,12,13,28,29,30,31,32,133,160,5760,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8232,8233,8239,8287,12288,65279])
+def _valid_text(v):
+    return type(v) is str and any(ord(ch) not in _blank_codes for ch in v)
+
+def _person_ids(x):
+    return type(x) is list and all(_valid_text(v) for v in x)
+
+
 def names(x):
     return type(x) is list and all(type(i) is str and i.strip() for i in x)
 
@@ -145,7 +153,7 @@ def H25_cut(months, limitation, insured, medicare, change):
         return None
     return [months >= 780, limitation, insured if flag(insured) else None,
             medicare if flag(medicare) else None,
-            {'worse':0,'same':1,'better':2}.get(change)]
+            {'worse':0,'same':1,'better':2}.get(change) if type(change) is str else None]
 
 
 def H25_ratio(first, reduced, aligned, smooth, isolated, monotone):
@@ -196,10 +204,10 @@ def H26_comparison(model, group, reference):
 
 
 def H27_providers(family, household, support):
-    if not (names(family) and names(household)):
+    if not (_person_ids(family) and _person_ids(household)):
         return None
     f,h = set(family), set(household)
-    if not names(support):
+    if not _person_ids(support):
         return [len(f-h),len(h-f),None,None,None]
     s = set(support)
     return [len(f-h),len(h-f),len(s),len(s-h),len(s-f)]
@@ -230,7 +238,7 @@ def H28_daily(events):
             return None
         person,kin,home = row[:3]
         work = row[3] if len(row)==4 else None
-        if not names([person]) or not flag(kin) or (kin and not flag(home)):
+        if not _person_ids([person]) or not flag(kin) or (kin and not flag(home)):
             return None
         if home is not None and not flag(home):
             return None
@@ -407,7 +415,7 @@ def H30_posterior(prior, likelihoods, labels=None):
 
 
 def H30_outside(home, nominees, more):
-    if not names(home) or not names(nominees) or (more is not None and not flag(more)):
+    if not _person_ids(home) or not _person_ids(nominees) or (more is not None and not flag(more)):
         return None
     h,d=set(home),set(nominees)
     if len(d)!=len(nominees) or len(h)!=len(home) or len(d)>5 or (more and len(d)!=5):

@@ -1,0 +1,68 @@
+{
+  "revision": "1.0",
+  "method": "check.py",
+  "rank_inputs": [
+    "../citation-ranks/inputs.json",
+    "../citation-ranks/histories.json",
+    "../citation-ranks/pairs.json"
+  ],
+  "health_rule": "../health-networks/rules/c/rules.py",
+  "previous_revision": "ade6926bd554a8a6eb7dcc5d78ba5fa09752ee7f",
+  "diagnostic": "diagnostic.sql",
+  "counts": "network_counts.tsv",
+  "ranks": {
+    "R-F": {
+      "calls": {
+        "n": 72,
+        "table": 0,
+        "prose": 0
+      },
+      "distinct": {
+        "n": 72,
+        "table": 0,
+        "prose": 0
+      }
+    },
+    "R-P": {
+      "calls": {
+        "n": 46,
+        "table": 34,
+        "prose": 36
+      },
+      "distinct": {
+        "n": 30,
+        "table": 18,
+        "prose": 20
+      }
+    }
+  },
+  "health": {
+    "calls": 28224,
+    "unchanged": 28035,
+    "previous_type_errors": 189,
+    "current_errors": 0
+  },
+  "network": {
+    "original_value": 87,
+    "original_reject": 24,
+    "attempts": 16650,
+    "no_integer": 3300,
+    "both_value": 8615,
+    "both_reject": 7434,
+    "sqlite_only": 601,
+    "python_only": 0,
+    "distinct": 2303,
+    "distinct_sqlite_only": 101
+  },
+  "violations": {
+    "C02.peers": 70,
+    "C02.writers": 67,
+    "C02.years": 7,
+    "C10.threshold": 12,
+    "C16.contact": 10,
+    "C16.loneliness": 68,
+    "C16.symptoms": 11,
+    "R13.binary_action": 176,
+    "R13.binary_report": 180
+  }
+}

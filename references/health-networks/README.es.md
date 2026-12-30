@@ -8,6 +8,30 @@
 
 Se consultaron los textos o las páginas pertinentes de 32 de las 34 obras. H17 presenta un contraejemplo basado en el resumen. H32 solo tiene ficha bibliográfica. H28, H29 y H32 carecen de un recuento separado de citas. Para reproducir los resultados empíricos también harían falta los datos originales y los procedimientos de estimación.
 
+<a name="input-boundaries"></a>
+
+## Listas vacías y respuestas indeterminadas
+
+Una persona vive con otra, deja vacía la lista de personas con quienes conversa sobre asuntos importantes e indica que no tiene a nadie más que mencionar. El recuento de interlocutores ajenos al hogar es **cero**. Si un nombre contiene únicamente caracteres en blanco, el recuento se desconoce. Contar esa entrada como una persona o eliminarla cambiaría el sentido de la respuesta.
+
+| Entrada | Decisión |
+|---|---|
+| Un arreglo o un objeto como respuesta sobre el cambio de salud | Si se cumplen las demás condiciones, solo el quinto resultado es `null`. A los 779 meses aún no se han cumplido 65 años. El umbral es de 780 meses. |
+| Un nombre en blanco en la lista de personas que prestan apoyo | Si las listas de familiares y convivientes son válidas, se conservan los dos recuentos de diferencias entre conjuntos. Los tres recuentos de apoyo quedan indeterminados. |
+| Un familiar, conviviente, contacto diario o interlocutor sin identificar | El resultado completo de la regla correspondiente es `null`. |
+
+Se considera en blanco una cadena vacía o compuesta exclusivamente por los [30 puntos de código enumerados](rules/input-boundaries.json). La lista incluye U+FEFF, U+0085 y U+001C. Excluye U+200B. Si aparece otro carácter, se conserva la cadena original. Por ejemplo, `"p"` y `" p"` se cuentan por separado. Esta convención permite comparar implementaciones. No permite establecer la identidad de una persona ni recuperar respuestas ausentes.
+
+Las medidas proceden de [seguro de salud y salud autopercibida](STUDIES.es.md#h25), pp. 127–132 y tabla 5 de la p. 137, la [reseña sobre familias](STUDIES.es.md#h27), pp. 208–213, [contactos diarios](STUDIES.es.md#h28), p. 388, figura XII-19, nota 2, y [vínculos fuera del hogar](STUDIES.es.md#h30), p. 69, nota 5 y pp. 95 y 110. Véanse la [bibliografía](works.tsv) y las [ubicaciones por regla](rules/coverage.tsv).
+
+Ejecute el comando en la raíz del repositorio con Python y Node.js. Ambas implementaciones comprueban los 573 casos sintéticos de las 87 reglas existentes y 192 casos límite adicionales. Estos últimos incluyen 186 combinaciones de la cadena vacía y 30 caracteres en seis posiciones, tres respuestas sobre el cambio de salud y tres casos relativos a un carácter fuera de la lista y a la conservación de los identificadores.
+
+```sh
+python -B references/health-networks/rules/check.py
+```
+
+Cada ejemplo indica el nombre de la regla, el arreglo de argumentos y el resultado esperado, en ese orden. [Esquema de entrada](rules/input-boundaries.schema.json) · [Código de comprobación](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [Motivo del cambio y alcance de la revisión](../../RESEARCH.md#es-input-boundaries)
+
 ## [H29](STUDIES.es.md#h29) · Cuando falta una respuesta sobre el descanso
 
 H29 recibe dos indicadores, uno de descanso suficiente y otro de interferencia con el descanso, y las respuestas a dos ítems sobre la capacidad para descansar. Los ítems se codifican de 1 a 5. El 0 indica falta de respuesta.

@@ -22,6 +22,8 @@ Mantemos cada distribuição de frequências e impedimos quedas. Ordenar as duas
 
 Com postos médios o máximo fica abaixo do intervalo em 36 casos de 2006, 2010 e 2011. Os dois mínimos da ciência política em 2007, 0.723990995865 e 0.723553827515, ficam acima do intervalo da tabela e dentro do intervalo do texto. Construções separadas alcançam 34/72 valores da tabela ou 36/72 do texto. Elas não garantem uma trajetória que satisfaça vários anos ou preserve também as proporções superiores.
 
+Os 46 pareamentos identificados por trajetória, ano e valor de referência usam 30 entradas distintas. As 34 coincidências com a tabela 1 correspondem a 18 entradas. As 36 coincidências com os valores de 2007 do texto correspondem a 20. [Quantas vezes contamos a mesma entrada?](../input-checks/README.pt-BR.md#ranks)
+
 ## R-B · Empates e limites inferiores
 
 Em ordem crescente usamos o posto médio, a primeira posição empatada, a última posição empatada e o posto denso. Os máximos ficam aquém do intervalo em 36, 48, 12, 12 casos respectivamente. Os mínimos o ultrapassam em 2, 12, 0, 0 casos para a tabela e 0, 12, 0, 0 para o texto. Inverter ambas as ordenações troca a primeira e a última posição. Só verificamos construções individuais para os postos médios.

@@ -50,6 +50,37 @@ console.log(JSON.stringify(requests.map(([name,args])=>{
     return json.loads(subprocess.check_output(args,cwd=BASE/g,input=encode(tasks).encode('utf8'),timeout=35))
 
 
+def boundary_cases():
+    # All identifiers are synthetic. Compare each slot through both JSON entry points.
+    data=json.loads(read('input-boundaries.json'))
+    blanks=data['blank_codepoints']
+    assert blanks==[*range(9,14),*range(28,33),133,160,5760,*range(8192,8203),
+                    8232,8233,8239,8287,12288,65279]
+    refs={row['rule']:row['locator'] for row in rows('coverage.tsv')}
+    assert data['locations']=={rule:refs[rule] for rule in
+                               ('H25.cut','H27.providers','H28.daily','H30.outside')}
+    cases=data['examples'][:]
+    assert len(cases)==6
+    for marker in ['']+[chr(code) for code in blanks]:
+        cases.extend([
+            ['H27.providers',[[marker],[],[]],None],
+            ['H27.providers',[[],[marker],[]],None],
+            ['H27.providers',[['p'],[],[marker]],[1,0,None,None,None]],
+            ['H28.daily',[[[marker,True,False]]],None],
+            ['H30.outside',[[marker],[],False],None],
+            ['H30.outside',[[],[marker],False],None],
+        ])
+    inputs=[[rule,args] for rule,args,_ in cases]
+    assert len(inputs)==len(set(map(encode,inputs)))==192
+    commands=([sys.executable,'-I','-B','rules.py'],['node','rules.mjs'])
+    for cmd in commands:
+        result=subprocess.check_output(cmd,cwd=BASE/'c',input=json.dumps(inputs,ensure_ascii=True).encode('ascii'),timeout=35)
+        for (rule,args,expected),got in zip(cases,json.loads(result),strict=True):
+            assert equal(got,expected),(rule,ascii(args),expected,got)
+    print('192 additional boundary cases in Python and JavaScript')
+
+
+
 def main():
     if not __debug__:raise SystemExit('Assertions must be enabled')
     rules=rows('coverage.tsv')
@@ -71,6 +102,7 @@ def main():
             py=pyanswer(g,mod,key,x['args'])
             assert equal(tagged(py),x['expected']) and equal(tagged(js),x['expected']), x['case_id']
     assert not equal(True,1) and not equal(False,0) and not equal(None,False)
+    boundary_cases()
     print('87 paired rules, 573 shared cases in Python and JavaScript')
 
 if __name__=='__main__':main()

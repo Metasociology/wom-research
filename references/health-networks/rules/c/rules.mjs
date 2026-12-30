@@ -9,6 +9,9 @@ const natural = x => Number.isSafeInteger(x) && x >= 0
 const array = Array.isArray
 const shape = (x,n,ok=number) => array(x) && x.length===n && x.every(ok)
 const positiveOrZero = x => number(x) && x >= 0
+const blankCodes = new Set([9,10,11,12,13,28,29,30,31,32,133,160,5760,8192,8193,8194,8195,8196,8197,8198,8199,8200,8201,8202,8232,8233,8239,8287,12288,65279])
+const validText = v => typeof v==='string' && Array.from(v).some(c=>!blankCodes.has(c.codePointAt(0)))
+const personIds = xs => array(xs) && xs.every(validText)
 const ids = x => array(x) && x.every(v => typeof v==='string' && v.trim().length>0)
 const sum = a => a.reduce((total,v) => total+v,0)
 const fivePoint = x => number(x) && x>=1 && x<=5
@@ -144,10 +147,10 @@ export const rules = {
     return [[0,.1063,.1515],[0,.9380,.3513],[0,.1501,.1418]].map(v=>v[i]-v[j])
   },
   'H27.providers'(family,home,support){
-    if(!ids(family)||!ids(home)) return null
+    if(!personIds(family)||!personIds(home)) return null
     const outside=(a,b)=>[...new Set(a)].filter(p=>!b.includes(p)).length
     const kin=[outside(family,home),outside(home,family)]
-    if(!ids(support)) return [...kin,null,null,null]
+    if(!personIds(support)) return [...kin,null,null,null]
     return [...kin,new Set(support).size,outside(support,home),outside(support,family)]
   },
   'H27.adjust'(groups){
@@ -170,7 +173,7 @@ export const rules = {
     for(const event of rows){
       if(!array(event)||![3,4].includes(event.length)) return null
       const [id,isKin,coResident,workOnly=null]=event
-      if(!ids([id])||!bit(isKin)) return null
+      if(!personIds([id])||!bit(isKin)) return null
       if(!bit(coResident)&&(isKin||coResident!==null)) return null
       if(!bit(workOnly)&&(!isKin||workOnly!==null)) return null
       const i=isKin?(coResident?2:0):(workOnly?3:1)
@@ -277,7 +280,7 @@ export const rules = {
     return [probabilities,maxima]
   },
   'H30.outside'(coresident,listed,censored){
-    if(!ids(coresident)||!ids(listed)||(censored!==null&&!bit(censored))) return null
+    if(!personIds(coresident)||!personIds(listed)||(censored!==null&&!bit(censored))) return null
     if(new Set(listed).size!==listed.length||new Set(coresident).size!==coresident.length) return null
     if(listed.length>5||(censored&&listed.length!==5)) return null
     const external=listed.filter(id=>!coresident.includes(id)).length

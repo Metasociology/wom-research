@@ -8,6 +8,30 @@ Morar só é suficiente para identificar o isolamento social? Perguntar com quem
 
 Consultamos os textos ou as páginas pertinentes de 32 das 34 obras. H17 apresenta um contraexemplo baseado no resumo. H32 tem apenas o registro bibliográfico. H28, H29 e H32 não têm contagem separada de citações. A reprodução dos resultados empíricos também exigiria os dados originais e os procedimentos de estimação.
 
+<a name="input-boundaries"></a>
+
+## Listas vazias e respostas indeterminadas
+
+Uma pessoa mora com outra, deixa vazia a lista de pessoas com quem conversa sobre assuntos importantes e informa que não tem mais ninguém a indicar. O número de interlocutores fora do domicílio é **zero**. Se um nome contiver apenas caracteres em branco, esse número é desconhecido. Contar essa entrada como uma pessoa ou descartá-la mudaria o sentido da resposta.
+
+| Entrada | Decisão |
+|---|---|
+| Um vetor ou objeto como resposta sobre a mudança no estado de saúde | Se as demais condições forem satisfeitas, apenas o quinto resultado será `null`. Aos 779 meses, a pessoa ainda não completou 65 anos. O limiar é de 780 meses. |
+| Um nome em branco na lista de pessoas que prestam apoio | Se as listas de familiares e de moradores forem válidas, preservam-se as duas contagens de pessoas que aparecem em apenas uma das listas. As três contagens relativas ao apoio ficam indeterminadas. |
+| Um familiar, morador, contato diário ou interlocutor sem identificação | O resultado completo da regra correspondente é `null`. |
+
+Uma cadeia vazia ou formada exclusivamente pelos [30 pontos de código listados](rules/input-boundaries.json) é tratada como um nome em branco. A lista inclui U+FEFF, U+0085 e U+001C. U+200B fica de fora. Se houver outro caractere, preserva-se a cadeia original. Por exemplo, `"p"` e `" p"` são contados separadamente. Essa convenção permite comparar as implementações. Ela não permite determinar a identidade de uma pessoa nem recuperar respostas ausentes.
+
+As medidas se baseiam nos estudos sobre [seguro de saúde e autoavaliação da saúde](STUDIES.pt-BR.md#h25), pp. 127–132 e tabela 5 da p. 137, na [resenha sobre famílias](STUDIES.pt-BR.md#h27), pp. 208–213, e nos estudos sobre [contatos diários](STUDIES.pt-BR.md#h28), p. 388, figura XII-19, nota 2, e [vínculos fora do domicílio](STUDIES.pt-BR.md#h30), p. 69, nota 5 e pp. 95 e 110. Consulte as [referências](works.tsv) e as [localizações por regra](rules/coverage.tsv).
+
+Execute o comando na raiz do repositório com Python e Node.js. As duas implementações verificam os 573 casos sintéticos das 87 regras existentes e, em separado, 192 casos de fronteira. Estes incluem 186 combinações da cadeia vazia e de 30 caracteres em seis posições, três respostas sobre a mudança no estado de saúde e três casos que tratam de um caractere fora da lista e da preservação dos identificadores.
+
+```sh
+python -B references/health-networks/rules/check.py
+```
+
+Cada exemplo indica o nome da regra, o vetor de argumentos e o resultado esperado, nessa ordem. [Esquema de entrada](rules/input-boundaries.schema.json) · [Código de verificação](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [Motivo da alteração e alcance da revisão](../../RESEARCH.md#pt-br-input-boundaries)
+
 ## [H29](STUDIES.pt-BR.md#h29) · Quando falta uma resposta sobre o descanso
 
 H29 recebe dois indicadores, um de descanso suficiente e outro de interferência no descanso, e as respostas a dois itens sobre a capacidade de descansar. Os itens usam códigos de 1 a 5. O código 0 indica ausência de resposta.

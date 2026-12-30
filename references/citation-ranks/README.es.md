@@ -22,6 +22,8 @@ Conservamos cada distribución de frecuencias e impedimos descensos. Ordenar amb
 
 Con rangos medios, el máximo queda corto en 36 casos de 2006, 2010 y 2011. Los dos mínimos de ciencia política de 2007, 0.723990995865 y 0.723553827515, superan el intervalo de la tabla y caen dentro del intervalo del texto. Construcciones separadas alcanzan 34/72 valores de la tabla o 36/72 del texto. No garantizan una trayectoria que satisfaga varios años o conserve también las proporciones superiores.
 
+Los 46 emparejamientos identificados por trayectoria, año y valor objetivo usan 30 entradas distintas. Las 34 coincidencias con la tabla 1 corresponden a 18 entradas. Las 36 coincidencias al usar los valores de 2007 del texto corresponden a 20. [¿Cuántas veces contamos la misma entrada?](../input-checks/README.es.md#ranks)
+
 ## R-B · Empates y cotas inferiores
 
 En orden ascendente usamos rango medio, primera posición empatada, última posición empatada y rango denso. Los máximos quedan cortos en 36, 48, 12, 12 casos respectivamente. Los mínimos exceden el intervalo en 2, 12, 0, 0 casos con la tabla y 0, 12, 0, 0 con el texto. Invertir ambos órdenes intercambia primera y última posición. Solo verificamos construcciones individuales para los rangos medios.

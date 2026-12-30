@@ -8,6 +8,30 @@ Can living alone establish social isolation? A household roster, a list of discu
 
 We checked the text or relevant pages of 32 of 34 works. H17 illustrates a limit of inference from an abstract. H32 is a bibliographic record only. H28, H29 and H32 have no separate citation tally here. Replicating empirical findings would also require the underlying data and estimation procedures.
 
+<a name="input-boundaries"></a>
+
+## Empty rosters and indeterminate responses
+
+Suppose a respondent lives with one other person, lists no discussion partners and reports no further nominations. The count of discussion partners outside the household is **zero**. If a name consists entirely of blank characters, the count is unknown. Counting that entry as one person or dropping it would change what the response means.
+
+| Input | Decision |
+|---|---|
+| An array or object for the change in health | If the other conditions hold, only the fifth result is `null`. Age 779 months is below 65 years. The threshold is 780 months. |
+| A blank name among support providers | With valid family and household rosters, retain both set differences and leave the three support counts unknown. |
+| An unidentified family member, household member, daily contact or discussion partner | The entire result of that rule is `null`. |
+
+An empty string or a string consisting solely of the [30 listed code points](rules/input-boundaries.json) counts as a blank name. The list includes U+FEFF, U+0085 and U+001C. It excludes U+200B. If any other character occurs, the original string is preserved. For instance, `"p"` and `" p"` count separately. This convention serves the comparison. It cannot establish a person's identity or recover missing responses.
+
+The measures draw on [health insurance and self-rated health](STUDIES.en.md#h25), pp. 127–132 and Table 5 on p. 137, the [book review on families](STUDIES.en.md#h27), pp. 208–213, [daily contacts](STUDIES.en.md#h28), p. 388, Figure XII-19, note 2, and [ties outside the household](STUDIES.en.md#h30), p. 69, note 5 and pp. 95 and 110. See the [bibliography](works.tsv) and [locations by rule](rules/coverage.tsv).
+
+Run from the repository root with Python and Node.js. Both implementations check 573 existing synthetic cases across 87 rules and 192 separate boundary cases. The latter comprise 186 checks of the empty string and 30 characters in six positions, three health response cases and three cases covering a character outside the list and preservation of identifiers.
+
+```sh
+python -B references/health-networks/rules/check.py
+```
+
+Each example gives the rule name, argument array and expected result, in that order. [Input schema](rules/input-boundaries.schema.json) · [Check script](rules/check.py) · [Python](rules/c/rules.py) · [JavaScript](rules/c/rules.mjs) · [Reason for the change and review scope](../../RESEARCH.md#en-input-boundaries)
+
 ## [H29](STUDIES.en.md#h29) · When a response about rest is missing
 
 H29 takes an indicator of sufficient rest, an indicator of interference with rest and two item responses about the capacity to rest. The items use printed response codes 1 through 5. Zero denotes an unanswered item.

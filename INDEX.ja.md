@@ -8,6 +8,7 @@
 
 - [調査の無回答と「該当者なし」という回答](examples/01-advice/README.ja.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
 - [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md) · [check.py](examples/02-third-party/check.py)
+- [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 ## ネットワークの理論と測定
 

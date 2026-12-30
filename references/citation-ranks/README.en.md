@@ -22,6 +22,8 @@ We preserve each year’s frequency distribution and prohibit decreases. Sorting
 
 With midranks the maximum falls short in 36 cases across 2006, 2010 and 2011. The two political science minima for 2007, 0.723990995865 and 0.723553827515, lie above the table interval but inside the text interval. Separate constructions reach 34/72 table targets or 36/72 text targets. They do not establish one history satisfying several years or preserving top-group shares as well.
 
+The 46 pairings indexed by history, year and target use 30 distinct calculation inputs. The 34 matches to Table 1 represent 18 inputs. The 36 matches using the 2007 values in the text represent 20. [How often did we count the same input?](../input-checks/README.en.md#ranks)
+
 ## R-B · Ties and lower bounds
 
 In ascending order, use midranks, the first tied slot, the last tied slot or dense ranks. Maxima fall short in 36, 48, 12, 12 cases respectively. Minima overshoot in 2, 12, 0, 0 cases for the table and 0, 12, 0, 0 for the text. Reversing both sorts interchanges first and last. This check verifies individual constructions only for midranks.
