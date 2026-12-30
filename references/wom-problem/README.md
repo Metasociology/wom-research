@@ -30,7 +30,7 @@ Once the flood comes, everyone can see the need for an ark. By then it is too la
 
 For me, this research is an ark.
 
-Imagine an AI studying human history. It finds the same story in countless texts spanning centuries. When it traces each account back to its source, it discovers that all of them copied a single person’s account. What did that person see? Who were they speaking to, and under what circumstances? Why has no account survived from anyone else who was there?
+People leave accounts of their lives in speech and writing. Who spoke, to whom, and under what conditions? Whose account became part of the historical record? How could an AI studying that record tell whether a claim repeated for centuries was true or whether an error had persisted?
 
 I want to help future AI systems that study people and societies ask questions like these and test the answers. We need to start now by investigating the conditions under which people speak and act, what gets recorded, and how it enters the record.
 
@@ -46,7 +46,7 @@ I believe that once this work has gone far enough, we can begin to ask in earnes
 
 Could we have anticipated a theory that overturned the prevailing wisdom of its day, given what was already known at the time?
 
-Suppose a researcher draws a connection between two fields long thought to be far apart. Could we have predicted that connection from the literature published before the paper appeared? By representing the topics and methods of each paper as a vector of numbers, or embedding, we could look for points where the two fields were already converging.
+We could represent the content of each paper as a vector of numbers, an embedding. Using only the knowledge available before a particular theory appeared, could we have anticipated the direction in which it would challenge prevailing views?
 
 We would need to decide what counts as a successful prediction before reading any later work. If the model that produces the embeddings was trained on later papers, knowledge of what came next could enter the results even if we gave the model only earlier texts. The distance between vectors alone cannot tell us whether a claim is original or whether it is true.
 
@@ -80,9 +80,9 @@ The researcher has changed the very society under observation. An interpretation
 
 Which papers repeated the original interpretation? Which contributed independent evidence? What evidence influenced the change in policy, and what did the next generation learn under it?
 
-**Those who study human behavior are human, too.** The principles we discover about people and societies should also apply to scholarship itself. Suppose we can explain when people admit fault and when they conceal it. Does that explanation also hold when a researcher discovers an error in their own paper and hesitates to make it public?
+**Those who study human behavior are human, too.** The principles we discover about people and societies should also apply to scholarship itself.
 
-When a journal publishes a correction, it tells readers what was wrong in a paper and what has changed. If journals publish fewer corrections, can we conclude that researchers are making fewer errors? We need to distinguish how many errors occur, how many someone detects, and how many of those are disclosed. We should hold ourselves to the same standard by reporting what we checked, which errors we found, and which we made public.
+Under what conditions did the researchers interpret a fall in punishments as a fall in wrongdoing? Why did later researchers accept or question that interpretation? We can study those judgments, too, along with their consequences for the community.
 
 ## Who needs to be able to live well for a community to flourish?
 
@@ -94,7 +94,7 @@ Which traits tend to occur together in the same person? How do those traits tran
 
 Suppose someone who often started fights in peacetime distinguished themselves in war. The very disposition that caused trouble in peacetime might have proved useful in wartime. A different ability that had little chance to emerge in peacetime might have come into play. Both explanations could be right.
 
-The same behavior might have had different consequences, or society might have changed how it judged that behavior. Who else was there matters, too. What role might a single risk-taker play in a group where everyone else is cautious? How would that role change if everyone else readily took risks?
+The consequences of the same behavior may change, and so may the way society judges it. What a community needs can depend both on the circumstances and on the combination of traits among its members.
 
 When a community rewards a particular behavior, who benefits and who bears the costs? Under what conditions does the reward benefit the individual while also helping the community cooperate and survive in the long run? If the effects persist into the next generation, what did people learn, who stayed, and which institutions endured? If biological factors played a part, what evidence would distinguish their effects from those of other mechanisms?
 

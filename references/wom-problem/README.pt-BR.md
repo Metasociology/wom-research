@@ -30,7 +30,7 @@ Quando chega o dilúvio, todos entendem por que é preciso ter uma arca. Mas, se
 
 Para mim, esta pesquisa é uma arca como aquela.
 
-Imagine que uma inteligência artificial esteja estudando a história da humanidade. Há um relato que aparece em inúmeros documentos ao longo de séculos. Ao rastrear as fontes uma a uma, a IA descobre que todos reproduzem o registro deixado por uma única pessoa. O que essa pessoa viu? Em que circunstâncias falou e a quem se dirigiu? Por que não ficaram registradas as palavras das outras pessoas que estavam ali?
+As pessoas deixam relatos da própria vida na fala e na escrita. Quem disse o quê, a quem e em que circunstâncias? Quais vozes ficaram nos registros históricos? Como uma IA que venha a estudar esses registros poderá avaliar se uma explicação aceita durante séculos condiz com os fatos ou se um erro se perpetuou?
 
 Quero ajudar as IAs que um dia estudarão o ser humano e a sociedade a fazer perguntas como essas e a verificar as respostas. Para isso, precisamos investigar desde já em que condições as pessoas falam e agem. Precisamos também descobrir o que, de tudo o que elas dizem e fazem, chega aos registros e por quais caminhos.
 
@@ -46,7 +46,7 @@ Acredito que, quando essa tentativa começar a dar frutos, poderei refletir mais
 
 Se examinássemos o conhecimento que a humanidade havia acumulado em determinada época, teríamos como prever até mesmo uma teoria que viria a derrubar as ideias então aceitas?
 
-Suponha que um pesquisador tenha estabelecido uma conexão entre duas áreas até então consideradas distantes. Seria possível prever essa conexão usando apenas os trabalhos publicados antes de seu artigo? Podemos representar o tema e os métodos de pesquisa de cada artigo por meio de vetores numéricos, os chamados embeddings. Com eles, podemos examinar em que pontos as duas áreas já vinham se aproximando.
+Podemos representar o conteúdo de cada artigo por um vetor de números, o que se conhece como embedding. Com base apenas no conhecimento acumulado antes do surgimento de uma teoria, poderíamos ter previsto em que sentido ela se afastaria das ideias dominantes?
 
 Antes de ler os trabalhos posteriores, precisamos definir o que vamos considerar um acerto na previsão. Se o modelo que gera os embeddings foi treinado com artigos publicados mais tarde, mesmo que só forneçamos a ele textos da época, o resultado pode incorporar conhecimentos que ainda não existiam. A distância entre vetores, por si só, tampouco nos diz se uma afirmação é original ou se está correta.
 
@@ -80,9 +80,9 @@ Nesse caso, o pesquisador transformou a sociedade que observou. A interpretaçã
 
 Quais artigos repetiram a interpretação inicial e quais acrescentaram evidências obtidas de forma independente? Que evidências levaram à mudança no sistema e o que a geração seguinte aprendeu sob essas regras?
 
-**Quem estuda o ser humano também é humano.** Os princípios que descobrimos a respeito do ser humano e da sociedade devem valer também para a própria atividade científica. Se conseguimos explicar em que condições as pessoas admitem ou escondem as próprias faltas, será que a explicação também se aplica a um pesquisador que descobre um erro em seu artigo e hesita em torná-lo público?
+**Quem estuda o ser humano também é humano.** Os princípios que descobrimos a respeito do ser humano e da sociedade devem valer também para a própria atividade científica.
 
-Nas notas de correção, as revistas científicas explicam aos leitores qual era o erro no artigo e como foi corrigido. Se publicam menos notas, podemos concluir que há menos erros nas pesquisas? Precisamos distinguir quantos erros ocorreram, quantos deles alguém descobriu e quantos dos que foram descobertos vieram a público. Nós também temos de seguir o mesmo critério e informar o que verificamos, quais erros encontramos e quais deles tornamos públicos.
+Em que condições o pesquisador interpretou a queda no número de punições como sinal de que as pessoas cometiam menos faltas? Por que os pesquisadores que vieram depois aceitaram ou questionaram essa interpretação? Podemos estudar também como esses juízos se formaram e quais foram seus efeitos sobre a comunidade.
 
 ## Quem precisa ter condições de viver bem em uma sociedade para que a comunidade se desenvolva?
 
@@ -94,7 +94,7 @@ Saber quais características se manifestam juntas em uma pessoa é uma questão.
 
 Imagine que uma pessoa que costumava arrumar brigas tenha prestado um grande serviço à comunidade durante uma guerra. É possível que a mesma disposição que antes causava problemas tenha sido útil na guerra. Talvez a pessoa tenha demonstrado outra capacidade que, no dia a dia, não tinha oportunidade de revelar. As duas explicações podem estar certas.
 
-Podem ter mudado as consequências de um mesmo comportamento ou a avaliação que a sociedade faz dele. Também importa quem está por perto. Que papel desempenha uma pessoa disposta a correr riscos em um grupo em que todos os outros são cautelosos? E como muda esse papel em um grupo em que todos os outros aceitam de bom grado correr riscos?
+Podem ter mudado as consequências de um mesmo comportamento ou a avaliação que a sociedade faz dele. As características de que uma comunidade precisa podem variar de acordo com as circunstâncias e com a maneira como se combinam as características de seus integrantes.
 
 Quando se recompensa um comportamento, quem se beneficia e quem arca com os custos? Em que condições a recompensa beneficia quem a recebe e, a longo prazo, também favorece a cooperação e a continuidade da comunidade? Se os efeitos chegaram à geração seguinte, o que as pessoas aprenderam, quem permaneceu e quais instituições perduraram? Se fatores biológicos também tiveram influência, com base em que evidências poderíamos distinguir seus efeitos dos que se transmitiram por outras vias?
 
