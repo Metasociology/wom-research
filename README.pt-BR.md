@@ -24,7 +24,9 @@ Lemos artigos de ciências sociais para entender como os pesquisadores chegam à
 
 ## Temas de pesquisa
 
-### Conexões
+<a id="conexões"></a>
+
+### Parte I · Conexões
 
 Podemos representar em rede tanto as relações entre as pessoas quanto as citações que ligam um artigo a outro. O que essas redes nos permitem entender?
 
@@ -32,11 +34,25 @@ Podemos representar em rede tanto as relações entre as pessoas quanto as cita�
 - **Tema 2** · [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
 - **Tema 3** · [Citações e avaliação da pesquisa](INDEX.pt-BR.md#topic-3)
 
-### Simulação
+<a id="simulação"></a>
+
+### Parte II · Simulação
 
 Imagine que as pessoas mudem a maneira de agir ao observar as escolhas dos outros e suas consequências. Como a comunidade mudaria se isso se repetisse ao longo do tempo?
 
 - **Tema 4** · [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md)
+- **Tema 5** · [Poder, punição e a confissão como instituição](INDEX.pt-BR.md#topic-5)
+- **Tema 6** · [Simulação social baseada em agentes](INDEX.pt-BR.md#topic-6)
+
+### Parte III · Atores e objetos
+
+Suponha que, em uma simulação, um único agente decida quem punir. Se várias pessoas, normas e registros influenciam a decisão, onde traçar os limites desse agente?
+
+- **Tema 7** · [Teoria ator-rede](INDEX.pt-BR.md#topic-7)
+- **Tema 8** · [Ontologia orientada a objetos](INDEX.pt-BR.md#topic-8)
+- **Tema 9** · [Teoria do agenciamento](INDEX.pt-BR.md#topic-9)
+
+[Material de pesquisa · Portfólio inacabado do projeto de conclusão de curso](INDEX.pt-BR.md#capstone-2024)
 
 ## Exemplos e verificações
 

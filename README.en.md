@@ -24,7 +24,9 @@ We read social science papers to trace how researchers draw conclusions from the
 
 ## Research topics
 
-### Connections
+<a id="connections"></a>
+
+### Part I · Connections
 
 Social ties link people. Citations link papers. What can we learn by mapping these connections?
 
@@ -32,11 +34,25 @@ Social ties link people. Citations link papers. What can we learn by mapping the
 - **Topic 2** · [Social relationships and health](references/health-networks/README.md)
 - **Topic 3** · [Citations and research evaluation](INDEX.md#topic-3)
 
-### Simulation
+<a id="simulation"></a>
+
+### Part II · Simulation
 
 Suppose people change how they act after seeing the choices others make and what happens as a result. How might that pattern reshape a community over time?
 
 - **Topic 4** · [Game theory and social interaction](references/game-theory/README.md)
+- **Topic 5** · [Power, punishment and the institution of avowal](INDEX.md#topic-5)
+- **Topic 6** · [Agent-based social simulation](INDEX.md#topic-6)
+
+### Part III · Actors and objects
+
+Suppose a simulation represents the decision to punish as the act of a single agent. If several people, rules and records shape the decision, where should we draw the boundary around that agent?
+
+- **Topic 7** · [Actor-network theory](INDEX.md#topic-7)
+- **Topic 8** · [Object-oriented ontology](INDEX.md#topic-8)
+- **Topic 9** · [Assemblage theory](INDEX.md#topic-9)
+
+[Research material · An unfinished capstone portfolio](INDEX.md#capstone-2024)
 
 ## Examples and checks
 

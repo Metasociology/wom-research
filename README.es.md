@@ -24,7 +24,9 @@ Leemos artículos de ciencias sociales para reconstruir cómo pasan los investig
 
 ## Temas de investigación
 
-### Conexiones
+<a id="conexiones"></a>
+
+### Parte I · Conexiones
 
 Podemos representar en forma de red tanto las relaciones entre personas como las citas que vinculan unos artículos con otros. ¿Qué podemos aprender de esas redes?
 
@@ -32,11 +34,25 @@ Podemos representar en forma de red tanto las relaciones entre personas como las
 - **Tema 2** · [Relaciones sociales y salud](references/health-networks/README.es.md)
 - **Tema 3** · [Citas y evaluación de la investigación](INDEX.es.md#topic-3)
 
-### Simulación
+<a id="simulación"></a>
+
+### Parte II · Simulación
 
 Supongamos que las personas cambian su forma de actuar al observar las decisiones de los demás y sus consecuencias. ¿Cómo cambiaría una comunidad si esto se repitiera una y otra vez?
 
 - **Tema 4** · [Teoría de juegos e interacción social](references/game-theory/README.es.md)
+- **Tema 5** · [Poder, castigo y la confesión como institución](INDEX.es.md#topic-5)
+- **Tema 6** · [Simulación social basada en agentes](INDEX.es.md#topic-6)
+
+### Parte III · Actores y objetos
+
+Supongamos que en una simulación un solo agente decide a quién castigar. Si en la decisión intervienen varias personas, normas y registros, ¿dónde trazamos los límites de ese agente?
+
+- **Tema 7** · [Teoría del actor-red](INDEX.es.md#topic-7)
+- **Tema 8** · [Ontología orientada a objetos](INDEX.es.md#topic-8)
+- **Tema 9** · [Teoría de los ensamblajes](INDEX.es.md#topic-9)
+
+[Material de investigación · Portafolio inconcluso del proyecto de fin de estudios](INDEX.es.md#capstone-2024)
 
 ## Ejemplos y comprobaciones
 

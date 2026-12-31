@@ -4,11 +4,13 @@
 
 Primeira linha de pesquisa · [wom-research](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Bibliografia](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes e saúde](references/health-networks/STUDIES.pt-BR.md)
 
-[O problema wom](references/wom-problem/README.pt-BR.md) · [Conexões](#theme-connections) · [Simulação](#theme-simulation) · [Exemplos de respostas a questionários e de mensuração](#respostas-a-questionários-e-mensuração)
+[O problema wom](references/wom-problem/README.pt-BR.md) · [Parte I · Conexões](#theme-connections) · [Parte II · Simulação](#theme-simulation) · [Parte III · Atores e objetos](#theme-actors-objects) · [Exemplos de respostas a questionários e de mensuração](#respostas-a-questionários-e-mensuração)
 
 <a id="theme-connections"></a>
 
-## Conexões
+<a id="conexões"></a>
+
+## Parte I · Conexões
 
 <a id="teoria-e-mensuração-de-redes"></a>
 <a id="topic-1"></a>
@@ -53,7 +55,9 @@ Primeira linha de pesquisa · [wom-research](README.pt-BR.md) · [documents.tsv]
 
 <a id="theme-simulation"></a>
 
-## Simulação
+<a id="simulação"></a>
+
+## Parte II · Simulação
 
 <a id="teoria-dos-jogos-e-interação-social"></a>
 <a id="topic-4"></a>
@@ -61,6 +65,50 @@ Primeira linha de pesquisa · [wom-research](README.pt-BR.md) · [documents.tsv]
 ### Tema 4 · Teoria dos jogos e interação social
 
 - [Visão geral do estudo](references/game-theory/README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br-game-theory)
+
+<a id="topic-5"></a>
+
+### Tema 5 · Poder, punição e a confissão como instituição
+
+Quem decide se haverá punição também participa do jogo. Se duas pessoas cometem a mesma falta e só uma a admite e pede desculpas, que informações tem a pessoa que decide a punição sobre cada uma delas? Com base nas [conferências de Michel Foucault em Louvain](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html), perguntamos como a admissão da própria falta passa a servir de fundamento para punir.
+
+<a id="topic-6"></a>
+
+### Tema 6 · Simulação social baseada em agentes
+
+Quem viu que só a pessoa que admitiu a falta foi punida? Em um [modelo baseado em agentes](https://www.brookings.edu/books/growing-artificial-societies/), definimos quem se relaciona com quem e como o que cada pessoa observa influencia sua próxima decisão. Se, com o tempo, menos pessoas admitem suas faltas, quem ficou mudou de comportamento ou quem falava abertamente deixou a comunidade?
+
+<a id="theme-actors-objects"></a>
+
+## Parte III · Atores e objetos
+
+<a id="capstone-2024"></a>
+
+**Material de pesquisa · Portfólio inacabado do projeto de conclusão de curso**
+
+Em 2024, quem conduz a pesquisa no wom-research elaborou um portfólio para seu projeto de conclusão de curso. O portfólio ficou inacabado. Analisamos o portfólio com os mesmos critérios que usamos para os demais estudos. O rascunho de um artigo sobre os primórdios do Bitcoin propunha combinar a teoria ator-rede e a ontologia orientada a objetos para explicar o desenvolvimento da tecnologia blockchain.
+
+- Rascunho do artigo (2024), título original em coreano · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
+
+Distinguimos o que foi analisado no rascunho do que ficou apenas no esboço. No tema 9, fazemos uma nova pergunta sobre esse material.
+
+<a id="topic-7"></a>
+
+### Tema 7 · Teoria ator-rede
+
+Quem fez o quê para que as palavras de uma pessoa fossem registradas e servissem de fundamento para aplicar uma punição? Que diferença fez a forma de registro? Acompanhamos esse processo com base na teoria ator-rede de [Bruno Latour](https://academic.oup.com/book/52349). No caso do Bitcoin, perguntamos que pessoas e tecnologias participam do processo desde o envio do dinheiro de uma pessoa a outra até o registro da transação.
+
+<a id="topic-8"></a>
+
+### Tema 8 · Ontologia orientada a objetos
+
+Suponha que algumas pessoas tenham visto no Bitcoin uma alternativa às moedas existentes e outras, uma oportunidade de lucro. Se reuníssemos tudo o que viram no Bitcoin, conseguiríamos explicar por completo o que ele é? Examinamos como [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue um objeto das relações que ele estabelece.
+
+<a id="topic-9"></a>
+
+### Tema 9 · Teoria do agenciamento
+
+Se mudam as pessoas que decidem quem punir, a instituição continua sendo a mesma? Se mudam os participantes e o software do Bitcoin, a rede continua sendo a mesma? Com base na teoria do agenciamento (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), perguntamos em que condições podemos tratar como um único ator vários elementos que atuam em conjunto. Voltamos ao modelo do [tema 6](#topic-6) com essa pergunta.
 
 <a id="respostas-a-questionários-e-mensuração"></a>
 

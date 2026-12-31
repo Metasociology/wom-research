@@ -4,11 +4,13 @@
 
 Primera línea de investigación · [wom-research](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
 
-[El problema wom](references/wom-problem/README.es.md) · [Conexiones](#theme-connections) · [Simulación](#theme-simulation) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
+[El problema wom](references/wom-problem/README.es.md) · [Parte I · Conexiones](#theme-connections) · [Parte II · Simulación](#theme-simulation) · [Parte III · Actores y objetos](#theme-actors-objects) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
 
 <a id="theme-connections"></a>
 
-## Conexiones
+<a id="conexiones"></a>
+
+## Parte I · Conexiones
 
 <a id="teoría-y-medición-de-redes"></a>
 <a id="topic-1"></a>
@@ -53,7 +55,9 @@ Primera línea de investigación · [wom-research](README.es.md) · [documents.t
 
 <a id="theme-simulation"></a>
 
-## Simulación
+<a id="simulación"></a>
+
+## Parte II · Simulación
 
 <a id="teoría-de-juegos-e-interacción-social"></a>
 <a id="topic-4"></a>
@@ -61,6 +65,50 @@ Primera línea de investigación · [wom-research](README.es.md) · [documents.t
 ### Tema 4 · Teoría de juegos e interacción social
 
 - [Descripción del estudio](references/game-theory/README.es.md) · [Registro de investigación](RESEARCH.md#es-game-theory)
+
+<a id="topic-5"></a>
+
+### Tema 5 · Poder, castigo y la confesión como institución
+
+Quien decide si se impone un castigo también participa en el juego. Si dos personas cometen la misma falta y solo una la reconoce y se disculpa, ¿qué información tiene sobre cada una la persona que decide el castigo? A partir de [las conferencias de Michel Foucault en Lovaina](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html), preguntamos cómo el reconocimiento de la propia falta llega a servir de fundamento para castigar.
+
+<a id="topic-6"></a>
+
+### Tema 6 · Simulación social basada en agentes
+
+¿Quién vio que solo se castigó a la persona que reconoció su falta? En un [modelo basado en agentes](https://www.brookings.edu/books/growing-artificial-societies/) especificamos quién se relaciona con quién y cómo influye lo que cada persona observa en su próxima decisión. Si con el tiempo menos personas reconocen sus faltas, ¿cambiaron de conducta quienes se quedaron o se fueron de la comunidad quienes hablaban con franqueza?
+
+<a id="theme-actors-objects"></a>
+
+## Parte III · Actores y objetos
+
+<a id="capstone-2024"></a>
+
+**Material de investigación · Portafolio inconcluso del proyecto de fin de estudios**
+
+En 2024, quien dirige wom-research elaboró un portafolio para su proyecto de fin de estudios. El portafolio quedó inconcluso. Lo examinamos con los mismos criterios que aplicamos a los demás estudios. El borrador de un artículo sobre los orígenes de Bitcoin se proponía combinar la teoría del actor-red y la ontología orientada a objetos para explicar el desarrollo de la tecnología de cadena de bloques.
+
+- Borrador del artículo (2024), título original en coreano · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
+
+Distinguimos el análisis que figura en el borrador del que solo se esbozó. En el tema 9 planteamos una nueva pregunta sobre este material.
+
+<a id="topic-7"></a>
+
+### Tema 7 · Teoría del actor-red
+
+¿Quién hizo qué para que las palabras de una persona quedaran registradas y sirvieran de fundamento para imponer un castigo? ¿Cómo influyó la manera de registrarlas? Seguimos este proceso con ayuda de la teoría del actor-red de [Bruno Latour](https://academic.oup.com/book/52349). En el caso de Bitcoin, preguntamos qué personas y tecnologías intervienen desde que alguien envía dinero a otra persona hasta que se registra la transacción.
+
+<a id="topic-8"></a>
+
+### Tema 8 · Ontología orientada a objetos
+
+Supongamos que algunas personas vieron en Bitcoin una alternativa a las monedas existentes y otras, una oportunidad de obtener beneficios. Si reuniéramos todo lo que vieron en Bitcoin, ¿podríamos explicar por completo qué es? Examinamos cómo [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue un objeto de las relaciones que mantiene.
+
+<a id="topic-9"></a>
+
+### Tema 9 · Teoría de los ensamblajes
+
+Si cambian las personas que deciden a quién castigar, ¿sigue siendo la misma institución? Si cambian los participantes y el software de Bitcoin, ¿sigue siendo la misma red? A partir de la teoría de los ensamblajes de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor varios elementos que actúan en conjunto. Volvemos al modelo del [tema 6](#topic-6) con esa pregunta.
 
 <a id="respuestas-a-encuestas-y-medición"></a>
 

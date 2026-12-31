@@ -4,11 +4,13 @@
 
 First line of research · [wom-research](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
-[The wom problem](references/wom-problem/README.md) · [Connections](#theme-connections) · [Simulation](#theme-simulation) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
+[The wom problem](references/wom-problem/README.md) · [Part I · Connections](#theme-connections) · [Part II · Simulation](#theme-simulation) · [Part III · Actors and objects](#theme-actors-objects) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
 
 <a id="theme-connections"></a>
 
-## Connections
+<a id="connections"></a>
+
+## Part I · Connections
 
 <a id="network-theory-and-measurement"></a>
 <a id="topic-1"></a>
@@ -53,7 +55,9 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 
 <a id="theme-simulation"></a>
 
-## Simulation
+<a id="simulation"></a>
+
+## Part II · Simulation
 
 <a id="game-theory-and-social-interaction"></a>
 <a id="topic-4"></a>
@@ -61,6 +65,50 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 ### Topic 4 · Game theory and social interaction
 
 - [Study overview](references/game-theory/README.md) · [Research record](RESEARCH.md#en-game-theory)
+
+<a id="topic-5"></a>
+
+### Topic 5 · Power, punishment and the institution of avowal
+
+The person deciding whether to punish is also a player in the game. If two people commit the same wrong and only one admits it and apologizes, what does the decision maker know about each of them? Drawing on [Michel Foucault’s Louvain lectures](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html), we ask how an admission of wrongdoing comes to count as grounds for punishment.
+
+<a id="topic-6"></a>
+
+### Topic 6 · Agent-based social simulation
+
+Who saw that only the person who admitted wrongdoing was punished? In an [agent-based model](https://www.brookings.edu/books/growing-artificial-societies/), we specify who is connected to whom and how observations shape each person’s next choice. If fewer people admit wrongdoing over time, did those who stayed change their behavior, or did those who spoke openly leave the community?
+
+<a id="theme-actors-objects"></a>
+
+## Part III · Actors and objects
+
+<a id="capstone-2024"></a>
+
+**Research material · An unfinished capstone portfolio**
+
+We examine the research lead’s unfinished 2024 capstone portfolio by the same standards we apply to other studies. A draft paper on the early days of Bitcoin set out to combine actor-network theory and object-oriented ontology to explain the development of blockchain technology.
+
+- Draft paper (2024), original Korean title · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
+
+We distinguish the analysis in the draft from what the author outlined but did not carry out. Topic 9 brings a new question to this material.
+
+<a id="topic-7"></a>
+
+### Topic 7 · Actor-network theory
+
+Who did what as a person’s words entered a record and became grounds for punishment? What difference did the way those words were recorded make? We trace this process using [Bruno Latour’s](https://academic.oup.com/book/52349) actor-network theory. In the case of Bitcoin, we ask which people and technologies are involved between one person sending money to another and the transaction being recorded.
+
+<a id="topic-8"></a>
+
+### Topic 8 · Object-oriented ontology
+
+Suppose some people saw Bitcoin as an alternative to existing currencies and others as an opportunity for profit. Would a complete account of what people saw in Bitcoin tell us everything about what Bitcoin is? We examine [Graham Harman’s](https://philosophynow.org/issues/139/Graham_Harman) distinction between an object and its relations.
+
+<a id="topic-9"></a>
+
+### Topic 9 · Assemblage theory
+
+If the people who decide whom to punish change, is it still the same institution? If Bitcoin’s participants and software change, is it still the same network? Drawing on [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) theory of assemblages, we ask when several elements acting together can be treated as a single actor. We take that question back to the model in [Topic 6](#topic-6).
 
 <a id="survey-responses-and-measurement"></a>
 

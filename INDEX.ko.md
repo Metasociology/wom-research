@@ -4,11 +4,13 @@
 
 첫 번째 갈래 · [wom-research](README.ko.md) · [documents.tsv](documents.tsv) · [원문 서지](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [연결망과 건강](references/health-networks/STUDIES.ko.md)
 
-[wom 문제](references/wom-problem/README.ko.md) · [연결](#theme-connections) · [시뮬레이션](#theme-simulation) · [조사 응답과 측정 예제](#조사-응답과-측정)
+[wom 문제](references/wom-problem/README.ko.md) · [제1부 · 연결](#theme-connections) · [제2부 · 시뮬레이션](#theme-simulation) · [제3부 · 행위자와 객체](#theme-actors-objects) · [조사 응답과 측정 예제](#조사-응답과-측정)
 
 <a id="theme-connections"></a>
 
-## 연결
+<a id="연결"></a>
+
+## 제1부 · 연결
 
 <a id="연결망-이론과-측정"></a>
 <a id="topic-1"></a>
@@ -53,7 +55,9 @@
 
 <a id="theme-simulation"></a>
 
-## 시뮬레이션
+<a id="시뮬레이션"></a>
+
+## 제2부 · 시뮬레이션
 
 <a id="게임이론과-사회적-상호작용"></a>
 <a id="topic-4"></a>
@@ -61,6 +65,50 @@
 ### 네 번째 꼭지 · 게임이론과 사회적 상호작용
 
 - [연구 개요](references/game-theory/README.ko.md) · [연구 기록](RESEARCH.md#ko-game-theory)
+
+<a id="topic-5"></a>
+
+### 다섯 번째 꼭지 · 권력과 처벌, 고백의 제도
+
+처벌하는 사람도 게임의 참여자다. 같은 잘못을 저지른 두 사람 중 한 사람만 잘못을 인정하고 사과했다면, 처벌을 결정하는 쪽은 두 사람에 대해 각각 무엇을 알고 있을까? [미셸 푸코의 루뱅 강의](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html)를 바탕으로, 당사자가 자기 잘못을 인정한 말이 어떤 절차를 거쳐 처벌의 근거가 되는지 묻는다.
+
+<a id="topic-6"></a>
+
+### 여섯 번째 꼭지 · 행위자 기반 사회 시뮬레이션
+
+잘못을 인정한 사람만 처벌받는 모습을 누가 지켜봤을까? [행위자 기반 모형](https://www.brookings.edu/books/growing-artificial-societies/)에서는 누가 누구와 연결돼 있고, 무엇을 보고 다음 행동을 바꾸는지 정한다. 시간이 지나 잘못을 인정하는 사람이 줄었다면, 남은 사람들이 행동을 바꾼 걸까, 솔직하게 말하던 사람들이 공동체를 떠난 걸까?
+
+<a id="theme-actors-objects"></a>
+
+## 제3부 · 행위자와 객체
+
+<a id="capstone-2024"></a>
+
+**연구 자료 · 미완성 캡스톤 포트폴리오**
+
+연구자 본인이 2024년에 작성한 미완성 캡스톤 포트폴리오를 다른 연구와 같은 기준으로 검토한다. 포트폴리오에 실린 소논문 초고는 행위자-연결망 이론과 객체지향존재론을 함께 적용해 비트코인의 태동과 블록체인의 발전을 설명하려 했다.
+
+- 소논문 초고(2024) · 「행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사」
+
+초고에서 실제로 분석한 대목과 구상에 그친 대목을 구분한다. 아홉 번째 꼭지에서는 이 자료에 새로운 질문을 던진다.
+
+<a id="topic-7"></a>
+
+### 일곱 번째 꼭지 · 행위자-연결망 이론
+
+한 사람의 말이 기록에 남고 그 기록이 처벌의 근거가 되기까지, 누가 무엇을 했고 기록 방식은 어떤 차이를 만들었을까? [브뤼노 라투르](https://academic.oup.com/book/52349)의 행위자-연결망 이론으로 이 과정을 따라간다. 비트코인에서는 한 사람이 다른 사람에게 돈을 보냈을 때, 그 거래가 기록되기까지 어떤 사람과 기술이 관여하는지 묻는다.
+
+<a id="topic-8"></a>
+
+### 여덟 번째 꼭지 · 객체지향존재론
+
+비트코인을 기존 화폐의 대안으로 본 사람도, 수익을 얻을 기회로 본 사람도 있다고 하자. 사람들이 비트코인에서 무엇을 보았는지 다 모으면 비트코인이 무엇인지도 다 설명할 수 있을까? [그레이엄 하먼](https://philosophynow.org/issues/139/Graham_Harman)이 객체와 그 객체가 맺는 관계를 어떻게 구별하는지 살핀다.
+
+<a id="topic-9"></a>
+
+### 아홉 번째 꼭지 · 어셈블리지 이론
+
+처벌을 결정하는 사람들이 바뀌어도 같은 제도라고 할 수 있을까? 비트코인의 참여자와 소프트웨어가 바뀌어도 같은 연결망이라고 할 수 있을까? [마누엘 데란다](https://edinburghuniversitypress.com/book-assemblage-theory.html)의 어셈블리지 이론을 바탕으로, 여러 요소가 함께 작동할 때 어떤 조건에서 그 전체를 하나의 행위자로 다룰 수 있는지 묻는다. 이 질문을 [여섯 번째 꼭지](#topic-6)의 모형에 다시 적용한다.
 
 <a id="조사-응답과-측정"></a>
 
