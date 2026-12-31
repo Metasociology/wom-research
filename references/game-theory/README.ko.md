@@ -12,8 +12,6 @@
 
 궁극적으로는 사과와 반성, 처벌과 은폐를 비롯한 인간의 행동과 상호작용을 사회 전체의 규모로 확장해 대규모 사회 모의실험을 수행할 수 있는 기반을 마련하고자 한다.
 
-**연구 상태 — 예정**
-
 ---
 
 [wom-research](../../README.ko.md) · [wom 문제](../wom-problem/README.ko.md) · [연구 기록과 AI 기여](../../RESEARCH.md#ko-game-theory)

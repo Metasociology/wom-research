@@ -44,8 +44,8 @@
 - [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [研究記録 11](RESEARCH.md#ja-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [研究記録 15](RESEARCH.md#ja-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
-## 研究計画
+## ゲーム理論と社会的相互作用
 
-- [ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
+- [研究概要](references/game-theory/README.ja.md) · [研究記録](RESEARCH.md#ja-game-theory)
 
 [研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [AIエージェント向け手引き](AGENTS.md)

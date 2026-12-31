@@ -12,8 +12,6 @@
 
 最終的には、謝罪や反省、処罰や隠蔽といった人間の行動や相互作用を社会全体の規模で捉え、大規模な社会シミュレーションを行うための基盤を築くことを目指す。
 
-**研究状況 — 計画中**
-
 ---
 
 [wom-research](../../README.ja.md) · [wom問題](../wom-problem/README.ja.md) · [研究記録とAIの貢献](../../RESEARCH.md#ja-game-theory)

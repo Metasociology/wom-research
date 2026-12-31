@@ -12,8 +12,6 @@ Vamos estudar os modelos básicos da teoria dos jogos, entre eles o dilema do pr
 
 A longo prazo, queremos criar as condições para realizar simulações sociais em larga escala. Para isso, pretendemos representar, na escala de uma sociedade inteira, como as pessoas agem e interagem ao pedir desculpas, refletir sobre os próprios atos, aplicar punições ou encobrir o que aconteceu.
 
-**Situação da pesquisa — Planejada**
-
 ---
 
 [wom-research](../../README.pt-BR.md) · [O problema wom](../wom-problem/README.pt-BR.md) · [Registro da pesquisa e contribuições da IA](../../RESEARCH.md#pt-br-game-theory)

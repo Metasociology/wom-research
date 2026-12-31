@@ -21,7 +21,7 @@
 - [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
 - [社会関係と健康](references/health-networks/README.ja.md) · [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)
 - [高被引用論文の早期識別](references/citation-ranks/README.ja.md)
-- [ゲーム理論と社会的相互作用](references/game-theory/README.ja.md) · 研究予定
+- [ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
 - [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [研究記録とAIの貢献](RESEARCH.md#ja-input-checks)
 - [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md)
 

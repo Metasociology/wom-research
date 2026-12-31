@@ -12,8 +12,6 @@ We will examine foundational models in game theory, including the prisoner’s d
 
 Our long-term aim is to lay the groundwork for large-scale simulations of society. We want to model how people act and interact, from apologizing and reflecting on their own conduct to punishing others and concealing wrongdoing, and see how these interactions play out across a whole society.
 
-**Research status — Planned**
-
 ---
 
 [wom-research](../../README.md) · [The wom problem](../wom-problem/README.md) · [Research record and AI contributions](../../RESEARCH.md#en-game-theory)

@@ -21,7 +21,7 @@
 - [사회연결망의 측정과 추론](references/social-capital/README.ko.md)
 - [사회적 관계와 건강](references/health-networks/README.ko.md) · [빈 명단과 판정할 수 없는 응답](references/health-networks/README.ko.md#input-boundaries)
 - [상위 논문의 조기 식별](references/citation-ranks/README.ko.md)
-- [게임이론과 사회적 상호작용](references/game-theory/README.ko.md) · 연구 예정
+- [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
 - [같은 입력을 몇 번 셌는가](references/input-checks/README.ko.md) · [연구 기록과 AI 기여](RESEARCH.md#ko-input-checks)
 - [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.ko.md)
 

@@ -12,8 +12,6 @@ Estudiaremos los modelos básicos de la teoría de juegos, entre ellos el dilema
 
 A largo plazo, queremos sentar las bases para realizar simulaciones sociales a gran escala. Nos proponemos modelar, a escala de toda una sociedad, cómo actúan las personas e interactúan entre sí cuando se disculpan, reflexionan sobre sus propios actos, imponen sanciones u ocultan lo ocurrido.
 
-**Estado de la investigación — Prevista**
-
 ---
 
 [wom-research](../../README.es.md) · [El problema wom](../wom-problem/README.es.md) · [Registro de investigación y contribuciones de la IA](../../RESEARCH.md#es-game-theory)

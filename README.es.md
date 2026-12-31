@@ -21,7 +21,7 @@ Leemos artículos de ciencias sociales para reconstruir cómo pasan los investig
 - [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
 - [Relaciones sociales y salud](references/health-networks/README.es.md) · [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)
 - [Identificación temprana de artículos muy citados](references/citation-ranks/README.es.md)
-- [Teoría de juegos e interacción social](references/game-theory/README.es.md) · Estudio previsto
+- [Teoría de juegos e interacción social](references/game-theory/README.es.md)
 - [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [Registro de investigación y aportes de la IA](RESEARCH.md#es-input-checks)
 - [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
 

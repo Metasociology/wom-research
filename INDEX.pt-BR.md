@@ -44,8 +44,8 @@
 - [Artigos de autores de prestígio têm maior probabilidade de aceitação?](references/prestige-review/README.pt-BR.md) · [Registro da pesquisa 11](RESEARCH.md#pt-br-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [Os pareceristas concordam menos quando a avaliação bibliométrica é inconclusiva?](references/review-agreement/README.pt-BR.md) · [Registro da pesquisa 15](RESEARCH.md#pt-br-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
-## Pesquisa planejada
+## Teoria dos jogos e interação social
 
-- [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md)
+- [Visão geral do estudo](references/game-theory/README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br-game-theory)
 
 [Registro da pesquisa e contribuições da IA](RESEARCH.md#pt-br) · [Como citar](CITATION.cff) · [Como contribuir](CONTRIBUTING.md#pt-br) · [Licenças](LICENSING.md#pt-br) · [Instruções para agentes](AGENTS.md)
