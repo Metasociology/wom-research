@@ -12,6 +12,8 @@
 
 ## 第1部　つながり
 
+[9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+
 <a id="ネットワークの理論と測定"></a>
 <a id="topic-1"></a>
 

@@ -12,6 +12,8 @@ Primera línea de investigación · [wom-research](README.es.md) · [documents.t
 
 ## Parte I · Conexiones
 
+[157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+
 <a id="teoría-y-medición-de-redes"></a>
 <a id="topic-1"></a>
 

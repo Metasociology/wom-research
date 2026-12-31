@@ -12,6 +12,8 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 
 ## Part I · Connections
 
+[157 rules in nine programming languages](examples/nine-languages/README.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+
 <a id="network-theory-and-measurement"></a>
 <a id="topic-1"></a>
 

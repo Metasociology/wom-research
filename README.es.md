@@ -38,6 +38,8 @@ Podemos representar en forma de red tanto las relaciones entre personas como las
 - **Tema 2** · [Relaciones sociales y salud](references/health-networks/README.es.md)
 - **Tema 3** · [Citas y evaluación de la investigación](INDEX.es.md#topic-3)
 
+[157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md)
+
 <a id="simulación"></a>
 
 ### Parte II · Simulación

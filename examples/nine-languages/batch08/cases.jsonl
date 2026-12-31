@@ -1,0 +1,361 @@
+{"n":1,"id":"1/C11.gap","case":"wider in log odds, narrower in probability","src":"references","raw":"[-2,-2,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.11963517040717815,-0.011502773205376637]}}}
+{"n":2,"id":"1/C11.gap","case":"a positive interaction","src":"references","raw":"[0,0,-1,1,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,0.0],"probability":[-0.23105857863000487,0.0]}}}
+{"n":3,"id":"1/C11.gap","case":"trust far outside its range","src":"references","raw":"[0,40,-0.76,-40,19,20]","want":{"s":"ok","v":{"logOdds":[-760.76,-800.76],"probability":[-0.6813537337890255,-0.6813537337890255]}}}
+{"n":4,"id":"1/C11.gap","case":"high trust below low trust","src":"references","raw":"[-2,-2,-0.76,-0.272,1,-1]","want":{"s":"reject"}}
+{"n":5,"id":"1/C11.pooled","case":"one answer moves the place","src":"references","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.0,1.0],["b",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":6,"id":"1/C11.pooled","case":"someone without an answer","src":"references","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",4.0,null],["b",4.0,4.0]]}}
+{"n":7,"id":"1/C11.pooled","case":"place unnamed","src":"references","raw":"[[[\"a\",\"\",4]]]","want":{"s":"reject"}}
+{"n":8,"id":"1/C11.gap","case":"asked by arguments/health","src":"earlier checks","raw":"[-2,-2,-0.76,-0.272,-0.5,-0.4]","want":{"s":"ok","v":{"logOdds":[-0.624,-0.6512],"probability":[-0.10428746156060681,-0.09574315168144854]}}}
+{"n":9,"id":"1/C11.gap","case":"asked by arguments/health","src":"earlier checks","raw":"[-2,-2,-0.76,-0.272,-0.5,0.2]","want":{"s":"ok","v":{"logOdds":[-0.624,-0.8144],"probability":[-0.10428746156060681,-0.04454528959641315]}}}
+{"n":10,"id":"1/C11.gap","case":"asked by arguments/health","src":"earlier checks","raw":"[-2,-2,-0.76,-0.272,-0.5,0.5]","want":{"s":"ok","v":{"logOdds":[-0.624,-0.896],"probability":[-0.10428746156060681,-0.027507631188]}}}
+{"n":11,"id":"1/C11.pooled","case":"asked by arguments/health","src":"earlier checks","raw":"[[[\"a\",\"X\",1],[\"b\",\"X\",4]]]","want":{"s":"ok","v":[["a",2.5,4.0],["b",2.5,1.0]]}}
+{"n":12,"id":"1/C11.gap","case":"probe args = [-2, -2, -0.76, -0.272, -1]","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1]","want":{"s":"reject"}}
+{"n":13,"id":"1/C11.gap","case":"probe args = [-2, -2, -0.76, -0.272, -1, 1, null]","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,1,null]","want":{"s":"reject"}}
+{"n":14,"id":"1/C11.gap","case":"probe 0 = null","src":"probe","raw":"[null,-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":15,"id":"1/C11.gap","case":"probe 0 = true","src":"probe","raw":"[true,-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":16,"id":"1/C11.gap","case":"probe 0 = \"-2\"","src":"probe","raw":"[\"-2\",-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":17,"id":"1/C11.gap","case":"probe 0 = [-2]","src":"probe","raw":"[[-2],-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":18,"id":"1/C11.gap","case":"probe 0 = 0","src":"probe","raw":"[0,-2,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.06143966035492657,-0.0732019444979229]}}}
+{"n":19,"id":"1/C11.gap","case":"probe 0 = -50","src":"probe","raw":"[-50,-2,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-5.50323015992981e-22,-1.6802531858284767e-23]}}}
+{"n":20,"id":"1/C11.gap","case":"probe 0 = 50","src":"probe","raw":"[50,-2,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-1.6420087085563688e-23,-2.5748062843891038e-21]}}}
+{"n":21,"id":"1/C11.gap","case":"probe 0 = -50.25","src":"probe","raw":"[-50.25,-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":22,"id":"1/C11.gap","case":"probe 0 = 50.25","src":"probe","raw":"[50.25,-2,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":23,"id":"1/C11.gap","case":"probe 1 = null","src":"probe","raw":"[-2,null,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":24,"id":"1/C11.gap","case":"probe 1 = true","src":"probe","raw":"[-2,true,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":25,"id":"1/C11.gap","case":"probe 1 = \"-2\"","src":"probe","raw":"[-2,\"-2\",-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":26,"id":"1/C11.gap","case":"probe 1 = [-2]","src":"probe","raw":"[-2,[-2],-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":27,"id":"1/C11.gap","case":"probe 1 = 0","src":"probe","raw":"[-2,0,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.04249920401250926,-0.0732019444979229]}}}
+{"n":28,"id":"1/C11.gap","case":"probe 1 = -50","src":"probe","raw":"[-2,-50,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-8.965063782549003e-22,-1.6802531858284767e-23]}}}
+{"n":29,"id":"1/C11.gap","case":"probe 1 = 50","src":"probe","raw":"[-2,50,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-1.0079517633086526e-23,-2.5748062843891038e-21]}}}
+{"n":30,"id":"1/C11.gap","case":"probe 1 = -50.25","src":"probe","raw":"[-2,-50.25,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":31,"id":"1/C11.gap","case":"probe 1 = 50.25","src":"probe","raw":"[-2,50.25,-0.76,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":32,"id":"1/C11.gap","case":"probe 2 = null","src":"probe","raw":"[-2,-2,null,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":33,"id":"1/C11.gap","case":"probe 2 = true","src":"probe","raw":"[-2,-2,true,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":34,"id":"1/C11.gap","case":"probe 2 = \"-0.76\"","src":"probe","raw":"[-2,-2,\"-0.76\",-0.272,-1,1]","want":{"s":"reject"}}
+{"n":35,"id":"1/C11.gap","case":"probe 2 = [-0.76]","src":"probe","raw":"[-2,-2,[-0.76],-0.272,-1,1]","want":{"s":"reject"}}
+{"n":36,"id":"1/C11.gap","case":"probe 2 = 0","src":"probe","raw":"[-2,-2,0,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[0.272,-0.272],"probability":[0.06758383601003742,-0.004224392729552305]}}}
+{"n":37,"id":"1/C11.gap","case":"probe 2 = -50","src":"probe","raw":"[-2,-2,-50,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-49.728,-50.272],"probability":[-0.5,-0.01798620996209156]}}}
+{"n":38,"id":"1/C11.gap","case":"probe 2 = 50","src":"probe","raw":"[-2,-2,50,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[50.272,49.728],"probability":[0.5,0.9820137900379085]}}}
+{"n":39,"id":"1/C11.gap","case":"probe 2 = -50.25","src":"probe","raw":"[-2,-2,-50.25,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":40,"id":"1/C11.gap","case":"probe 2 = 50.25","src":"probe","raw":"[-2,-2,50.25,-0.272,-1,1]","want":{"s":"reject"}}
+{"n":41,"id":"1/C11.gap","case":"probe 3 = null","src":"probe","raw":"[-2,-2,-0.76,null,-1,1]","want":{"s":"reject"}}
+{"n":42,"id":"1/C11.gap","case":"probe 3 = true","src":"probe","raw":"[-2,-2,-0.76,true,-1,1]","want":{"s":"reject"}}
+{"n":43,"id":"1/C11.gap","case":"probe 3 = \"-0.272\"","src":"probe","raw":"[-2,-2,-0.76,\"-0.272\",-1,1]","want":{"s":"reject"}}
+{"n":44,"id":"1/C11.gap","case":"probe 3 = [-0.272]","src":"probe","raw":"[-2,-2,-0.76,[-0.272],-1,1]","want":{"s":"reject"}}
+{"n":45,"id":"1/C11.gap","case":"probe 3 = 0","src":"probe","raw":"[-2,-2,-0.76,0,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.76,-0.76],"probability":[-0.18135373378902556,-0.009493347110447206]}}}
+{"n":46,"id":"1/C11.gap","case":"probe 3 = -50","src":"probe","raw":"[-2,-2,-0.76,-50,-1,1]","want":{"s":"ok","v":{"logOdds":[49.24,-50.76],"probability":[0.5,-0.01798620996209156]}}}
+{"n":47,"id":"1/C11.gap","case":"probe 3 = 50","src":"probe","raw":"[-2,-2,-0.76,50,-1,1]","want":{"s":"ok","v":{"logOdds":[-50.76,49.24],"probability":[-0.5,0.9820137900379085]}}}
+{"n":48,"id":"1/C11.gap","case":"probe 3 = -50.25","src":"probe","raw":"[-2,-2,-0.76,-50.25,-1,1]","want":{"s":"reject"}}
+{"n":49,"id":"1/C11.gap","case":"probe 3 = 50.25","src":"probe","raw":"[-2,-2,-0.76,50.25,-1,1]","want":{"s":"reject"}}
+{"n":50,"id":"1/C11.gap","case":"probe 4 = null","src":"probe","raw":"[-2,-2,-0.76,-0.272,null,1]","want":{"s":"reject"}}
+{"n":51,"id":"1/C11.gap","case":"probe 4 = true","src":"probe","raw":"[-2,-2,-0.76,-0.272,true,1]","want":{"s":"reject"}}
+{"n":52,"id":"1/C11.gap","case":"probe 4 = \"-1\"","src":"probe","raw":"[-2,-2,-0.76,-0.272,\"-1\",1]","want":{"s":"reject"}}
+{"n":53,"id":"1/C11.gap","case":"probe 4 = [-1]","src":"probe","raw":"[-2,-2,-0.76,-0.272,[-1],1]","want":{"s":"reject"}}
+{"n":54,"id":"1/C11.gap","case":"probe 4 = 0","src":"probe","raw":"[-2,-2,-0.76,-0.272,0,1]","want":{"s":"ok","v":{"logOdds":[-0.76,-1.032],"probability":[-0.059678556045616046,-0.011502773205376637]}}}
+{"n":55,"id":"1/C11.gap","case":"probe 4 = -50","src":"probe","raw":"[-2,-2,-0.76,-0.272,-50,1]","want":{"s":"ok","v":{"logOdds":[12.840000000000002,-1.032],"probability":[2.7487777166998964e-43,-0.011502773205376637]}}}
+{"n":56,"id":"1/C11.gap","case":"probe 4 = 50","src":"probe","raw":"[-2,-2,-0.76,-0.272,50,1]","want":{"s":"reject"}}
+{"n":57,"id":"1/C11.gap","case":"probe 4 = -50.25","src":"probe","raw":"[-2,-2,-0.76,-0.272,-50.25,1]","want":{"s":"reject"}}
+{"n":58,"id":"1/C11.gap","case":"probe 4 = 50.25","src":"probe","raw":"[-2,-2,-0.76,-0.272,50.25,1]","want":{"s":"reject"}}
+{"n":59,"id":"1/C11.gap","case":"probe 5 = null","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,null]","want":{"s":"reject"}}
+{"n":60,"id":"1/C11.gap","case":"probe 5 = true","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,true]","want":{"s":"reject"}}
+{"n":61,"id":"1/C11.gap","case":"probe 5 = \"1\"","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,\"1\"]","want":{"s":"reject"}}
+{"n":62,"id":"1/C11.gap","case":"probe 5 = [1]","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,[1]]","want":{"s":"reject"}}
+{"n":63,"id":"1/C11.gap","case":"probe 5 = 0","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,0]","want":{"s":"ok","v":{"logOdds":[-0.488,-0.76],"probability":[-0.11963517040717815,-0.059678556045616046]}}}
+{"n":64,"id":"1/C11.gap","case":"probe 5 = -50","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,-50]","want":{"s":"reject"}}
+{"n":65,"id":"1/C11.gap","case":"probe 5 = 50","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,50]","want":{"s":"ok","v":{"logOdds":[-0.488,-14.360000000000001],"probability":[-0.11963517040717815,-5.034572438016997e-45]}}}
+{"n":66,"id":"1/C11.gap","case":"probe 5 = -50.25","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,-50.25]","want":{"s":"reject"}}
+{"n":67,"id":"1/C11.gap","case":"probe 5 = 50.25","src":"probe","raw":"[-2,-2,-0.76,-0.272,-1,50.25]","want":{"s":"reject"}}
+{"n":68,"id":"1/C11.gap","case":"probe args = [0, 0, -1, 1, 0]","src":"probe","raw":"[0,0,-1,1,0]","want":{"s":"reject"}}
+{"n":69,"id":"1/C11.gap","case":"probe args = [0, 0, -1, 1, 0, 1, null]","src":"probe","raw":"[0,0,-1,1,0,1,null]","want":{"s":"reject"}}
+{"n":70,"id":"1/C11.gap","case":"probe 0 = null","src":"probe","raw":"[null,0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":71,"id":"1/C11.gap","case":"probe 0 = true","src":"probe","raw":"[true,0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":72,"id":"1/C11.gap","case":"probe 0 = \"0\"","src":"probe","raw":"[\"0\",0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":73,"id":"1/C11.gap","case":"probe 0 = [0]","src":"probe","raw":"[[0],0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":74,"id":"1/C11.gap","case":"probe 0 = -50","src":"probe","raw":"[-50,0,-1,1,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,0.0],"probability":[-1.2192024317354473e-22,0.0]}}}
+{"n":75,"id":"1/C11.gap","case":"probe 0 = 50","src":"probe","raw":"[50,0,-1,1,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,0.0],"probability":[-3.3141358153995463e-22,0.0]}}}
+{"n":76,"id":"1/C11.gap","case":"probe 0 = -50.25","src":"probe","raw":"[-50.25,0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":77,"id":"1/C11.gap","case":"probe 0 = 50.25","src":"probe","raw":"[50.25,0,-1,1,0,1]","want":{"s":"reject"}}
+{"n":78,"id":"1/C11.gap","case":"probe 1 = null","src":"probe","raw":"[0,null,-1,1,0,1]","want":{"s":"reject"}}
+{"n":79,"id":"1/C11.gap","case":"probe 1 = true","src":"probe","raw":"[0,true,-1,1,0,1]","want":{"s":"reject"}}
+{"n":80,"id":"1/C11.gap","case":"probe 1 = \"0\"","src":"probe","raw":"[0,\"0\",-1,1,0,1]","want":{"s":"reject"}}
+{"n":81,"id":"1/C11.gap","case":"probe 1 = [0]","src":"probe","raw":"[0,[0],-1,1,0,1]","want":{"s":"reject"}}
+{"n":82,"id":"1/C11.gap","case":"probe 1 = -50","src":"probe","raw":"[0,-50,-1,1,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,0.0],"probability":[-0.23105857863000487,0.0]}}}
+{"n":83,"id":"1/C11.gap","case":"probe 1 = 50","src":"probe","raw":"[0,50,-1,1,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,0.0],"probability":[-0.23105857863000487,0.0]}}}
+{"n":84,"id":"1/C11.gap","case":"probe 1 = -50.25","src":"probe","raw":"[0,-50.25,-1,1,0,1]","want":{"s":"reject"}}
+{"n":85,"id":"1/C11.gap","case":"probe 1 = 50.25","src":"probe","raw":"[0,50.25,-1,1,0,1]","want":{"s":"reject"}}
+{"n":86,"id":"1/C11.gap","case":"probe 2 = null","src":"probe","raw":"[0,0,null,1,0,1]","want":{"s":"reject"}}
+{"n":87,"id":"1/C11.gap","case":"probe 2 = true","src":"probe","raw":"[0,0,true,1,0,1]","want":{"s":"reject"}}
+{"n":88,"id":"1/C11.gap","case":"probe 2 = \"-1\"","src":"probe","raw":"[0,0,\"-1\",1,0,1]","want":{"s":"reject"}}
+{"n":89,"id":"1/C11.gap","case":"probe 2 = [-1]","src":"probe","raw":"[0,0,[-1],1,0,1]","want":{"s":"reject"}}
+{"n":90,"id":"1/C11.gap","case":"probe 2 = 0","src":"probe","raw":"[0,0,0,1,0,1]","want":{"s":"ok","v":{"logOdds":[0.0,1.0],"probability":[0.0,0.23105857863000487]}}}
+{"n":91,"id":"1/C11.gap","case":"probe 2 = -50","src":"probe","raw":"[0,0,-50,1,0,1]","want":{"s":"ok","v":{"logOdds":[-50.0,-49.0],"probability":[-0.5,-0.5]}}}
+{"n":92,"id":"1/C11.gap","case":"probe 2 = 50","src":"probe","raw":"[0,0,50,1,0,1]","want":{"s":"ok","v":{"logOdds":[50.0,51.0],"probability":[0.5,0.5]}}}
+{"n":93,"id":"1/C11.gap","case":"probe 2 = -50.25","src":"probe","raw":"[0,0,-50.25,1,0,1]","want":{"s":"reject"}}
+{"n":94,"id":"1/C11.gap","case":"probe 2 = 50.25","src":"probe","raw":"[0,0,50.25,1,0,1]","want":{"s":"reject"}}
+{"n":95,"id":"1/C11.gap","case":"probe 3 = null","src":"probe","raw":"[0,0,-1,null,0,1]","want":{"s":"reject"}}
+{"n":96,"id":"1/C11.gap","case":"probe 3 = true","src":"probe","raw":"[0,0,-1,true,0,1]","want":{"s":"reject"}}
+{"n":97,"id":"1/C11.gap","case":"probe 3 = \"1\"","src":"probe","raw":"[0,0,-1,\"1\",0,1]","want":{"s":"reject"}}
+{"n":98,"id":"1/C11.gap","case":"probe 3 = [1]","src":"probe","raw":"[0,0,-1,[1],0,1]","want":{"s":"reject"}}
+{"n":99,"id":"1/C11.gap","case":"probe 3 = 0","src":"probe","raw":"[0,0,-1,0,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,-1.0],"probability":[-0.23105857863000487,-0.23105857863000487]}}}
+{"n":100,"id":"1/C11.gap","case":"probe 3 = -50","src":"probe","raw":"[0,0,-1,-50,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,-51.0],"probability":[-0.23105857863000487,-0.5]}}}
+{"n":101,"id":"1/C11.gap","case":"probe 3 = 50","src":"probe","raw":"[0,0,-1,50,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,49.0],"probability":[-0.23105857863000487,0.5]}}}
+{"n":102,"id":"1/C11.gap","case":"probe 3 = -50.25","src":"probe","raw":"[0,0,-1,-50.25,0,1]","want":{"s":"reject"}}
+{"n":103,"id":"1/C11.gap","case":"probe 3 = 50.25","src":"probe","raw":"[0,0,-1,50.25,0,1]","want":{"s":"reject"}}
+{"n":104,"id":"1/C11.gap","case":"probe 4 = null","src":"probe","raw":"[0,0,-1,1,null,1]","want":{"s":"reject"}}
+{"n":105,"id":"1/C11.gap","case":"probe 4 = true","src":"probe","raw":"[0,0,-1,1,true,1]","want":{"s":"reject"}}
+{"n":106,"id":"1/C11.gap","case":"probe 4 = \"0\"","src":"probe","raw":"[0,0,-1,1,\"0\",1]","want":{"s":"reject"}}
+{"n":107,"id":"1/C11.gap","case":"probe 4 = [0]","src":"probe","raw":"[0,0,-1,1,[0],1]","want":{"s":"reject"}}
+{"n":108,"id":"1/C11.gap","case":"probe 4 = -50","src":"probe","raw":"[0,0,-1,1,-50,1]","want":{"s":"ok","v":{"logOdds":[-51.0,0.0],"probability":[-0.5,0.0]}}}
+{"n":109,"id":"1/C11.gap","case":"probe 4 = 50","src":"probe","raw":"[0,0,-1,1,50,1]","want":{"s":"reject"}}
+{"n":110,"id":"1/C11.gap","case":"probe 4 = -50.25","src":"probe","raw":"[0,0,-1,1,-50.25,1]","want":{"s":"reject"}}
+{"n":111,"id":"1/C11.gap","case":"probe 4 = 50.25","src":"probe","raw":"[0,0,-1,1,50.25,1]","want":{"s":"reject"}}
+{"n":112,"id":"1/C11.gap","case":"probe 5 = null","src":"probe","raw":"[0,0,-1,1,0,null]","want":{"s":"reject"}}
+{"n":113,"id":"1/C11.gap","case":"probe 5 = true","src":"probe","raw":"[0,0,-1,1,0,true]","want":{"s":"reject"}}
+{"n":114,"id":"1/C11.gap","case":"probe 5 = \"1\"","src":"probe","raw":"[0,0,-1,1,0,\"1\"]","want":{"s":"reject"}}
+{"n":115,"id":"1/C11.gap","case":"probe 5 = [1]","src":"probe","raw":"[0,0,-1,1,0,[1]]","want":{"s":"reject"}}
+{"n":116,"id":"1/C11.gap","case":"probe 5 = 0","src":"probe","raw":"[0,0,-1,1,0,0]","want":{"s":"reject"}}
+{"n":117,"id":"1/C11.gap","case":"probe 5 = -50","src":"probe","raw":"[0,0,-1,1,0,-50]","want":{"s":"reject"}}
+{"n":118,"id":"1/C11.gap","case":"probe 5 = 50","src":"probe","raw":"[0,0,-1,1,0,50]","want":{"s":"ok","v":{"logOdds":[-1.0,49.0],"probability":[-0.23105857863000487,0.5]}}}
+{"n":119,"id":"1/C11.gap","case":"probe 5 = -50.25","src":"probe","raw":"[0,0,-1,1,0,-50.25]","want":{"s":"reject"}}
+{"n":120,"id":"1/C11.gap","case":"probe 5 = 50.25","src":"probe","raw":"[0,0,-1,1,0,50.25]","want":{"s":"reject"}}
+{"n":121,"id":"1/C11.pooled","case":"probe args = []","src":"probe","raw":"[]","want":{"s":"reject"}}
+{"n":122,"id":"1/C11.pooled","case":"probe args = [[[\"a\", \"X\", 4], [\"b\", \"X\", 1], [\"c\", \"X\", 1], [\"d\", \"Y\", 2]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]],null]","want":{"s":"reject"}}
+{"n":123,"id":"1/C11.pooled","case":"probe 0 = null","src":"probe","raw":"[null]","want":{"s":"reject"}}
+{"n":124,"id":"1/C11.pooled","case":"probe 0 = {}","src":"probe","raw":"[{}]","want":{"s":"reject"}}
+{"n":125,"id":"1/C11.pooled","case":"probe 0 = \"x\"","src":"probe","raw":"[\"x\"]","want":{"s":"reject"}}
+{"n":126,"id":"1/C11.pooled","case":"probe 0 = 3","src":"probe","raw":"[3]","want":{"s":"reject"}}
+{"n":127,"id":"1/C11.pooled","case":"probe 0 = []","src":"probe","raw":"[[]]","want":{"s":"ok","v":[]}}
+{"n":128,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", 1], [\"c\", \"X\", 1], [\"d\", \"Y\", 2],","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2],[\"a\",\"X\",4]]]","want":{"s":"reject"}}
+{"n":129,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", 1], [\"c\", \"X\", 1], [\"d\", \"Y\", 2],","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2],null]]","want":{"s":"reject"}}
+{"n":130,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", 1], [\"c\", \"X\", 1], [\"d\", \"Y\", 2],","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2],\"1\"]]","want":{"s":"reject"}}
+{"n":131,"id":"1/C11.pooled","case":"probe 0.0 = null","src":"probe","raw":"[[null,[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":132,"id":"1/C11.pooled","case":"probe 0.0 = {}","src":"probe","raw":"[[{},[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":133,"id":"1/C11.pooled","case":"probe 0.0 = \"x\"","src":"probe","raw":"[[\"x\",[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":134,"id":"1/C11.pooled","case":"probe 0.0 = [\"a\", \"X\"]","src":"probe","raw":"[[[\"a\",\"X\"],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":135,"id":"1/C11.pooled","case":"probe 0.0 = [\"a\", \"X\", 4, null]","src":"probe","raw":"[[[\"a\",\"X\",4,null],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":136,"id":"1/C11.pooled","case":"probe 0.0.0 = \"\"","src":"probe","raw":"[[[\"\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":137,"id":"1/C11.pooled","case":"probe 0.0.0 = null","src":"probe","raw":"[[[null,\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":138,"id":"1/C11.pooled","case":"probe 0.0.0 = 7","src":"probe","raw":"[[[7,\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":139,"id":"1/C11.pooled","case":"probe 0.0.0 = true","src":"probe","raw":"[[[true,\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":140,"id":"1/C11.pooled","case":"probe 0.0.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"가 \\\"\\\\ é\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["가 \"\\ é",2.0,1.0],["b",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":141,"id":"1/C11.pooled","case":"probe 0.0.1 = \"\"","src":"probe","raw":"[[[\"a\",\"\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":142,"id":"1/C11.pooled","case":"probe 0.0.1 = null","src":"probe","raw":"[[[\"a\",null,4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":143,"id":"1/C11.pooled","case":"probe 0.0.1 = 7","src":"probe","raw":"[[[\"a\",7,4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":144,"id":"1/C11.pooled","case":"probe 0.0.1 = true","src":"probe","raw":"[[[\"a\",true,4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":145,"id":"1/C11.pooled","case":"probe 0.0.1 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"가 \\\"\\\\ é\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",4.0,null],["b",1.0,1.0],["c",1.0,1.0],["d",2.0,null]]}}
+{"n":146,"id":"1/C11.pooled","case":"probe 0.0.2 = null","src":"probe","raw":"[[[\"a\",\"X\",null],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",1.0,1.0],["b",1.0,1.0],["c",1.0,1.0],["d",2.0,null]]}}
+{"n":147,"id":"1/C11.pooled","case":"probe 0.0.2 = true","src":"probe","raw":"[[[\"a\",\"X\",true],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":148,"id":"1/C11.pooled","case":"probe 0.0.2 = \"4\"","src":"probe","raw":"[[[\"a\",\"X\",\"4\"],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":149,"id":"1/C11.pooled","case":"probe 0.0.2 = [4]","src":"probe","raw":"[[[\"a\",\"X\",[4]],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":150,"id":"1/C11.pooled","case":"probe 0.0.2 = 0","src":"probe","raw":"[[[\"a\",\"X\",0],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",0.6666666666666666,1.0],["b",0.6666666666666666,0.5],["c",0.6666666666666666,0.5],["d",2.0,null]]}}
+{"n":151,"id":"1/C11.pooled","case":"probe 0.0.2 = -1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",-1000000000.0],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",-333333332.6666667,1.0],["b",-333333332.6666667,-499999999.5],["c",-333333332.6666667,-499999999.5],["d",2.0,null]]}}
+{"n":152,"id":"1/C11.pooled","case":"probe 0.0.2 = 1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",1000000000.0],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",333333334.0,1.0],["b",333333334.0,500000000.5],["c",333333334.0,500000000.5],["d",2.0,null]]}}
+{"n":153,"id":"1/C11.pooled","case":"probe 0.0.2 = -1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",-1000000000.25],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":154,"id":"1/C11.pooled","case":"probe 0.0.2 = 1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",1000000000.25],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":155,"id":"1/C11.pooled","case":"probe 0.1 = null","src":"probe","raw":"[[[\"a\",\"X\",4],null,[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":156,"id":"1/C11.pooled","case":"probe 0.1 = {}","src":"probe","raw":"[[[\"a\",\"X\",4],{},[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":157,"id":"1/C11.pooled","case":"probe 0.1 = \"x\"","src":"probe","raw":"[[[\"a\",\"X\",4],\"x\",[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":158,"id":"1/C11.pooled","case":"probe 0.1 = [\"b\", \"X\"]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\"],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":159,"id":"1/C11.pooled","case":"probe 0.1 = [\"b\", \"X\", 1, null]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1,null],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":160,"id":"1/C11.pooled","case":"probe 0.1.0 = \"\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":161,"id":"1/C11.pooled","case":"probe 0.1.0 = null","src":"probe","raw":"[[[\"a\",\"X\",4],[null,\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":162,"id":"1/C11.pooled","case":"probe 0.1.0 = 7","src":"probe","raw":"[[[\"a\",\"X\",4],[7,\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":163,"id":"1/C11.pooled","case":"probe 0.1.0 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[true,\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":164,"id":"1/C11.pooled","case":"probe 0.1.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"가 \\\"\\\\ é\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.0,1.0],["가 \"\\ é",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":165,"id":"1/C11.pooled","case":"probe 0.1.1 = \"\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":166,"id":"1/C11.pooled","case":"probe 0.1.1 = null","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",null,1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":167,"id":"1/C11.pooled","case":"probe 0.1.1 = 7","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",7,1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":168,"id":"1/C11.pooled","case":"probe 0.1.1 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",true,1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":169,"id":"1/C11.pooled","case":"probe 0.1.1 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"가 \\\"\\\\ é\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.5,1.0],["b",1.0,null],["c",2.5,4.0],["d",2.0,null]]}}
+{"n":170,"id":"1/C11.pooled","case":"probe 0.1.2 = null","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.5,1.0],["b",2.5,2.5],["c",2.5,4.0],["d",2.0,null]]}}
+{"n":171,"id":"1/C11.pooled","case":"probe 0.1.2 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",true],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":172,"id":"1/C11.pooled","case":"probe 0.1.2 = \"1\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",\"1\"],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":173,"id":"1/C11.pooled","case":"probe 0.1.2 = [1]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",[1]],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":174,"id":"1/C11.pooled","case":"probe 0.1.2 = 0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",0],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",1.6666666666666667,0.5],["b",1.6666666666666667,2.5],["c",1.6666666666666667,2.0],["d",2.0,null]]}}
+{"n":175,"id":"1/C11.pooled","case":"probe 0.1.2 = -1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",-1000000000.0],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",-333333331.6666667,-499999999.5],["b",-333333331.6666667,2.5],["c",-333333331.6666667,-499999998.0],["d",2.0,null]]}}
+{"n":176,"id":"1/C11.pooled","case":"probe 0.1.2 = 1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1000000000.0],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",333333335.0,500000000.5],["b",333333335.0,2.5],["c",333333335.0,500000002.0],["d",2.0,null]]}}
+{"n":177,"id":"1/C11.pooled","case":"probe 0.1.2 = -1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",-1000000000.25],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":178,"id":"1/C11.pooled","case":"probe 0.1.2 = 1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1000000000.25],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":179,"id":"1/C11.pooled","case":"probe args = [[[\"a\", \"X\", 4], [\"b\", \"X\", null]], null]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null]],null]","want":{"s":"reject"}}
+{"n":180,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", null], [\"a\", \"X\", 4]]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null],[\"a\",\"X\",4]]]","want":{"s":"reject"}}
+{"n":181,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", null], null]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null],null]]","want":{"s":"reject"}}
+{"n":182,"id":"1/C11.pooled","case":"probe 0 = [[\"a\", \"X\", 4], [\"b\", \"X\", null], \"1\"]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null],\"1\"]]","want":{"s":"reject"}}
+{"n":183,"id":"1/C11.pooled","case":"probe 0.0 = null","src":"probe","raw":"[[null,[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":184,"id":"1/C11.pooled","case":"probe 0.0 = {}","src":"probe","raw":"[[{},[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":185,"id":"1/C11.pooled","case":"probe 0.0 = \"x\"","src":"probe","raw":"[[\"x\",[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":186,"id":"1/C11.pooled","case":"probe 0.0 = [\"a\", \"X\"]","src":"probe","raw":"[[[\"a\",\"X\"],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":187,"id":"1/C11.pooled","case":"probe 0.0 = [\"a\", \"X\", 4, null]","src":"probe","raw":"[[[\"a\",\"X\",4,null],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":188,"id":"1/C11.pooled","case":"probe 0.0.0 = \"\"","src":"probe","raw":"[[[\"\",\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":189,"id":"1/C11.pooled","case":"probe 0.0.0 = null","src":"probe","raw":"[[[null,\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":190,"id":"1/C11.pooled","case":"probe 0.0.0 = 7","src":"probe","raw":"[[[7,\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":191,"id":"1/C11.pooled","case":"probe 0.0.0 = true","src":"probe","raw":"[[[true,\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":192,"id":"1/C11.pooled","case":"probe 0.0.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"가 \\\"\\\\ é\",\"X\",4],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["가 \"\\ é",4.0,null],["b",4.0,4.0]]}}
+{"n":193,"id":"1/C11.pooled","case":"probe 0.0.1 = \"\"","src":"probe","raw":"[[[\"a\",\"\",4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":194,"id":"1/C11.pooled","case":"probe 0.0.1 = null","src":"probe","raw":"[[[\"a\",null,4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":195,"id":"1/C11.pooled","case":"probe 0.0.1 = 7","src":"probe","raw":"[[[\"a\",7,4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":196,"id":"1/C11.pooled","case":"probe 0.0.1 = true","src":"probe","raw":"[[[\"a\",true,4],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":197,"id":"1/C11.pooled","case":"probe 0.0.1 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"가 \\\"\\\\ é\",4],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",4.0,null],["b",null,null]]}}
+{"n":198,"id":"1/C11.pooled","case":"probe 0.0.2 = null","src":"probe","raw":"[[[\"a\",\"X\",null],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",null,null],["b",null,null]]}}
+{"n":199,"id":"1/C11.pooled","case":"probe 0.0.2 = true","src":"probe","raw":"[[[\"a\",\"X\",true],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":200,"id":"1/C11.pooled","case":"probe 0.0.2 = \"4\"","src":"probe","raw":"[[[\"a\",\"X\",\"4\"],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":201,"id":"1/C11.pooled","case":"probe 0.0.2 = [4]","src":"probe","raw":"[[[\"a\",\"X\",[4]],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":202,"id":"1/C11.pooled","case":"probe 0.0.2 = 0","src":"probe","raw":"[[[\"a\",\"X\",0],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",0.0,null],["b",0.0,0.0]]}}
+{"n":203,"id":"1/C11.pooled","case":"probe 0.0.2 = -1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",-1000000000.0],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",-1000000000.0,null],["b",-1000000000.0,-1000000000.0]]}}
+{"n":204,"id":"1/C11.pooled","case":"probe 0.0.2 = 1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",1000000000.0],[\"b\",\"X\",null]]]","want":{"s":"ok","v":[["a",1000000000.0,null],["b",1000000000.0,1000000000.0]]}}
+{"n":205,"id":"1/C11.pooled","case":"probe 0.0.2 = -1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",-1000000000.25],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":206,"id":"1/C11.pooled","case":"probe 0.0.2 = 1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",1000000000.25],[\"b\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":207,"id":"1/C11.pooled","case":"probe 0.1 = null","src":"probe","raw":"[[[\"a\",\"X\",4],null]]","want":{"s":"reject"}}
+{"n":208,"id":"1/C11.pooled","case":"probe 0.1 = {}","src":"probe","raw":"[[[\"a\",\"X\",4],{}]]","want":{"s":"reject"}}
+{"n":209,"id":"1/C11.pooled","case":"probe 0.1 = \"x\"","src":"probe","raw":"[[[\"a\",\"X\",4],\"x\"]]","want":{"s":"reject"}}
+{"n":210,"id":"1/C11.pooled","case":"probe 0.1 = [\"b\", \"X\"]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\"]]]","want":{"s":"reject"}}
+{"n":211,"id":"1/C11.pooled","case":"probe 0.1 = [\"b\", \"X\", null, null]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",null,null]]]","want":{"s":"reject"}}
+{"n":212,"id":"1/C11.pooled","case":"probe 0.1.0 = \"\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"\",\"X\",null]]]","want":{"s":"reject"}}
+{"n":213,"id":"1/C11.pooled","case":"probe 0.1.0 = null","src":"probe","raw":"[[[\"a\",\"X\",4],[null,\"X\",null]]]","want":{"s":"reject"}}
+{"n":214,"id":"1/C11.pooled","case":"probe 0.1.0 = 7","src":"probe","raw":"[[[\"a\",\"X\",4],[7,\"X\",null]]]","want":{"s":"reject"}}
+{"n":215,"id":"1/C11.pooled","case":"probe 0.1.0 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[true,\"X\",null]]]","want":{"s":"reject"}}
+{"n":216,"id":"1/C11.pooled","case":"probe 0.1.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"가 \\\"\\\\ é\",\"X\",null]]]","want":{"s":"ok","v":[["a",4.0,null],["가 \"\\ é",4.0,4.0]]}}
+{"n":217,"id":"1/C11.pooled","case":"probe 0.1.1 = \"\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"\",null]]]","want":{"s":"reject"}}
+{"n":218,"id":"1/C11.pooled","case":"probe 0.1.1 = null","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",null,null]]]","want":{"s":"reject"}}
+{"n":219,"id":"1/C11.pooled","case":"probe 0.1.1 = 7","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",7,null]]]","want":{"s":"reject"}}
+{"n":220,"id":"1/C11.pooled","case":"probe 0.1.1 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",true,null]]]","want":{"s":"reject"}}
+{"n":221,"id":"1/C11.pooled","case":"probe 0.1.1 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"가 \\\"\\\\ é\",null]]]","want":{"s":"ok","v":[["a",4.0,null],["b",null,null]]}}
+{"n":222,"id":"1/C11.pooled","case":"probe 0.1.2 = true","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",true]]]","want":{"s":"reject"}}
+{"n":223,"id":"1/C11.pooled","case":"probe 0.1.2 = \"None\"","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",\"None\"]]]","want":{"s":"reject"}}
+{"n":224,"id":"1/C11.pooled","case":"probe 0.1.2 = [null]","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",[null]]]]","want":{"s":"reject"}}
+{"n":225,"id":"1/C11.pooled","case":"probe 0.1.2 = 0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",0]]]","want":{"s":"ok","v":[["a",2.0,0.0],["b",2.0,4.0]]}}
+{"n":226,"id":"1/C11.pooled","case":"probe 0.1.2 = -1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",-1000000000.0]]]","want":{"s":"ok","v":[["a",-499999998.0,-1000000000.0],["b",-499999998.0,4.0]]}}
+{"n":227,"id":"1/C11.pooled","case":"probe 0.1.2 = 1000000000.0","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1000000000.0]]]","want":{"s":"ok","v":[["a",500000002.0,1000000000.0],["b",500000002.0,4.0]]}}
+{"n":228,"id":"1/C11.pooled","case":"probe 0.1.2 = -1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",-1000000000.25]]]","want":{"s":"reject"}}
+{"n":229,"id":"1/C11.pooled","case":"probe 0.1.2 = 1000000000.25","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",1000000000.25]]]","want":{"s":"reject"}}
+{"n":230,"id":"1/C11.pooled","case":"probe word in a list at 0.0.0","src":"probe","raw":"[[[[\"a\"],\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":231,"id":"1/C11.pooled","case":"probe word in a list at 0.0.1","src":"probe","raw":"[[[\"a\",[\"X\"],4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":232,"id":"1/C11.pooled","case":"probe word in a list at 0.1.0","src":"probe","raw":"[[[\"a\",\"X\",4],[[\"b\"],\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":233,"id":"1/C11.pooled","case":"probe word in a list at 0.1.1","src":"probe","raw":"[[[\"a\",\"X\",4],[\"b\",[\"X\"],1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":234,"id":"1/C11.gap","case":"all nought","src":"new","raw":"[0,0,0,0,0,1]","want":{"s":"ok","v":{"logOdds":[0.0,0.0],"probability":[0.0,0.0]}}}
+{"n":235,"id":"1/C11.gap","case":"the same trust twice","src":"new","raw":"[0,0,1,1,2,2]","want":{"s":"reject"}}
+{"n":236,"id":"1/C11.gap","case":"trust a hair apart","src":"new","raw":"[0,1,1,1,2,2.000000000000001]","want":{"s":"ok","v":{"logOdds":[3.0,3.000000000000001],"probability":[0.1125100710978327,0.11251007109783262]}}}
+{"n":237,"id":"1/C11.gap","case":"limits of every input","src":"new","raw":"[50,50,50,50,-50,50]","want":{"s":"ok","v":{"logOdds":[-2450.0,2550.0],"probability":[-0.0,0.0]}}}
+{"n":238,"id":"1/C11.gap","case":"limits, other signs","src":"new","raw":"[-50,50,-50,50,-50,50]","want":{"s":"ok","v":{"logOdds":[-2550.0,2450.0],"probability":[-0.0,0.0]}}}
+{"n":239,"id":"1/C11.gap","case":"certain either way","src":"new","raw":"[0,50,50,0,-50,50]","want":{"s":"ok","v":{"logOdds":[50.0,50.0],"probability":[0.0,0.0]}}}
+{"n":240,"id":"1/C11.gap","case":"over the limit","src":"new","raw":"[50.5,0,0,0,0,1]","want":{"s":"reject"}}
+{"n":241,"id":"1/C11.gap","case":"a very small chance","src":"new","raw":"[-40,0,1,0,0,1]","want":{"s":"ok","v":{"logOdds":[1.0,1.0],"probability":[7.299869917724197e-18,7.299869917724197e-18]}}}
+{"n":242,"id":"1/C11.gap","case":"a very large chance","src":"new","raw":"[40,0,-1,0,0,1]","want":{"s":"ok","v":{"logOdds":[-1.0,-1.0],"probability":[-7.299869917724197e-18,-7.299869917724197e-18]}}}
+{"n":243,"id":"1/C11.gap","case":"tenths","src":"new","raw":"[0.1,0.2,0.3,0.4,0.5,0.6]","want":{"s":"ok","v":{"logOdds":[0.5,0.54],"probability":[0.1183537748556882,0.12657449868181078]}}}
+{"n":244,"id":"1/C11.gap","case":"log odds cancel","src":"new","raw":"[0,0,0.3,-0.1,3,4]","want":{"s":"ok","v":{"logOdds":[-2.7755575615628914e-17,-0.10000000000000003],"probability":[-6.938893903907228e-18,-0.024979187478939995]}}}
+{"n":245,"id":"1/C11.gap","case":"truth value","src":"new","raw":"[0,0,0,0,false,true]","want":{"s":"reject"}}
+{"n":246,"id":"1/C11.pooled","case":"one answer","src":"new","raw":"[[[\"a\",\"X\",0]]]","want":{"s":"ok","v":[["a",0.0,null]]}}
+{"n":247,"id":"1/C11.pooled","case":"nought is an answer","src":"new","raw":"[[[\"a\",\"X\",0],[\"b\",\"X\",null],[\"c\",\"X\",2]]]","want":{"s":"ok","v":[["a",1.0,2.0],["b",1.0,1.0],["c",1.0,0.0]]}}
+{"n":248,"id":"1/C11.pooled","case":"place without answers beside one with","src":"new","raw":"[[[\"a\",\"X\",null],[\"b\",\"Y\",3],[\"c\",\"Y\",4]]]","want":{"s":"ok","v":[["a",null,null],["b",3.5,4.0],["c",3.5,3.0]]}}
+{"n":249,"id":"1/C11.pooled","case":"tenths","src":"new","raw":"[[[\"a\",\"X\",0.1],[\"b\",\"X\",0.2],[\"c\",\"X\",0.3],[\"d\",\"X\",0.7]]]","want":{"s":"ok","v":[["a",0.325,0.39999999999999997],["b",0.325,0.36666666666666664],["c",0.325,0.3333333333333333],["d",0.325,0.2]]}}
+{"n":250,"id":"1/C11.pooled","case":"one large answer among small ones","src":"new","raw":"[[[\"a\",\"X\",1000000000.0],[\"b\",\"X\",0.1]]]","want":{"s":"ok","v":[["a",500000000.05,0.1],["b",500000000.05,1000000000.0]]}}
+{"n":251,"id":"1/C11.pooled","case":"one large answer among three","src":"new","raw":"[[[\"a\",\"X\",0.1],[\"b\",\"X\",1000000000.0],[\"c\",\"X\",0.2]]]","want":{"s":"ok","v":[["a",333333333.43333334,500000000.1],["b",333333333.43333334,0.15000000000000002],["c",333333333.43333334,500000000.05]]}}
+{"n":252,"id":"1/C11.pooled","case":"large answers cancel","src":"new","raw":"[[[\"a\",\"X\",1000000000.0],[\"b\",\"X\",0.1],[\"c\",\"X\",-1000000000.0]]]","want":{"s":"ok","v":[["a",0.03333333333333333,-499999999.95],["b",0.03333333333333333,0.0],["c",0.03333333333333333,500000000.05]]}}
+{"n":253,"id":"1/C11.pooled","case":"large answers cancel, small first","src":"new","raw":"[[[\"a\",\"X\",0.1],[\"b\",\"X\",0.7],[\"c\",\"X\",1000000000.0],[\"d\",\"X\",-1000000000.0],[\"e\",\"X\",0.001]]]","want":{"s":"ok","v":[["a",0.16019999999999998,0.17525],["b",0.16019999999999998,0.02525],["c",0.16019999999999998,-249999999.79975],["d",0.16019999999999998,250000000.20025],["e",0.16019999999999998,0.19999999999999998]]}}
+{"n":254,"id":"1/C11.pooled","case":"a very small answer","src":"new","raw":"[[[\"a\",\"X\",1e-09],[\"b\",\"X\",1],[\"c\",\"X\",1]]]","want":{"s":"ok","v":[["a",0.666666667,1.0],["b",0.666666667,0.5000000005],["c",0.666666667,0.5000000005]]}}
+{"n":255,"id":"1/C11.pooled","case":"over the limit","src":"new","raw":"[[[\"a\",\"X\",1000000001.0]]]","want":{"s":"reject"}}
+{"n":256,"id":"1/C11.pooled","case":"person twice","src":"new","raw":"[[[\"a\",\"X\",1],[\"a\",\"Y\",1]]]","want":{"s":"reject"}}
+{"n":257,"id":"1/C11.pooled","case":"places apart by an accent and a space","src":"new","raw":"[[[\"a\",\"é\",1],[\"b\",\"é\",2],[\"c\",\"é \",3]]]","want":{"s":"ok","v":[["a",1.0,null],["b",2.0,null],["c",3.0,null]]}}
+{"n":258,"id":"1/C11.pooled","case":"whole numbers in two notations","src":"new","raw":"[[[\"a\",\"X\",1.0],[\"b\",\"X\",2]]]","want":{"s":"ok","v":[["a",1.5,2.0],["b",1.5,1.0]]}}
+{"n":259,"id":"1/C11.pooled","case":"person and place share a name","src":"new","raw":"[[[\"X\",\"X\",1],[\"Y\",\"X\",2],[\"Z\",\"Y\",3]]]","want":{"s":"ok","v":[["X",1.5,2.0],["Y",1.5,1.0],["Z",3.0,null]]}}
+{"n":260,"id":"1/C11.pooled","case":"names of properties","src":"new","raw":"[[[\"constructor\",\"__proto__\",1],[\"__proto__\",\"__proto__\",2],[\"b\",\"constructor\",3]]]","want":{"s":"ok","v":[["constructor",1.5,2.0],["__proto__",1.5,1.0],["b",3.0,null]]}}
+{"n":261,"id":"1/C11.gap","case":"random 0","src":"new","raw":"[4.62,-3.1,-4.15,3.11,-5.47,-4.47]","want":{"s":"ok","v":{"logOdds":[-21.1617,-18.0517],"probability":[-0.39764196362973736,-0.395249195399363]}}}
+{"n":262,"id":"1/C11.pooled","case":"random 0","src":"new","raw":"[[[\"p0\",\"😀\",-0.025],[\"p1\",\"😀\",0.146],[\"p2\",\"X\",null],[\"p3\",\"｡\",0.04],[\"p4\",\"😀\",0.452],[\"p5\",\"X\",null],[\"p6\",\"😀\",0.24],[\"p7\",\"X\",0.322],[\"p8\",\"Y\",0.383],[\"p9\",\"Y\",0.163],[\"p10\",\"X\",null]]]","want":{"s":"ok","v":[["p0",0.20325,0.2793333333333333],["p1",0.20325,0.22233333333333333],["p2",0.322,0.322],["p3",0.04,null],["p4",0.20325,0.12033333333333332],["p5",0.322,0.322],["p6",0.20325,0.191],["p7",0.322,null],["p8",0.273,0.163],["p9",0.273,0.383],["p10",0.322,0.322]]}}
+{"n":263,"id":"1/C11.gap","case":"random 1","src":"new","raw":"[-3.0615,2.2894,-2.143,3.5504,-0.23,-0.22]","want":{"s":"ok","v":{"logOdds":[-2.959592,-2.924088],"probability":[-0.025476393783650603,-0.02599643172673464]}}}
+{"n":264,"id":"1/C11.pooled","case":"random 1","src":"new","raw":"[[[\"p0\",\"X\",63615.988],[\"p1\",\"｡\",899999.464],[\"p2\",\"Y\",-382417.393]]]","want":{"s":"ok","v":[["p0",63615.988,null],["p1",899999.464,null],["p2",-382417.393,null]]}}
+{"n":265,"id":"1/C11.gap","case":"random 2","src":"new","raw":"[0.1,3.08,-1.6,-2.04,0.57,1.5699999999999998]","want":{"s":"ok","v":{"logOdds":[-2.7628,-4.8027999999999995],"probability":[-0.5772101220193046,-0.45971383090336154]}}}
+{"n":266,"id":"1/C11.pooled","case":"random 2","src":"new","raw":"[[[\"p0\",\"｡\",-2.461]]]","want":{"s":"ok","v":[["p0",-2.461,null]]}}
+{"n":267,"id":"1/C11.gap","case":"random 3","src":"new","raw":"[-1.04,4.3,-2.98,-2.0,-6.49,-5.49]","want":{"s":"ok","v":{"logOdds":[10.0,8.0],"probability":[5.907486412760265e-09,5.890525225504493e-08]}}}
+{"n":268,"id":"1/C11.pooled","case":"random 3","src":"new","raw":"[[[\"p0\",\"😀\",0.81],[\"p1\",\"😀\",0.128],[\"p2\",\"😀\",null],[\"p3\",\"｡\",null],[\"p4\",\"X\",0.326],[\"p5\",\"｡\",-0.693]]]","want":{"s":"ok","v":[["p0",0.46900000000000003,0.128],["p1",0.46900000000000003,0.81],["p2",0.46900000000000003,0.46900000000000003],["p3",-0.693,-0.693],["p4",0.326,null],["p5",-0.693,null]]}}
+{"n":269,"id":"1/C11.gap","case":"random 4","src":"new","raw":"[-3.5,-3.1,-1.6,2.438,-0.24,0.76]","want":{"s":"ok","v":{"logOdds":[-2.18512,0.25288000000000005],"probability":[-0.05265280739389488,0.0008183051347132814]}}}
+{"n":270,"id":"1/C11.pooled","case":"random 4","src":"new","raw":"[[[\"p0\",\"😀\",-0.58],[\"p1\",\"X\",0.766],[\"p2\",\"Y\",-0.644],[\"p3\",\"😀\",-0.758],[\"p4\",\"Y\",-0.006],[\"p5\",\"Y\",null]]]","want":{"s":"ok","v":[["p0",-0.669,-0.758],["p1",0.766,null],["p2",-0.325,-0.006],["p3",-0.669,-0.58],["p4",-0.325,-0.644],["p5",-0.325,-0.325]]}}
+{"n":271,"id":"1/C11.gap","case":"random 5","src":"new","raw":"[-0.47,2.2,2.1549,0.639,1.61,2.6100000000000003]","want":{"s":"ok","v":{"logOdds":[3.18369,3.82269],"probability":[0.04236129348251331,0.004994869366270296]}}}
+{"n":272,"id":"1/C11.pooled","case":"random 5","src":"new","raw":"[[[\"p0\",\"Y\",null],[\"p1\",\"X\",null],[\"p2\",\"X\",0.31],[\"p3\",\"X\",0.957]]]","want":{"s":"ok","v":[["p0",null,null],["p1",0.6335,0.6335],["p2",0.6335,0.957],["p3",0.6335,0.31]]}}
+{"n":273,"id":"1/C11.gap","case":"random 6","src":"new","raw":"[2.05,0.015,0.26,-4.933,0.05,0.060000000000000005]","want":{"s":"ok","v":{"logOdds":[0.013350000000000004,-0.035980000000000005],"probability":[0.0013412305988178784,-0.0036838233903261014]}}}
+{"n":274,"id":"1/C11.pooled","case":"random 6","src":"new","raw":"[[[\"p0\",\"😀\",-5.527],[\"p1\",\"X\",0.947],[\"p2\",\"｡\",0.325],[\"p3\",\"｡\",null],[\"p4\",\"Y\",-0.296],[\"p5\",\"｡\",-5.895],[\"p6\",\"😀\",6.853],[\"p7\",\"｡\",6.418],[\"p8\",\"｡\",3.462],[\"p9\",\"😀\",6.454],[\"p10\",\"X\",null],[\"p11\",\"😀\",4.663]]]","want":{"s":"ok","v":[["p0",3.11075,5.99],["p1",0.947,null],["p2",1.0775000000000001,1.3283333333333336],["p3",1.0775000000000001,1.0775000000000001],["p4",-0.296,null],["p5",1.0775000000000001,3.401666666666667],["p6",3.11075,1.8633333333333333],["p7",1.0775000000000001,-0.7026666666666664],["p8",1.0775000000000001,0.28266666666666684],["p9",3.11075,1.9963333333333333],["p10",0.947,0.947],["p11",3.11075,2.5933333333333333]]}}
+{"n":275,"id":"1/C11.gap","case":"random 7","src":"new","raw":"[2.801,4.867,3.042,-2.2267,9.77,9.78]","want":{"s":"ok","v":{"logOdds":[-18.712859,-18.735126],"probability":[-1.817497026617383e-14,-1.770137619360987e-14]}}}
+{"n":276,"id":"1/C11.pooled","case":"random 7","src":"new","raw":"[[[\"p0\",\"Y\",0.58],[\"p1\",\"Y\",-0.532],[\"p2\",\"Y\",null],[\"p3\",\"X\",-0.224],[\"p4\",\"😀\",0.841],[\"p5\",\"X\",0.221]]]","want":{"s":"ok","v":[["p0",0.023999999999999966,-0.532],["p1",0.023999999999999966,0.58],["p2",0.023999999999999966,0.023999999999999966],["p3",-0.0015000000000000013,0.221],["p4",0.841,null],["p5",-0.0015000000000000013,-0.224]]}}
+{"n":277,"id":"1/C11.gap","case":"random 8","src":"new","raw":"[-0.373,4.3,-3.737,3.7,-8.26,-7.26]","want":{"s":"ok","v":{"logOdds":[-34.299,-30.599],"probability":[-2.586644531045068e-16,-1.9063516831219607e-14]}}}
+{"n":278,"id":"1/C11.pooled","case":"random 8","src":"new","raw":"[[[\"p0\",\"Y\",0.307]]]","want":{"s":"ok","v":[["p0",0.307,null]]}}
+{"n":279,"id":"1/C11.gap","case":"random 9","src":"new","raw":"[-4.25,2.247,-2.777,4.7,9.9,13.600000000000001]","want":{"s":"ok","v":{"logOdds":[43.753,61.14300000000001],"probability":[1.5301728894343132e-08,3.750244792773741e-12]}}}
+{"n":280,"id":"1/C11.pooled","case":"random 9","src":"new","raw":"[[[\"p0\",\"｡\",-130883.095],[\"p1\",\"｡\",787097.132]]]","want":{"s":"ok","v":[["p0",328107.0185,787097.132],["p1",328107.0185,-130883.095]]}}
+{"n":281,"id":"1/C11.gap","case":"random 10","src":"new","raw":"[2.8,0.3,-2.07,-1.63,-1.38,-1.3699999999999999]","want":{"s":"ok","v":{"logOdds":[0.17939999999999984,0.16309999999999983],"probability":[0.012847827655141376,0.011729824560391816]}}}
+{"n":282,"id":"1/C11.pooled","case":"random 10","src":"new","raw":"[[[\"p0\",\"Y\",0.65]]]","want":{"s":"ok","v":[["p0",0.65,null]]}}
+{"n":283,"id":"1/C11.gap","case":"random 11","src":"new","raw":"[-2.05,2.3615,-3.9,4.97,2.79,2.8]","want":{"s":"ok","v":{"logOdds":[9.9663,10.015999999999998],"probability":[0.010574981952672789,0.010330753004211749]}}}
+{"n":284,"id":"1/C11.pooled","case":"random 11","src":"new","raw":"[[[\"p0\",\"😀\",-0.652],[\"p1\",\"😀\",-0.878],[\"p2\",\"｡\",-0.17],[\"p3\",\"｡\",0.384],[\"p4\",\"｡\",0.469],[\"p5\",\"Y\",-0.382]]]","want":{"s":"ok","v":[["p0",-0.765,-0.878],["p1",-0.765,-0.652],["p2",0.22766666666666666,0.4265],["p3",0.22766666666666666,0.14949999999999997],["p4",0.22766666666666666,0.107],["p5",-0.382,null]]}}
+{"n":285,"id":"1/C11.gap","case":"random 12","src":"new","raw":"[3.39,-0.001,3.0691,2.6672,6.66,10.36]","want":{"s":"ok","v":{"logOdds":[20.832652,30.701291999999995],"probability":[0.03282020741538609,0.03293785993486997]}}}
+{"n":286,"id":"1/C11.pooled","case":"random 12","src":"new","raw":"[[[\"p0\",\"｡\",null],[\"p1\",\"｡\",0.013],[\"p2\",\"｡\",null],[\"p3\",\"Y\",null],[\"p4\",\"X\",0.655],[\"p5\",\"Y\",0.536],[\"p6\",\"X\",-0.255],[\"p7\",\"X\",0.976]]]","want":{"s":"ok","v":[["p0",0.013,0.013],["p1",0.013,null],["p2",0.013,0.013],["p3",0.536,0.536],["p4",0.45866666666666667,0.3605],["p5",0.536,null],["p6",0.45866666666666667,0.8155],["p7",0.45866666666666667,0.2]]}}
+{"n":287,"id":"1/C11.gap","case":"random 13","src":"new","raw":"[-1.419,1.502,3.43,-0.232,9.72,10.72]","want":{"s":"ok","v":{"logOdds":[1.17496,0.9429599999999999],"probability":[1.3043393855228726e-06,2.565675604087046e-07]}}}
+{"n":288,"id":"1/C11.pooled","case":"random 13","src":"new","raw":"[[[\"p0\",\"X\",4.69],[\"p1\",\"X\",-9.351],[\"p2\",\"｡\",-0.328],[\"p3\",\"Y\",-3.965],[\"p4\",\"X\",5.664],[\"p5\",\"｡\",-0.914],[\"p6\",\"｡\",-1.938]]]","want":{"s":"ok","v":[["p0",0.3343333333333331,-1.8435000000000006],["p1",0.3343333333333331,5.177],["p2",-1.06,-1.426],["p3",-3.965,null],["p4",0.3343333333333331,-2.3305000000000002],["p5",-1.06,-1.133],["p6",-1.06,-0.621]]}}
+{"n":289,"id":"1/C11.gap","case":"random 14","src":"new","raw":"[1.292,3.9809,-1.6,-1.3863,-1.06,-0.06000000000000005]","want":{"s":"ok","v":{"logOdds":[-0.13052199999999992,-1.5168220000000001],"probability":[-0.005936996694825218,-0.35526442217829185]}}}
+{"n":290,"id":"1/C11.pooled","case":"random 14","src":"new","raw":"[[[\"p0\",\"😀\",-593603.454],[\"p1\",\"Y\",564005.154],[\"p2\",\"X\",-823016.427],[\"p3\",\"Y\",-705319.336],[\"p4\",\"｡\",895463.286],[\"p5\",\"X\",-972086.355],[\"p6\",\"Y\",null],[\"p7\",\"X\",472157.33]]]","want":{"s":"ok","v":[["p0",-593603.454,null],["p1",-70657.09100000001,-705319.336],["p2",-440981.8173333333,-249964.51249999998],["p3",-70657.09100000001,564005.154],["p4",895463.286,null],["p5",-440981.8173333333,-175429.5485],["p6",-70657.09100000001,-70657.09100000001],["p7",-440981.8173333333,-897551.3910000001]]}}
+{"n":291,"id":"1/C11.gap","case":"random 15","src":"new","raw":"[1.4,-4.56,-1.7,-0.9,1.52,5.220000000000001]","want":{"s":"ok","v":{"logOdds":[-3.068,-6.398000000000001],"probability":[-0.003761384109236631,-1.860759352755423e-10]}}}
+{"n":292,"id":"1/C11.pooled","case":"random 15","src":"new","raw":"[[[\"p0\",\"Y\",-36929.236],[\"p1\",\"X\",-149762.921]]]","want":{"s":"ok","v":[["p0",-36929.236,null],["p1",-149762.921,null]]}}
+{"n":293,"id":"1/C11.gap","case":"random 16","src":"new","raw":"[1.579,4.362,1.568,-0.9,-8.51,-8.5]","want":{"s":"ok","v":{"logOdds":[9.227,9.218],"probability":[3.729606616134941e-12,3.860983230767688e-12]}}}
+{"n":294,"id":"1/C11.pooled","case":"random 16","src":"new","raw":"[[[\"p0\",\"😀\",-0.37],[\"p1\",\"Y\",-0.89],[\"p2\",\"｡\",-0.384],[\"p3\",\"X\",-0.188],[\"p4\",\"Y\",-0.622]]]","want":{"s":"ok","v":[["p0",-0.37,null],["p1",-0.756,-0.622],["p2",-0.384,null],["p3",-0.188,null],["p4",-0.756,-0.89]]}}
+{"n":295,"id":"1/C11.gap","case":"random 17","src":"new","raw":"[3.25,1.5,-0.6512,4.09,-6.88,-3.1799999999999997]","want":{"s":"ok","v":{"logOdds":[-28.790399999999998,-13.657399999999999],"probability":[-0.0008495108269347973,-0.17946126323110334]}}}
+{"n":296,"id":"1/C11.pooled","case":"random 17","src":"new","raw":"[[[\"p0\",\"Y\",-62216.102],[\"p1\",\"｡\",220727.92],[\"p2\",\"Y\",883875.224]]]","want":{"s":"ok","v":[["p0",410829.56100000005,883875.224],["p1",220727.92,null],["p2",410829.56100000005,-62216.102]]}}
+{"n":297,"id":"1/C11.gap","case":"random 18","src":"new","raw":"[0.97,-1.62,0.633,-4.279,4.45,8.15]","want":{"s":"ok","v":{"logOdds":[-18.40855,-34.24085],"probability":[-0.001948004206838162,-4.867136083052214e-06]}}}
+{"n":298,"id":"1/C11.pooled","case":"random 18","src":"new","raw":"[[[\"p0\",\"Y\",439931.953],[\"p1\",\"X\",843419.557],[\"p2\",\"｡\",null]]]","want":{"s":"ok","v":[["p0",439931.953,null],["p1",843419.557,null],["p2",null,null]]}}
+{"n":299,"id":"1/C11.gap","case":"random 19","src":"new","raw":"[1.7792,-0.9,-0.13,-4.8,-7.64,-3.9399999999999995]","want":{"s":"ok","v":{"logOdds":[36.541999999999994,18.781999999999996],"probability":[0.00017418820534657672,0.0048438008005613825]}}}
+{"n":300,"id":"1/C11.pooled","case":"random 19","src":"new","raw":"[[[\"p0\",\"｡\",-254950.587],[\"p1\",\"X\",null],[\"p2\",\"X\",997621.275],[\"p3\",\"X\",95002.905],[\"p4\",\"Y\",null],[\"p5\",\"X\",-329321.066],[\"p6\",\"｡\",849574.245],[\"p7\",\"Y\",929024.644],[\"p8\",\"X\",-44988.113],[\"p9\",\"Y\",759538.201]]]","want":{"s":"ok","v":[["p0",297311.829,849574.245],["p1",179578.75025,179578.75025],["p2",179578.75025,-93102.09133333333],["p3",179578.75025,207770.6986666667],["p4",844281.4225,844281.4225],["p5",179578.75025,349212.0223333333],["p6",297311.829,-254950.587],["p7",844281.4225,759538.201],["p8",179578.75025,254434.37133333334],["p9",844281.4225,929024.644]]}}
+{"n":301,"id":"1/C11.gap","case":"random 20","src":"new","raw":"[2.8,0.1394,4.3974,3.76,9.63,9.64]","want":{"s":"ok","v":{"logOdds":[40.6062,40.6438],"probability":[0.015635966129739186,0.015614524883541049]}}}
+{"n":302,"id":"1/C11.pooled","case":"random 20","src":"new","raw":"[[[\"p0\",\"Y\",831571.688],[\"p1\",\"😀\",248224.022],[\"p2\",\"Y\",-403983.307],[\"p3\",\"｡\",58036.433],[\"p4\",\"｡\",-858875.991],[\"p5\",\"😀\",-123361.986],[\"p6\",\"😀\",null],[\"p7\",\"｡\",-863507.253],[\"p8\",\"X\",94178.142],[\"p9\",\"Y\",436822.228]]]","want":{"s":"ok","v":[["p0",288136.86966666667,16419.460500000016],["p1",62431.018,-123361.986],["p2",288136.86966666667,634196.958],["p3",-554782.2703333334,-861191.622],["p4",-554782.2703333334,-402735.41000000003],["p5",62431.018,248224.022],["p6",62431.018,62431.018],["p7",-554782.2703333334,-400419.77900000004],["p8",94178.142,null],["p9",288136.86966666667,213794.1905]]}}
+{"n":303,"id":"1/C11.gap","case":"random 21","src":"new","raw":"[2.0602,-2.5012,-4.704,-1.9513,1.37,5.07]","want":{"s":"ok","v":{"logOdds":[-7.377281,-14.597091],"probability":[-0.20303554594303239,-2.440045304412591e-05]}}}
+{"n":304,"id":"1/C11.pooled","case":"random 21","src":"new","raw":"[[[\"p0\",\"X\",-112893.332]]]","want":{"s":"ok","v":[["p0",-112893.332,null]]}}
+{"n":305,"id":"1/C11.gap","case":"random 22","src":"new","raw":"[4.1,-3.067,-0.7557,-4.0,-4.91,-4.9]","want":{"s":"ok","v":{"logOdds":[18.8843,18.8443],"probability":[4.779308285460209e-09,4.9281606516747416e-09]}}}
+{"n":306,"id":"1/C11.pooled","case":"random 22","src":"new","raw":"[[[\"p0\",\"😀\",-0.104],[\"p1\",\"😀\",0.189],[\"p2\",\"😀\",0.908],[\"p3\",\"Y\",0.554],[\"p4\",\"Y\",-0.112],[\"p5\",\"Y\",-0.576]]]","want":{"s":"ok","v":[["p0",0.331,0.5485],["p1",0.331,0.402],["p2",0.331,0.0425],["p3",-0.04466666666666664,-0.344],["p4",-0.04466666666666664,-0.010999999999999954],["p5",-0.04466666666666664,0.22100000000000003]]}}
+{"n":307,"id":"1/C11.gap","case":"random 23","src":"new","raw":"[3.893,-4.14,0.052,4.416,-9.98,-9.97]","want":{"s":"ok","v":{"logOdds":[-44.01968000000001,-43.97552],"probability":[-0.23316594708516225,-0.2326728237013776]}}}
+{"n":308,"id":"1/C11.pooled","case":"random 23","src":"new","raw":"[[[\"p0\",\"X\",1.839],[\"p1\",\"Y\",-8.707],[\"p2\",\"Y\",-0.112],[\"p3\",\"😀\",-8.238]]]","want":{"s":"ok","v":[["p0",1.839,null],["p1",-4.4095,-0.112],["p2",-4.4095,-8.707],["p3",-8.238,null]]}}
+{"n":309,"id":"1/C11.gap","case":"random 24","src":"new","raw":"[-1.1536,-0.6438,2.307,4.0,9.15,12.850000000000001]","want":{"s":"ok","v":{"logOdds":[38.907000000000004,53.70700000000001],"probability":[0.9991284540123321,0.9999194401815426]}}}
+{"n":310,"id":"1/C11.pooled","case":"random 24","src":"new","raw":"[[[\"p0\",\"X\",0.119],[\"p1\",\"｡\",0.3],[\"p2\",\"X\",0.45],[\"p3\",\"X\",0.301],[\"p4\",\"X\",null],[\"p5\",\"X\",null],[\"p6\",\"｡\",-0.725],[\"p7\",\"｡\",0.602],[\"p8\",\"｡\",0.677],[\"p9\",\"Y\",0.018],[\"p10\",\"X\",0.255]]]","want":{"s":"ok","v":[["p0",0.28125,0.3353333333333333],["p1",0.21350000000000002,0.18466666666666667],["p2",0.28125,0.225],["p3",0.28125,0.27466666666666667],["p4",0.28125,0.28125],["p5",0.28125,0.28125],["p6",0.21350000000000002,0.5263333333333333],["p7",0.21350000000000002,0.08400000000000002],["p8",0.21350000000000002,0.059],["p9",0.018,null],["p10",0.28125,0.29]]}}
+{"n":311,"id":"1/C11.gap","case":"random 25","src":"new","raw":"[-4.7704,-1.837,-2.7,4.337,-9.4,-5.7]","want":{"s":"ok","v":{"logOdds":[-43.4678,-27.4209],"probability":[-0.9999962636588475,-0.9966668537542133]}}}
+{"n":312,"id":"1/C11.pooled","case":"random 25","src":"new","raw":"[[[\"p0\",\"Y\",717399.472],[\"p1\",\"｡\",-680451.348],[\"p2\",\"X\",55687.16],[\"p3\",\"｡\",106558.638],[\"p4\",\"Y\",null],[\"p5\",\"Y\",-293522.399],[\"p6\",\"｡\",-307340.399]]]","want":{"s":"ok","v":[["p0",211938.5365,-293522.399],["p1",-293744.36966666667,-100390.88049999998],["p2",55687.16,null],["p3",-293744.36966666667,-493895.8735],["p4",211938.5365,211938.5365],["p5",211938.5365,717399.472],["p6",-293744.36966666667,-286946.355]]}}
+{"n":313,"id":"1/C11.gap","case":"random 26","src":"new","raw":"[1.829,-0.43,2.57,3.249,4.25,7.95]","want":{"s":"ok","v":{"logOdds":[16.37825,28.39955],"probability":[0.49962492309261325,0.830545744938213]}}}
+{"n":314,"id":"1/C11.pooled","case":"random 26","src":"new","raw":"[[[\"p0\",\"｡\",-0.315],[\"p1\",\"X\",null],[\"p2\",\"😀\",0.388],[\"p3\",\"Y\",null],[\"p4\",\"Y\",0.611],[\"p5\",\"X\",0.774],[\"p6\",\"Y\",0.547],[\"p7\",\"Y\",-0.021],[\"p8\",\"😀\",0.443],[\"p9\",\"😀\",null],[\"p10\",\"😀\",0.06]]]","want":{"s":"ok","v":[["p0",-0.315,null],["p1",0.774,0.774],["p2",0.297,0.2515],["p3",0.379,0.379],["p4",0.379,0.263],["p5",0.774,null],["p6",0.379,0.295],["p7",0.379,0.579],["p8",0.297,0.224],["p9",0.297,0.297],["p10",0.297,0.4155]]}}
+{"n":315,"id":"1/C11.gap","case":"random 27","src":"new","raw":"[-0.019,1.0,4.54,3.04,7.74,8.74]","want":{"s":"ok","v":{"logOdds":[28.0696,31.1096],"probability":[0.0004432204336954245,0.00016309738025260253]}}}
+{"n":316,"id":"1/C11.pooled","case":"random 27","src":"new","raw":"[[[\"p0\",\"Y\",-4.742],[\"p1\",\"X\",7.235],[\"p2\",\"😀\",-2.17],[\"p3\",\"😀\",-3.335],[\"p4\",\"Y\",7.165],[\"p5\",\"｡\",9.23],[\"p6\",\"Y\",null]]]","want":{"s":"ok","v":[["p0",1.2115,7.165],["p1",7.235,null],["p2",-2.7525,-3.335],["p3",-2.7525,-2.17],["p4",1.2115,-4.742],["p5",9.23,null],["p6",1.2115,1.2115]]}}
+{"n":317,"id":"1/C11.gap","case":"random 28","src":"new","raw":"[1.51,0.6,-3.742,-2.06,9.03,12.73]","want":{"s":"ok","v":{"logOdds":[-22.343799999999998,-29.9658],"probability":[-0.9990207987136644,-0.999893577961932]}}}
+{"n":318,"id":"1/C11.pooled","case":"random 28","src":"new","raw":"[[[\"p0\",\"｡\",0.706],[\"p1\",\"｡\",null],[\"p2\",\"Y\",null],[\"p3\",\"X\",-0.306],[\"p4\",\"｡\",-0.726],[\"p5\",\"X\",0.754],[\"p6\",\"😀\",-0.982],[\"p7\",\"😀\",0.978]]]","want":{"s":"ok","v":[["p0",-0.010000000000000009,-0.726],["p1",-0.010000000000000009,-0.010000000000000009],["p2",null,null],["p3",0.224,0.754],["p4",-0.010000000000000009,0.706],["p5",0.224,-0.306],["p6",-0.0020000000000000018,0.978],["p7",-0.0020000000000000018,-0.982]]}}
+{"n":319,"id":"1/C11.gap","case":"random 29","src":"new","raw":"[-4.4453,-1.6502,-3.6659,-4.31,-5.47,-4.47]","want":{"s":"ok","v":{"logOdds":[19.909799999999997,15.599799999999997],"probability":[0.010137807296675886,0.0506376976717368]}}}
+{"n":320,"id":"1/C11.pooled","case":"random 29","src":"new","raw":"[[[\"p0\",\"😀\",-890389.615],[\"p1\",\"Y\",-383207.413],[\"p2\",\"｡\",null],[\"p3\",\"X\",null]]]","want":{"s":"ok","v":[["p0",-890389.615,null],["p1",-383207.413,null],["p2",null,null],["p3",null,null]]}}
+{"n":321,"id":"1/C11.gap","case":"random 30","src":"new","raw":"[-2.7,3.0,-0.24,-3.1761,3.03,4.029999999999999]","want":{"s":"ok","v":{"logOdds":[-9.863582999999998,-13.039682999999998],"probability":[-0.9682512624279883,-0.9745759200864925]}}}
+{"n":322,"id":"1/C11.pooled","case":"random 30","src":"new","raw":"[[[\"p0\",\"X\",601249.978],[\"p1\",\"｡\",-425425.201],[\"p2\",\"｡\",-839197.512],[\"p3\",\"｡\",-72010.464],[\"p4\",\"Y\",-875062.718],[\"p5\",\"😀\",null],[\"p6\",\"😀\",777914.383],[\"p7\",\"😀\",null],[\"p8\",\"Y\",402218.443],[\"p9\",\"😀\",370836.805],[\"p10\",\"😀\",-246850.588],[\"p11\",\"X\",659155.628]]]","want":{"s":"ok","v":[["p0",630202.8030000001,659155.628],["p1",-445544.3923333333,-455603.988],["p2",-445544.3923333333,-248717.83250000002],["p3",-445544.3923333333,-632311.3565],["p4",-236422.13749999998,402218.443],["p5",300633.5333333333,300633.5333333333],["p6",300633.5333333333,61993.1085],["p7",300633.5333333333,300633.5333333333],["p8",-236422.13749999998,-875062.718],["p9",300633.5333333333,265531.8975],["p10",300633.5333333333,574375.594],["p11",630202.8030000001,601249.978]]}}
+{"n":323,"id":"1/C11.gap","case":"random 31","src":"new","raw":"[-0.804,-0.3,2.4,-2.4,-2.4,-2.39]","want":{"s":"ok","v":{"logOdds":[8.16,8.136],"probability":[0.5206768451426481,0.5214169723766271]}}}
+{"n":324,"id":"1/C11.pooled","case":"random 31","src":"new","raw":"[[[\"p0\",\"X\",0.215]]]","want":{"s":"ok","v":[["p0",0.215,null]]}}
+{"n":325,"id":"1/C11.gap","case":"random 32","src":"new","raw":"[-0.53,-4.128,-1.96,3.6906,0.49,1.49]","want":{"s":"ok","v":{"logOdds":[-0.15160600000000005,3.5389939999999998],"probability":[-0.0095253949433375,0.04016523618211215]}}}
+{"n":326,"id":"1/C11.pooled","case":"random 32","src":"new","raw":"[[[\"p0\",\"Y\",9.423],[\"p1\",\"X\",null],[\"p2\",\"X\",4.467],[\"p3\",\"😀\",1.015],[\"p4\",\"Y\",6.488]]]","want":{"s":"ok","v":[["p0",7.955500000000001,6.488],["p1",4.467,4.467],["p2",4.467,null],["p3",1.015,null],["p4",7.955500000000001,9.423]]}}
+{"n":327,"id":"1/C11.gap","case":"random 33","src":"new","raw":"[4.2454,-0.51,4.22,1.824,-8.02,-7.02]","want":{"s":"ok","v":{"logOdds":[-10.40848,-8.58448],"probability":[-0.8879994120976168,-0.6807113008445725]}}}
+{"n":328,"id":"1/C11.pooled","case":"random 33","src":"new","raw":"[[[\"p0\",\"X\",null],[\"p1\",\"😀\",-7.836],[\"p2\",\"｡\",null],[\"p3\",\"😀\",null],[\"p4\",\"X\",-4.306],[\"p5\",\"😀\",-3.477],[\"p6\",\"｡\",null],[\"p7\",\"Y\",7.687],[\"p8\",\"😀\",-7.401],[\"p9\",\"😀\",-4.616]]]","want":{"s":"ok","v":[["p0",-4.306,-4.306],["p1",-5.8325,-5.164666666666666],["p2",null,null],["p3",-5.8325,-5.8325],["p4",-4.306,null],["p5",-5.8325,-6.617666666666667],["p6",null,null],["p7",7.687,null],["p8",-5.8325,-5.309666666666667],["p9",-5.8325,-6.2379999999999995]]}}
+{"n":329,"id":"1/C11.gap","case":"random 34","src":"new","raw":"[-1.56,2.2685,-2.0,-1.9,1.58,1.59]","want":{"s":"ok","v":{"logOdds":[-5.002,-5.021],"probability":[-0.8348773776873462,-0.8370250719718344]}}}
+{"n":330,"id":"1/C11.pooled","case":"random 34","src":"new","raw":"[[[\"p0\",\"Y\",2.423],[\"p1\",\"😀\",9.781],[\"p2\",\"Y\",7.6],[\"p3\",\"｡\",-3.937],[\"p4\",\"Y\",1.319],[\"p5\",\"Y\",null],[\"p6\",\"Y\",null],[\"p7\",\"X\",-7.694]]]","want":{"s":"ok","v":[["p0",3.7806666666666664,4.4595],["p1",9.781,null],["p2",3.7806666666666664,1.871],["p3",-3.937,null],["p4",3.7806666666666664,5.0115],["p5",3.7806666666666664,3.7806666666666664],["p6",3.7806666666666664,3.7806666666666664],["p7",-7.694,null]]}}
+{"n":331,"id":"1/C11.gap","case":"random 35","src":"new","raw":"[2.8,4.49,-0.002,0.6851,1.12,1.1300000000000001]","want":{"s":"ok","v":{"logOdds":[0.7653120000000001,0.7721630000000002],"probability":[0.00021278577831252552,0.00020465669793834042]}}}
+{"n":332,"id":"1/C11.pooled","case":"random 35","src":"new","raw":"[[[\"p0\",\"😀\",-1.625]]]","want":{"s":"ok","v":[["p0",-1.625,null]]}}
+{"n":333,"id":"1/C11.gap","case":"random 36","src":"new","raw":"[-2.704,-0.4,-0.6,-4.5812,-9.59,-5.89]","want":{"s":"ok","v":{"logOdds":[43.333708,26.383267999999997],"probability":[0.24379219687275408,0.5861325002513675]}}}
+{"n":334,"id":"1/C11.pooled","case":"random 36","src":"new","raw":"[[[\"p0\",\"Y\",-3.352],[\"p1\",\"Y\",-2.675],[\"p2\",\"Y\",-8.342]]]","want":{"s":"ok","v":[["p0",-4.789666666666667,-5.5085],["p1",-4.789666666666667,-5.847],["p2",-4.789666666666667,-3.0134999999999996]]}}
+{"n":335,"id":"1/C11.gap","case":"random 37","src":"new","raw":"[-0.3,-1.5,-3.48,1.2841,-3.59,0.11000000000000032]","want":{"s":"ok","v":{"logOdds":[-8.089919,-3.3387489999999995],"probability":[-0.946645036389111,-0.3639991805278339]}}}
+{"n":336,"id":"1/C11.pooled","case":"random 37","src":"new","raw":"[[[\"p0\",\"｡\",563564.898],[\"p1\",\"｡\",-914745.08],[\"p2\",\"｡\",-863898.796]]]","want":{"s":"ok","v":[["p0",-405026.32599999994,-889321.938],["p1",-405026.32599999994,-150166.94899999996],["p2",-405026.32599999994,-175590.09099999996]]}}
+{"n":337,"id":"1/C11.gap","case":"random 38","src":"new","raw":"[-1.7,2.49,0.8489,-0.048,-0.33,-0.32]","want":{"s":"ok","v":{"logOdds":[0.86474,0.86426],"probability":[0.08581964129094356,0.08739988711964142]}}}
+{"n":338,"id":"1/C11.pooled","case":"random 38","src":"new","raw":"[[[\"p0\",\"｡\",810294.463],[\"p1\",\"Y\",-771096.175],[\"p2\",\"X\",484408.09],[\"p3\",\"X\",-571065.097],[\"p4\",\"Y\",-220872.832],[\"p5\",\"X\",null],[\"p6\",\"X\",591628.604],[\"p7\",\"｡\",null],[\"p8\",\"X\",-90965.634],[\"p9\",\"😀\",961447.795]]]","want":{"s":"ok","v":[["p0",810294.463,null],["p1",-495984.5035,-220872.832],["p2",103501.49075000003,-23467.375666666634],["p3",103501.49075000003,328357.02],["p4",-495984.5035,-771096.175],["p5",103501.49075000003,103501.49075000003],["p6",103501.49075000003,-59207.54699999998],["p7",810294.463,810294.463],["p8",103501.49075000003,168323.8656666667],["p9",961447.795,null]]}}
+{"n":339,"id":"1/C11.gap","case":"random 39","src":"new","raw":"[-0.874,-1.5591,-3.4551,-0.9,-0.32,-0.31]","want":{"s":"ok","v":{"logOdds":[-3.1671,-3.1761],"probability":[-0.3791767579512195,-0.37608312333579463]}}}
+{"n":340,"id":"1/C11.pooled","case":"random 39","src":"new","raw":"[[[\"p0\",\"😀\",3.033],[\"p1\",\"｡\",null]]]","want":{"s":"ok","v":[["p0",3.033,null],["p1",null,null]]}}
+{"n":341,"id":"1/C11.gap","case":"08-00010","src":"regression","raw":"[-2.0,-2.0,-0.76,-0.272,-1.0,1.0]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.11963517040717815,-0.011502773205376637]}}}
+{"n":342,"id":"1/C11.gap","case":"08-00020","src":"regression","raw":"[-1,-2,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.10578337463091764,-0.02999623747380809]}}}
+{"n":343,"id":"1/C11.gap","case":"08-00023","src":"regression","raw":"[-2,-1,-0.76,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[-0.488,-1.032],"probability":[-0.0847193151129639,-0.02999623747380809]}}}
+{"n":344,"id":"1/C11.gap","case":"08-00026","src":"regression","raw":"[-2,-2,0.24,-0.272,-1,1]","want":{"s":"ok","v":{"logOdds":[0.512,-0.03200000000000003],"probability":[0.12527520399908726,-0.0005565742583328654]}}}
+{"n":345,"id":"1/C11.gap","case":"08-00029","src":"regression","raw":"[-2,-2,-0.76,0.728,-1,1]","want":{"s":"ok","v":{"logOdds":[-1.488,-0.03200000000000003],"probability":[-0.3157778937429688,-0.0005565742583328654]}}}
+{"n":346,"id":"1/C11.pooled","case":"08-00035","src":"regression","raw":"[[[\"a\",\"X\",4.0],[\"b\",\"X\",1.0],[\"c\",\"X\",1.0],[\"d\",\"Y\",2.0]]]","want":{"s":"ok","v":[["a",2.0,1.0],["b",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":347,"id":"1/C11.pooled","case":"08-00036","src":"regression","raw":"[[[\"a\",\"X\",4],[\"b\",\"X\",0],[\"c\",\"X\",0],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",1.3333333333333333,0.0],["b",1.3333333333333333,2.0],["c",1.3333333333333333,2.0],["d",2.0,null]]}}
+{"n":348,"id":"1/C11.pooled","case":"08-00039","src":"regression","raw":"[[[\"d\",\"Y\",2],[\"c\",\"X\",1],[\"b\",\"X\",1],[\"a\",\"X\",4]]]","want":{"s":"ok","v":[["d",2.0,null],["c",2.0,2.5],["b",2.0,2.5],["a",2.0,1.0]]}}
+{"n":349,"id":"1/C11.pooled","case":"08-00041","src":"regression","raw":"[[[\"17\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["17",2.0,1.0],["b",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":350,"id":"1/C11.pooled","case":"08-00042","src":"regression","raw":"[[[\"한글 é\",\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["한글 é",2.0,1.0],["b",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":351,"id":"1/C11.pooled","case":"08-00043","src":"regression","raw":"[[[false,\"X\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":352,"id":"1/C11.pooled","case":"08-00045","src":"regression","raw":"[[[\"a\",\"17\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",4.0,null],["b",1.0,1.0],["c",1.0,1.0],["d",2.0,null]]}}
+{"n":353,"id":"1/C11.pooled","case":"08-00046","src":"regression","raw":"[[[\"a\",\"한글 é\",4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",4.0,null],["b",1.0,1.0],["c",1.0,1.0],["d",2.0,null]]}}
+{"n":354,"id":"1/C11.pooled","case":"08-00047","src":"regression","raw":"[[[\"a\",false,4],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":355,"id":"1/C11.pooled","case":"08-00050","src":"regression","raw":"[[[\"a\",\"X\",5],[\"b\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.3333333333333335,1.0],["b",2.3333333333333335,3.0],["c",2.3333333333333335,3.0],["d",2.0,null]]}}
+{"n":356,"id":"1/C11.pooled","case":"08-00052","src":"regression","raw":"[[[\"a\",\"X\",4],[\"17\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.0,1.0],["17",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":357,"id":"1/C11.pooled","case":"08-00053","src":"regression","raw":"[[[\"a\",\"X\",4],[\"한글 é\",\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.0,1.0],["한글 é",2.0,2.5],["c",2.0,2.5],["d",2.0,null]]}}
+{"n":358,"id":"1/C11.pooled","case":"08-00054","src":"regression","raw":"[[[\"a\",\"X\",4],[false,\"X\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}
+{"n":359,"id":"1/C11.pooled","case":"08-00056","src":"regression","raw":"[[[\"a\",\"X\",4],[\"b\",\"17\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.5,1.0],["b",1.0,null],["c",2.5,4.0],["d",2.0,null]]}}
+{"n":360,"id":"1/C11.pooled","case":"08-00057","src":"regression","raw":"[[[\"a\",\"X\",4],[\"b\",\"한글 é\",1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"ok","v":[["a",2.5,1.0],["b",1.0,null],["c",2.5,4.0],["d",2.0,null]]}}
+{"n":361,"id":"1/C11.pooled","case":"08-00058","src":"regression","raw":"[[[\"a\",\"X\",4],[\"b\",false,1],[\"c\",\"X\",1],[\"d\",\"Y\",2]]]","want":{"s":"reject"}}

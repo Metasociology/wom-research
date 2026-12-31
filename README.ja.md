@@ -38,6 +38,8 @@
 - **研究テーマ2**　[社会関係と健康](references/health-networks/README.ja.md)
 - **研究テーマ3**　[引用と研究評価](INDEX.ja.md#topic-3)
 
+[9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md)
+
 <a id="シミュレーション"></a>
 
 ### 第2部　シミュレーション

@@ -38,6 +38,8 @@ Social ties link people. Citations link papers. What can we learn by mapping the
 - **Topic 2** · [Social relationships and health](references/health-networks/README.md)
 - **Topic 3** · [Citations and research evaluation](INDEX.md#topic-3)
 
+[157 rules in nine programming languages](examples/nine-languages/README.md)
+
 <a id="simulation"></a>
 
 ### Part II · Simulation

@@ -1,0 +1,8 @@
+# Generated comparison and mutation reports
+/batch*/returned/
+/batch*/summary.json
+/batch*/compare.tsv
+/batch*/mutants.tsv
+/regression/boundary.tsv
+/regression/readers.tsv
+/helpers/mutants-*.tsv

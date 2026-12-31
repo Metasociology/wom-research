@@ -12,6 +12,8 @@
 
 ## 제1부 · 연결
 
+[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+
 <a id="연결망-이론과-측정"></a>
 <a id="topic-1"></a>
 

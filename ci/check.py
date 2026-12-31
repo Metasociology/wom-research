@@ -69,6 +69,7 @@ def examples():
     run("examples/01-advice/check.py")
     run("examples/01-advice/compare_networkx.py")
     run("examples/02-third-party/check.py")
+    run("examples/nine-languages/check.py")
     social = "references/social-capital/"
     run(social + "twins.py")
     for name in ("core", "claims", "arguments", "calculations", "bridges",

@@ -38,6 +38,8 @@ Podemos representar em rede tanto as relações entre as pessoas quanto as cita�
 - **Tema 2** · [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
 - **Tema 3** · [Citações e avaliação da pesquisa](INDEX.pt-BR.md#topic-3)
 
+[157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md)
+
 <a id="simulação"></a>
 
 ### Parte II · Simulação

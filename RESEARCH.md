@@ -1,10 +1,18 @@
-# wom-research · Research log / 연구 기록 · 2026-12-31
+# wom-research · Research log / 연구 기록 · 2027-01-01
 
 [English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English
+
+<a id="en-nine-languages"></a>
+
+### [157 rules in nine programming languages](examples/nine-languages/README.md) · 2027-01-01
+
+The researcher requested a nine-language comparison and the correction of failures found during reproduction. Anthropic Claude Code `claude-opus-5-6` (`high`) implemented the rules, wrote the reference calculations and tested both editions. An independent OpenAI Codex review with `gpt-6.3-astra` (`ultra`) identified precision loss in the path coefficients and incorrect rounding at a midpoint. The second edition corrected both. A separate Codex session with the same model and setting fixed the input paths for batches 24–26, stabilized the order of the site categories and prepared and checked all five guides.
+
+All 26 sets of cases were regenerated and the nine implementations rerun locally. The comparison includes every input from 5,653 review rows (5,624 distinct rule and input pairs). Cases already present are counted once. The checks cover synthetic examples and published aggregates. They do not establish the empirical claims. The translations have had no human review.
 
 <a id="en-dec31-edit"></a>
 
@@ -312,6 +320,14 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+<a id="ko-nine-languages"></a>
+
+### [아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md) · 2027-01-01
+
+연구자가 아홉 언어로 비교하고 재현할 때 드러난 오류를 고치도록 요청했다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 규칙과 별도 기준 계산을 구현하고 두 판을 자체 검사했다. OpenAI Codex `gpt-6.3-astra`(`ultra`)가 독립적으로 검토해 경로계수 계산의 정밀도 손실과 정확히 중간인 값의 반올림 오류를 찾았다. 두 오류는 2판에서 고쳤다. 같은 모델과 설정의 별도 Codex 세션이 24~26묶음의 자료 경로를 고치고 장소 분류의 출력 순서를 고정했으며 다섯 언어 안내를 작성하고 점검했다.
+
+26묶음의 사례를 전부 재생성하고 아홉 언어 구현을 로컬에서 다시 실행했다. 검토 입력 5,653행의 규칙과 입력 조합 5,624개를 모두 포함하고 중복은 한 번만 셌다. 검사는 가상 사례와 공개 집계값을 다뤘다. 연구의 경험적 주장까지 검증하지 않았으며 번역은 사람의 감수를 거치지 않았다.
+
 <a id="ko-dec31-edit"></a>
 
 ### [하나의 문제를 다루는 연구의 갈래](README.ko.md) · 2026-12-31
@@ -615,6 +631,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="ja"></a>
 
 ## 日本語
+
+<a id="ja-nine-languages"></a>
+
+### [9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md) · 2027-01-01
+
+研究者の依頼で9言語の実装を比較し、再現時に判明した不具合を修正した。Anthropic Claude Code `claude-opus-5-6`（`high`）が規則と独立した基準計算を実装し、両版を自己検査した。OpenAI Codex `gpt-6.3-astra`（`ultra`）の独立検証で、パス係数の計算における精度低下と中間値の丸めの誤りが判明し、第2版で修正した。同じモデルと設定の別の Codex セッションが、24〜26組の参照先と場所の区分の出力順を修正し、5言語の案内を作成して点検した。
+
+全26組の事例を再生成し、9言語の実装をローカルで再実行した。検証用の5,653行に含まれる規則と入力の組み合わせ5,624通りをすべて含め、重複は一度だけ数えた。検査対象は架空の事例と公表済みの集計値である。研究の実証的な主張は検証しておらず、翻訳は人の校閲を受けていない。
 
 <a id="ja-dec31-edit"></a>
 
@@ -920,6 +944,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+<a id="es-nine-languages"></a>
+
+### [157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · 2027-01-01
+
+El investigador solicitó comparar nueve lenguajes y corregir los fallos detectados al reproducir los cálculos. Anthropic Claude Code `claude-opus-5-6` (`high`) implementó las reglas, escribió los cálculos de referencia y comprobó ambas ediciones. Una revisión independiente de OpenAI Codex `gpt-6.3-astra` (`ultra`) detectó una pérdida de precisión en los coeficientes de trayectoria y un error al redondear valores equidistantes. La segunda edición corrigió ambos problemas. Otra sesión de Codex con el mismo modelo y configuración corrigió las rutas de los lotes 24 a 26, fijó el orden de las categorías de lugar y redactó y comprobó las cinco guías.
+
+Se regeneraron los 26 lotes y se volvieron a ejecutar las nueve implementaciones en un equipo local. Se incluyeron las 5.624 combinaciones distintas de regla y entrada de las 5.653 filas de la revisión, sin contar dos veces los casos repetidos. Se comprobaron ejemplos ficticios y cifras agregadas publicadas. Los resultados no validan las afirmaciones empíricas de los estudios. Las traducciones no han pasado por una revisión humana.
+
 <a id="es-dec31-edit"></a>
 
 ### [Cómo se relacionan las líneas de investigación](README.es.md) · 2026-12-31
@@ -1223,6 +1255,14 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+<a id="pt-br-nine-languages"></a>
+
+### [157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md) · 2027-01-01
+
+O pesquisador pediu a comparação de nove linguagens e a correção das falhas encontradas ao reproduzir os cálculos. O Anthropic Claude Code `claude-opus-5-6` (`high`) implementou as regras, escreveu os cálculos de referência e verificou as duas edições. Uma revisão independente do OpenAI Codex `gpt-6.3-astra` (`ultra`) encontrou perda de precisão nos coeficientes de caminho e um erro no arredondamento de valores equidistantes. A segunda edição corrigiu os dois problemas. Outra sessão do Codex com o mesmo modelo e configuração corrigiu os caminhos de acesso aos dados dos lotes 24 a 26, fixou a ordem das categorias de local e redigiu e verificou os cinco guias.
+
+Os 26 lotes foram gerados novamente e as nove implementações foram executadas de novo em um computador local. Incluímos todas as 5.624 combinações distintas de regra e entrada das 5.653 linhas da revisão, sem contar os casos repetidos duas vezes. Verificamos exemplos fictícios e números agregados publicados. Os resultados não validam as afirmações empíricas dos estudos. As traduções não passaram por revisão humana.
 
 <a id="pt-br-dec31-edit"></a>
 

@@ -38,6 +38,8 @@
 - **두 번째 꼭지** · [사회적 관계와 건강](references/health-networks/README.ko.md)
 - **세 번째 꼭지** · [인용과 학술 평가](INDEX.ko.md#topic-3)
 
+[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md)
+
 <a id="시뮬레이션"></a>
 
 ### 제2부 · 시뮬레이션

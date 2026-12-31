@@ -1,0 +1,689 @@
+{"n":1,"id":"1/F10.loan","case":"willing kin without means","src":"references","raw":"[[[\"kin\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":2,"id":"1/F10.loan","case":"incomplete roster","src":"references","raw":"[[[\"kin\",0,1]],0,1]","want":{"s":"ok","v":{"willing":0,"feasible":true,"received":true}}}
+{"n":3,"id":"1/F10.loan","case":"nothing known beyond the roster","src":"references","raw":"[[[\"kin\",0,1]],0,0]","want":{"s":"ok","v":{"willing":0,"feasible":null,"received":false}}}
+{"n":4,"id":"1/F10.loan","case":"loan without a lender","src":"references","raw":"[[[\"kin\",0,1]],1,1]","want":{"s":"reject"}}
+{"n":5,"id":"1/F10.motives","case":"anonymous gift in one church","src":"references","raw":"[\"nobody\",0,1,0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":6,"id":"1/F10.motives","case":"norm held toward anyone","src":"references","raw":"[\"nobody\",0,0,0]","want":{"s":"ok","v":["value introjection"]}}
+{"n":7,"id":"1/F10.motives","case":"favour to be returned","src":"references","raw":"[\"recipient\",0,0,0]","want":{"s":"ok","v":["reciprocity"]}}
+{"n":8,"id":"1/F10.motives","case":"agreed terms","src":"references","raw":"[\"recipient\",0,0,1]","want":{"s":"ok","v":["market exchange"]}}
+{"n":9,"id":"1/F10.motives","case":"community stands behind the debt","src":"references","raw":"[\"recipient\",1,1,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":10,"id":"1/F10.motives","case":"repayment unknown","src":"references","raw":"[null,0,1,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","reciprocity"]}}
+{"n":11,"id":"1/F10.motives","case":"unknown payer","src":"references","raw":"[\"bank\",0,0,0]","want":{"s":"reject"}}
+{"n":12,"id":"1/F10.hiring","case":"open","src":"references","raw":"[10,30,10,0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":13,"id":"1/F10.hiring","case":"kept inside","src":"references","raw":"[10,30,10,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":14,"id":"1/F10.hiring","case":"nobody outside","src":"references","raw":"[10,0,5,1]","want":{"s":"ok","v":{"members":0.5,"outsiders":null}}}
+{"n":15,"id":"1/F10.hiring","case":"half a job","src":"references","raw":"[10,30,0.5,1]","want":{"s":"reject"}}
+{"n":16,"id":"1/F10.claim","case":"civic city","src":"references","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":17,"id":"1/F10.claim","case":"all four met","src":"references","raw":"[[\"membership\"],[\"loans\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":18,"id":"1/F10.claim","case":"timing not recorded","src":"references","raw":"[[\"membership\"],[\"loans\"],null,1,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":true,"ready":null}}}
+{"n":19,"id":"1/F10.claim","case":"outcome came first","src":"references","raw":"[[\"membership\"],[\"loans\"],[2,1],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":20,"id":"1/F10.claim","case":"no definition","src":"references","raw":"[[],[\"loans\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":21,"id":"1/F10.loan","case":"asked by arguments/classics","src":"earlier checks","raw":"[[[\"a\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":22,"id":"1/F10.loan","case":"asked by arguments/classics","src":"earlier checks","raw":"[[[\"a\",1,1]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":23,"id":"1/F10.loan","case":"asked by arguments/classics","src":"earlier checks","raw":"[[[\"a\",1,0]],1,1]","want":{"s":"reject"}}
+{"n":24,"id":"1/F10.loan","case":"asked by arguments/classics","src":"earlier checks","raw":"[[[\"a\",1,0]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":25,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,2,2,0]","want":{"s":"ok","v":{"members":0.2857142857142857,"outsiders":0.2857142857142857}}}
+{"n":26,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,2,2,1]","want":{"s":"ok","v":{"members":0.4,"outsiders":0.0}}}
+{"n":27,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[4,6,2,0]","want":{"s":"ok","v":{"members":0.2,"outsiders":0.2}}}
+{"n":28,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[4,6,2,1]","want":{"s":"ok","v":{"members":0.5,"outsiders":0.0}}}
+{"n":29,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[7,5,2,0]","want":{"s":"ok","v":{"members":0.16666666666666666,"outsiders":0.16666666666666666}}}
+{"n":30,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[7,5,2,1]","want":{"s":"ok","v":{"members":0.2857142857142857,"outsiders":0.0}}}
+{"n":31,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[6,6,2,0]","want":{"s":"ok","v":{"members":0.16666666666666666,"outsiders":0.16666666666666666}}}
+{"n":32,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[6,6,2,1]","want":{"s":"ok","v":{"members":0.3333333333333333,"outsiders":0.0}}}
+{"n":33,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[4,7,2,0]","want":{"s":"ok","v":{"members":0.18181818181818182,"outsiders":0.18181818181818182}}}
+{"n":34,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[4,7,2,1]","want":{"s":"ok","v":{"members":0.5,"outsiders":0.0}}}
+{"n":35,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[9,4,2,0]","want":{"s":"ok","v":{"members":0.15384615384615385,"outsiders":0.15384615384615385}}}
+{"n":36,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[9,4,2,1]","want":{"s":"ok","v":{"members":0.2222222222222222,"outsiders":0.0}}}
+{"n":37,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[9,6,2,0]","want":{"s":"ok","v":{"members":0.13333333333333333,"outsiders":0.13333333333333333}}}
+{"n":38,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[9,6,2,1]","want":{"s":"ok","v":{"members":0.2222222222222222,"outsiders":0.0}}}
+{"n":39,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,6,2,0]","want":{"s":"ok","v":{"members":0.18181818181818182,"outsiders":0.18181818181818182}}}
+{"n":40,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,6,2,1]","want":{"s":"ok","v":{"members":0.4,"outsiders":0.0}}}
+{"n":41,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,5,2,0]","want":{"s":"ok","v":{"members":0.2,"outsiders":0.2}}}
+{"n":42,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,5,2,1]","want":{"s":"ok","v":{"members":0.4,"outsiders":0.0}}}
+{"n":43,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,9,2,0]","want":{"s":"ok","v":{"members":0.14285714285714285,"outsiders":0.14285714285714285}}}
+{"n":44,"id":"1/F10.hiring","case":"asked by arguments/classics","src":"earlier checks","raw":"[5,9,2,1]","want":{"s":"ok","v":{"members":0.4,"outsiders":0.0}}}
+{"n":45,"id":"1/F10.motives","case":"asked by arguments/classics","src":"earlier checks","raw":"[\"community\",1,1,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":46,"id":"1/F10.claim","case":"asked by arguments/classics","src":"earlier checks","raw":"[[\"success\"],[\"success\"],[0,1],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":47,"id":"1/F10.claim","case":"asked by arguments/classics","src":"earlier checks","raw":"[[\"ties\"],[\"success\"],[0,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":48,"id":"1/F10.loan","case":"probe args = [[[\"kin\", 1, 0]], 1]","src":"probe","raw":"[[[\"kin\",1,0]],1]","want":{"s":"reject"}}
+{"n":49,"id":"1/F10.loan","case":"probe args = [[[\"kin\", 1, 0]], 1, 0, null]","src":"probe","raw":"[[[\"kin\",1,0]],1,0,null]","want":{"s":"reject"}}
+{"n":50,"id":"1/F10.loan","case":"probe 0 = null","src":"probe","raw":"[null,1,0]","want":{"s":"reject"}}
+{"n":51,"id":"1/F10.loan","case":"probe 0 = {}","src":"probe","raw":"[{},1,0]","want":{"s":"reject"}}
+{"n":52,"id":"1/F10.loan","case":"probe 0 = \"x\"","src":"probe","raw":"[\"x\",1,0]","want":{"s":"reject"}}
+{"n":53,"id":"1/F10.loan","case":"probe 0 = 3","src":"probe","raw":"[3,1,0]","want":{"s":"reject"}}
+{"n":54,"id":"1/F10.loan","case":"probe 0 = []","src":"probe","raw":"[[],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":55,"id":"1/F10.loan","case":"probe 0 = [[\"kin\", 1, 0], [\"kin\", 1, 0]]","src":"probe","raw":"[[[\"kin\",1,0],[\"kin\",1,0]],1,0]","want":{"s":"reject"}}
+{"n":56,"id":"1/F10.loan","case":"probe 0 = [[\"kin\", 1, 0], null]","src":"probe","raw":"[[[\"kin\",1,0],null],1,0]","want":{"s":"reject"}}
+{"n":57,"id":"1/F10.loan","case":"probe 0 = [[\"kin\", 1, 0], \"1\"]","src":"probe","raw":"[[[\"kin\",1,0],\"1\"],1,0]","want":{"s":"reject"}}
+{"n":58,"id":"1/F10.loan","case":"probe 0.0 = null","src":"probe","raw":"[[null],1,0]","want":{"s":"reject"}}
+{"n":59,"id":"1/F10.loan","case":"probe 0.0 = {}","src":"probe","raw":"[[{}],1,0]","want":{"s":"reject"}}
+{"n":60,"id":"1/F10.loan","case":"probe 0.0 = \"x\"","src":"probe","raw":"[[\"x\"],1,0]","want":{"s":"reject"}}
+{"n":61,"id":"1/F10.loan","case":"probe 0.0 = [\"kin\", 1]","src":"probe","raw":"[[[\"kin\",1]],1,0]","want":{"s":"reject"}}
+{"n":62,"id":"1/F10.loan","case":"probe 0.0 = [\"kin\", 1, 0, null]","src":"probe","raw":"[[[\"kin\",1,0,null]],1,0]","want":{"s":"reject"}}
+{"n":63,"id":"1/F10.loan","case":"probe 0.0.0 = \"\"","src":"probe","raw":"[[[\"\",1,0]],1,0]","want":{"s":"reject"}}
+{"n":64,"id":"1/F10.loan","case":"probe 0.0.0 = null","src":"probe","raw":"[[[null,1,0]],1,0]","want":{"s":"reject"}}
+{"n":65,"id":"1/F10.loan","case":"probe 0.0.0 = 7","src":"probe","raw":"[[[7,1,0]],1,0]","want":{"s":"reject"}}
+{"n":66,"id":"1/F10.loan","case":"probe 0.0.0 = true","src":"probe","raw":"[[[true,1,0]],1,0]","want":{"s":"reject"}}
+{"n":67,"id":"1/F10.loan","case":"probe 0.0.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[[\"가 \\\"\\\\ é\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":68,"id":"1/F10.loan","case":"probe 0.0.1 = null","src":"probe","raw":"[[[\"kin\",null,0]],1,0]","want":{"s":"reject"}}
+{"n":69,"id":"1/F10.loan","case":"probe 0.0.1 = true","src":"probe","raw":"[[[\"kin\",true,0]],1,0]","want":{"s":"reject"}}
+{"n":70,"id":"1/F10.loan","case":"probe 0.0.1 = false","src":"probe","raw":"[[[\"kin\",false,0]],1,0]","want":{"s":"reject"}}
+{"n":71,"id":"1/F10.loan","case":"probe 0.0.1 = \"1\"","src":"probe","raw":"[[[\"kin\",\"1\",0]],1,0]","want":{"s":"reject"}}
+{"n":72,"id":"1/F10.loan","case":"probe 0.0.1 = 1.5","src":"probe","raw":"[[[\"kin\",1.5,0]],1,0]","want":{"s":"reject"}}
+{"n":73,"id":"1/F10.loan","case":"probe 0.0.1 = -1","src":"probe","raw":"[[[\"kin\",-1,0]],1,0]","want":{"s":"reject"}}
+{"n":74,"id":"1/F10.loan","case":"probe 0.0.1 = 1.0","src":"probe","raw":"[[[\"kin\",1.0,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":75,"id":"1/F10.loan","case":"probe 0.0.1 = 0","src":"probe","raw":"[[[\"kin\",0,0]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":76,"id":"1/F10.loan","case":"probe 0.0.1 = 2","src":"probe","raw":"[[[\"kin\",2,0]],1,0]","want":{"s":"reject"}}
+{"n":77,"id":"1/F10.loan","case":"probe 0.0.1 = [1]","src":"probe","raw":"[[[\"kin\",[1],0]],1,0]","want":{"s":"reject"}}
+{"n":78,"id":"1/F10.loan","case":"probe 0.0.2 = null","src":"probe","raw":"[[[\"kin\",1,null]],1,0]","want":{"s":"reject"}}
+{"n":79,"id":"1/F10.loan","case":"probe 0.0.2 = true","src":"probe","raw":"[[[\"kin\",1,true]],1,0]","want":{"s":"reject"}}
+{"n":80,"id":"1/F10.loan","case":"probe 0.0.2 = false","src":"probe","raw":"[[[\"kin\",1,false]],1,0]","want":{"s":"reject"}}
+{"n":81,"id":"1/F10.loan","case":"probe 0.0.2 = \"0\"","src":"probe","raw":"[[[\"kin\",1,\"0\"]],1,0]","want":{"s":"reject"}}
+{"n":82,"id":"1/F10.loan","case":"probe 0.0.2 = 0.5","src":"probe","raw":"[[[\"kin\",1,0.5]],1,0]","want":{"s":"reject"}}
+{"n":83,"id":"1/F10.loan","case":"probe 0.0.2 = -1","src":"probe","raw":"[[[\"kin\",1,-1]],1,0]","want":{"s":"reject"}}
+{"n":84,"id":"1/F10.loan","case":"probe 0.0.2 = 0.0","src":"probe","raw":"[[[\"kin\",1,0.0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":85,"id":"1/F10.loan","case":"probe 0.0.2 = 1","src":"probe","raw":"[[[\"kin\",1,1]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":86,"id":"1/F10.loan","case":"probe 0.0.2 = 2","src":"probe","raw":"[[[\"kin\",1,2]],1,0]","want":{"s":"reject"}}
+{"n":87,"id":"1/F10.loan","case":"probe 0.0.2 = [0]","src":"probe","raw":"[[[\"kin\",1,[0]]],1,0]","want":{"s":"reject"}}
+{"n":88,"id":"1/F10.loan","case":"probe 1 = null","src":"probe","raw":"[[[\"kin\",1,0]],null,0]","want":{"s":"reject"}}
+{"n":89,"id":"1/F10.loan","case":"probe 1 = true","src":"probe","raw":"[[[\"kin\",1,0]],true,0]","want":{"s":"reject"}}
+{"n":90,"id":"1/F10.loan","case":"probe 1 = false","src":"probe","raw":"[[[\"kin\",1,0]],false,0]","want":{"s":"reject"}}
+{"n":91,"id":"1/F10.loan","case":"probe 1 = \"1\"","src":"probe","raw":"[[[\"kin\",1,0]],\"1\",0]","want":{"s":"reject"}}
+{"n":92,"id":"1/F10.loan","case":"probe 1 = 1.5","src":"probe","raw":"[[[\"kin\",1,0]],1.5,0]","want":{"s":"reject"}}
+{"n":93,"id":"1/F10.loan","case":"probe 1 = -1","src":"probe","raw":"[[[\"kin\",1,0]],-1,0]","want":{"s":"reject"}}
+{"n":94,"id":"1/F10.loan","case":"probe 1 = 1.0","src":"probe","raw":"[[[\"kin\",1,0]],1.0,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":95,"id":"1/F10.loan","case":"probe 1 = 0","src":"probe","raw":"[[[\"kin\",1,0]],0,0]","want":{"s":"ok","v":{"willing":1,"feasible":null,"received":false}}}
+{"n":96,"id":"1/F10.loan","case":"probe 1 = 2","src":"probe","raw":"[[[\"kin\",1,0]],2,0]","want":{"s":"reject"}}
+{"n":97,"id":"1/F10.loan","case":"probe 1 = [1]","src":"probe","raw":"[[[\"kin\",1,0]],[1],0]","want":{"s":"reject"}}
+{"n":98,"id":"1/F10.loan","case":"probe 2 = null","src":"probe","raw":"[[[\"kin\",1,0]],1,null]","want":{"s":"reject"}}
+{"n":99,"id":"1/F10.loan","case":"probe 2 = true","src":"probe","raw":"[[[\"kin\",1,0]],1,true]","want":{"s":"reject"}}
+{"n":100,"id":"1/F10.loan","case":"probe 2 = false","src":"probe","raw":"[[[\"kin\",1,0]],1,false]","want":{"s":"reject"}}
+{"n":101,"id":"1/F10.loan","case":"probe 2 = \"0\"","src":"probe","raw":"[[[\"kin\",1,0]],1,\"0\"]","want":{"s":"reject"}}
+{"n":102,"id":"1/F10.loan","case":"probe 2 = 0.5","src":"probe","raw":"[[[\"kin\",1,0]],1,0.5]","want":{"s":"reject"}}
+{"n":103,"id":"1/F10.loan","case":"probe 2 = -1","src":"probe","raw":"[[[\"kin\",1,0]],1,-1]","want":{"s":"reject"}}
+{"n":104,"id":"1/F10.loan","case":"probe 2 = 0.0","src":"probe","raw":"[[[\"kin\",1,0]],1,0.0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":105,"id":"1/F10.loan","case":"probe 2 = 1","src":"probe","raw":"[[[\"kin\",1,0]],1,1]","want":{"s":"reject"}}
+{"n":106,"id":"1/F10.loan","case":"probe 2 = 2","src":"probe","raw":"[[[\"kin\",1,0]],1,2]","want":{"s":"reject"}}
+{"n":107,"id":"1/F10.loan","case":"probe 2 = [0]","src":"probe","raw":"[[[\"kin\",1,0]],1,[0]]","want":{"s":"reject"}}
+{"n":108,"id":"1/F10.loan","case":"probe word in a list at 0.0.0","src":"probe","raw":"[[[[\"kin\"],1,0]],1,0]","want":{"s":"reject"}}
+{"n":109,"id":"1/F10.motives","case":"probe args = [\"nobody\", 0, 1]","src":"probe","raw":"[\"nobody\",0,1]","want":{"s":"reject"}}
+{"n":110,"id":"1/F10.motives","case":"probe args = [\"nobody\", 0, 1, 0, null]","src":"probe","raw":"[\"nobody\",0,1,0,null]","want":{"s":"reject"}}
+{"n":111,"id":"1/F10.motives","case":"probe 0 = \"\"","src":"probe","raw":"[\"\",0,1,0]","want":{"s":"reject"}}
+{"n":112,"id":"1/F10.motives","case":"probe 0 = 0","src":"probe","raw":"[0,0,1,0]","want":{"s":"reject"}}
+{"n":113,"id":"1/F10.motives","case":"probe 0 = \"other\"","src":"probe","raw":"[\"other\",0,1,0]","want":{"s":"reject"}}
+{"n":114,"id":"1/F10.motives","case":"probe 0 = \"recipient\"","src":"probe","raw":"[\"recipient\",0,1,0]","want":{"s":"ok","v":["reciprocity"]}}
+{"n":115,"id":"1/F10.motives","case":"probe 0 = \"community\"","src":"probe","raw":"[\"community\",0,1,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":116,"id":"1/F10.motives","case":"probe 1 = null","src":"probe","raw":"[\"nobody\",null,1,0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":117,"id":"1/F10.motives","case":"probe 1 = true","src":"probe","raw":"[\"nobody\",true,1,0]","want":{"s":"reject"}}
+{"n":118,"id":"1/F10.motives","case":"probe 1 = false","src":"probe","raw":"[\"nobody\",false,1,0]","want":{"s":"reject"}}
+{"n":119,"id":"1/F10.motives","case":"probe 1 = \"0\"","src":"probe","raw":"[\"nobody\",\"0\",1,0]","want":{"s":"reject"}}
+{"n":120,"id":"1/F10.motives","case":"probe 1 = 0.5","src":"probe","raw":"[\"nobody\",0.5,1,0]","want":{"s":"reject"}}
+{"n":121,"id":"1/F10.motives","case":"probe 1 = -1","src":"probe","raw":"[\"nobody\",-1,1,0]","want":{"s":"reject"}}
+{"n":122,"id":"1/F10.motives","case":"probe 1 = 0.0","src":"probe","raw":"[\"nobody\",0.0,1,0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":123,"id":"1/F10.motives","case":"probe 1 = 1","src":"probe","raw":"[\"nobody\",1,1,0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":124,"id":"1/F10.motives","case":"probe 1 = 2","src":"probe","raw":"[\"nobody\",2,1,0]","want":{"s":"reject"}}
+{"n":125,"id":"1/F10.motives","case":"probe 1 = [0]","src":"probe","raw":"[\"nobody\",[0],1,0]","want":{"s":"reject"}}
+{"n":126,"id":"1/F10.motives","case":"probe 2 = null","src":"probe","raw":"[\"nobody\",0,null,0]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":127,"id":"1/F10.motives","case":"probe 2 = true","src":"probe","raw":"[\"nobody\",0,true,0]","want":{"s":"reject"}}
+{"n":128,"id":"1/F10.motives","case":"probe 2 = false","src":"probe","raw":"[\"nobody\",0,false,0]","want":{"s":"reject"}}
+{"n":129,"id":"1/F10.motives","case":"probe 2 = \"1\"","src":"probe","raw":"[\"nobody\",0,\"1\",0]","want":{"s":"reject"}}
+{"n":130,"id":"1/F10.motives","case":"probe 2 = 1.5","src":"probe","raw":"[\"nobody\",0,1.5,0]","want":{"s":"reject"}}
+{"n":131,"id":"1/F10.motives","case":"probe 2 = -1","src":"probe","raw":"[\"nobody\",0,-1,0]","want":{"s":"reject"}}
+{"n":132,"id":"1/F10.motives","case":"probe 2 = 1.0","src":"probe","raw":"[\"nobody\",0,1.0,0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":133,"id":"1/F10.motives","case":"probe 2 = 2","src":"probe","raw":"[\"nobody\",0,2,0]","want":{"s":"reject"}}
+{"n":134,"id":"1/F10.motives","case":"probe 2 = [1]","src":"probe","raw":"[\"nobody\",0,[1],0]","want":{"s":"reject"}}
+{"n":135,"id":"1/F10.motives","case":"probe 3 = null","src":"probe","raw":"[\"nobody\",0,1,null]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":136,"id":"1/F10.motives","case":"probe 3 = true","src":"probe","raw":"[\"nobody\",0,1,true]","want":{"s":"reject"}}
+{"n":137,"id":"1/F10.motives","case":"probe 3 = false","src":"probe","raw":"[\"nobody\",0,1,false]","want":{"s":"reject"}}
+{"n":138,"id":"1/F10.motives","case":"probe 3 = \"0\"","src":"probe","raw":"[\"nobody\",0,1,\"0\"]","want":{"s":"reject"}}
+{"n":139,"id":"1/F10.motives","case":"probe 3 = 0.5","src":"probe","raw":"[\"nobody\",0,1,0.5]","want":{"s":"reject"}}
+{"n":140,"id":"1/F10.motives","case":"probe 3 = -1","src":"probe","raw":"[\"nobody\",0,1,-1]","want":{"s":"reject"}}
+{"n":141,"id":"1/F10.motives","case":"probe 3 = 0.0","src":"probe","raw":"[\"nobody\",0,1,0.0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":142,"id":"1/F10.motives","case":"probe 3 = 1","src":"probe","raw":"[\"nobody\",0,1,1]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":143,"id":"1/F10.motives","case":"probe 3 = 2","src":"probe","raw":"[\"nobody\",0,1,2]","want":{"s":"reject"}}
+{"n":144,"id":"1/F10.motives","case":"probe 3 = [0]","src":"probe","raw":"[\"nobody\",0,1,[0]]","want":{"s":"reject"}}
+{"n":145,"id":"1/F10.motives","case":"probe word in a list at 0","src":"probe","raw":"[[\"nobody\"],0,1,0]","want":{"s":"reject"}}
+{"n":146,"id":"1/F10.hiring","case":"probe args = [10, 30, 10]","src":"probe","raw":"[10,30,10]","want":{"s":"reject"}}
+{"n":147,"id":"1/F10.hiring","case":"probe args = [10, 30, 10, 0, null]","src":"probe","raw":"[10,30,10,0,null]","want":{"s":"reject"}}
+{"n":148,"id":"1/F10.hiring","case":"probe 0 = null","src":"probe","raw":"[null,30,10,0]","want":{"s":"reject"}}
+{"n":149,"id":"1/F10.hiring","case":"probe 0 = true","src":"probe","raw":"[true,30,10,0]","want":{"s":"reject"}}
+{"n":150,"id":"1/F10.hiring","case":"probe 0 = false","src":"probe","raw":"[false,30,10,0]","want":{"s":"reject"}}
+{"n":151,"id":"1/F10.hiring","case":"probe 0 = \"10\"","src":"probe","raw":"[\"10\",30,10,0]","want":{"s":"reject"}}
+{"n":152,"id":"1/F10.hiring","case":"probe 0 = 10.5","src":"probe","raw":"[10.5,30,10,0]","want":{"s":"reject"}}
+{"n":153,"id":"1/F10.hiring","case":"probe 0 = -1","src":"probe","raw":"[-1,30,10,0]","want":{"s":"reject"}}
+{"n":154,"id":"1/F10.hiring","case":"probe 0 = 10.0","src":"probe","raw":"[10.0,30,10,0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":155,"id":"1/F10.hiring","case":"probe 0 = 0","src":"probe","raw":"[0,30,10,0]","want":{"s":"ok","v":{"members":null,"outsiders":0.3333333333333333}}}
+{"n":156,"id":"1/F10.hiring","case":"probe 0 = 1000000","src":"probe","raw":"[1000000,30,10,0]","want":{"s":"ok","v":{"members":9.99970000899973e-06,"outsiders":9.99970000899973e-06}}}
+{"n":157,"id":"1/F10.hiring","case":"probe 0 = 1000001","src":"probe","raw":"[1000001,30,10,0]","want":{"s":"reject"}}
+{"n":158,"id":"1/F10.hiring","case":"probe 0 = [10]","src":"probe","raw":"[[10],30,10,0]","want":{"s":"reject"}}
+{"n":159,"id":"1/F10.hiring","case":"probe 1 = null","src":"probe","raw":"[10,null,10,0]","want":{"s":"reject"}}
+{"n":160,"id":"1/F10.hiring","case":"probe 1 = true","src":"probe","raw":"[10,true,10,0]","want":{"s":"reject"}}
+{"n":161,"id":"1/F10.hiring","case":"probe 1 = false","src":"probe","raw":"[10,false,10,0]","want":{"s":"reject"}}
+{"n":162,"id":"1/F10.hiring","case":"probe 1 = \"30\"","src":"probe","raw":"[10,\"30\",10,0]","want":{"s":"reject"}}
+{"n":163,"id":"1/F10.hiring","case":"probe 1 = 30.5","src":"probe","raw":"[10,30.5,10,0]","want":{"s":"reject"}}
+{"n":164,"id":"1/F10.hiring","case":"probe 1 = -1","src":"probe","raw":"[10,-1,10,0]","want":{"s":"reject"}}
+{"n":165,"id":"1/F10.hiring","case":"probe 1 = 30.0","src":"probe","raw":"[10,30.0,10,0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":166,"id":"1/F10.hiring","case":"probe 1 = 0","src":"probe","raw":"[10,0,10,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":null}}}
+{"n":167,"id":"1/F10.hiring","case":"probe 1 = 1000000","src":"probe","raw":"[10,1000000,10,0]","want":{"s":"ok","v":{"members":9.99990000099999e-06,"outsiders":9.99990000099999e-06}}}
+{"n":168,"id":"1/F10.hiring","case":"probe 1 = 1000001","src":"probe","raw":"[10,1000001,10,0]","want":{"s":"reject"}}
+{"n":169,"id":"1/F10.hiring","case":"probe 1 = [30]","src":"probe","raw":"[10,[30],10,0]","want":{"s":"reject"}}
+{"n":170,"id":"1/F10.hiring","case":"probe 2 = null","src":"probe","raw":"[10,30,null,0]","want":{"s":"reject"}}
+{"n":171,"id":"1/F10.hiring","case":"probe 2 = true","src":"probe","raw":"[10,30,true,0]","want":{"s":"reject"}}
+{"n":172,"id":"1/F10.hiring","case":"probe 2 = false","src":"probe","raw":"[10,30,false,0]","want":{"s":"reject"}}
+{"n":173,"id":"1/F10.hiring","case":"probe 2 = \"10\"","src":"probe","raw":"[10,30,\"10\",0]","want":{"s":"reject"}}
+{"n":174,"id":"1/F10.hiring","case":"probe 2 = 10.5","src":"probe","raw":"[10,30,10.5,0]","want":{"s":"reject"}}
+{"n":175,"id":"1/F10.hiring","case":"probe 2 = -1","src":"probe","raw":"[10,30,-1,0]","want":{"s":"reject"}}
+{"n":176,"id":"1/F10.hiring","case":"probe 2 = 10.0","src":"probe","raw":"[10,30,10.0,0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":177,"id":"1/F10.hiring","case":"probe 2 = 0","src":"probe","raw":"[10,30,0,0]","want":{"s":"ok","v":{"members":0.0,"outsiders":0.0}}}
+{"n":178,"id":"1/F10.hiring","case":"probe 2 = 1000000","src":"probe","raw":"[10,30,1000000,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":179,"id":"1/F10.hiring","case":"probe 2 = 1000001","src":"probe","raw":"[10,30,1000001,0]","want":{"s":"reject"}}
+{"n":180,"id":"1/F10.hiring","case":"probe 2 = [10]","src":"probe","raw":"[10,30,[10],0]","want":{"s":"reject"}}
+{"n":181,"id":"1/F10.hiring","case":"probe 3 = null","src":"probe","raw":"[10,30,10,null]","want":{"s":"reject"}}
+{"n":182,"id":"1/F10.hiring","case":"probe 3 = true","src":"probe","raw":"[10,30,10,true]","want":{"s":"reject"}}
+{"n":183,"id":"1/F10.hiring","case":"probe 3 = false","src":"probe","raw":"[10,30,10,false]","want":{"s":"reject"}}
+{"n":184,"id":"1/F10.hiring","case":"probe 3 = \"0\"","src":"probe","raw":"[10,30,10,\"0\"]","want":{"s":"reject"}}
+{"n":185,"id":"1/F10.hiring","case":"probe 3 = 0.5","src":"probe","raw":"[10,30,10,0.5]","want":{"s":"reject"}}
+{"n":186,"id":"1/F10.hiring","case":"probe 3 = -1","src":"probe","raw":"[10,30,10,-1]","want":{"s":"reject"}}
+{"n":187,"id":"1/F10.hiring","case":"probe 3 = 0.0","src":"probe","raw":"[10,30,10,0.0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":188,"id":"1/F10.hiring","case":"probe 3 = 2","src":"probe","raw":"[10,30,10,2]","want":{"s":"reject"}}
+{"n":189,"id":"1/F10.hiring","case":"probe 3 = [0]","src":"probe","raw":"[10,30,10,[0]]","want":{"s":"reject"}}
+{"n":190,"id":"1/F10.claim","case":"probe args = [[\"cooperation\"], [\"cooperation\"], [1, 2], 1]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1]","want":{"s":"reject"}}
+{"n":191,"id":"1/F10.claim","case":"probe args = [[\"cooperation\"], [\"cooperation\"], [1, 2], 1, 1, null]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,1,null]","want":{"s":"reject"}}
+{"n":192,"id":"1/F10.claim","case":"probe 0 = null","src":"probe","raw":"[null,[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":193,"id":"1/F10.claim","case":"probe 0 = {}","src":"probe","raw":"[{},[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":194,"id":"1/F10.claim","case":"probe 0 = \"x\"","src":"probe","raw":"[\"x\",[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":195,"id":"1/F10.claim","case":"probe 0 = 3","src":"probe","raw":"[3,[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":196,"id":"1/F10.claim","case":"probe 0 = []","src":"probe","raw":"[[],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":197,"id":"1/F10.claim","case":"probe 0 = [\"cooperation\", \"cooperation\"]","src":"probe","raw":"[[\"cooperation\",\"cooperation\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":198,"id":"1/F10.claim","case":"probe 0 = [\"cooperation\", \"\"]","src":"probe","raw":"[[\"cooperation\",\"\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":199,"id":"1/F10.claim","case":"probe 0 = [\"cooperation\", 7]","src":"probe","raw":"[[\"cooperation\",7],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":200,"id":"1/F10.claim","case":"probe 0 = [\"cooperation\", [\"Q\"]]","src":"probe","raw":"[[\"cooperation\",[\"Q\"]],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":201,"id":"1/F10.claim","case":"probe 0 = [\"cooperation\", null]","src":"probe","raw":"[[\"cooperation\",null],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":202,"id":"1/F10.claim","case":"probe 0.0 = \"\"","src":"probe","raw":"[[\"\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":203,"id":"1/F10.claim","case":"probe 0.0 = null","src":"probe","raw":"[[null],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":204,"id":"1/F10.claim","case":"probe 0.0 = 7","src":"probe","raw":"[[7],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":205,"id":"1/F10.claim","case":"probe 0.0 = true","src":"probe","raw":"[[true],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":206,"id":"1/F10.claim","case":"probe 0.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[\"가 \\\"\\\\ é\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":207,"id":"1/F10.claim","case":"probe 1 = null","src":"probe","raw":"[[\"cooperation\"],null,[1,2],1,1]","want":{"s":"reject"}}
+{"n":208,"id":"1/F10.claim","case":"probe 1 = {}","src":"probe","raw":"[[\"cooperation\"],{},[1,2],1,1]","want":{"s":"reject"}}
+{"n":209,"id":"1/F10.claim","case":"probe 1 = \"x\"","src":"probe","raw":"[[\"cooperation\"],\"x\",[1,2],1,1]","want":{"s":"reject"}}
+{"n":210,"id":"1/F10.claim","case":"probe 1 = 3","src":"probe","raw":"[[\"cooperation\"],3,[1,2],1,1]","want":{"s":"reject"}}
+{"n":211,"id":"1/F10.claim","case":"probe 1 = []","src":"probe","raw":"[[\"cooperation\"],[],[1,2],1,1]","want":{"s":"reject"}}
+{"n":212,"id":"1/F10.claim","case":"probe 1 = [\"cooperation\", \"cooperation\"]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\",\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":213,"id":"1/F10.claim","case":"probe 1 = [\"cooperation\", \"\"]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\",\"\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":214,"id":"1/F10.claim","case":"probe 1 = [\"cooperation\", 7]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\",7],[1,2],1,1]","want":{"s":"reject"}}
+{"n":215,"id":"1/F10.claim","case":"probe 1 = [\"cooperation\", [\"Q\"]]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\",[\"Q\"]],[1,2],1,1]","want":{"s":"reject"}}
+{"n":216,"id":"1/F10.claim","case":"probe 1 = [\"cooperation\", null]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\",null],[1,2],1,1]","want":{"s":"reject"}}
+{"n":217,"id":"1/F10.claim","case":"probe 1.0 = \"\"","src":"probe","raw":"[[\"cooperation\"],[\"\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":218,"id":"1/F10.claim","case":"probe 1.0 = null","src":"probe","raw":"[[\"cooperation\"],[null],[1,2],1,1]","want":{"s":"reject"}}
+{"n":219,"id":"1/F10.claim","case":"probe 1.0 = 7","src":"probe","raw":"[[\"cooperation\"],[7],[1,2],1,1]","want":{"s":"reject"}}
+{"n":220,"id":"1/F10.claim","case":"probe 1.0 = true","src":"probe","raw":"[[\"cooperation\"],[true],[1,2],1,1]","want":{"s":"reject"}}
+{"n":221,"id":"1/F10.claim","case":"probe 1.0 = \"가 \\\"\\\\ é\"","src":"probe","raw":"[[\"cooperation\"],[\"가 \\\"\\\\ é\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":222,"id":"1/F10.claim","case":"probe 2 = null","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],null,1,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":true,"ready":false}}}
+{"n":223,"id":"1/F10.claim","case":"probe 2 = {}","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],{},1,1]","want":{"s":"reject"}}
+{"n":224,"id":"1/F10.claim","case":"probe 2 = \"x\"","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],\"x\",1,1]","want":{"s":"reject"}}
+{"n":225,"id":"1/F10.claim","case":"probe 2 = [1]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1],1,1]","want":{"s":"reject"}}
+{"n":226,"id":"1/F10.claim","case":"probe 2 = [1, 2, null]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2,null],1,1]","want":{"s":"reject"}}
+{"n":227,"id":"1/F10.claim","case":"probe 2.0 = null","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[null,2],1,1]","want":{"s":"reject"}}
+{"n":228,"id":"1/F10.claim","case":"probe 2.0 = true","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[true,2],1,1]","want":{"s":"reject"}}
+{"n":229,"id":"1/F10.claim","case":"probe 2.0 = \"1\"","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[\"1\",2],1,1]","want":{"s":"reject"}}
+{"n":230,"id":"1/F10.claim","case":"probe 2.0 = [1]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[[1],2],1,1]","want":{"s":"reject"}}
+{"n":231,"id":"1/F10.claim","case":"probe 2.0 = 0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[0,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":232,"id":"1/F10.claim","case":"probe 2.0 = -1000000000.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[-1000000000.0,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":233,"id":"1/F10.claim","case":"probe 2.0 = 1000000000.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1000000000.0,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":234,"id":"1/F10.claim","case":"probe 2.0 = -1000000000.25","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[-1000000000.25,2],1,1]","want":{"s":"reject"}}
+{"n":235,"id":"1/F10.claim","case":"probe 2.0 = 1000000000.25","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1000000000.25,2],1,1]","want":{"s":"reject"}}
+{"n":236,"id":"1/F10.claim","case":"probe 2.1 = null","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,null],1,1]","want":{"s":"reject"}}
+{"n":237,"id":"1/F10.claim","case":"probe 2.1 = true","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,true],1,1]","want":{"s":"reject"}}
+{"n":238,"id":"1/F10.claim","case":"probe 2.1 = \"2\"","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,\"2\"],1,1]","want":{"s":"reject"}}
+{"n":239,"id":"1/F10.claim","case":"probe 2.1 = [2]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,[2]],1,1]","want":{"s":"reject"}}
+{"n":240,"id":"1/F10.claim","case":"probe 2.1 = 0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,0],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":241,"id":"1/F10.claim","case":"probe 2.1 = -1000000000.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,-1000000000.0],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":242,"id":"1/F10.claim","case":"probe 2.1 = 1000000000.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,1000000000.0],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":243,"id":"1/F10.claim","case":"probe 2.1 = -1000000000.25","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,-1000000000.25],1,1]","want":{"s":"reject"}}
+{"n":244,"id":"1/F10.claim","case":"probe 2.1 = 1000000000.25","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,1000000000.25],1,1]","want":{"s":"reject"}}
+{"n":245,"id":"1/F10.claim","case":"probe 3 = null","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":true,"ready":false}}}
+{"n":246,"id":"1/F10.claim","case":"probe 3 = true","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],true,1]","want":{"s":"reject"}}
+{"n":247,"id":"1/F10.claim","case":"probe 3 = false","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],false,1]","want":{"s":"reject"}}
+{"n":248,"id":"1/F10.claim","case":"probe 3 = \"1\"","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],\"1\",1]","want":{"s":"reject"}}
+{"n":249,"id":"1/F10.claim","case":"probe 3 = 1.5","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1.5,1]","want":{"s":"reject"}}
+{"n":250,"id":"1/F10.claim","case":"probe 3 = -1","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],-1,1]","want":{"s":"reject"}}
+{"n":251,"id":"1/F10.claim","case":"probe 3 = 1.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1.0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":252,"id":"1/F10.claim","case":"probe 3 = 0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":253,"id":"1/F10.claim","case":"probe 3 = 2","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],2,1]","want":{"s":"reject"}}
+{"n":254,"id":"1/F10.claim","case":"probe 3 = [1]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],[1],1]","want":{"s":"reject"}}
+{"n":255,"id":"1/F10.claim","case":"probe 4 = null","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":null,"ready":false}}}
+{"n":256,"id":"1/F10.claim","case":"probe 4 = true","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,true]","want":{"s":"reject"}}
+{"n":257,"id":"1/F10.claim","case":"probe 4 = false","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,false]","want":{"s":"reject"}}
+{"n":258,"id":"1/F10.claim","case":"probe 4 = \"1\"","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,\"1\"]","want":{"s":"reject"}}
+{"n":259,"id":"1/F10.claim","case":"probe 4 = 1.5","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,1.5]","want":{"s":"reject"}}
+{"n":260,"id":"1/F10.claim","case":"probe 4 = -1","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,-1]","want":{"s":"reject"}}
+{"n":261,"id":"1/F10.claim","case":"probe 4 = 1.0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,1.0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":262,"id":"1/F10.claim","case":"probe 4 = 0","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":263,"id":"1/F10.claim","case":"probe 4 = 2","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,2]","want":{"s":"reject"}}
+{"n":264,"id":"1/F10.claim","case":"probe 4 = [1]","src":"probe","raw":"[[\"cooperation\"],[\"cooperation\"],[1,2],1,[1]]","want":{"s":"reject"}}
+{"n":265,"id":"1/F10.claim","case":"probe word in a list at 0.0","src":"probe","raw":"[[[\"cooperation\"]],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":266,"id":"1/F10.claim","case":"probe word in a list at 1.0","src":"probe","raw":"[[\"cooperation\"],[[\"cooperation\"]],[1,2],1,1]","want":{"s":"reject"}}
+{"n":267,"id":"1/F10.motives","case":"every record, ? ? ? ?","src":"new","raw":"[null,null,null,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","reciprocity","value introjection"]}}
+{"n":268,"id":"1/F10.motives","case":"every record, ? ? ? 0","src":"new","raw":"[null,null,null,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","reciprocity","value introjection"]}}
+{"n":269,"id":"1/F10.motives","case":"every record, ? ? ? 1","src":"new","raw":"[null,null,null,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","value introjection"]}}
+{"n":270,"id":"1/F10.motives","case":"every record, ? ? 0 ?","src":"new","raw":"[null,null,0,null]","want":{"s":"ok","v":["enforceable trust","market exchange","reciprocity","value introjection"]}}
+{"n":271,"id":"1/F10.motives","case":"every record, ? ? 0 0","src":"new","raw":"[null,null,0,0]","want":{"s":"ok","v":["enforceable trust","reciprocity","value introjection"]}}
+{"n":272,"id":"1/F10.motives","case":"every record, ? ? 0 1","src":"new","raw":"[null,null,0,1]","want":{"s":"ok","v":["enforceable trust","market exchange","value introjection"]}}
+{"n":273,"id":"1/F10.motives","case":"every record, ? ? 1 ?","src":"new","raw":"[null,null,1,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","reciprocity"]}}
+{"n":274,"id":"1/F10.motives","case":"every record, ? ? 1 0","src":"new","raw":"[null,null,1,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","reciprocity"]}}
+{"n":275,"id":"1/F10.motives","case":"every record, ? ? 1 1","src":"new","raw":"[null,null,1,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange"]}}
+{"n":276,"id":"1/F10.motives","case":"every record, ? 0 ? ?","src":"new","raw":"[null,0,null,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","reciprocity","value introjection"]}}
+{"n":277,"id":"1/F10.motives","case":"every record, ? 0 ? 0","src":"new","raw":"[null,0,null,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","reciprocity","value introjection"]}}
+{"n":278,"id":"1/F10.motives","case":"every record, ? 0 ? 1","src":"new","raw":"[null,0,null,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","value introjection"]}}
+{"n":279,"id":"1/F10.motives","case":"every record, ? 0 0 ?","src":"new","raw":"[null,0,0,null]","want":{"s":"ok","v":["enforceable trust","market exchange","reciprocity","value introjection"]}}
+{"n":280,"id":"1/F10.motives","case":"every record, ? 0 0 0","src":"new","raw":"[null,0,0,0]","want":{"s":"ok","v":["enforceable trust","reciprocity","value introjection"]}}
+{"n":281,"id":"1/F10.motives","case":"every record, ? 0 0 1","src":"new","raw":"[null,0,0,1]","want":{"s":"ok","v":["enforceable trust","market exchange","value introjection"]}}
+{"n":282,"id":"1/F10.motives","case":"every record, ? 0 1 ?","src":"new","raw":"[null,0,1,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange","reciprocity"]}}
+{"n":283,"id":"1/F10.motives","case":"every record, ? 0 1 1","src":"new","raw":"[null,0,1,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","market exchange"]}}
+{"n":284,"id":"1/F10.motives","case":"every record, ? 1 ? ?","src":"new","raw":"[null,1,null,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","value introjection"]}}
+{"n":285,"id":"1/F10.motives","case":"every record, ? 1 ? 0","src":"new","raw":"[null,1,null,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","value introjection"]}}
+{"n":286,"id":"1/F10.motives","case":"every record, ? 1 ? 1","src":"new","raw":"[null,1,null,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust","value introjection"]}}
+{"n":287,"id":"1/F10.motives","case":"every record, ? 1 0 ?","src":"new","raw":"[null,1,0,null]","want":{"s":"ok","v":["enforceable trust","value introjection"]}}
+{"n":288,"id":"1/F10.motives","case":"every record, ? 1 0 0","src":"new","raw":"[null,1,0,0]","want":{"s":"ok","v":["enforceable trust","value introjection"]}}
+{"n":289,"id":"1/F10.motives","case":"every record, ? 1 0 1","src":"new","raw":"[null,1,0,1]","want":{"s":"ok","v":["enforceable trust","value introjection"]}}
+{"n":290,"id":"1/F10.motives","case":"every record, ? 1 1 ?","src":"new","raw":"[null,1,1,null]","want":{"s":"ok","v":["bounded solidarity","enforceable trust"]}}
+{"n":291,"id":"1/F10.motives","case":"every record, ? 1 1 0","src":"new","raw":"[null,1,1,0]","want":{"s":"ok","v":["bounded solidarity","enforceable trust"]}}
+{"n":292,"id":"1/F10.motives","case":"every record, ? 1 1 1","src":"new","raw":"[null,1,1,1]","want":{"s":"ok","v":["bounded solidarity","enforceable trust"]}}
+{"n":293,"id":"1/F10.motives","case":"every record, nobody ? ? ?","src":"new","raw":"[\"nobody\",null,null,null]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":294,"id":"1/F10.motives","case":"every record, nobody ? ? 0","src":"new","raw":"[\"nobody\",null,null,0]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":295,"id":"1/F10.motives","case":"every record, nobody ? ? 1","src":"new","raw":"[\"nobody\",null,null,1]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":296,"id":"1/F10.motives","case":"every record, nobody ? 0 ?","src":"new","raw":"[\"nobody\",null,0,null]","want":{"s":"ok","v":["value introjection"]}}
+{"n":297,"id":"1/F10.motives","case":"every record, nobody ? 0 0","src":"new","raw":"[\"nobody\",null,0,0]","want":{"s":"ok","v":["value introjection"]}}
+{"n":298,"id":"1/F10.motives","case":"every record, nobody ? 0 1","src":"new","raw":"[\"nobody\",null,0,1]","want":{"s":"ok","v":["value introjection"]}}
+{"n":299,"id":"1/F10.motives","case":"every record, nobody ? 1 ?","src":"new","raw":"[\"nobody\",null,1,null]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":300,"id":"1/F10.motives","case":"every record, nobody ? 1 1","src":"new","raw":"[\"nobody\",null,1,1]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":301,"id":"1/F10.motives","case":"every record, nobody 0 ? ?","src":"new","raw":"[\"nobody\",0,null,null]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":302,"id":"1/F10.motives","case":"every record, nobody 0 ? 1","src":"new","raw":"[\"nobody\",0,null,1]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":303,"id":"1/F10.motives","case":"every record, nobody 0 0 ?","src":"new","raw":"[\"nobody\",0,0,null]","want":{"s":"ok","v":["value introjection"]}}
+{"n":304,"id":"1/F10.motives","case":"every record, nobody 0 0 1","src":"new","raw":"[\"nobody\",0,0,1]","want":{"s":"ok","v":["value introjection"]}}
+{"n":305,"id":"1/F10.motives","case":"every record, nobody 1 ? ?","src":"new","raw":"[\"nobody\",1,null,null]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":306,"id":"1/F10.motives","case":"every record, nobody 1 ? 0","src":"new","raw":"[\"nobody\",1,null,0]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":307,"id":"1/F10.motives","case":"every record, nobody 1 ? 1","src":"new","raw":"[\"nobody\",1,null,1]","want":{"s":"ok","v":["bounded solidarity","value introjection"]}}
+{"n":308,"id":"1/F10.motives","case":"every record, nobody 1 0 ?","src":"new","raw":"[\"nobody\",1,0,null]","want":{"s":"ok","v":["value introjection"]}}
+{"n":309,"id":"1/F10.motives","case":"every record, nobody 1 0 0","src":"new","raw":"[\"nobody\",1,0,0]","want":{"s":"ok","v":["value introjection"]}}
+{"n":310,"id":"1/F10.motives","case":"every record, nobody 1 0 1","src":"new","raw":"[\"nobody\",1,0,1]","want":{"s":"ok","v":["value introjection"]}}
+{"n":311,"id":"1/F10.motives","case":"every record, nobody 1 1 ?","src":"new","raw":"[\"nobody\",1,1,null]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":312,"id":"1/F10.motives","case":"every record, nobody 1 1 1","src":"new","raw":"[\"nobody\",1,1,1]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":313,"id":"1/F10.motives","case":"every record, recipient ? ? ?","src":"new","raw":"[\"recipient\",null,null,null]","want":{"s":"ok","v":["enforceable trust","market exchange","reciprocity"]}}
+{"n":314,"id":"1/F10.motives","case":"every record, recipient ? ? 0","src":"new","raw":"[\"recipient\",null,null,0]","want":{"s":"ok","v":["enforceable trust","reciprocity"]}}
+{"n":315,"id":"1/F10.motives","case":"every record, recipient ? ? 1","src":"new","raw":"[\"recipient\",null,null,1]","want":{"s":"ok","v":["enforceable trust","market exchange"]}}
+{"n":316,"id":"1/F10.motives","case":"every record, recipient ? 0 ?","src":"new","raw":"[\"recipient\",null,0,null]","want":{"s":"ok","v":["enforceable trust","market exchange","reciprocity"]}}
+{"n":317,"id":"1/F10.motives","case":"every record, recipient ? 0 0","src":"new","raw":"[\"recipient\",null,0,0]","want":{"s":"ok","v":["enforceable trust","reciprocity"]}}
+{"n":318,"id":"1/F10.motives","case":"every record, recipient ? 0 1","src":"new","raw":"[\"recipient\",null,0,1]","want":{"s":"ok","v":["enforceable trust","market exchange"]}}
+{"n":319,"id":"1/F10.motives","case":"every record, recipient ? 1 ?","src":"new","raw":"[\"recipient\",null,1,null]","want":{"s":"ok","v":["enforceable trust","market exchange","reciprocity"]}}
+{"n":320,"id":"1/F10.motives","case":"every record, recipient ? 1 0","src":"new","raw":"[\"recipient\",null,1,0]","want":{"s":"ok","v":["enforceable trust","reciprocity"]}}
+{"n":321,"id":"1/F10.motives","case":"every record, recipient ? 1 1","src":"new","raw":"[\"recipient\",null,1,1]","want":{"s":"ok","v":["enforceable trust","market exchange"]}}
+{"n":322,"id":"1/F10.motives","case":"every record, recipient 0 ? ?","src":"new","raw":"[\"recipient\",0,null,null]","want":{"s":"ok","v":["market exchange","reciprocity"]}}
+{"n":323,"id":"1/F10.motives","case":"every record, recipient 0 ? 0","src":"new","raw":"[\"recipient\",0,null,0]","want":{"s":"ok","v":["reciprocity"]}}
+{"n":324,"id":"1/F10.motives","case":"every record, recipient 0 ? 1","src":"new","raw":"[\"recipient\",0,null,1]","want":{"s":"ok","v":["market exchange"]}}
+{"n":325,"id":"1/F10.motives","case":"every record, recipient 0 0 ?","src":"new","raw":"[\"recipient\",0,0,null]","want":{"s":"ok","v":["market exchange","reciprocity"]}}
+{"n":326,"id":"1/F10.motives","case":"every record, recipient 0 1 ?","src":"new","raw":"[\"recipient\",0,1,null]","want":{"s":"ok","v":["market exchange","reciprocity"]}}
+{"n":327,"id":"1/F10.motives","case":"every record, recipient 0 1 1","src":"new","raw":"[\"recipient\",0,1,1]","want":{"s":"ok","v":["market exchange"]}}
+{"n":328,"id":"1/F10.motives","case":"every record, recipient 1 ? ?","src":"new","raw":"[\"recipient\",1,null,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":329,"id":"1/F10.motives","case":"every record, recipient 1 ? 0","src":"new","raw":"[\"recipient\",1,null,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":330,"id":"1/F10.motives","case":"every record, recipient 1 ? 1","src":"new","raw":"[\"recipient\",1,null,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":331,"id":"1/F10.motives","case":"every record, recipient 1 0 ?","src":"new","raw":"[\"recipient\",1,0,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":332,"id":"1/F10.motives","case":"every record, recipient 1 0 0","src":"new","raw":"[\"recipient\",1,0,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":333,"id":"1/F10.motives","case":"every record, recipient 1 0 1","src":"new","raw":"[\"recipient\",1,0,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":334,"id":"1/F10.motives","case":"every record, recipient 1 1 ?","src":"new","raw":"[\"recipient\",1,1,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":335,"id":"1/F10.motives","case":"every record, recipient 1 1 0","src":"new","raw":"[\"recipient\",1,1,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":336,"id":"1/F10.motives","case":"every record, community ? ? ?","src":"new","raw":"[\"community\",null,null,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":337,"id":"1/F10.motives","case":"every record, community ? ? 0","src":"new","raw":"[\"community\",null,null,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":338,"id":"1/F10.motives","case":"every record, community ? ? 1","src":"new","raw":"[\"community\",null,null,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":339,"id":"1/F10.motives","case":"every record, community ? 0 ?","src":"new","raw":"[\"community\",null,0,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":340,"id":"1/F10.motives","case":"every record, community ? 0 0","src":"new","raw":"[\"community\",null,0,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":341,"id":"1/F10.motives","case":"every record, community ? 0 1","src":"new","raw":"[\"community\",null,0,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":342,"id":"1/F10.motives","case":"every record, community ? 1 ?","src":"new","raw":"[\"community\",null,1,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":343,"id":"1/F10.motives","case":"every record, community ? 1 0","src":"new","raw":"[\"community\",null,1,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":344,"id":"1/F10.motives","case":"every record, community ? 1 1","src":"new","raw":"[\"community\",null,1,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":345,"id":"1/F10.motives","case":"every record, community 0 ? ?","src":"new","raw":"[\"community\",0,null,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":346,"id":"1/F10.motives","case":"every record, community 0 ? 0","src":"new","raw":"[\"community\",0,null,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":347,"id":"1/F10.motives","case":"every record, community 0 ? 1","src":"new","raw":"[\"community\",0,null,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":348,"id":"1/F10.motives","case":"every record, community 0 0 ?","src":"new","raw":"[\"community\",0,0,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":349,"id":"1/F10.motives","case":"every record, community 0 0 0","src":"new","raw":"[\"community\",0,0,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":350,"id":"1/F10.motives","case":"every record, community 0 0 1","src":"new","raw":"[\"community\",0,0,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":351,"id":"1/F10.motives","case":"every record, community 0 1 ?","src":"new","raw":"[\"community\",0,1,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":352,"id":"1/F10.motives","case":"every record, community 0 1 1","src":"new","raw":"[\"community\",0,1,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":353,"id":"1/F10.motives","case":"every record, community 1 ? ?","src":"new","raw":"[\"community\",1,null,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":354,"id":"1/F10.motives","case":"every record, community 1 ? 0","src":"new","raw":"[\"community\",1,null,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":355,"id":"1/F10.motives","case":"every record, community 1 ? 1","src":"new","raw":"[\"community\",1,null,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":356,"id":"1/F10.motives","case":"every record, community 1 0 ?","src":"new","raw":"[\"community\",1,0,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":357,"id":"1/F10.motives","case":"every record, community 1 0 0","src":"new","raw":"[\"community\",1,0,0]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":358,"id":"1/F10.motives","case":"every record, community 1 0 1","src":"new","raw":"[\"community\",1,0,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":359,"id":"1/F10.motives","case":"every record, community 1 1 ?","src":"new","raw":"[\"community\",1,1,null]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":360,"id":"1/F10.motives","case":"every record, community 1 1 1","src":"new","raw":"[\"community\",1,1,1]","want":{"s":"ok","v":["enforceable trust"]}}
+{"n":361,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? ? ?","src":"new","raw":"[[\"a\"],[\"a\"],null,null,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":null,"ready":false}}}
+{"n":362,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? ? 0","src":"new","raw":"[[\"a\"],[\"a\"],null,null,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":false,"ready":false}}}
+{"n":363,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? ? 1","src":"new","raw":"[[\"a\"],[\"a\"],null,null,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":true,"ready":false}}}
+{"n":364,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 0 ?","src":"new","raw":"[[\"a\"],[\"a\"],null,0,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":365,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 0 0","src":"new","raw":"[[\"a\"],[\"a\"],null,0,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":false,"ready":false}}}
+{"n":366,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 0 1","src":"new","raw":"[[\"a\"],[\"a\"],null,0,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":367,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 1 ?","src":"new","raw":"[[\"a\"],[\"a\"],null,1,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":null,"ready":false}}}
+{"n":368,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 1 0","src":"new","raw":"[[\"a\"],[\"a\"],null,1,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":369,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] ? 1 1","src":"new","raw":"[[\"a\"],[\"a\"],null,1,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":true,"ready":false}}}
+{"n":370,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] ? ?","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":null,"ready":false}}}
+{"n":371,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] ? 0","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":false,"ready":false}}}
+{"n":372,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] ? 1","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":true,"ready":false}}}
+{"n":373,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 0 ?","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":null,"ready":false}}}
+{"n":374,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 0 0","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":false,"ready":false}}}
+{"n":375,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 0 1","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":376,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 1 ?","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":null,"ready":false}}}
+{"n":377,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 1 0","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":378,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [1, 2] 1 1","src":"new","raw":"[[\"a\"],[\"a\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":379,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] ? ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":380,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] ? 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":381,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] ? 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":382,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 0 ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":383,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 0 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":384,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 0 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":385,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 1 ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":386,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 1 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":387,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 2] 1 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":388,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] ? ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":389,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] ? 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":390,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] ? 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":391,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 0 ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":392,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 0 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":393,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 0 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":394,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 1 ?","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":395,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 1 0","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":396,"id":"1/F10.claim","case":"every answer, ['a'] ['a'] [2, 1] 1 1","src":"new","raw":"[[\"a\"],[\"a\"],[2,1],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":397,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? ? ?","src":"new","raw":"[[\"a\"],[\"c\"],null,null,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":null,"ready":null}}}
+{"n":398,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? ? 0","src":"new","raw":"[[\"a\"],[\"c\"],null,null,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":false,"ready":false}}}
+{"n":399,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? ? 1","src":"new","raw":"[[\"a\"],[\"c\"],null,null,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":true,"ready":null}}}
+{"n":400,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 0 ?","src":"new","raw":"[[\"a\"],[\"c\"],null,0,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":401,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 0 0","src":"new","raw":"[[\"a\"],[\"c\"],null,0,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":false,"ready":false}}}
+{"n":402,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 0 1","src":"new","raw":"[[\"a\"],[\"c\"],null,0,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":403,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 1 ?","src":"new","raw":"[[\"a\"],[\"c\"],null,1,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":null,"ready":null}}}
+{"n":404,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 1 0","src":"new","raw":"[[\"a\"],[\"c\"],null,1,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":405,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] ? 1 1","src":"new","raw":"[[\"a\"],[\"c\"],null,1,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":true,"ready":null}}}
+{"n":406,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] ? ?","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":null,"ready":null}}}
+{"n":407,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] ? 0","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":false,"ready":false}}}
+{"n":408,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] ? 1","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":true,"ready":null}}}
+{"n":409,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 0 ?","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":null,"ready":false}}}
+{"n":410,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 0 0","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":false,"ready":false}}}
+{"n":411,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 0 1","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":412,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 1 ?","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":null,"ready":null}}}
+{"n":413,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 1 0","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":414,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [1, 2] 1 1","src":"new","raw":"[[\"a\"],[\"c\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":415,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] ? ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":416,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] ? 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":417,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] ? 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":418,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 0 ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":419,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 0 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":420,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 0 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":421,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 1 ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":422,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 1 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":423,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 2] 1 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":424,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] ? ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":425,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] ? 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":426,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] ? 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":427,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 0 ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":428,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 0 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":429,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 0 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":430,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 1 ?","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":431,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 1 0","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":432,"id":"1/F10.claim","case":"every answer, ['a'] ['c'] [2, 1] 1 1","src":"new","raw":"[[\"a\"],[\"c\"],[2,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":433,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,null,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":null,"ready":false}}}
+{"n":434,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,null,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":false,"ready":false}}}
+{"n":435,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,null,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":true,"ready":false}}}
+{"n":436,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,0,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":437,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,0,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":false,"ready":false}}}
+{"n":438,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,0,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":439,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,1,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":null,"ready":false}}}
+{"n":440,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,1,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":441,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] ? 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],null,1,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":true,"ready":false}}}
+{"n":442,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":null,"ready":false}}}
+{"n":443,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":false,"ready":false}}}
+{"n":444,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":null,"origin":true,"ready":false}}}
+{"n":445,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":null,"ready":false}}}
+{"n":446,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":false,"ready":false}}}
+{"n":447,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":448,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":null,"ready":false}}}
+{"n":449,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":450,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [1, 2] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":451,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":452,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":453,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":454,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":455,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":456,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":457,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":458,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":459,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 2] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":460,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],null,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":461,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],null,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":462,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],null,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":463,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],0,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":464,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":465,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":466,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],1,null]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":467,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":468,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['a'] [2, 1] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"a\"],[2,1],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":469,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,null,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":null,"ready":null}}}
+{"n":470,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,null,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":false,"ready":false}}}
+{"n":471,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,null,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":true,"ready":null}}}
+{"n":472,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,0,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":473,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,0,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":false,"ready":false}}}
+{"n":474,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,0,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":475,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,1,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":null,"ready":null}}}
+{"n":476,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,1,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":477,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] ? 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],null,1,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":true,"ready":null}}}
+{"n":478,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":null,"ready":null}}}
+{"n":479,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":false,"ready":false}}}
+{"n":480,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":null,"origin":true,"ready":null}}}
+{"n":481,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":null,"ready":false}}}
+{"n":482,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":false,"ready":false}}}
+{"n":483,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":484,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":null,"ready":null}}}
+{"n":485,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":486,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [1, 2] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":487,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":488,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":489,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":490,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":491,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":492,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":493,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":494,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":495,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 2] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":496,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] ? ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":497,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] ? 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],null,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":false,"ready":false}}}
+{"n":498,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] ? 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":499,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 0 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],0,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":null,"ready":false}}}
+{"n":500,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 0 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":501,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 0 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":502,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 1 ?","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":503,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 1 0","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":504,"id":"1/F10.claim","case":"every answer, ['b', 'a'] ['c'] [2, 1] 1 1","src":"new","raw":"[[\"b\",\"a\"],[\"c\"],[2,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":505,"id":"1/F10.loan","case":"every single lender, 0000","src":"new","raw":"[[[\"kin\",0,0]],0,0]","want":{"s":"ok","v":{"willing":0,"feasible":null,"received":false}}}
+{"n":506,"id":"1/F10.loan","case":"every single lender, 0001","src":"new","raw":"[[[\"kin\",0,0]],0,1]","want":{"s":"ok","v":{"willing":0,"feasible":true,"received":true}}}
+{"n":507,"id":"1/F10.loan","case":"every single lender, 0011","src":"new","raw":"[[[\"kin\",0,0]],1,1]","want":{"s":"reject"}}
+{"n":508,"id":"1/F10.loan","case":"every single lender, 0110","src":"new","raw":"[[[\"kin\",0,1]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":509,"id":"1/F10.loan","case":"every single lender, 1001","src":"new","raw":"[[[\"kin\",1,0]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":510,"id":"1/F10.loan","case":"every single lender, 1100","src":"new","raw":"[[[\"kin\",1,1]],0,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":511,"id":"1/F10.loan","case":"every single lender, 1101","src":"new","raw":"[[[\"kin\",1,1]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":512,"id":"1/F10.loan","case":"every single lender, 1111","src":"new","raw":"[[[\"kin\",1,1]],1,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":513,"id":"1/F10.loan","case":"no lender listed, 00","src":"new","raw":"[[],0,0]","want":{"s":"ok","v":{"willing":0,"feasible":null,"received":false}}}
+{"n":514,"id":"1/F10.loan","case":"will and means in different people, 00","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1]],0,0]","want":{"s":"ok","v":{"willing":1,"feasible":null,"received":false}}}
+{"n":515,"id":"1/F10.loan","case":"the last one can, 00","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1],[\"c\",1,1]],0,0]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":false}}}
+{"n":516,"id":"1/F10.loan","case":"no lender listed, 01","src":"new","raw":"[[],0,1]","want":{"s":"ok","v":{"willing":0,"feasible":true,"received":true}}}
+{"n":517,"id":"1/F10.loan","case":"will and means in different people, 01","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":518,"id":"1/F10.loan","case":"the last one can, 01","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1],[\"c\",1,1]],0,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":519,"id":"1/F10.loan","case":"will and means in different people, 10","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":520,"id":"1/F10.loan","case":"the last one can, 10","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1],[\"c\",1,1]],1,0]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":false}}}
+{"n":521,"id":"1/F10.loan","case":"no lender listed, 11","src":"new","raw":"[[],1,1]","want":{"s":"reject"}}
+{"n":522,"id":"1/F10.loan","case":"will and means in different people, 11","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1]],1,1]","want":{"s":"reject"}}
+{"n":523,"id":"1/F10.loan","case":"the last one can, 11","src":"new","raw":"[[[\"a\",1,0],[\"b\",0,1],[\"c\",1,1]],1,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":524,"id":"1/F10.loan","case":"numbers written as floats","src":"new","raw":"[[[\"a\",1.0,1.0],[\"b\",1.0,0.0]],1.0,0.0]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":false}}}
+{"n":525,"id":"1/F10.claim","case":"the same name twice in one list","src":"new","raw":"[[\"a\",\"a\"],[\"b\",\"b\"],[0,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":526,"id":"1/F10.claim","case":"names apart by a space","src":"new","raw":"[[\"a\"],[\"a \"],[0,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":527,"id":"1/F10.claim","case":"names apart by an accent","src":"new","raw":"[[\"é\"],[\"é\"],[0,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":528,"id":"1/F10.claim","case":"times a last digit apart","src":"new","raw":"[[\"a\"],[\"b\"],[0.3,0.30000000000000004],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":529,"id":"1/F10.claim","case":"times below nought","src":"new","raw":"[[\"a\"],[\"b\"],[-2,-1.5],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":530,"id":"1/F10.claim","case":"nought and minus nought","src":"new","raw":"[[\"a\"],[\"b\"],[-0.0,0.0],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":531,"id":"1/F10.claim","case":"names of properties","src":"new","raw":"[[\"constructor\"],[\"__proto__\"],[0,1],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":532,"id":"1/F10.hiring","case":"0 and 0 for 5, 0","src":"new","raw":"[0,0,5,0]","want":{"s":"ok","v":{"members":null,"outsiders":null}}}
+{"n":533,"id":"1/F10.hiring","case":"0 and 0 for 5, 1","src":"new","raw":"[0,0,5,1]","want":{"s":"ok","v":{"members":null,"outsiders":null}}}
+{"n":534,"id":"1/F10.hiring","case":"0 and 3 for 5, 0","src":"new","raw":"[0,3,5,0]","want":{"s":"ok","v":{"members":null,"outsiders":1.0}}}
+{"n":535,"id":"1/F10.hiring","case":"0 and 3 for 2, 1","src":"new","raw":"[0,3,2,1]","want":{"s":"ok","v":{"members":null,"outsiders":0.0}}}
+{"n":536,"id":"1/F10.hiring","case":"3 and 0 for 0, 0","src":"new","raw":"[3,0,0,0]","want":{"s":"ok","v":{"members":0.0,"outsiders":null}}}
+{"n":537,"id":"1/F10.hiring","case":"3 and 4 for 0, 1","src":"new","raw":"[3,4,0,1]","want":{"s":"ok","v":{"members":0.0,"outsiders":0.0}}}
+{"n":538,"id":"1/F10.hiring","case":"3 and 4 for 7, 0","src":"new","raw":"[3,4,7,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":539,"id":"1/F10.hiring","case":"3 and 4 for 6, 0","src":"new","raw":"[3,4,6,0]","want":{"s":"ok","v":{"members":0.8571428571428571,"outsiders":0.8571428571428571}}}
+{"n":540,"id":"1/F10.hiring","case":"3 and 4 for 3, 1","src":"new","raw":"[3,4,3,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":541,"id":"1/F10.hiring","case":"3 and 4 for 2, 1","src":"new","raw":"[3,4,2,1]","want":{"s":"ok","v":{"members":0.6666666666666666,"outsiders":0.0}}}
+{"n":542,"id":"1/F10.hiring","case":"1000000 and 1000000 for 999999, 0","src":"new","raw":"[1000000,1000000,999999,0]","want":{"s":"ok","v":{"members":0.4999995,"outsiders":0.4999995}}}
+{"n":543,"id":"1/F10.hiring","case":"1000000 and 1 for 1000000, 1","src":"new","raw":"[1000000,1,1000000,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":544,"id":"1/F10.hiring","case":"1 and 2 for 1, 0","src":"new","raw":"[1,2,1,0]","want":{"s":"ok","v":{"members":0.3333333333333333,"outsiders":0.3333333333333333}}}
+{"n":545,"id":"1/F10.hiring","case":"3.0 and 4.0 for 1.0, 1.0","src":"new","raw":"[3.0,4.0,1.0,1.0]","want":{"s":"ok","v":{"members":0.3333333333333333,"outsiders":0.0}}}
+{"n":546,"id":"1/F10.hiring","case":"random 0","src":"new","raw":"[13,0,33,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":null}}}
+{"n":547,"id":"1/F10.loan","case":"random 0","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,0]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":548,"id":"1/F10.claim","case":"random 0","src":"new","raw":"[[\"c\"],[\"😀\",\"c\"],null,0,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":549,"id":"1/F10.hiring","case":"random 1","src":"new","raw":"[20,14,19,1]","want":{"s":"ok","v":{"members":0.95,"outsiders":0.0}}}
+{"n":550,"id":"1/F10.loan","case":"random 1","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",1,0]],1,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":551,"id":"1/F10.claim","case":"random 1","src":"new","raw":"[[\"｡\",\"c\"],[\"😀\",\"d\",\"d\"],null,1,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":null,"ready":null}}}
+{"n":552,"id":"1/F10.hiring","case":"random 2","src":"new","raw":"[12,8,34,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":553,"id":"1/F10.loan","case":"random 2","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",1,0],[\"p2\",0,0],[\"p3\",1,0],[\"p4\",0,1]],1,1]","want":{"s":"reject"}}
+{"n":554,"id":"1/F10.claim","case":"random 2","src":"new","raw":"[[\"b\",\"b\",\"｡\"],[\"c\",\"a\",\"b\"],[-3.42,-6.04],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":555,"id":"1/F10.hiring","case":"random 3","src":"new","raw":"[21,28,50,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":556,"id":"1/F10.loan","case":"random 3","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",1,1]],0,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":557,"id":"1/F10.claim","case":"random 3","src":"new","raw":"[[\"a\",\"c\",\"a\"],[\"d\"],null,1,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":true,"ready":null}}}
+{"n":558,"id":"1/F10.hiring","case":"random 4","src":"new","raw":"[31,2,32,0]","want":{"s":"ok","v":{"members":0.9696969696969697,"outsiders":0.9696969696969697}}}
+{"n":559,"id":"1/F10.loan","case":"random 4","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",0,1],[\"p2\",1,0],[\"p3\",0,0]],1,1]","want":{"s":"reject"}}
+{"n":560,"id":"1/F10.claim","case":"random 4","src":"new","raw":"[[\"c\",\"a\"],[\"😀\",\"c\",\"｡\"],null,1,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":true,"ready":false}}}
+{"n":561,"id":"1/F10.hiring","case":"random 5","src":"new","raw":"[0,42,58,1]","want":{"s":"ok","v":{"members":null,"outsiders":0.0}}}
+{"n":562,"id":"1/F10.loan","case":"random 5","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",0,1],[\"p3\",1,1],[\"p4\",0,1]],1,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":563,"id":"1/F10.claim","case":"random 5","src":"new","raw":"[[\"｡\"],[\"😀\",\"b\"],null,null,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":true,"ready":null}}}
+{"n":564,"id":"1/F10.hiring","case":"random 6","src":"new","raw":"[21,8,21,0]","want":{"s":"ok","v":{"members":0.7241379310344828,"outsiders":0.7241379310344828}}}
+{"n":565,"id":"1/F10.loan","case":"random 6","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",1,0],[\"p2\",1,0]],0,0]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":false}}}
+{"n":566,"id":"1/F10.claim","case":"random 6","src":"new","raw":"[[\"😀\",\"d\",\"b\"],[\"b\",\"｡\",\"｡\"],[0.9,4.53],1,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":567,"id":"1/F10.hiring","case":"random 7","src":"new","raw":"[35,41,33,0]","want":{"s":"ok","v":{"members":0.4342105263157895,"outsiders":0.4342105263157895}}}
+{"n":568,"id":"1/F10.loan","case":"random 7","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",1,1],[\"p2\",1,0],[\"p3\",1,1],[\"p4\",0,1]],1,0]","want":{"s":"ok","v":{"willing":4,"feasible":true,"received":false}}}
+{"n":569,"id":"1/F10.claim","case":"random 7","src":"new","raw":"[[\"d\"],[\"｡\",\"b\",\"a\"],null,1,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":570,"id":"1/F10.hiring","case":"random 8","src":"new","raw":"[14,20,10,0]","want":{"s":"ok","v":{"members":0.29411764705882354,"outsiders":0.29411764705882354}}}
+{"n":571,"id":"1/F10.loan","case":"random 8","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",1,0],[\"p2\",1,0]],0,1]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":true}}}
+{"n":572,"id":"1/F10.claim","case":"random 8","src":"new","raw":"[[\"d\",\"d\"],[\"b\",\"d\",\"a\"],null,null,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":true,"ready":false}}}
+{"n":573,"id":"1/F10.hiring","case":"random 9","src":"new","raw":"[21,25,57,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":574,"id":"1/F10.loan","case":"random 9","src":"new","raw":"[[[\"p0\",0,1]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":575,"id":"1/F10.claim","case":"random 9","src":"new","raw":"[[\"d\",\"d\"],[\"c\",\"d\",\"d\"],null,0,1]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":576,"id":"1/F10.hiring","case":"random 10","src":"new","raw":"[28,30,21,1]","want":{"s":"ok","v":{"members":0.75,"outsiders":0.0}}}
+{"n":577,"id":"1/F10.loan","case":"random 10","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,0],[\"p2\",1,0],[\"p3\",1,1],[\"p4\",1,1]],1,0]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":false}}}
+{"n":578,"id":"1/F10.claim","case":"random 10","src":"new","raw":"[[\"d\",\"a\"],[\"😀\",\"😀\"],[-5.05,-6.06],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":579,"id":"1/F10.hiring","case":"random 11","src":"new","raw":"[28,42,32,0]","want":{"s":"ok","v":{"members":0.45714285714285713,"outsiders":0.45714285714285713}}}
+{"n":580,"id":"1/F10.loan","case":"random 11","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,0]],1,1]","want":{"s":"reject"}}
+{"n":581,"id":"1/F10.claim","case":"random 11","src":"new","raw":"[[\"｡\"],[\"d\",\"😀\"],[2.62,2.69],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":582,"id":"1/F10.hiring","case":"random 12","src":"new","raw":"[20,24,22,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":583,"id":"1/F10.loan","case":"random 12","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",0,0],[\"p2\",1,0],[\"p3\",0,0]],0,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":584,"id":"1/F10.claim","case":"random 12","src":"new","raw":"[[\"b\",\"b\"],[\"c\",\"d\"],[6.35,6.09],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":false,"ready":false}}}
+{"n":585,"id":"1/F10.hiring","case":"random 13","src":"new","raw":"[33,41,42,0]","want":{"s":"ok","v":{"members":0.5675675675675675,"outsiders":0.5675675675675675}}}
+{"n":586,"id":"1/F10.loan","case":"random 13","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",0,0],[\"p3\",0,1],[\"p4\",1,1]],1,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":587,"id":"1/F10.claim","case":"random 13","src":"new","raw":"[[\"c\",\"d\"],[\"｡\",\"😀\",\"d\"],[4.51,7.58],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":588,"id":"1/F10.hiring","case":"random 14","src":"new","raw":"[44,4,42,0]","want":{"s":"ok","v":{"members":0.875,"outsiders":0.875}}}
+{"n":589,"id":"1/F10.loan","case":"random 14","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,0],[\"p2\",0,1],[\"p3\",1,1]],0,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":590,"id":"1/F10.claim","case":"random 14","src":"new","raw":"[[\"c\",\"a\",\"b\"],[\"c\"],null,1,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":null,"ready":false}}}
+{"n":591,"id":"1/F10.hiring","case":"random 15","src":"new","raw":"[9,0,37,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":null}}}
+{"n":592,"id":"1/F10.loan","case":"random 15","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,1],[\"p2\",0,0],[\"p3\",1,1]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":593,"id":"1/F10.claim","case":"random 15","src":"new","raw":"[[\"｡\"],[\"d\"],[7.75,6.43],1,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":true,"origin":null,"ready":false}}}
+{"n":594,"id":"1/F10.hiring","case":"random 16","src":"new","raw":"[17,9,33,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":595,"id":"1/F10.loan","case":"random 16","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",0,1]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":false}}}
+{"n":596,"id":"1/F10.claim","case":"random 16","src":"new","raw":"[[\"｡\",\"d\",\"b\"],[\"😀\",\"a\",\"😀\"],null,0,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":597,"id":"1/F10.hiring","case":"random 17","src":"new","raw":"[6,18,23,0]","want":{"s":"ok","v":{"members":0.9583333333333334,"outsiders":0.9583333333333334}}}
+{"n":598,"id":"1/F10.loan","case":"random 17","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":599,"id":"1/F10.claim","case":"random 17","src":"new","raw":"[[\"a\",\"b\",\"｡\"],[\"😀\",\"a\",\"c\"],null,1,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":null,"ready":false}}}
+{"n":600,"id":"1/F10.hiring","case":"random 18","src":"new","raw":"[46,41,29,0]","want":{"s":"ok","v":{"members":0.3333333333333333,"outsiders":0.3333333333333333}}}
+{"n":601,"id":"1/F10.loan","case":"random 18","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",1,1],[\"p3\",1,1]],1,0]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":false}}}
+{"n":602,"id":"1/F10.claim","case":"random 18","src":"new","raw":"[[\"c\"],[\"｡\",\"b\",\"｡\"],[-6.79,-7.76],0,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":true,"ready":false}}}
+{"n":603,"id":"1/F10.hiring","case":"random 19","src":"new","raw":"[4,27,22,0]","want":{"s":"ok","v":{"members":0.7096774193548387,"outsiders":0.7096774193548387}}}
+{"n":604,"id":"1/F10.loan","case":"random 19","src":"new","raw":"[[[\"p0\",1,0]],1,1]","want":{"s":"reject"}}
+{"n":605,"id":"1/F10.claim","case":"random 19","src":"new","raw":"[[\"｡\"],[\"a\",\"a\",\"b\"],[-7.46,-7.31],1,0]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":false,"ready":false}}}
+{"n":606,"id":"1/F10.hiring","case":"random 20","src":"new","raw":"[33,26,45,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":607,"id":"1/F10.loan","case":"random 20","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,1],[\"p2\",0,0],[\"p3\",0,1],[\"p4\",1,1],[\"p5\",1,1]],1,1]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":true}}}
+{"n":608,"id":"1/F10.claim","case":"random 20","src":"new","raw":"[[\"｡\",\"b\",\"a\"],[\"c\"],[-2.25,0.75],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":609,"id":"1/F10.hiring","case":"random 21","src":"new","raw":"[33,11,19,1]","want":{"s":"ok","v":{"members":0.5757575757575758,"outsiders":0.0}}}
+{"n":610,"id":"1/F10.loan","case":"random 21","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",1,1],[\"p2\",0,1]],1,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":611,"id":"1/F10.claim","case":"random 21","src":"new","raw":"[[\"a\"],[\"a\"],[-2.47,5.8],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":612,"id":"1/F10.hiring","case":"random 22","src":"new","raw":"[1,0,11,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":null}}}
+{"n":613,"id":"1/F10.loan","case":"random 22","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",1,0],[\"p2\",1,0],[\"p3\",1,0],[\"p4\",0,0],[\"p5\",0,0]],0,1]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":true}}}
+{"n":614,"id":"1/F10.claim","case":"random 22","src":"new","raw":"[[\"😀\"],[\"d\"],null,0,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":null,"ready":false}}}
+{"n":615,"id":"1/F10.hiring","case":"random 23","src":"new","raw":"[47,20,37,0]","want":{"s":"ok","v":{"members":0.5522388059701493,"outsiders":0.5522388059701493}}}
+{"n":616,"id":"1/F10.loan","case":"random 23","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",0,0]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":617,"id":"1/F10.claim","case":"random 23","src":"new","raw":"[[\"b\",\"c\",\"😀\"],[\"d\"],null,0,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":618,"id":"1/F10.hiring","case":"random 24","src":"new","raw":"[48,37,33,0]","want":{"s":"ok","v":{"members":0.38823529411764707,"outsiders":0.38823529411764707}}}
+{"n":619,"id":"1/F10.loan","case":"random 24","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",0,0],[\"p2\",0,1],[\"p3\",0,0],[\"p4\",1,1]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":620,"id":"1/F10.claim","case":"random 24","src":"new","raw":"[[\"😀\"],[\"c\",\"b\"],[-4.88,-6.47],null,1]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":true,"ready":false}}}
+{"n":621,"id":"1/F10.hiring","case":"random 25","src":"new","raw":"[17,39,34,0]","want":{"s":"ok","v":{"members":0.6071428571428571,"outsiders":0.6071428571428571}}}
+{"n":622,"id":"1/F10.loan","case":"random 25","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",1,1],[\"p2\",1,1],[\"p3\",1,1]],0,0]","want":{"s":"ok","v":{"willing":4,"feasible":true,"received":false}}}
+{"n":623,"id":"1/F10.claim","case":"random 25","src":"new","raw":"[[\"c\",\"｡\",\"d\"],[\"c\",\"c\"],[1.23,-7.68],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":624,"id":"1/F10.hiring","case":"random 26","src":"new","raw":"[16,38,57,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":625,"id":"1/F10.loan","case":"random 26","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,0],[\"p2\",1,1],[\"p3\",0,1],[\"p4\",0,1],[\"p5\",1,1]],0,1]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":true}}}
+{"n":626,"id":"1/F10.claim","case":"random 26","src":"new","raw":"[[\"b\",\"b\"],[\"b\"],[3.08,5.32],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":627,"id":"1/F10.hiring","case":"random 27","src":"new","raw":"[2,11,32,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":628,"id":"1/F10.loan","case":"random 27","src":"new","raw":"[[[\"p0\",1,1]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":629,"id":"1/F10.claim","case":"random 27","src":"new","raw":"[[\"😀\"],[\"b\"],null,0,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":false,"origin":true,"ready":false}}}
+{"n":630,"id":"1/F10.hiring","case":"random 28","src":"new","raw":"[40,44,52,0]","want":{"s":"ok","v":{"members":0.6190476190476191,"outsiders":0.6190476190476191}}}
+{"n":631,"id":"1/F10.loan","case":"random 28","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",0,0]],0,1]","want":{"s":"ok","v":{"willing":0,"feasible":true,"received":true}}}
+{"n":632,"id":"1/F10.claim","case":"random 28","src":"new","raw":"[[\"｡\",\"b\"],[\"a\"],null,null,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":true,"ready":null}}}
+{"n":633,"id":"1/F10.hiring","case":"random 29","src":"new","raw":"[47,32,29,0]","want":{"s":"ok","v":{"members":0.3670886075949367,"outsiders":0.3670886075949367}}}
+{"n":634,"id":"1/F10.loan","case":"random 29","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",1,1],[\"p2\",0,0],[\"p3\",0,1]],0,0]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":false}}}
+{"n":635,"id":"1/F10.claim","case":"random 29","src":"new","raw":"[[\"｡\"],[\"c\"],null,1,1]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":true,"ready":null}}}
+{"n":636,"id":"1/F10.hiring","case":"random 30","src":"new","raw":"[49,11,56,0]","want":{"s":"ok","v":{"members":0.9333333333333333,"outsiders":0.9333333333333333}}}
+{"n":637,"id":"1/F10.loan","case":"random 30","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",1,0],[\"p2\",1,0],[\"p3\",0,0]],0,1]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":true}}}
+{"n":638,"id":"1/F10.claim","case":"random 30","src":"new","raw":"[[\"d\",\"c\"],[\"😀\",\"😀\",\"😀\"],[0.28,4.84],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":639,"id":"1/F10.hiring","case":"random 31","src":"new","raw":"[4,23,16,0]","want":{"s":"ok","v":{"members":0.5925925925925926,"outsiders":0.5925925925925926}}}
+{"n":640,"id":"1/F10.loan","case":"random 31","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",0,0],[\"p3\",0,1]],1,1]","want":{"s":"reject"}}
+{"n":641,"id":"1/F10.claim","case":"random 31","src":"new","raw":"[[\"｡\",\"a\"],[\"d\",\"b\"],[-4.09,-8.7],null,null]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":null,"origin":null,"ready":false}}}
+{"n":642,"id":"1/F10.hiring","case":"random 32","src":"new","raw":"[29,43,26,0]","want":{"s":"ok","v":{"members":0.3611111111111111,"outsiders":0.3611111111111111}}}
+{"n":643,"id":"1/F10.loan","case":"random 32","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,0],[\"p2\",0,1],[\"p3\",1,0]],0,1]","want":{"s":"ok","v":{"willing":1,"feasible":true,"received":true}}}
+{"n":644,"id":"1/F10.claim","case":"random 32","src":"new","raw":"[[\"d\"],[\"｡\"],null,1,0]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":645,"id":"1/F10.hiring","case":"random 33","src":"new","raw":"[3,3,47,0]","want":{"s":"ok","v":{"members":1.0,"outsiders":1.0}}}
+{"n":646,"id":"1/F10.loan","case":"random 33","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",0,1],[\"p2\",0,1],[\"p3\",0,1]],0,0]","want":{"s":"ok","v":{"willing":0,"feasible":null,"received":false}}}
+{"n":647,"id":"1/F10.claim","case":"random 33","src":"new","raw":"[[\"d\"],[\"a\"],null,null,null]","want":{"s":"ok","v":{"separate":true,"ordered":null,"rivals":null,"origin":null,"ready":null}}}
+{"n":648,"id":"1/F10.hiring","case":"random 34","src":"new","raw":"[31,21,8,1]","want":{"s":"ok","v":{"members":0.25806451612903225,"outsiders":0.0}}}
+{"n":649,"id":"1/F10.loan","case":"random 34","src":"new","raw":"[[[\"p0\",1,0],[\"p1\",0,1],[\"p2\",1,0],[\"p3\",0,1],[\"p4\",1,1]],0,0]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":false}}}
+{"n":650,"id":"1/F10.claim","case":"random 34","src":"new","raw":"[[\"d\"],[\"｡\",\"b\"],[8.76,6.53],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":651,"id":"1/F10.hiring","case":"random 35","src":"new","raw":"[20,38,33,0]","want":{"s":"ok","v":{"members":0.5689655172413793,"outsiders":0.5689655172413793}}}
+{"n":652,"id":"1/F10.loan","case":"random 35","src":"new","raw":"[[[\"p0\",1,1],[\"p1\",0,1],[\"p2\",1,1],[\"p3\",0,1]],1,0]","want":{"s":"ok","v":{"willing":2,"feasible":true,"received":false}}}
+{"n":653,"id":"1/F10.claim","case":"random 35","src":"new","raw":"[[\"d\",\"a\",\"c\"],[\"d\",\"d\"],null,null,null]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":null,"origin":null,"ready":false}}}
+{"n":654,"id":"1/F10.hiring","case":"random 36","src":"new","raw":"[50,19,17,1]","want":{"s":"ok","v":{"members":0.34,"outsiders":0.0}}}
+{"n":655,"id":"1/F10.loan","case":"random 36","src":"new","raw":"[[[\"p0\",0,0],[\"p1\",1,0],[\"p2\",0,1],[\"p3\",1,0],[\"p4\",1,1]],0,0]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":false}}}
+{"n":656,"id":"1/F10.claim","case":"random 36","src":"new","raw":"[[\"😀\",\"😀\",\"b\"],[\"b\",\"c\"],[3.24,-7.43],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":657,"id":"1/F10.hiring","case":"random 37","src":"new","raw":"[24,10,28,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":658,"id":"1/F10.loan","case":"random 37","src":"new","raw":"[[[\"p0\",0,0]],0,1]","want":{"s":"ok","v":{"willing":0,"feasible":true,"received":true}}}
+{"n":659,"id":"1/F10.claim","case":"random 37","src":"new","raw":"[[\"😀\",\"a\"],[\"a\",\"😀\"],[0.76,3.89],0,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":true,"ready":false}}}
+{"n":660,"id":"1/F10.hiring","case":"random 38","src":"new","raw":"[13,14,46,1]","want":{"s":"ok","v":{"members":1.0,"outsiders":0.0}}}
+{"n":661,"id":"1/F10.loan","case":"random 38","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",1,0],[\"p2\",1,1],[\"p3\",1,1],[\"p4\",0,1],[\"p5\",0,0]],1,1]","want":{"s":"ok","v":{"willing":3,"feasible":true,"received":true}}}
+{"n":662,"id":"1/F10.claim","case":"random 38","src":"new","raw":"[[\"😀\"],[\"｡\"],[-3.13,-5.77],0,0]","want":{"s":"ok","v":{"separate":true,"ordered":false,"rivals":false,"origin":false,"ready":false}}}
+{"n":663,"id":"1/F10.hiring","case":"random 39","src":"new","raw":"[44,0,17,0]","want":{"s":"ok","v":{"members":0.38636363636363635,"outsiders":null}}}
+{"n":664,"id":"1/F10.loan","case":"random 39","src":"new","raw":"[[[\"p0\",0,1],[\"p1\",0,1]],1,0]","want":{"s":"ok","v":{"willing":0,"feasible":false,"received":false}}}
+{"n":665,"id":"1/F10.claim","case":"random 39","src":"new","raw":"[[\"｡\",\"😀\"],[\"d\",\"😀\"],null,1,0]","want":{"s":"ok","v":{"separate":false,"ordered":null,"rivals":true,"origin":false,"ready":false}}}
+{"n":666,"id":"1/F10.loan","case":"15-00023","src":"regression","raw":"[[[\"kin\",1.0,0.0]],1.0,0.0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":667,"id":"1/F10.loan","case":"15-00030","src":"regression","raw":"[[[\"17\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":668,"id":"1/F10.loan","case":"15-00031","src":"regression","raw":"[[[\"한글 é\",1,0]],1,0]","want":{"s":"ok","v":{"willing":1,"feasible":false,"received":false}}}
+{"n":669,"id":"1/F10.loan","case":"15-00032","src":"regression","raw":"[[[false,1,0]],1,0]","want":{"s":"reject"}}
+{"n":670,"id":"1/F10.motives","case":"15-00047","src":"regression","raw":"[\"nobody\",0.0,1.0,0.0]","want":{"s":"ok","v":["bounded solidarity"]}}
+{"n":671,"id":"1/F10.motives","case":"15-00054","src":"regression","raw":"[\"17\",0,1,0]","want":{"s":"reject"}}
+{"n":672,"id":"1/F10.motives","case":"15-00055","src":"regression","raw":"[\"한글 é\",0,1,0]","want":{"s":"reject"}}
+{"n":673,"id":"1/F10.motives","case":"15-00056","src":"regression","raw":"[false,0,1,0]","want":{"s":"reject"}}
+{"n":674,"id":"1/F10.hiring","case":"15-00068","src":"regression","raw":"[10.0,30.0,10.0,0.0]","want":{"s":"ok","v":{"members":0.25,"outsiders":0.25}}}
+{"n":675,"id":"1/F10.hiring","case":"15-00076","src":"regression","raw":"[11,30,10,0]","want":{"s":"ok","v":{"members":0.24390243902439024,"outsiders":0.24390243902439024}}}
+{"n":676,"id":"1/F10.hiring","case":"15-00079","src":"regression","raw":"[10,31,10,0]","want":{"s":"ok","v":{"members":0.24390243902439024,"outsiders":0.24390243902439024}}}
+{"n":677,"id":"1/F10.hiring","case":"15-00082","src":"regression","raw":"[10,30,11,0]","want":{"s":"ok","v":{"members":0.275,"outsiders":0.275}}}
+{"n":678,"id":"1/F10.claim","case":"15-00087","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[1.0,2.0],1.0,1.0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}
+{"n":679,"id":"1/F10.claim","case":"15-00088","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[0,2],0,0]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":false,"origin":false,"ready":false}}}
+{"n":680,"id":"1/F10.claim","case":"15-00094","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[],1,1]","want":{"s":"reject"}}
+{"n":681,"id":"1/F10.claim","case":"15-00095","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[2,1],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":682,"id":"1/F10.claim","case":"15-00099","src":"regression","raw":"[[\"17\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":683,"id":"1/F10.claim","case":"15-00100","src":"regression","raw":"[[\"한글 é\"],[\"cooperation\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":684,"id":"1/F10.claim","case":"15-00101","src":"regression","raw":"[[false],[\"cooperation\"],[1,2],1,1]","want":{"s":"reject"}}
+{"n":685,"id":"1/F10.claim","case":"15-00103","src":"regression","raw":"[[\"cooperation\"],[\"17\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":686,"id":"1/F10.claim","case":"15-00104","src":"regression","raw":"[[\"cooperation\"],[\"한글 é\"],[1,2],1,1]","want":{"s":"ok","v":{"separate":true,"ordered":true,"rivals":true,"origin":true,"ready":true}}}
+{"n":687,"id":"1/F10.claim","case":"15-00105","src":"regression","raw":"[[\"cooperation\"],[false],[1,2],1,1]","want":{"s":"reject"}}
+{"n":688,"id":"1/F10.claim","case":"15-00108","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[2,2],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":false,"rivals":true,"origin":true,"ready":false}}}
+{"n":689,"id":"1/F10.claim","case":"15-00111","src":"regression","raw":"[[\"cooperation\"],[\"cooperation\"],[1,3],1,1]","want":{"s":"ok","v":{"separate":false,"ordered":true,"rivals":true,"origin":true,"ready":false}}}

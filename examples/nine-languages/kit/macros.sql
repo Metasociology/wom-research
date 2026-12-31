@@ -1,0 +1,44 @@
+-- $x is JSON text taken with ->, so true, 1, "1" and null stay distinct. ->> would turn true into 1.
+--! num(x) = (json_type($x) IS 'integer' OR json_type($x) IS 'real')
+--! upto(x,m) = (CASE WHEN json_type($x) IN ('integer','real') THEN ($x->>'$')>=0 AND ($x->>'$')<=$m AND ($x->>'$')=CAST(($x->>'$') AS INTEGER) ELSE 0 END)
+--! cnt(x) = @upto($x,9007199254740991)
+--! bit(x) = @upto($x,1)
+--! flag(x) = (json_type($x) IS 'true' OR json_type($x) IS 'false')
+--! name(x) = (json_type($x) IS 'text' AND ($x->>'$')!='')
+--! arr(x,n) = (json_type($x) IS 'array' AND json_array_length($x)=$n)
+--! list(x) = (json_type($x) IS 'array')
+--! null(x) = (json_type($x) IS 'null')
+--! bool(x) = json(CASE WHEN $x THEN 'true' ELSE 'false' END)
+--! int(x) = CAST($x AS INTEGER)
+-- json_array and json_object print reals with 15 digits. 17 digits keep the stored value.
+--! real(x) = json(CASE WHEN ($x) IS NULL THEN 'null' ELSE printf('%!.17g',$x) END)
+--! tri(x) = json(CASE WHEN ($x) IS NULL THEN 'null' WHEN $x THEN 'true' ELSE 'false' END)
+--! div(x,y) = @real(1.0*($x)/nullif($y,0))
+--! range(x,m,n) = (CASE WHEN json_type($x) IN ('integer','real') THEN ($x->>'$')>=$m AND ($x->>'$')<=$n ELSE 0 END)
+--! number(x) = @range($x,-1e9,1e9)
+--! share(x) = @range($x,0,1)
+--! whole(x) = @upto($x,1000000)
+--! rows(p) = (SELECT key i,:a->fullkey j FROM json_each(:a,$p))
+-- t holds s stratum, g first or second group, y outcome.
+--! compare(t) = (SELECT json_object('raw',@real((SELECT avg(y) FILTER(WHERE g=0)-avg(y) FILTER(WHERE g=1) FROM $t)),'adjusted',@real(sum(d*n)/sum(n)),'strata',count(d)) FROM (SELECT count(*) n,avg(y) FILTER(WHERE g=0)-avg(y) FILTER(WHERE g=1) d FROM $t GROUP BY s) WHERE d IS NOT NULL)
+-- Digit groups in base 1e8 between -B/2 and B/2. g is a whole-number key, l the group, v the value. Three passes settle any 64-bit value.
+--! carry(v) = (($v+CASE WHEN $v>=0 THEN 50000000 ELSE -50000000 END)/100000000)
+--! pass(t) = (SELECT g,l+k l,sum(CASE k WHEN 0 THEN v-@carry(v)*100000000 ELSE @carry(v) END) v FROM $t,(SELECT 0 k UNION ALL SELECT 1) GROUP BY 1,2)
+-- A full row of 28 groups, 16 of them after the point, as one JSON array.
+--! dense(t) = (SELECT json_group_array(coalesce(v,0)) FROM (SELECT v FROM (SELECT value s FROM json_each('[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27]')) LEFT JOIN $t ON l=s ORDER BY s))
+--! value(h) = (SELECT sum(value*pow(1e8,key-16)) FROM json_each($h) WHERE value!=0)
+-- a*b+c in fixed point.
+--! muladd(a,b,c) = (WITH xa AS MATERIALIZED (SELECT key k,value v FROM json_each($a) WHERE value!=0),xb AS MATERIALIZED (SELECT key k,value v FROM json_each($b) WHERE value!=0),m0 AS MATERIALIZED (SELECT 0 g,l,sum(v) v FROM (SELECT x.k+y.k-16 l,x.v*y.v v FROM xa x CROSS JOIN xb y WHERE x.k+y.k>=16 UNION ALL SELECT key,value FROM json_each($c) WHERE value!=0) GROUP BY l),m1 AS MATERIALIZED @pass(m0),m2 AS MATERIALIZED @pass(m1),m3 AS MATERIALIZED @pass(m2) SELECT @dense(m3))
+-- s holds i, p for the people and t holds i, j for rows of ties as JSON. True when a tie is outside the domain.
+--! badties(s,t) = (EXISTS(SELECT 1 FROM $t WHERE NOT(@arr(j,2) AND @name(j->0) AND @name(j->1))) OR EXISTS(SELECT 1 FROM $t WHERE (j->>0)=(j->>1) OR (j->>0) NOT IN (SELECT p FROM $s) OR (j->>1) NOT IN (SELECT p FROM $s)))
+--! twice(t) = EXISTS(SELECT 1 FROM $t GROUP BY min(j->>0,j->>1),max(j->>0,j->>1) HAVING count(*)>1)
+--! links(s,t) = (SELECT a.i a,b.i b FROM $t JOIN $s a ON a.p=j->>0 JOIN $s b ON b.p=j->>1 UNION SELECT b.i,a.i FROM $t JOIN $s a ON a.p=j->>0 JOIN $s b ON b.p=j->>1)
+-- t holds g, v and u. The total s of v*u in each group g, with every number as the shortest decimal that stands for it, rounded once at the end. So .3 - .2 - .1 is zero. Limbs of four digits.
+-- SQLite reads and prints the 16th and 17th digit of some numbers one step off. A number given as its text, taken with ->, keeps the digits it is written with, up to 17.
+--! as_printed(v) = (SELECT s FROM (SELECT value p,printf('%!.*e',value,abs($v)) s FROM json_each('[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]')) WHERE CAST(s AS REAL)=abs($v) OR p=16 ORDER BY p LIMIT 1)
+--! as_token(s) = (SELECT CASE WHEN length(r)>17 THEN @as_printed(CAST($s AS REAL)) ELSE r||'.e'||(e-f+z+length(r)-1) END FROM (SELECT rtrim(d,'0') r,length(d)-length(rtrim(d,'0')) z,e,f FROM (SELECT ltrim(replace(m,'.',''),'0') d,e,CASE WHEN instr(m,'.') THEN length(m)-instr(m,'.') ELSE 0 END f FROM (SELECT CASE WHEN instr(b,'e') THEN substr(b,1,instr(b,'e')-1) ELSE b END m,CASE WHEN instr(b,'e') THEN CAST(substr(b,instr(b,'e')+1) AS INTEGER) ELSE 0 END e FROM (SELECT lower(ltrim($s,'-')) b)))))
+--! digits(v) = (CASE typeof($v) WHEN 'text' THEN @as_token($v) ELSE @as_printed($v) END)
+--! minus_text(s) = (CASE WHEN substr($s,1,1)='-' THEN substr($s,2) ELSE '-'||$s END)
+--! whole_(s) = CAST(replace(substr($s,1,instr($s,'e')-1),'.','') AS INTEGER)
+--! power(s) = (CAST(substr($s,instr($s,'e')+1) AS INTEGER)-instr($s,'e')+3)
+--! exact(t) = (WITH RECURSIVE sd(g,w,s,r) AS MATERIALIZED (SELECT g,CASE WHEN (0.0+v<0)!=(0.0+u<0) THEN -1 ELSE 1 END,@digits(v),@digits(u) FROM $t WHERE 0.0+v!=0 AND 0.0+u!=0),sm(g,w,m,n,q) AS (SELECT g,w,@whole_(s),@whole_(r),720+@power(s)+@power(r) FROM sd),c(k,d) AS (VALUES(0,1),(6,1000000),(12,1000000000000)),sl(g,k,x) AS MATERIALIZED (SELECT g,(q+a.k+b.k)/4,sum(w*(m/a.d%1000000)*(n/b.d%1000000)*CASE (q+a.k+b.k)%4 WHEN 0 THEN 1 WHEN 1 THEN 10 WHEN 2 THEN 100 ELSE 1000 END) FROM sm,c a,c b GROUP BY 1,2),sg(g,k,y) AS (SELECT DISTINCT g,199,0 FROM $t UNION ALL SELECT g,k-1,y*10000+coalesce((SELECT x FROM sl WHERE sl.g=sg.g AND sl.k=sg.k-1),0) FROM sg WHERE k>0 AND abs(y)<=100000000000000) SELECT g,CAST(y||'e'||(4*k-720) AS REAL)+coalesce((SELECT sum(CAST(x||'e'||(4*sl.k-720) AS REAL)) FROM sl WHERE sl.g=sg.g AND sl.k<sg.k),0) s FROM sg WHERE k=0 OR abs(y)>100000000000000)
