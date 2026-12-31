@@ -44,4 +44,8 @@
 - [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · [Registro de investigación 11](RESEARCH.md#es-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · [Registro de investigación 15](RESEARCH.md#es-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
+## Investigación prevista
+
+- [Teoría de juegos e interacción social](references/game-theory/README.es.md)
+
 [Registro de investigación y contribuciones de la IA](RESEARCH.md#es) · [Cómo citar](CITATION.cff) · [Cómo contribuir](CONTRIBUTING.md#es) · [Licencias](LICENSING.md#es) · [Instrucciones para agentes](AGENTS.md)

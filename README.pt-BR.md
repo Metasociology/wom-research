@@ -21,6 +21,7 @@ Lemos artigos de ciências sociais para entender como os pesquisadores chegam à
 - [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
 - [Relações sociais e saúde](references/health-networks/README.pt-BR.md) · [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)
 - [Identificação precoce de artigos muito citados](references/citation-ranks/README.pt-BR.md)
+- [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md) · Estudo planejado
 - [Quantas vezes contamos a mesma entrada?](references/input-checks/README.pt-BR.md) · [Registro da pesquisa e contribuições da IA](RESEARCH.md#pt-br-input-checks)
 - [Relatos de tentativas de mediação e centralidade de intermediação](examples/02-third-party/README.pt-BR.md)
 

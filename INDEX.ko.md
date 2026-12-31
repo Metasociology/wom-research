@@ -44,4 +44,8 @@
 - [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.ko.md) · [연구 기록 11](RESEARCH.md#ko-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.ko.md) · [연구 기록 15](RESEARCH.md#ko-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
+## 연구 계획
+
+- [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
+
 [연구 기록과 AI 기여](RESEARCH.md#ko) · [인용](CITATION.cff) · [기여 방법](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [AI 작업 지침](AGENTS.md)

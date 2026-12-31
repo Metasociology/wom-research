@@ -21,6 +21,7 @@ We read social science papers to trace how researchers draw conclusions from the
 - [Measurement and inference in social networks](references/social-capital/README.md)
 - [Social relationships and health](references/health-networks/README.md) · [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)
 - [Early identification of highly cited papers](references/citation-ranks/README.md)
+- [Game theory and social interaction](references/game-theory/README.md) · Planned
 - [How often did we count the same input?](references/input-checks/README.md) · [Research record and AI contributions](RESEARCH.md#en-input-checks)
 - [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md)
 
