@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망의 측정과 추론](../../README.ko.md)
 
 누가 누구와 이어져 있고, 그 관계를 통해 실제로 무엇이 오갔을까? 각 절의 첫 단락은 표시한 지면에서 저자들이 사용한 자료와 해석을 설명한다. 다음 단락은 우리가 계산해 본 값이나 가정한 상황이다. 다른 문헌과의 연결은 별도 설명이 없으면 우리가 제안한 비교다.

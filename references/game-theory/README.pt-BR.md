@@ -1,8 +1,11 @@
-# wom-research
+# Teoria dos jogos e interação social
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-## 04. Teoria dos jogos e interação social
+<a id="wom-research"></a>
+<a id="04-teoria-dos-jogos-e-interação-social"></a>
+
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 4](../../INDEX.pt-BR.md#topic-4)
 
 Duas pessoas cometeram exatamente a mesma falta. Uma delas admitiu prontamente o que fez e pediu desculpas. A outra negou tudo até o fim. Só quem admitiu a falta recebeu uma punição.
 

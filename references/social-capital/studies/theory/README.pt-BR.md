@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [← Bibliografia sobre redes sociais](../../README.pt-BR.md)
 
 Se duas pessoas avisam sobre a mesma vaga, há duas fontes de informação e uma vaga. A resposta depende do que contamos. As perguntas a seguir partem de trechos específicos de cada obra. Distinguimos os dados publicados dos nossos exemplos hipotéticos. Salvo indicação em contrário, as comparações entre obras são nossas.

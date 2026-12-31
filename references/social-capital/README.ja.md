@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ1](../../INDEX.ja.md#topic-1)
+
 この資料では、観測された紐帯が社会的資源、仲介機会、集団間の接触をどのような条件で捉えられるかを検討する。原著の主張と計算のために追加した仮定を区別する。
 
 [文献128件と訂正のお知らせ3件](CATALOGUE.md) · [文献管理ソフト用のRISファイル](references.ris) · [womのトップへ](../../README.ja.md)

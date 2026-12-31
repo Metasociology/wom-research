@@ -8,7 +8,9 @@ Lemos artigos de ciências sociais para entender como os pesquisadores chegam à
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
-## Programa de pesquisa Metasociology · 1/4
+<a id="programa-de-pesquisa-metasociology--14"></a>
+
+## Primeira linha de pesquisa da Metasociology
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](references/wom-problem/README.pt-BR.md)
 
@@ -16,12 +18,20 @@ Lemos artigos de ciências sociais para entender como os pesquisadores chegam à
 
 [Relações entre os estudos e alcance da revisão editorial](RESEARCH.md#pt-br)
 
-## Estudos
+<a id="estudos"></a>
+<a id="topics"></a>
 
-- [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
-- [Relações sociais e saúde](references/health-networks/README.pt-BR.md) · [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)
+## Os quatro temas de wom-research
+
+- **Tema 1** · [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
+- **Tema 2** · [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
+- **Tema 3** · [Citações e avaliação da pesquisa](INDEX.pt-BR.md#topic-3)
+- **Tema 4** · [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md)
+
+## Exemplos e verificações
+
+- [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)
 - [Identificação precoce de artigos muito citados](references/citation-ranks/README.pt-BR.md)
-- [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md)
 - [Quantas vezes contamos a mesma entrada?](references/input-checks/README.pt-BR.md) · [Registro da pesquisa e contribuições da IA](RESEARCH.md#pt-br-input-checks)
 - [Relatos de tentativas de mediação e centralidade de intermediação](examples/02-third-party/README.pt-BR.md)
 

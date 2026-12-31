@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Depende del grupo de referencia. En el segundo ejercicio, el acuerdo en el grupo sin calificación concluyente fue mayor en seis de diez áreas al compararlo con el grupo de calificación definitiva y en cinco al compararlo con toda el área.
 
 **AM01.3** · [15](../../RESEARCH.md#es-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

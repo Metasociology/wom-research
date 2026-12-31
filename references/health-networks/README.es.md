@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 2](../../INDEX.es.md#topic-2)
+
 ¿Vivir a solas basta para determinar si una persona está socialmente aislada? Preguntar con quién convive, con quién habla de asuntos importantes y a quién puede pedir ayuda permite observar vínculos distintos. Comparamos a quién cuenta cada estudio y qué conclusiones quedan en suspenso cuando falta una respuesta.
 
 [Preguntas y reglas por estudio](STUDIES.es.md) · [34 referencias](works.tsv) · [Cotejo de citas](citation-map.tsv) · [08](../../RESEARCH.md#es-08)

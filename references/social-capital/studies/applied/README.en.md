@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [← Measurement and inference in social networks](../../README.md)
 
 Who is connected, and what actually passes between them? The first paragraph of each section describes the authors’ evidence and interpretation on the pages indicated. The next gives our calculation or a hypothetical case. Unless otherwise indicated, the comparisons with other studies are ours.

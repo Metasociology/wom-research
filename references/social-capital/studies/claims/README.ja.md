@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会ネットワークの測定と推論](../../README.ja.md) · [文献目録](../../CATALOGUE.md) · [TSV](index.tsv)
 
 前提を一つ変えたり、同じ観測結果を生む異なる過程を構成したりすることで、各文献の議論から導かれる含意を検討する。理論全体の形式化と元データによる分析の再現は別の課題である。

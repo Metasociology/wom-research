@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
 Antes de citar um número, confira quais variáveis explicam o resultado, de quem se mede o tempo e quais grupos e ajustes definem a comparação.

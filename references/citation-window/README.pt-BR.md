@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Imagine 200 artigos de 2004. Encontramos citações de 13 artigos registrados como não citados. Dependendo de quais sejam esses 13, o modelo pode empatar com a regra de classificar todos como citados ou acertar 26 artigos a mais. A diferença depende da previsão inicial para cada artigo.
 
 **CT01.3** · [16](../../RESEARCH.md#pt-br-16) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

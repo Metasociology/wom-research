@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会ネットワークの測定と推論](../../README.ja.md)
 
 私が一人の名前を挙げ、三人が私の名前を挙げた。次も同じ人数を書いたら、関係は変わらなかったと言えるだろうか。二つの実験で指名の向き、名簿の人数と顔ぶれを分けて考える。

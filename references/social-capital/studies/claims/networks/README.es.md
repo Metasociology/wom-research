@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../../INDEX.es.md#topic-1)
+
 [← Intermediación, movilidad y salud](../../applied/README.es.md)
 
 Cada sección presenta un argumento de la bibliografía y un contraste con datos sintéticos diseñado para este proyecto. Se examinan las consecuencias de modificar un supuesto. No se han vuelto a estimar los modelos con los datos originales.

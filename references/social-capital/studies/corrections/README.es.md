@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Medición e inferencia en redes sociales](../../README.es.md)
 
 Antes de citar una cifra, conviene identificar qué variables explican el resultado, de quién se mide el tiempo y qué grupos y ajustes definen la comparación.

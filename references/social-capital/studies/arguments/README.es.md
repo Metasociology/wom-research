@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Argumentos y contraejemplos ejecutables](../claims/README.es.md) · [TSV](items.tsv)
 
 Esta carpeta vincula con reglas y casos 120 argumentos seleccionados de 28 obras principales. Distingue definiciones, supuestos, resultados empíricos, interpretaciones y nuestras propias decisiones operativas. Junto a un caso que muestra el argumento del autor figura otro en que una observación parecida surge por una razón distinta. Salvo indicación contraria, los datos de entrada son sintéticos. Cuando el autor no ofrece una ecuación, la fórmula es un supuesto añadido por este proyecto.

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 A **coauthorship network** shows who wrote papers together. A **bibliographic coupling network** shows which papers cite the same sources.
 
 In the first network, each dot represents a person. A line joins two people if they wrote a paper together. In the second, each dot represents a paper. A line joins two papers if they have at least one reference in common.

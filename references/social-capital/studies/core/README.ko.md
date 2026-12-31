@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [문헌 안내](../../README.ko.md) · [관련 해설과 수치 검산](../theory/README.ko.md)
 
 같은 집단에 속한 친구가 절반이면 동류성이 강하다고 할 수 있을까? 만날 수 있는 사람 중 같은 집단이 차지하는 비율을 바꾸면, 친구 명단은 그대로여도 비교 결과가 뒤집힌다. 아래 네 사례는 각 논문의 명제와 이를 계산하기 위해 추가한 조건을 구분한다. 지면의 수치와 그림을 대조하는 경우를 제외하면 모두 가상 자료다.

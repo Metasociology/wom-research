@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 採択された10編のうち、著名な著者を含む論文がシングルブラインド査読では6編、ダブルブラインド査読では4編だったとする。分母の投稿数だけを変えると、同じ6編と4編でも採択率の大小は逆転しうる。
 
 **PV01.2** · [11](../../RESEARCH.md#ja-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

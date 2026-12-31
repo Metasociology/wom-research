@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 不採択を勧めた査読報告86件のうち、著者向けと編集者向けの両方の意見があるのは48件だった。編集者欄が空白の38件を一致とすると69/86、双方に記載がある場合に限ると31/48になる。二つの割合は異なる問いに答える。
 
 **EC01.2** · [12](../../RESEARCH.md#ja-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 비교 대상을 먼저 정해야 한다. 두 번째 평가에서 보류 집단의 심사자 간 일치도가 더 높은 분야는 확정 집단과 비교하면 10개 중 6개, 분야 전체와 비교하면 5개다.
 
 **AM01.3** · [15](../../RESEARCH.md#ko-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Supongamos que, de 10 artículos aceptados, 6 tienen autores de prestigio con revisión de anonimato simple y 4 con anonimato doble. Basta cambiar los denominadores de los envíos para invertir el orden de las tasas de aceptación con esos mismos 6 y 4 artículos.
 
 **PV01.2** · [11](../../RESEARCH.md#es-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

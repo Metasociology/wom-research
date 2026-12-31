@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 인용 표시가 있는 문장을 놓치는 비용을 오탐 비용의 절반으로 잡아도 최선의 모형은 정해지지 않는다. 여섯 모형의 출력을 모아 투표할 때는 어느 문장에서 오류가 겹치는지도 중요하다.
 
 ## V-L · 같은 점수에서 갈리는 선택

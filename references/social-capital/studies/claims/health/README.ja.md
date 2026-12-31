@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../../README.ja.md#topics) › [研究テーマ2　社会関係と健康](../../../../../INDEX.ja.md#topic-2)
+
 [← wom](../README.ja.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
 文献の主張と検討用に構成した事例を区別した。出典を明記した数値以外は架空である。C15・C11は06版の検証で本文全体と照合した。C09は原文を確認できず保留する。07版の検証範囲と担当は[研究記録](../../../../../RESEARCH.md#ja)に示した。ほかの議論は[28編の議論](../../arguments/README.ja.md)に示した。

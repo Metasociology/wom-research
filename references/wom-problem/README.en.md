@@ -6,7 +6,7 @@
 
 We are part of the society we study. People may act on our conclusions, even when we are wrong. What we observe next can reflect the effects of our own research. How can we tell what we are still missing? What else would we need to observe, and how?
 
-We call this **the wom problem**. Each of the four projects approaches it from a different angle.
+We call this **the wom problem**. Each of our four lines of research approaches it from a different angle.
 
 Suppose two people in a community commit the same offense. One readily admits it and apologizes. The other denies it to the end. Only the person who admits it is punished.
 
@@ -100,12 +100,14 @@ When a community rewards a particular behavior, who benefits and who bears the c
 
 The answer also depends on what we count as progress for a community.
 
-## How the four projects approach these questions
+<a id="how-the-four-projects-approach-these-questions"></a>
 
-- In [**wom-research**](../../README.md), we take the rules of measurement and inference used in social science papers and implement them in several programming languages. We look for cases in which different explanations fit the same records and investigate why implementations sometimes yield different judgments.
-- [**wom**](https://github.com/Metasociology/wom/blob/main/README.md) is a programming language under development for social science research. The goal is to make explicit which assumptions and evidence each conclusion depends on, so that a computer can identify what needs to be checked again when one of them changes.
-- In [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.md), we compare citation patterns with similarities in content and examine what each paper draws from the work it cites. To find out how many independent lines of evidence support a claim, we need to trace the data back to their sources.
-- [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) studies what people acknowledge or deny, in whose presence, and when they remain silent. We examine how dispositions and motives combine in one person and how other people’s responses and the social setting shape what that person says.
+## How the four lines of research address these questions
+
+- **First line of research** · In [**wom-research**](../../README.md), we take the rules of measurement and inference used in social science papers and implement them in several programming languages. We look for cases in which different explanations fit the same records and investigate why implementations sometimes yield different judgments.
+- **Second line of research** · [**wom**](https://github.com/Metasociology/wom/blob/main/README.md) is a programming language under development for social science research. The goal is to make explicit which assumptions and evidence each conclusion depends on, so that a computer can identify what needs to be checked again when one of them changes.
+- **Third line of research** · In [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.md), we compare citation patterns with similarities in content and examine what each paper draws from the work it cites. To find out how many independent lines of evidence support a claim, we need to trace the data back to their sources.
+- **Fourth line of research** · [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) studies what people acknowledge or deny, in whose presence, and when they remain silent. We examine how dispositions and motives combine in one person and how other people’s responses and the social setting shape what that person says.
 
 If we learn more about when people admit fault, we can revisit the assumptions we made when we first interpreted the punishment records. We are still designing procedures for testing one project’s assumptions against another’s findings.
 

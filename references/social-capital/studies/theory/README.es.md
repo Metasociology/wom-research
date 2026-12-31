@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Bibliografía sobre redes sociales](../../README.es.md)
 
 Si dos personas nos avisan de la misma vacante, hay dos fuentes de información y una oferta de empleo. La respuesta depende de qué contemos. Estas preguntas se basan en pasajes concretos de cada obra. Distinguimos los datos publicados de nuestros ejemplos hipotéticos. Salvo indicación expresa, las comparaciones entre obras son nuestras.

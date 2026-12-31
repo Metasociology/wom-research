@@ -1,8 +1,11 @@
-# wom-research
+# 게임이론과 사회적 상호작용
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-## 04. 게임이론과 사회적 상호작용
+<a id="wom-research"></a>
+<a id="04-게임이론과-사회적-상호작용"></a>
+
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [네 번째 꼭지](../../INDEX.ko.md#topic-4)
 
 두 사람이 똑같은 잘못을 저질렀다. 한 사람은 순순히 인정하고 사과했고, 다른 사람은 끝까지 부인했다. 잘못을 인정한 사람만 처벌받았다.
 

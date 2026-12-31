@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 引用表記の見落としの費用を誤検出の半分にしても、公表値だけでは最適なモデルは決まらない。六つのモデルで投票する場合には、どの文で誤りが重なるかも重要になる。
 
 ## V-L · 公表値が同じでも優劣が変わる

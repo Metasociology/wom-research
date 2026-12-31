@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망의 측정과 추론](../../README.ko.md)
 
 아래 계산은 우리가 만든 예다. 가정을 바꿨을 때 결론이 달라지는지 확인한다.

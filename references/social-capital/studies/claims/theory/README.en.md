@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../../INDEX.md#topic-1)
+
 [Study notes](../../theory/README.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
 A change in reported behavior need not imply a change of friends. R13 constructs three histories with identical counts. Each opening sentence identifies an argument from the cited work. The code checks conditional implications in synthetic examples designed for this project.

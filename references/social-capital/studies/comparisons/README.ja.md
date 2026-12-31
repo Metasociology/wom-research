@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会ネットワークの測定と推論](../../README.ja.md)
 
 仮定によって結論がどう変わるかを架空の例で確かめる。

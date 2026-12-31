@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Imaginemos 200 artículos de 2004. Aparecen citas de 13 artículos que constaban como no citados. Según cuáles sean esos 13, el modelo puede empatar con la regla de clasificar todos los artículos como citados o acertar 26 más. Importa cómo se habían clasificado esos artículos.
 
 **CT01.3** · [16](../../RESEARCH.md#es-16) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

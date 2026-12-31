@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 比較対象によって答えが変わる。第2回の評価で保留群の査読者間一致度がより高い分野は、確定群と比べると10分野中6分野、各分野全体と比べると5分野だった。
 
 **AM01.3** · [15](../../RESEARCH.md#ja-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

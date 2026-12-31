@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [← Measurement and inference in social networks](../../README.md) · [Catalogue](../../CATALOGUE.md) · [TSV](index.tsv)
 
 Each model varies a premise or constructs different processes compatible with the same observations. The exercises cover selected implications of the cited works. Formalizing entire theories and reproducing analyses of the original data remain separate tasks.

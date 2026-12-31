@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Uma **rede de coautoria** mostra quem escreveu artigos em conjunto. Uma **rede de acoplamento bibliográfico** mostra quais artigos citam as mesmas fontes.
 
 Na primeira rede, cada ponto representa uma pessoa. Ligamos duas pessoas quando elas assinam um mesmo artigo. Na segunda, cada ponto representa um artigo. Ligamos dois artigos quando eles têm pelo menos uma referência em comum.

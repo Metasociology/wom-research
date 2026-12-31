@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [← Measurement and inference in social networks](../../README.md)
 
 We invented these examples to test how conclusions depend on assumptions.

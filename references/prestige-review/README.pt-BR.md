@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Suponha que, de 10 artigos aceitos, 6 tenham autores de prestígio na avaliação simples-cega e 4 na duplo-cega. Alterar apenas os denominadores das submissões pode inverter a ordem das taxas de aceitação com os mesmos 6 e 4 artigos.
 
 **PV01.2** · [11](../../RESEARCH.md#pt-br-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

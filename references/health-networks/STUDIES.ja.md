@@ -2,6 +2,8 @@
 
 [English](STUDIES.md) · [한국어](STUDIES.ko.md) · **日本語** · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ2　社会関係と健康](../../INDEX.ja.md#topic-2)
+
 [社会関係と健康](README.ja.md) · [書誌](works.tsv) · [関数定義](portable/spec.py) · [検証例](portable/examples.txt)
 
 調査の条件を満たす子どもが5人いれば、ネットワーク規模には5、役割数には1を加える。同じ観測でも何を数えるかで結果は変わる。H番号は書誌の各項目に対応する。34件のうち33件に計算例を示す。識別子と出力コードは本プロジェクトで定めた。H17は要旨から構成した反例で、H32は書誌のみである。

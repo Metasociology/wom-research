@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 Of 86 reports recommending rejection, 48 had comments for both authors and editors. Counting the 38 blank editor fields as agreement gives 69/86. Restricting comparison to two existing texts gives 31/48. The two rates answer different questions.
 
 **EC01.2** · [12](../../RESEARCH.md#en-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

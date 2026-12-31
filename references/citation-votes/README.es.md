@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Aunque una omisión cueste la mitad que un falso positivo, las métricas publicadas no determinan el mejor modelo. Si votan seis modelos, también importa en qué oraciones coinciden sus errores.
 
 ## V-L · Decisiones distintas con las mismas métricas publicadas

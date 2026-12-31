@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 최종 상위권 중 몇 편을 일찍 찾았는지 알아도, 일찍 상위권으로 분류한 전체 편수에 따라 정확도의 우열이 바뀐다. 연도별 인용 총수와 상위권의 중복 비율을 맞춘 가상 이력이 논문 전체의 순위상관까지 재현하는지도 조사했다.
 
 ## R-G · 상위 20%와 정답 수

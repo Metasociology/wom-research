@@ -6,7 +6,7 @@
 
 Fazemos parte da sociedade que estudamos. As pessoas podem mudar a maneira de agir com base nas nossas conclusões, mesmo quando estamos errados. Assim, o que observamos em seguida pode refletir também os efeitos da nossa própria pesquisa. O que precisamos observar, e de que maneira, para enxergar o que hoje nos escapa?
 
-É o que chamamos de **problema wom**. Cada um dos quatro projetos aborda esse problema por um ângulo diferente.
+É o que chamamos de **problema wom**. Cada uma das quatro linhas de pesquisa aborda esse problema de um ângulo diferente.
 
 Imagine que, em uma comunidade, duas pessoas tenham cometido a mesma falta. Uma delas admitiu prontamente o que fez e pediu desculpas. A outra negou tudo até o fim. Só quem admitiu a falta recebeu uma punição.
 
@@ -100,12 +100,14 @@ Quando se recompensa um comportamento, quem se beneficia e quem arca com os cust
 
 As respostas também dependem do que entendemos por desenvolvimento da comunidade.
 
-## Como as quatro pesquisas abordam essas perguntas
+<a id="como-as-quatro-pesquisas-abordam-essas-perguntas"></a>
 
-- Em [**wom-research**](../../README.pt-BR.md), reimplementamos em várias linguagens de programação as regras de medição e de inferência usadas em artigos de ciências sociais. Buscamos casos em que explicações diferentes sejam compatíveis com os mesmos registros e investigamos por que as implementações podem levar a avaliações diferentes.
-- [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) é uma linguagem de programação em desenvolvimento para a pesquisa em ciências sociais. O objetivo é explicitar de quais premissas e evidências depende cada conclusão e permitir que se verifique por computador o que precisa ser reexaminado quando uma delas muda.
-- Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), comparamos quais artigos citam quais outros, em que aspectos os conteúdos de dois artigos se parecem e o que um artigo aproveitou do outro. Para saber quantas linhas independentes de evidência sustentam de fato uma mesma afirmação, precisamos remontar à origem dos dados.
-- Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), estudamos o que as pessoas admitem ou negam, diante de quem o fazem e quando se calam. Examinamos como as diversas disposições e motivações de uma pessoa se combinam e como as reações dos interlocutores e o meio social influenciam o que ela diz.
+## Como as quatro linhas de pesquisa abordam essas perguntas
+
+- **Primeira linha de pesquisa** · Em [**wom-research**](../../README.pt-BR.md), reimplementamos em várias linguagens de programação as regras de medição e de inferência usadas em artigos de ciências sociais. Buscamos casos em que explicações diferentes sejam compatíveis com os mesmos registros e investigamos por que as implementações podem levar a avaliações diferentes.
+- **Segunda linha de pesquisa** · [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) é uma linguagem de programação em desenvolvimento para a pesquisa em ciências sociais. O objetivo é explicitar de quais premissas e evidências depende cada conclusão e permitir que se verifique por computador o que precisa ser reexaminado quando uma delas muda.
+- **Terceira linha de pesquisa** · Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), comparamos quais artigos citam quais outros, em que aspectos os conteúdos de dois artigos se parecem e o que um artigo aproveitou do outro. Para saber quantas linhas independentes de evidência sustentam de fato uma mesma afirmação, precisamos remontar à origem dos dados.
+- **Quarta linha de pesquisa** · Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), estudamos o que as pessoas admitem ou negam, diante de quem o fazem e quando se calam. Examinamos como as diversas disposições e motivações de uma pessoa se combinam e como as reações dos interlocutores e o meio social influenciam o que ela diz.
 
 Se entendermos melhor quando as pessoas admitem as próprias faltas, poderemos reexaminar as premissas que adotamos ao interpretar os registros de punições do exemplo inicial. Ainda estamos definindo os procedimentos para testar as premissas de uma pesquisa com os resultados de outra.
 

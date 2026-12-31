@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../../README.pt-BR.md#topics) › [Tema 2 · Relações sociais e saúde](../../../../../INDEX.pt-BR.md#topic-2)
+
 [← wom](../README.pt-BR.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
 Distinguem-se as proposições dos trabalhos dos exemplos construídos para examiná-las. Salvo indicação em contrário, os dados são fictícios. Na revisão da versão 06, os textos completos de C15 e C11 foram cotejados. C09 permanece em suspenso porque seu texto não pôde ser consultado. O escopo da revisão e os participantes da versão 07 estão no [registro de pesquisa](../../../../../RESEARCH.md#pt-br). Outros argumentos estão em [Argumentos de 28 obras](../../arguments/README.pt-BR.md).

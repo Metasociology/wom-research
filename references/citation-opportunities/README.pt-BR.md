@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Sim. Imagine dois grupos de quatro artigos publicados em anos diferentes, observados por períodos de mesma duração. Cada grupo recebeu quatro citações ao todo. No primeiro, os dois artigos citados receberam duas citações cada. No segundo, os três artigos citados receberam uma, uma e duas. **No segundo grupo, a desigualdade é maior entre os artigos citados e menor no conjunto dos quatro artigos.** Nos dois grupos, um artigo com o maior número de citações reúne metade do total.
 
 |Citações recebidas por artigo|Proporção de artigos com ao menos uma citação p|Índice de Gini de todos os artigos G|Índice de Gini dos artigos citados G+|

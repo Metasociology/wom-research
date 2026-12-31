@@ -2,19 +2,16 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
+Primera línea de investigación · [wom-research](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
 
 - [El problema wom](references/wom-problem/README.es.md)
 
-## Respuestas a encuestas y medición
+<a id="teoría-y-medición-de-redes"></a>
+<a id="topic-1"></a>
 
-- [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
-- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md) · [check.py](examples/02-third-party/check.py)
-- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
+## Tema 1 · Medición e inferencia en redes sociales
 
-## Teoría y medición de redes
-
-- [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
+- [Descripción del estudio](references/social-capital/README.es.md)
 - [Intermediación, movilidad y salud](references/social-capital/studies/applied/README.es.md)
 - [Argumentos de 28 obras en reglas y casos](references/social-capital/studies/arguments/README.es.md) · [check.py](references/social-capital/studies/arguments/check.py)
 - [Dirección de las nominaciones y cambios en la composición de la red](references/social-capital/studies/bridges/README.es.md) · [check.py](references/social-capital/studies/bridges/check.py)
@@ -26,12 +23,18 @@
 - [Correcciones e interpretación de estimaciones](references/social-capital/studies/corrections/README.es.md) · [check.py](references/social-capital/studies/corrections/check.py)
 - [Medición del capital social y de las redes sociales](references/social-capital/studies/theory/README.es.md)
 
-## Redes y salud
+<a id="redes-y-salud"></a>
+<a id="topic-2"></a>
 
-- [Relaciones sociales y salud](references/health-networks/README.es.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
+## Tema 2 · Relaciones sociales y salud
+
+- [Descripción del estudio](references/health-networks/README.es.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [Territorio, relaciones sociales y salud](references/social-capital/studies/claims/health/README.es.md) · [check.py](references/social-capital/studies/claims/health/check.py)
 
-## Citas y evaluación de la investigación
+<a id="citas-y-evaluación-de-la-investigación"></a>
+<a id="topic-3"></a>
+
+## Tema 3 · Citas y evaluación de la investigación
 
 - [¿Son más pequeños los equipos que firman en orden alfabético dentro de un mismo campo?](references/author-order/README.es.md) · [Registro de investigación 14](RESEARCH.md#es-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [¿Podemos saber quién leyó qué artículos a partir de las listas de autores y de referencias?](references/citation-networks/README.es.md) · [Registro de investigación 10](RESEARCH.md#es-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -44,8 +47,19 @@
 - [¿Se aceptan con más frecuencia los artículos de autores de prestigio?](references/prestige-review/README.es.md) · [Registro de investigación 11](RESEARCH.md#es-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [¿Hay menos acuerdo entre revisores cuando la calificación bibliométrica no es concluyente?](references/review-agreement/README.es.md) · [Registro de investigación 15](RESEARCH.md#es-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
-## Teoría de juegos e interacción social
+<a id="teoría-de-juegos-e-interacción-social"></a>
+<a id="topic-4"></a>
+
+## Tema 4 · Teoría de juegos e interacción social
 
 - [Descripción del estudio](references/game-theory/README.es.md) · [Registro de investigación](RESEARCH.md#es-game-theory)
+
+<a id="respuestas-a-encuestas-y-medición"></a>
+
+## Ejemplos de respuestas a encuestas y de medición
+
+- [Falta de respuesta y declaración explícita de que no se nominó a nadie](examples/01-advice/README.es.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
+- [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md) · [check.py](examples/02-third-party/check.py)
+- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 [Registro de investigación y contribuciones de la IA](RESEARCH.md#es) · [Cómo citar](CITATION.cff) · [Cómo contribuir](CONTRIBUTING.md#es) · [Licencias](LICENSING.md#es) · [Instrucciones para agentes](AGENTS.md)

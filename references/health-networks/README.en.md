@@ -2,6 +2,8 @@
 
 **English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 2](../../INDEX.md#topic-2)
+
 Can living alone establish social isolation? A household roster, a list of discussion partners and a question about whom one can ask for help measure different relationships. This collection compares whom each study counts and which inferences it suspends when an answer is missing.
 
 [Questions and rules by study](STUDIES.md) · [34 sources](works.tsv) · [Citation checks](citation-map.tsv) · [08](../../RESEARCH.md#en-08)

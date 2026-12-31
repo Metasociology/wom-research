@@ -6,11 +6,17 @@
 
 ## English
 
+### [Lines of research and topics](README.md) · 2026-12-31
+
+The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics. [The third topic](INDEX.md#topic-3) covers citations and research evaluation. How early we can identify highly cited papers is one question within it.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session with the same model and settings reviewed the wording and links. The translations have not undergone human review.
+
 <a name="en-game-theory"></a>
 
 ### [Game theory and social interaction](references/game-theory/README.md) · 2026-12-31
 
-Taking the example of punishment in [The wom problem](references/wom-problem/README.md) as our starting point, we will study how individual choices, repeated across a community, might change that community. We plan to complete this fourth study before we begin developing the [wom](https://github.com/Metasociology/wom/blob/main/README.md) language in earnest.
+Taking the example of punishment in [The wom problem](references/wom-problem/README.md) as our starting point, we will study how individual choices, repeated across a community, might change that community. We plan to complete our work on this fourth topic before we begin developing the [wom](https://github.com/Metasociology/wom/blob/main/README.md) language in earnest.
 
 The research lead proposed the topic and approved the Korean text. OpenAI Codex `gpt-6.3-astra` (`ultra`) drafted the Korean text, translated it into four languages and checked the links. A separate Codex session using the same model and settings compared the five editions. The translations have not yet undergone human review.
 
@@ -284,11 +290,17 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
+
+연구자가 정한 위계에 따라 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다. [세 번째 꼭지](INDEX.ko.md#topic-3)는 인용과 학술 평가를 다룬다. 상위 논문을 얼마나 일찍 알아볼 수 있는지는 그 안에 포함된 질문 중 하나다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판의 문구와 연결을 정리하고 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 표현과 링크를 대조했다. 사람의 번역 감수는 받지 않았다.
+
 <a name="ko-game-theory"></a>
 
 ### [게임이론과 사회적 상호작용](references/game-theory/README.ko.md) · 2026-12-31
 
-[wom 문제](references/wom-problem/README.ko.md)의 처벌 사례에서 출발해, 개인의 선택이 공동체 전체에서 반복될 때 어떤 변화가 생기는지 살펴본다. 네 번째 주제까지 연구한 뒤 [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) 언어의 본격적인 개발에 들어갈 계획이다.
+[wom 문제](references/wom-problem/README.ko.md)의 처벌 사례에서 출발해, 개인의 선택이 공동체 전체에서 반복될 때 어떤 변화가 생기는지 살펴본다. 네 번째 꼭지까지 연구한 뒤 [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) 언어의 본격적인 개발에 들어갈 계획이다.
 
 연구자가 주제를 제안하고 한국어 문안을 승인했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 한국어 문안을 정리하고 네 언어로 번역한 뒤 문서 연결을 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 다섯 언어의 문안을 대조했다. 번역에 대한 사람의 감수는 아직 받지 않았다.
 
@@ -562,11 +574,17 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語
 
+### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
+
+研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。 [三つ目の研究テーマ](INDEX.ja.md#topic-3)は引用と研究評価を扱う。最終的に多く引用される論文をどれほど早く見分けられるかは、その中の一つの問いである。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じモデルと設定を使った別のCodexセッションで表現とリンクを点検した。翻訳はまだ人による校閲を受けていない。
+
 <a name="ja-game-theory"></a>
 
 ### [ゲーム理論と社会的相互作用](references/game-theory/README.ja.md) · 2026-12-31
 
-[wom問題](references/wom-problem/README.ja.md)で取り上げた処罰の例を出発点に、個々人の選択が共同体の至るところで繰り返されると、どのような変化が起こるのかを考える。この四つ目の研究を終えてから、プログラミング言語[wom](https://github.com/Metasociology/wom/blob/main/README.ja.md)の本格的な開発に入る。
+[wom問題](references/wom-problem/README.ja.md)で取り上げた処罰の例を出発点に、個々人の選択が共同体の至るところで繰り返されると、どのような変化が起こるのかを考える。この四つ目のテーマの研究を終えてから、プログラミング言語[wom](https://github.com/Metasociology/wom/blob/main/README.ja.md)の本格的な開発に入る。
 
 研究責任者がテーマを提案し、韓国語の文案を承認した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が韓国語の原稿をまとめ、他の4言語に翻訳し、リンクを確認した。同じモデルと設定を使った別のCodexセッションで5言語の文面を照合した。翻訳はまだ人による校閲を受けていない。
 
@@ -840,11 +858,17 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### [Líneas de investigación y temas](README.es.md) · 2026-12-31
+
+La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas. [El tercer tema](INDEX.es.md#topic-3) abarca las citas y la evaluación de la investigación. Una de las preguntas es con cuánta antelación se pueden identificar los artículos que acabarán entre los más citados.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se revisaron la redacción y los enlaces. Las traducciones aún no han pasado por una revisión humana.
+
 <a name="es-game-theory"></a>
 
 ### [Teoría de juegos e interacción social](references/game-theory/README.es.md) · 2026-12-31
 
-A partir del ejemplo del castigo que se plantea en [El problema wom](references/wom-problem/README.es.md), estudiaremos cómo podría cambiar una comunidad si las decisiones individuales se repitieran en toda ella. Una vez concluido este cuarto estudio, iniciaremos la fase principal del desarrollo del lenguaje [wom](https://github.com/Metasociology/wom/blob/main/README.es.md).
+A partir del ejemplo del castigo que se plantea en [El problema wom](references/wom-problem/README.es.md), estudiaremos cómo podría cambiar una comunidad si las decisiones individuales se repitieran en toda ella. Una vez concluido el estudio de este cuarto tema, iniciaremos la fase principal del desarrollo del lenguaje [wom](https://github.com/Metasociology/wom/blob/main/README.es.md).
 
 La persona responsable de la investigación propuso el tema y aprobó el texto en coreano. OpenAI Codex `gpt-6.3-astra` (`ultra`) redactó el texto en coreano, lo tradujo a otros cuatro idiomas y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se cotejaron las cinco versiones. Las traducciones aún no han pasado por una revisión humana.
 
@@ -1118,11 +1142,17 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 ## Português (Brasil)
 
+### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
+
+A pessoa responsável pela pesquisa organizou o trabalho da Metasociology em quatro linhas de pesquisa. Cada linha pode abranger vários temas. [O terceiro tema](INDEX.pt-BR.md#topic-3) abrange as citações e a avaliação da pesquisa. Uma das questões é com que antecedência podemos identificar os artigos que estarão entre os mais citados.
+
+O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Em outra sessão do Codex, com o mesmo modelo e as mesmas configurações, o texto e os links foram revisados. As traduções ainda não passaram por revisão humana.
+
 <a name="pt-br-game-theory"></a>
 
 ### [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md) · 2026-12-31
 
-A partir do exemplo de punição apresentado em [O problema wom](references/wom-problem/README.pt-BR.md), vamos estudar como as escolhas individuais, ao se repetirem em toda a comunidade, podem transformá-la. Planejamos concluir esse quarto estudo antes de iniciar a etapa principal do desenvolvimento da linguagem [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md).
+A partir do exemplo de punição apresentado em [O problema wom](references/wom-problem/README.pt-BR.md), vamos estudar como as escolhas individuais, ao se repetirem em toda a comunidade, podem transformá-la. Planejamos concluir o estudo desse quarto tema antes de iniciar a etapa principal do desenvolvimento da linguagem [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md).
 
 A pessoa responsável pela pesquisa propôs o tema e aprovou o texto em coreano. O OpenAI Codex `gpt-6.3-astra` (`ultra`) redigiu o texto em coreano, traduziu-o para outros quatro idiomas e verificou os links. Em uma sessão separada do Codex, com o mesmo modelo e as mesmas configurações, foram comparadas as cinco versões. As traduções ainda não passaram por revisão humana.
 

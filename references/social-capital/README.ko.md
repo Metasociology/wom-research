@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [첫 번째 꼭지](../../INDEX.ko.md#topic-1)
+
 이 자료는 연결망에서 관찰한 관계가 어떤 조건에서 사회적 자원이나 중개 기회, 집단 간 접촉의 지표가 될 수 있는지 다룬다. 논문에 명시된 주장과 예제를 위해 추가한 가정을 구분한다.
 
 [문헌 128건과 정정 공지 3건](CATALOGUE.md) · [서지관리 프로그램용 RIS](references.ris) · [wom 처음으로](../../README.ko.md)

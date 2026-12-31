@@ -2,19 +2,16 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
+First line of research · [wom-research](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
 - [The wom problem](references/wom-problem/README.md)
 
-## Survey responses and measurement
+<a id="network-theory-and-measurement"></a>
+<a id="topic-1"></a>
 
-- [Survey nonresponse and explicit non-nomination](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
-- [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md) · [check.py](examples/02-third-party/check.py)
-- [How often did we count the same input?](references/input-checks/README.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
+## Topic 1 · Measurement and inference in social networks
 
-## Network theory and measurement
-
-- [Measurement and inference in social networks](references/social-capital/README.md)
+- [Study overview](references/social-capital/README.md)
 - [Brokerage, mobility and health](references/social-capital/studies/applied/README.md)
 - [Arguments of 28 works as rules and cases](references/social-capital/studies/arguments/README.md) · [check.py](references/social-capital/studies/arguments/check.py)
 - [Nomination direction and roster turnover](references/social-capital/studies/bridges/README.md) · [check.py](references/social-capital/studies/bridges/check.py)
@@ -26,12 +23,18 @@
 - [Corrections and interpretation of estimates](references/social-capital/studies/corrections/README.md) · [check.py](references/social-capital/studies/corrections/check.py)
 - [Measuring social capital and social networks](references/social-capital/studies/theory/README.md)
 
-## Networks and health
+<a id="networks-and-health"></a>
+<a id="topic-2"></a>
 
-- [Social relationships and health](references/health-networks/README.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
+## Topic 2 · Social relationships and health
+
+- [Study overview](references/health-networks/README.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [Place, social relations and health](references/social-capital/studies/claims/health/README.md) · [check.py](references/social-capital/studies/claims/health/check.py)
 
-## Citations and research evaluation
+<a id="citations-and-research-evaluation"></a>
+<a id="topic-3"></a>
+
+## Topic 3 · Citations and research evaluation
 
 - [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.md) · [Research record 14](RESEARCH.md#en-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [Can lists of authors and references tell us who read which papers?](references/citation-networks/README.md) · [Research record 10](RESEARCH.md#en-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -44,8 +47,19 @@
 - [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.md) · [Research record 11](RESEARCH.md#en-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.md) · [Research record 15](RESEARCH.md#en-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
-## Game theory and social interaction
+<a id="game-theory-and-social-interaction"></a>
+<a id="topic-4"></a>
+
+## Topic 4 · Game theory and social interaction
 
 - [Study overview](references/game-theory/README.md) · [Research record](RESEARCH.md#en-game-theory)
+
+<a id="survey-responses-and-measurement"></a>
+
+## Examples of survey responses and measurement
+
+- [Survey nonresponse and explicit non-nomination](examples/01-advice/README.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
+- [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md) · [check.py](examples/02-third-party/check.py)
+- [How often did we count the same input?](references/input-checks/README.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 [Research record and AI contributions](RESEARCH.md#en) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [Agent instructions](AGENTS.md)

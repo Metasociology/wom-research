@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Medición e inferencia en redes sociales](../../README.es.md)
 
 ¿Quién está conectado con quién y qué circula por esos vínculos? El primer párrafo de cada apartado expone la evidencia y la interpretación de los autores en las páginas indicadas. El siguiente presenta nuestro cálculo o un caso hipotético. Salvo indicación expresa, las comparaciones con otras obras son nuestras.

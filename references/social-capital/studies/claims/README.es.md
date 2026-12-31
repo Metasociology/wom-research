@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Medición e inferencia en redes sociales](../../README.es.md) · [Catálogo](../../CATALOGUE.md) · [TSV](index.tsv)
 
 Cada modelo modifica una premisa o construye procesos distintos compatibles con las mismas observaciones. Los ejercicios abordan implicaciones concretas de cada obra. La formalización de teorías completas y la reproducción de los análisis originales quedan fuera de este alcance.

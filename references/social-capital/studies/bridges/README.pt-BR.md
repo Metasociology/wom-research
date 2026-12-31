@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [← Mensuração e inferência em redes sociais](../../README.pt-BR.md)
 
 Indiquei uma pessoa e três me indicaram. Se eu anotar o mesmo número de nomes na próxima pesquisa, meus laços continuam iguais? Dois experimentos separam a direção das indicações, o tamanho da lista e sua composição.

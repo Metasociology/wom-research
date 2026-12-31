@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 1](../../INDEX.es.md#topic-1)
+
 Esta colección examina en qué condiciones los vínculos observados sirven como indicadores de recursos sociales, oportunidades de intermediación o contactos entre grupos. Se distinguen las afirmaciones de las obras originales de los supuestos añadidos para el cálculo.
 
 [128 obras y 3 avisos de corrección](CATALOGUE.md) · [Archivo RIS para gestores bibliográficos](references.ris) · [Inicio de wom](../../README.es.md)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [← Argumentos e contraexemplos executáveis](../claims/README.pt-BR.md) · [TSV](items.tsv)
 
 Esta pasta vincula a regras e casos 120 argumentos selecionados de 28 obras principais. Distingue definições, pressupostos, resultados empíricos, interpretações e nossas próprias escolhas operacionais. Ao lado de um caso que mostra o argumento do autor há outro em que uma observação parecida surge por outra razão. Salvo indicação em contrário, os dados de entrada são sintéticos. Quando o autor não apresenta uma equação, a fórmula é um pressuposto acrescentado por este projeto.

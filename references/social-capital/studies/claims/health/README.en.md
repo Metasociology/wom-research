@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../../README.md#topics) › [Topic 2 · Social relationships and health](../../../../../INDEX.md#topic-2)
+
 [← wom](../README.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
 The source claims are separate from the constructed tests. Numbers are synthetic unless identified as published. The review of revision 06 checked the full text of C15 and C11. C09 remains on hold because its text could not be checked. The review scope and contributors of revision 07 are in the [research record](../../../../../RESEARCH.md#en). Further arguments are in [Arguments of 28 works](../../arguments/README.md).

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [← Medición e inferencia en redes sociales](../../README.es.md)
 
 Nombré a una persona y tres me nombraron a mí. Si la próxima vez anoto la misma cantidad de nombres, ¿siguen iguales mis vínculos? Dos experimentos separan la dirección de las nominaciones, el tamaño de la lista y su composición.

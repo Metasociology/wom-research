@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 논문의 주장과 실행 가능한 반례](../claims/README.ko.md) · [TSV](items.tsv)
 
 이 폴더는 핵심 28편에서 고른 논증 120개를 규칙과 사례에 연결한다. 정의, 가정, 경험적 결과, 해석, 우리의 조작화를 구별한다. 저자의 논증을 보여 주는 사례 옆에, 비슷한 관찰이 다른 까닭으로 생기는 사례를 둔다. 별도 표시가 없는 입력은 가상이다. 저자가 식을 제시하지 않은 곳의 수식은 모두 이 프로젝트가 붙인 가정이다.

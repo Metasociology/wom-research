@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 요청을 한 건씩 세면 심사자 저작(S)의 반영률이 더 높다. 분석 대상 373편에서 유형별로 따로 세면 S 문헌을 하나 이상 추가한 원고는 72편, 그 밖으로 분류된 문헌(I)을 하나 이상 추가한 원고는 102편이다. 분모를 바꾸면 비교의 방향이 뒤집힌다.
 
 **RC01.3** · [13](../../RESEARCH.md#ko-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

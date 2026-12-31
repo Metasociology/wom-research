@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 論文の主張と実行可能な反例](../claims/README.ja.md) · [TSV](items.tsv)
 
 このフォルダは、主要文献28編から選んだ120の議論を規則と事例に結びつける。定義、仮定、経験的知見、解釈、本プロジェクトの操作化を区別する。著者の議論を示す事例の隣に、似た観察が別の理由で生じる事例を置いた。特に断りのない入力は架空である。著者が式を示していない箇所の数式は、すべて本プロジェクトが加えた仮定である。

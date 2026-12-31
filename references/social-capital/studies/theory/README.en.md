@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [← Research on social networks](../../README.md)
 
 If two contacts tell you about the same job opening, you have two sources and one opening. The answer depends on what you count. These questions draw on selected passages. We distinguish published figures from our hypothetical examples. Connections between works are our comparisons unless otherwise indicated.

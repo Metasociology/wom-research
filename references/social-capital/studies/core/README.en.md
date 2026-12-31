@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [Catalogue guide](../../README.md) · [Related readings and numerical checks](../theory/README.md)
 
 Does having half your friends in your own group indicate strong homophily? The same friendships can yield opposite conclusions as the pool of potential contacts changes. Each case separates a published claim from the assumptions needed to compute an example. Inputs are synthetic except where we check published numbers or reconstruct a diagram.

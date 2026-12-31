@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../../INDEX.ko.md#topic-1)
+
 [← 중개, 이동과 건강](../../applied/README.ko.md)
 
 각 절은 문헌에서 다룬 주장과 그 주장을 검토하기 위해 만든 가상 사례를 차례로 제시한다. 사례에서 바꾼 조건이 해석에 미치는 영향만 검사한다. 원자료로 모형을 다시 추정하지 않았다.

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 分野ごとに平均を引いてから全論文をまとめると負の相関が残る。ただし会計学の分野だけを見ると、公表された同じ要約統計量と整合する正の相関も負の相関も構成できる。
 
 **FC01.3** · [14](../../RESEARCH.md#ja-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

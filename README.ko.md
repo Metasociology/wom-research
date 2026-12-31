@@ -8,7 +8,9 @@
 
 [전체 목록](INDEX.ko.md) · [documents.tsv](documents.tsv)
 
-## Metasociology 연구 프로그램 · 1/4
+<a id="metasociology-연구-프로그램--14"></a>
+
+## Metasociology의 첫 번째 갈래
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](references/wom-problem/README.ko.md)
 
@@ -16,12 +18,20 @@
 
 [연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
 
-## 연구 자료
+<a id="연구-자료"></a>
+<a id="topics"></a>
 
-- [사회연결망의 측정과 추론](references/social-capital/README.ko.md)
-- [사회적 관계와 건강](references/health-networks/README.ko.md) · [빈 명단과 판정할 수 없는 응답](references/health-networks/README.ko.md#input-boundaries)
+## wom-research의 네 꼭지
+
+- **첫 번째 꼭지** · [사회연결망의 측정과 추론](references/social-capital/README.ko.md)
+- **두 번째 꼭지** · [사회적 관계와 건강](references/health-networks/README.ko.md)
+- **세 번째 꼭지** · [인용과 학술 평가](INDEX.ko.md#topic-3)
+- **네 번째 꼭지** · [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
+
+## 예제와 검증 자료
+
+- [빈 명단과 판정할 수 없는 응답](references/health-networks/README.ko.md#input-boundaries)
 - [상위 논문의 조기 식별](references/citation-ranks/README.ko.md)
-- [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
 - [같은 입력을 몇 번 셌는가](references/input-checks/README.ko.md) · [연구 기록과 AI 기여](RESEARCH.md#ko-input-checks)
 - [제3자의 조정 시도와 매개중심성](examples/02-third-party/README.ko.md)
 

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../../INDEX.pt-BR.md#topic-1)
+
 [← Intermediação, mobilidade e saúde](../../applied/README.pt-BR.md)
 
 Cada seção apresenta um argumento da literatura e um contraste com dados sintéticos elaborado para este projeto. Os cálculos examinam as consequências de alterar um pressuposto. Os modelos não foram reestimados com os dados originais.

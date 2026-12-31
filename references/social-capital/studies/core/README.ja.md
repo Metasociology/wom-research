@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [文献案内](../../README.ja.md) · [関連する解説と数値の検算](../theory/README.ja.md)
 
 友人の半数が自分と同じ集団に属していれば、同類性が高いといえるだろうか。友人の顔ぶれが同じでも、接触しうる人々の構成によって比較結果は逆転する。以下の各事例では、文献に示された命題と、計算に際して追加した仮定を区別する。公表値や図を検算する箇所を除き、データはすべて仮想のものである。

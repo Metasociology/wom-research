@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Depois de subtrair as médias de cada área e reunir todos os artigos, a correlação continua negativa. Na contabilidade, os mesmos resumos publicados admitem uma correlação tanto positiva quanto negativa.
 
 **FC01.3** · [14](../../RESEARCH.md#pt-br-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

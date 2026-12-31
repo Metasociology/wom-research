@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 1](../../INDEX.md#topic-1)
+
 This collection examines when observed ties can indicate social resources, brokerage opportunities or contact between groups. The examples distinguish claims in the literature from assumptions added for computation.
 
 [128 works and 3 correction notices](CATALOGUE.md) · [RIS for reference managers](references.ris) · [Back to wom](../../README.md)

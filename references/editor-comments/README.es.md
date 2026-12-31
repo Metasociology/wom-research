@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 De 86 informes que recomendaban el rechazo, 48 tenían comentarios para autores y editores. Contar los 38 campos en blanco como coincidencias da 69/86. Comparar solo los casos con ambos textos da 31/48. Las tasas responden a preguntas distintas.
 
 **EC01.2** · [12](../../RESEARCH.md#es-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

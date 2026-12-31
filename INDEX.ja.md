@@ -2,19 +2,16 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.ja.md) · [documents.tsv](documents.tsv) · [文献目録](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [ネットワークと健康](references/health-networks/STUDIES.ja.md)
+第一の柱 · [wom-research](README.ja.md) · [documents.tsv](documents.tsv) · [文献目録](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [ネットワークと健康](references/health-networks/STUDIES.ja.md)
 
 - [wom問題](references/wom-problem/README.ja.md)
 
-## 調査回答と測定
+<a id="ネットワークの理論と測定"></a>
+<a id="topic-1"></a>
 
-- [調査の無回答と「該当者なし」という回答](examples/01-advice/README.ja.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
-- [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md) · [check.py](examples/02-third-party/check.py)
-- [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
+## 研究テーマ1　社会ネットワークの測定と推論
 
-## ネットワークの理論と測定
-
-- [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
+- [研究概要](references/social-capital/README.ja.md)
 - [仲介・移動・健康](references/social-capital/studies/applied/README.ja.md)
 - [28編の議論を規則と事例へ](references/social-capital/studies/arguments/README.ja.md) · [check.py](references/social-capital/studies/arguments/check.py)
 - [指名の方向と名簿の変化](references/social-capital/studies/bridges/README.ja.md) · [check.py](references/social-capital/studies/bridges/check.py)
@@ -26,12 +23,18 @@
 - [訂正と数値の解釈](references/social-capital/studies/corrections/README.ja.md) · [check.py](references/social-capital/studies/corrections/check.py)
 - [社会関係資本と社会的ネットワークの測定](references/social-capital/studies/theory/README.ja.md)
 
-## ネットワークと健康
+<a id="ネットワークと健康"></a>
+<a id="topic-2"></a>
 
-- [社会関係と健康](references/health-networks/README.ja.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
+## 研究テーマ2　社会関係と健康
+
+- [研究概要](references/health-networks/README.ja.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [地域、社会関係と健康](references/social-capital/studies/claims/health/README.ja.md) · [check.py](references/social-capital/studies/claims/health/check.py)
 
-## 引用と研究評価
+<a id="引用と研究評価"></a>
+<a id="topic-3"></a>
+
+## 研究テーマ3　引用と研究評価
 
 - [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [研究記録 14](RESEARCH.md#ja-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [著者名と参考文献の一覧から、誰がどの論文を読んだかわかるだろうか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -44,8 +47,19 @@
 - [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [研究記録 11](RESEARCH.md#ja-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [研究記録 15](RESEARCH.md#ja-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
-## ゲーム理論と社会的相互作用
+<a id="ゲーム理論と社会的相互作用"></a>
+<a id="topic-4"></a>
+
+## 研究テーマ4　ゲーム理論と社会的相互作用
 
 - [研究概要](references/game-theory/README.ja.md) · [研究記録](RESEARCH.md#ja-game-theory)
+
+<a id="調査回答と測定"></a>
+
+## 調査への回答と測定の例
+
+- [調査の無回答と「該当者なし」という回答](examples/01-advice/README.ja.md) · [responses.tsv](examples/01-advice/responses.tsv) · [check.py](examples/01-advice/check.py)
+- [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md) · [check.py](examples/02-third-party/check.py)
+- [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [results.json](references/input-checks/results.json) · [check.py](references/input-checks/check.py)
 
 [研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [AIエージェント向け手引き](AGENTS.md)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 **공저망**은 누가 누구와 논문을 같이 썼는지, **서지결합망**은 어떤 논문들이 같은 문헌을 인용했는지 보여준다.
 
 공저망에서는 같은 논문을 쓴 사람끼리 선으로 잇는다. 서지결합망에서는 같은 문헌을 인용한 논문끼리 선으로 잇는다. 공저망의 점 하나는 사람 한 명이고, 서지결합망의 점 하나는 논문 한 편이다.

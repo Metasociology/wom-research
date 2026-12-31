@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Al restar las medias de cada campo y reunir todos los artículos, la correlación sigue siendo negativa. En contabilidad, los mismos resúmenes publicados admiten tanto una correlación positiva como una negativa.
 
 **FC01.3** · [14](../../RESEARCH.md#es-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

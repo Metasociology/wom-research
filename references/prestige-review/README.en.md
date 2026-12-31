@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 Suppose prominent authors appear on 6 of 10 accepted papers under single-anonymous review and 4 of 10 under double-anonymous review. Changing only the submission denominators can reverse the order of the acceptance rates for those same 6 and 4 papers.
 
 **PV01.2** · [11](../../RESEARCH.md#en-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

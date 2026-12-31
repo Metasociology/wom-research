@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../../INDEX.ja.md#topic-1)
+
 [← 仲介・移動・健康](../../applied/README.ja.md)
 
 各節では文献の主張を示したうえで、その主張を検討するために作成した架空の事例を比較する。仮定を変えたときに何が変わるかを調べる。原データを用いたモデルの再推定は行っていない。

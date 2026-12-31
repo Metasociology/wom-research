@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망의 측정과 추론](../../README.ko.md) · [서지](../../CATALOGUE.md) · [TSV](index.tsv)
 
 논문에서 어떤 전제가 결론에 필요한지 드러내기 위해 한 번에 하나의 조건을 바꾸거나, 같은 관찰을 만들어 내는 다른 과정을 구성한다. 각 저작에서 선택한 논증의 일부를 실행할 수 있다. 전체 이론의 형식화와 원자료 분석은 별도 과제다.

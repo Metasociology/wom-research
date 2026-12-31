@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망의 측정과 추론](../../README.ko.md)
 
 무엇을 설명한 수치인지, 언제부터 얼마나 기다렸는지, 누구와 어떤 조건에서 비교했는지 확인하면 인용할 수 있는 범위가 달라진다.

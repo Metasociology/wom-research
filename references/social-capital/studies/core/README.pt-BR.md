@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [Guia bibliográfico](../../README.pt-BR.md) · [Leituras e verificações numéricas](../theory/README.pt-BR.md)
 
 Se metade das amizades de uma pessoa pertence ao seu próprio grupo, há um alto grau de homofilia? Mesmo sem mudar as amizades, é possível inverter o resultado da comparação ao mudar o conjunto de contatos potenciais. Em cada caso, distinguimos a proposição publicada das hipóteses que acrescentamos para fazer o cálculo. Os dados são fictícios, exceto na conferência de números e diagramas publicados.

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../../README.ko.md#topics) › [두 번째 꼭지 · 사회적 관계와 건강](../../../../../INDEX.ko.md#topic-2)
+
 [← wom](../README.ko.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
 문헌의 논지와 이를 점검하기 위해 만든 가상 사례를 구분했다. 수치는 별도 표시가 없으면 가상이다. C15·C11은 06판 검토에서 본문 전체를 대조했다. C09는 원문을 확인하지 못해 보류한다. 07판의 검토 범위와 담당은 [연구 기록](../../../../../RESEARCH.md#ko)에 있다. 다른 논증은 [28편의 논증](../../arguments/README.ko.md)에 있다.

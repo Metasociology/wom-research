@@ -2,6 +2,8 @@
 
 [English](STUDIES.md) · [한국어](STUDIES.ko.md) · [日本語](STUDIES.ja.md) · **Español** · [Português (Brasil)](STUDIES.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 2 · Relaciones sociales y salud](../../INDEX.es.md#topic-2)
+
 [Relaciones sociales y salud](README.es.md) · [Bibliografía](works.tsv) · [Definiciones](portable/spec.py) · [Casos de prueba](portable/examples.txt)
 
 Cinco hijos que cumplen los criterios del estudio añaden cinco personas al tamaño de la red y un solo rol a su diversidad. La elección de la unidad modifica el resultado incluso con las mismas observaciones. Cada identificador H corresponde a una referencia. Presentamos ejemplos para 33 de las 34 entradas. Los identificadores y los códigos de salida son propios del proyecto. H17 es un contraejemplo basado en un resumen. H32 solo incluye datos bibliográficos.

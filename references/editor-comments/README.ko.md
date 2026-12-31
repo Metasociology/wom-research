@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 거절을 권고한 보고서 86건 중 저자용 의견과 편집자용 의견이 모두 있는 것은 48건이었다. 편집자 전용란을 비운 38건을 일치로 처리하면 69/86, 두 글이 모두 있는 경우만 세면 31/48이다. 두 수치는 서로 다른 질문에 답한다.
 
 **EC01.2** · [12](../../RESEARCH.md#ko-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

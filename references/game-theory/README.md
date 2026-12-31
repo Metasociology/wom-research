@@ -1,8 +1,11 @@
-# wom-research
+# Game theory and social interaction
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-## 04. Game theory and social interaction
+<a id="wom-research"></a>
+<a id="04-game-theory-and-social-interaction"></a>
+
+[First line of research · wom-research](../../README.md#topics) › [Topic 4](../../INDEX.md#topic-4)
 
 Two people committed the same offense. One readily admitted it and apologized. The other denied it to the very end. Only the person who admitted it was punished.
 

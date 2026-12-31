@@ -2,6 +2,8 @@
 
 [English](STUDIES.md) · **한국어** · [日本語](STUDIES.ja.md) · [Español](STUDIES.es.md) · [Português (Brasil)](STUDIES.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [두 번째 꼭지 · 사회적 관계와 건강](../../INDEX.ko.md#topic-2)
+
 [사회적 관계와 건강](README.ko.md) · [서지](works.tsv) · [함수 정의](portable/spec.py) · [검증 사례](portable/examples.txt)
 
 조사 기준을 충족하는 자녀가 다섯 명이면 관계망의 크기에는 5를 더하고 역할 수에는 1을 더한다. 이처럼 같은 관측에서도 무엇을 세느냐에 따라 결과가 달라진다. 각 H 번호는 서지의 한 항목이다. 34건 중 33건에 계산 예를 두었다. 번호와 출력 부호는 이 프로젝트에서 정했다. H17은 초록에서 구성한 반례이고 H32는 서지만 있다.

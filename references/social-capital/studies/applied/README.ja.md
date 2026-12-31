@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会ネットワークの測定と推論](../../README.ja.md)
 
 誰と誰がつながり、その間で実際に何がやり取りされたのだろうか。各節の最初の段落では、示したページをもとに著者の資料と解釈を紹介する。次の段落には、ここで行った計算や仮想例を示す。関連文献との比較は、特記しない限りここで提案したものだ。

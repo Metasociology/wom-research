@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../../INDEX.pt-BR.md#topic-1)
+
 [Notas sobre os estudos](../../theory/README.pt-BR.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
 Uma mudança no comportamento relatado não implica necessariamente uma mudança de amizades. R13 apresenta três trajetórias com contagens idênticas. A primeira frase de cada seção identifica uma questão suscitada pela obra. O código verifica consequências condicionais em exemplos sintéticos do projeto.

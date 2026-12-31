@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Depende do grupo de referência. No segundo exercício, a concordância no grupo inconclusivo foi maior em seis de dez áreas na comparação com o grupo de classificação definitiva e em cinco na comparação com toda a área.
 
 **AM01.3** · [15](../../RESEARCH.md#pt-br-15) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

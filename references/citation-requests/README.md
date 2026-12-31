@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 Yes for individual requests. Counting separately across all 373 manuscripts reverses the comparison. Of these, 72 added at least one work by a reviewer (S) and 102 added at least one work classified as other (I).
 
 **RC01.3** · [13](../../RESEARCH.md#en-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

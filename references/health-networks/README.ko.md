@@ -2,6 +2,8 @@
 
 [English](README.md) · **한국어** · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [두 번째 꼭지](../../INDEX.ko.md#topic-2)
+
 혼자 산다는 사실로 사회적 고립을 판정할 수 있을까? 동거인, 의논 상대, 도움을 청할 수 있는 사람은 서로 다른 질문으로 측정한다. 이 자료는 각 연구에서 어떤 사람을 세고, 응답이 없을 때 어떤 판단을 유보하는지 비교한다.
 
 [연구별 질문과 규칙](STUDIES.ko.md) · [서지 34건](works.tsv) · [인용 대조](citation-map.tsv) · [08](../../RESEARCH.md#ko-08)

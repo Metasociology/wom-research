@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Dos 86 pareceres que recomendavam rejeição, 48 tinham comentários tanto para os autores quanto para os editores. Contar os 38 campos em branco como concordâncias dá 69/86. Comparar apenas os casos com os dois textos dá 31/48. As taxas respondem a perguntas diferentes.
 
 **EC01.2** · [12](../../RESEARCH.md#pt-br-12) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

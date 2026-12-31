@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 Knowing how many eventual leaders were found early leaves the accuracy comparison open. It also depends on how many papers were initially selected. We ask whether synthetic histories matching annual totals and top-group overlaps also reproduce rank correlations across all papers.
 
 ## R-G · The top 20% and correct predictions

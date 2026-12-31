@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 채택된 논문 10편 가운데 유명 저자가 있는 논문이 한쪽 익명 심사에서 6편, 양쪽 익명 심사에서 4편이었다고 하자. 투고 단계의 분모를 바꾸면 같은 6편과 4편으로도 어느 쪽의 채택률이 높은지 뒤집힌다.
 
 **PV01.2** · [11](../../RESEARCH.md#ko-11) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

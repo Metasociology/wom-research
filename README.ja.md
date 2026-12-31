@@ -8,7 +8,9 @@
 
 [一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
 
-## Metasociology 研究プログラム · 1/4
+<a id="metasociology-研究プログラム--14"></a>
+
+## Metasociologyの第一の柱
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md)
 
@@ -16,12 +18,20 @@
 
 [研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 
-## 研究資料
+<a id="研究資料"></a>
+<a id="topics"></a>
 
-- [社会ネットワークの測定と推論](references/social-capital/README.ja.md)
-- [社会関係と健康](references/health-networks/README.ja.md) · [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)
+## wom-researchの四つの研究テーマ
+
+- **研究テーマ1**　[社会ネットワークの測定と推論](references/social-capital/README.ja.md)
+- **研究テーマ2**　[社会関係と健康](references/health-networks/README.ja.md)
+- **研究テーマ3**　[引用と研究評価](INDEX.ja.md#topic-3)
+- **研究テーマ4**　[ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
+
+## 例と検証資料
+
+- [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)
 - [高被引用論文の早期識別](references/citation-ranks/README.ja.md)
-- [ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
 - [同じ入力を何回数えたか](references/input-checks/README.ja.md) · [研究記録とAIの貢献](RESEARCH.md#ja-input-checks)
 - [仲介の試みに関する報告と媒介中心性](examples/02-third-party/README.ja.md)
 

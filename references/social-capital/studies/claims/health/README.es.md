@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../../README.es.md#topics) › [Tema 2 · Relaciones sociales y salud](../../../../../INDEX.es.md#topic-2)
+
 [← wom](../README.es.md) · [05](../../review-05.tsv) · [JSON](cases.json) · [Python](rules.py) · [JavaScript](rules.mjs)
 
 Se distinguen las tesis de los trabajos de los ejemplos construidos para examinarlas. Salvo indicación expresa, las cifras son ficticias. En la revisión de la versión 06 se cotejó el texto completo de C15 y C11. C09 queda en suspenso porque no se pudo consultar su texto. El alcance de la revisión y los participantes de la versión 07 figuran en el [registro de investigación](../../../../../RESEARCH.md#es). Otros argumentos figuran en [Argumentos de 28 obras](../../arguments/README.es.md).

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Sí, al contar solicitudes individuales. La comparación se invierte al contar por separado dos grupos entre los 373 manuscritos. En 72 se añadió al menos una obra del revisor (S) y en 102 se añadió al menos una obra clasificada en la otra categoría (I).
 
 **RC01.3** · [13](../../RESEARCH.md#es-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

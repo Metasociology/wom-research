@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../../INDEX.ja.md#topic-1)
+
 [文献解説](../../theory/README.ja.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
 友人の行動についての報告が変わったとき、友人が入れ替わったとは限らない。R13では報告人数が同じになる三つの経過を構成する。各節の冒頭は文献に基づく論点である。プログラムでは本プロジェクトの仮想例について条件付きの帰結を確かめる。

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망 연구 문헌](../../README.ko.md)
 
 같은 구인 공고를 두 지인이 알려 줬다면 도움을 받은 경로는 둘이고 공고는 하나다. 무엇을 세느냐에 따라 답이 달라진다. 아래 질문들은 각 저작에서 대조한 대목을 바탕으로 한다. 문헌에서 가져온 값과 우리가 만든 가상 사례를 구별했다. 저작 간 연결은 따로 밝힌 경우 외에는 우리의 비교다.

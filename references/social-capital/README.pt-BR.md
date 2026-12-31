@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 1](../../INDEX.pt-BR.md#topic-1)
+
 Esta coleção examina em que condições os laços observados podem indicar recursos sociais, oportunidades de intermediação ou contatos entre grupos. Distinguem-se as afirmações das obras originais dos pressupostos introduzidos para o cálculo.
 
 [128 obras e 3 avisos de correção](CATALOGUE.md) · [Arquivo RIS para gerenciadores de referências](references.ris) · [Página inicial de wom](../../README.pt-BR.md)

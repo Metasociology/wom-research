@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会的ネットワーク研究の文献案内](../../README.ja.md)
 
 知人二人から同じ求人を教えてもらえば、情報源は二つ、求人は一件だ。何を数えるかで答えが変わる。以下では各文献の該当箇所をもとに、報告された数値と私たちの仮想例を区別した。特に断りのない文献間の比較は私たちの解釈である。

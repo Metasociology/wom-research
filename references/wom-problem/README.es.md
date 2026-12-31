@@ -6,7 +6,7 @@
 
 Formamos parte de la sociedad que estudiamos. Las personas pueden actuar según nuestras conclusiones, incluso cuando nos equivocamos. Lo que observemos después puede reflejar también los efectos de nuestra propia investigación. ¿Qué tendríamos que observar y cómo para ver lo que hoy se nos escapa?
 
-Llamamos a esto **el problema wom**. Cada uno de los cuatro proyectos lo aborda desde un ángulo distinto.
+Llamamos a esto **el problema wom**. Cada una de las cuatro líneas de investigación lo aborda desde un ángulo distinto.
 
 Supongamos que en una comunidad ocurrió lo siguiente. Dos personas cometieron exactamente la misma falta. Una la reconoció sin reparos y se disculpó. La otra la negó hasta el final. Solo recibió una sanción quien reconoció la falta.
 
@@ -100,12 +100,14 @@ Cuando se recompensa una conducta, ¿quién se beneficia y quién asume los cost
 
 La respuesta también depende de qué entendamos por progreso de la comunidad.
 
-## Cómo abordan estas preguntas las cuatro investigaciones
+<a id="cómo-abordan-estas-preguntas-las-cuatro-investigaciones"></a>
 
-- [**wom-research**](../../README.es.md) reproduce en varios lenguajes de programación las reglas de medición e inferencia que se emplean en artículos de ciencias sociales. Buscamos casos en los que distintas explicaciones sean compatibles con un mismo registro e investigamos por qué las conclusiones varían de una implementación a otra.
-- [**wom**](https://github.com/Metasociology/wom/blob/main/README.es.md) es un lenguaje de programación que estamos diseñando para la investigación en ciencias sociales. El objetivo es hacer explícito de qué premisas y pruebas depende cada conclusión y poder determinar de forma automática hasta dónde debe llegar la revisión cuando cambia una de ellas.
-- [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) compara qué artículos citan a cuáles, en qué se parecen sus contenidos y qué toma un artículo de otro. Para saber cuántas líneas de evidencia distintas sustentan realmente una misma afirmación, hay que remontarse al origen de los datos.
-- [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) estudia qué reconocen o niegan las personas, ante quién lo hacen y cuándo guardan silencio. Examinamos cómo se combinan las distintas disposiciones y motivaciones de una persona y cómo influyen en lo que dice la reacción de su interlocutor y el entorno social.
+## Cómo abordan estas preguntas las cuatro líneas de investigación
+
+- **Primera línea de investigación** · [**wom-research**](../../README.es.md) reproduce en varios lenguajes de programación las reglas de medición e inferencia que se emplean en artículos de ciencias sociales. Buscamos casos en los que distintas explicaciones sean compatibles con un mismo registro e investigamos por qué las conclusiones varían de una implementación a otra.
+- **Segunda línea de investigación** · [**wom**](https://github.com/Metasociology/wom/blob/main/README.es.md) es un lenguaje de programación que estamos diseñando para la investigación en ciencias sociales. El objetivo es hacer explícito de qué premisas y pruebas depende cada conclusión y poder determinar de forma automática hasta dónde debe llegar la revisión cuando cambia una de ellas.
+- **Tercera línea de investigación** · [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) compara qué artículos citan a cuáles, en qué se parecen sus contenidos y qué toma un artículo de otro. Para saber cuántas líneas de evidencia distintas sustentan realmente una misma afirmación, hay que remontarse al origen de los datos.
+- **Cuarta línea de investigación** · [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) estudia qué reconocen o niegan las personas, ante quién lo hacen y cuándo guardan silencio. Examinamos cómo se combinan las distintas disposiciones y motivaciones de una persona y cómo influyen en lo que dice la reacción de su interlocutor y el entorno social.
 
 Si entendemos mejor cuándo reconoce la gente sus propias faltas, podremos revisar los supuestos de los que partimos al interpretar el registro de sanciones. Aún estamos diseñando los procedimientos concretos para poner a prueba los supuestos de una investigación con los resultados de otra.
 

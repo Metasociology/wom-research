@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 분야별 평균을 뺀 뒤 모든 논문을 모으면 음의 상관이 남는다. 하지만 회계 분야 안에서만 보면 같은 요약 통계와 양립하는 양의 상관과 음의 상관을 모두 만들 수 있다.
 
 **FC01.3** · [14](../../RESEARCH.md#ko-14) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

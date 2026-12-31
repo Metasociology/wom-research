@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../../../README.pt-BR.md#topics) › [Tema 1 · Mensuração e inferência em redes sociais](../../../../INDEX.pt-BR.md#topic-1)
+
 [← Mensuração e inferência em redes sociais](../../README.pt-BR.md) · [Catálogo](../../CATALOGUE.md) · [TSV](index.tsv)
 
 Cada modelo altera uma premissa ou constrói processos diferentes compatíveis com as mesmas observações. Os exercícios tratam de implicações específicas de cada obra. A formalização de teorias inteiras e a reprodução das análises originais são tarefas distintas.

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../../INDEX.md#topic-1)
+
 [← Brokerage, mobility and health](../../applied/README.md)
 
 Each entry pairs a reported argument with a synthetic contrast designed for this project. The calculations isolate the implications of changing an assumption. They do not refit the published models.

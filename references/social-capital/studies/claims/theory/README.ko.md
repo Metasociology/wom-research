@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../../INDEX.ko.md#topic-1)
+
 [관련 해설](../../theory/README.ko.md) · [Python](rules.py) · [JavaScript](rules.mjs) · [JSON](cases.json) · [check.py](check.py)
 
 친구 행동에 관한 보고가 달라졌을 때, 친구가 바뀐 것일까? R13의 세 사례에서는 보고된 인원수가 같아도 변화의 경로가 다르다. 각 절의 첫 문장은 문헌에 근거한 논점이다. 계산은 프로젝트가 만든 가상 사례의 조건부 귀결을 검사한다.

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 3 · Citas y evaluación de la investigación](../../INDEX.es.md#topic-3)
+
 Conocer cuántos líderes finales se detectaron pronto deja abierta la comparación de exactitud. También importa cuántos artículos se seleccionaron al principio. Examinamos si las trayectorias sintéticas que respetan los totales anuales y el solapamiento de los grupos superiores reproducen la correlación de rangos de todos los artículos.
 
 ## R-G · El 20% superior y los aciertos

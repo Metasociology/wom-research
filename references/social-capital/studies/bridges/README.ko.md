@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../../../README.ko.md#topics) › [첫 번째 꼭지 · 사회연결망의 측정과 추론](../../../../INDEX.ko.md#topic-1)
+
 [← 사회연결망의 측정과 추론](../../README.ko.md)
 
 나는 지인을 한 명 골랐는데 세 사람이 나를 골랐다. 다음에도 같은 수의 이름을 적었다면 내 관계가 그대로라고 할 수 있을까? 아래 두 실험은 화살표의 방향, 명단의 길이와 실제 구성을 따로 살핀다.

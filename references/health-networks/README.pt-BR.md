@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português (Brasil)**
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 2](../../INDEX.pt-BR.md#topic-2)
+
 Morar só é suficiente para identificar o isolamento social? Perguntar com quem a pessoa mora, com quem conversa sobre assuntos importantes e a quem pode pedir ajuda permite observar vínculos distintos. Comparamos quem entra na contagem de cada estudo e quais conclusões ficam em aberto quando falta uma resposta.
 
 [Perguntas e regras por estudo](STUDIES.pt-BR.md) · [34 referências](works.tsv) · [Conferência das citações](citation-map.tsv) · [08](../../RESEARCH.md#pt-br-08)

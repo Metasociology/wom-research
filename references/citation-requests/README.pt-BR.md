@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Sim, na contagem dos pedidos individuais. A comparação se inverte quando contamos separadamente os resultados nos 373 manuscritos. Em 72 houve inclusão de pelo menos uma obra do parecerista (S) e em 102 houve inclusão de pelo menos uma obra classificada na outra categoria (I).
 
 **RC01.3** · [13](../../RESEARCH.md#pt-br-13) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[First line of research · wom-research](../../../../README.md#topics) › [Topic 1 · Measurement and inference in social networks](../../../../INDEX.md#topic-1)
+
 [← Arguments and executable counterexamples](../claims/README.md) · [TSV](items.tsv)
 
 This folder connects 120 arguments selected from 28 core works to rules and cases. It distinguishes definitions, assumptions, empirical findings, interpretations and our own operational choices. Next to a case that shows an author's argument stands one in which a similar observation arises for another reason. Inputs are synthetic unless stated otherwise. Wherever an author gives no equation, the formula is an assumption added by this project.

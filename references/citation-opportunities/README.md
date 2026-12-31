@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md)
 
+[First line of research · wom-research](../../README.md#topics) › [Topic 3 · Citations and research evaluation](../../INDEX.md#topic-3)
+
 Yes. Consider two hypothetical groups of four papers published in different years, each observed for the same length of time. Each group receives four citations in total. In the first group the two cited papers get two each. In the second the three cited papers get one, one and two. **The second group shows greater inequality among cited papers and less inequality across all four papers.** The share of a single most cited paper is one half in both groups.
 
 |Citations received per paper|Share cited at least once p|Gini coefficient for all papers G|Gini coefficient for cited papers G+|

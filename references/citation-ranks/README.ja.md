@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ3　引用と研究評価](../../INDEX.ja.md#topic-3)
+
 最終上位の何本を早く見つけたかが分かっても、早期に上位とした総数により正解率の優劣は変わる。各年の総数と上位群の重なりを満たす仮想履歴が、論文全体の順位相関も再現するかを調べた。
 
 ## R-G · 上位20%と正解数

@@ -8,7 +8,9 @@ We read social science papers to trace how researchers draw conclusions from the
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
-## Metasociology research programme · 1/4
+<a id="metasociology-research-programme--14"></a>
+
+## Metasociology · First line of research
 
 [Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md)
 
@@ -16,12 +18,20 @@ We read social science papers to trace how researchers draw conclusions from the
 
 [Connections between studies and scope of editorial review](RESEARCH.md#en)
 
-## Research
+<a id="research"></a>
+<a id="topics"></a>
 
-- [Measurement and inference in social networks](references/social-capital/README.md)
-- [Social relationships and health](references/health-networks/README.md) · [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)
+## Four topics in wom-research
+
+- **Topic 1** · [Measurement and inference in social networks](references/social-capital/README.md)
+- **Topic 2** · [Social relationships and health](references/health-networks/README.md)
+- **Topic 3** · [Citations and research evaluation](INDEX.md#topic-3)
+- **Topic 4** · [Game theory and social interaction](references/game-theory/README.md)
+
+## Examples and checks
+
+- [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)
 - [Early identification of highly cited papers](references/citation-ranks/README.md)
-- [Game theory and social interaction](references/game-theory/README.md)
 - [How often did we count the same input?](references/input-checks/README.md) · [Research record and AI contributions](RESEARCH.md#en-input-checks)
 - [Reported attempts to mediate and betweenness centrality](examples/02-third-party/README.md)
 

@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[第一の柱　wom-research](../../../../README.ja.md#topics) › [研究テーマ1　社会ネットワークの測定と推論](../../../../INDEX.ja.md#topic-1)
+
 [← 社会ネットワークの測定と推論](../../README.ja.md)
 
 どの変数で結果を説明したか、誰の時間を測ったか、どの集団を何について調整して比べたかで、引用できる範囲が変わる。

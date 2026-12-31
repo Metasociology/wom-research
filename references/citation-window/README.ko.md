@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[첫 번째 갈래 · wom-research](../../README.ko.md#topics) › [세 번째 꼭지 · 인용과 학술 평가](../../INDEX.ko.md#topic-3)
+
 2004년 논문 200편을 가정해 보자. 처음에 미인용으로 기록한 13편에서 인용이 확인됐다. 어느 13편이었는지에 따라 모형은 모두 피인용으로 답한 방법과 동률이 되거나 26편을 더 맞힌다. 이 차이는 처음에 모형이 그 논문들을 어떻게 분류했는지에 달려 있다.
 
 **CT01.3** · [16](../../RESEARCH.md#ko-16) · [CITATION.cff](../../CITATION.cff) · [LICENSING.md](../../LICENSING.md)

@@ -1,8 +1,11 @@
-# wom-research
+# ゲーム理論と社会的相互作用
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-## 04. ゲーム理論と社会的相互作用
+<a id="wom-research"></a>
+<a id="04-ゲーム理論と社会的相互作用"></a>
+
+[第一の柱　wom-research](../../README.ja.md#topics) › [研究テーマ4](../../INDEX.ja.md#topic-4)
 
 二人がまったく同じ過ちを犯した。一人は素直に過ちを認めて謝罪し、もう一人は最後まで否認した。罰を受けたのは、過ちを認めた人だけだった。
 

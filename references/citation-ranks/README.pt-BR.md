@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 3 · Citações e avaliação da pesquisa](../../INDEX.pt-BR.md#topic-3)
+
 Saber quantos líderes finais foram identificados cedo deixa em aberto a comparação de acurácia. Também importa quantos artigos entraram na seleção inicial. Verificamos se trajetórias sintéticas que respeitam os totais anuais e a sobreposição dos grupos superiores reproduzem a correlação de postos de todos os artigos.
 
 ## R-G · Os 20% superiores e os acertos

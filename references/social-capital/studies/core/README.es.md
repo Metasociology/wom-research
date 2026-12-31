@@ -2,6 +2,8 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
+[Primera línea de investigación · wom-research](../../../../README.es.md#topics) › [Tema 1 · Medición e inferencia en redes sociales](../../../../INDEX.es.md#topic-1)
+
 [Guía bibliográfica](../../README.es.md) · [Lecturas y comprobaciones numéricas](../theory/README.es.md)
 
 ¿Hay un alto grado de homofilia si la mitad de las amistades de una persona pertenece a su propio grupo? Con las mismas amistades, el resultado de la comparación puede invertirse al cambiar el conjunto de contactos potenciales. En cada caso distinguimos la proposición publicada de los supuestos que añadimos para efectuar el cálculo. Los datos son ficticios, salvo en la comprobación de cifras y diagramas publicados.
