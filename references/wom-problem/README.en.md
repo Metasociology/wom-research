@@ -2,11 +2,11 @@
 
 [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-**How can we understand a society that changes in response to what we learn about it?**
+**How can we understand a society that changes in response to the conclusions we draw about it?**
 
 We are part of the society we study. People may act on our conclusions, even when we are wrong. What we observe next can reflect the effects of our own research. How can we tell what we are still missing? What else would we need to observe, and how?
 
-We call this **the wom problem**. Each of our four lines of research approaches it from a different angle.
+We call this **the wom problem**. Each line of research at Metasociology approaches it from a different angle.
 
 Suppose two people in a community commit the same offense. One readily admits it and apologizes. The other denies it to the end. Only the person who admits it is punished.
 
@@ -14,9 +14,11 @@ If you saw this happen time and again, what would you do the next time you were 
 
 In time, the community hands out fewer punishments. Every punishment is on record. Is that enough to conclude that people are committing fewer offenses?
 
+<a id="name-and-scope"></a>
+
 ## The name and the limits of observation
 
-The programming language *wom*, designed for research in the social sciences, takes its name from *Widesider of Modernity*. I want to be a scout, helping sociology extend the range of what it can observe. That is what I mean by *Widesider*.
+The name *wom* comes from *Widesider of Modernity*. We chose it for the programming language we are designing for social science research. By *Modernity* I mean the age I live in. I want to be a scout who helps widen the spectrum of what sociology can observe in my time. That is what I mean by *Widesider*.
 
 Visible light is the part of the spectrum we can see with the naked eye. Ultraviolet light was there long before we learned how to detect it.
 
@@ -28,9 +30,9 @@ Once we can see the difference, we can ask when it first emerged and why it appe
 
 Once the flood comes, everyone can see the need for an ark. By then it is too late to start building one. When Noah was building the ark at God’s command, the very idea may have seemed absurd to some who saw him at work.
 
-For me, this research is an ark.
+For me, this research is an ark. I want to prepare now for the risk that an AI studying human societies will take a long-repeated error for an established fact.
 
-People leave accounts of their lives in speech and writing. Who spoke, to whom, and under what conditions? Whose account became part of the historical record? How could an AI studying that record tell whether a claim repeated for centuries was true or whether an error had persisted?
+People leave accounts of their lives in speech and writing. To interpret those accounts, we need to know who spoke, to whom, under what circumstances, and whose words made it into the historical record. What evidence would an AI need to judge whether an explanation accepted for centuries holds up?
 
 I want to help future AI systems that study people and societies ask questions like these and test the answers. We need to start now by investigating the conditions under which people speak and act, what gets recorded, and how it enters the record.
 
@@ -38,19 +40,9 @@ I want to know how far a deterministic account of human behavior can take us. Ev
 
 That is why I want to study biology and geography alongside psychology and sociology. I want to break down the influences on human speech and action into the smallest “elements” I can identify, work out how they relate to one another, and put them back together. Could we then explain why those two people exchanged those particular words on that occasion?
 
-I believe that once this work has gone far enough, we can begin to ask in earnest what gives human beings their intrinsic worth.
+If we put the elements back together and still cannot explain part of the exchange, we may need to reconsider what we counted as an element in the first place. That question runs through [Part III of wom-research](../../INDEX.md#theme-actors-objects).
 
-## Can we foresee a break with scholarly convention?
-
-**Even departures from convention follow conventions.**
-
-Could we have anticipated a theory that overturned the prevailing wisdom of its day, given what was already known at the time?
-
-We could represent the content of each paper as a vector of numbers, an embedding. Using only the knowledge available before a particular theory appeared, could we have anticipated the direction in which it would challenge prevailing views?
-
-We would need to decide what counts as a successful prediction before reading any later work. If the model that produces the embeddings was trained on later papers, knowledge of what came next could enter the results even if we gave the model only earlier texts. The distance between vectors alone cannot tell us whether a claim is original or whether it is true.
-
-Some questions might have been predictable given the direction research was taking. Others only became conceivable once we found a new way to observe the world. How could we tell the two apart?
+I think that once we have made some headway, we can begin to ask in earnest what the intrinsic worth of a human being is.
 
 ## What can we reconstruct from the same records?
 
@@ -58,9 +50,9 @@ Consider the punishment records again. If people who admit fault are punished mo
 
 Suppose the people who stay admit their mistakes less often than before. Now suppose instead that those most willing to admit fault leave. In either case, the proportion of people who admit fault may fall. In the first case, people changed their behavior. In the second, the composition of the community changed.
 
-People may also have committed fewer offenses. All three changes could have happened together.
+People may also have committed fewer offenses. These changes can happen together. A change in the threshold for punishment or a drop in the population could also lead to fewer punishments.
 
-Wrongdoing that never comes to light leaves no trace in a record of punishments. What else would we need to investigate to determine how much each change contributed?
+Even a complete record of punishments leaves out offenses that never came to light. To distinguish these explanations, we need other evidence, such as who left the community and under what conditions the same offense drew a penalty.
 
 ## Which steps in an argument can a computer verify?
 
@@ -72,23 +64,39 @@ New evidence might rule out one of the two cases. Could another case still fit a
 
 ## How does the knowledge a society produces about itself change that society?
 
-Suppose a researcher looks at the decline in punishments and writes, “This policy reduced wrongdoing.” Other papers cite that conclusion. Policymakers say that several studies have confirmed the policy works, and they make the penalties harsher.
+Suppose a researcher sees the drop in punishments and writes, “Punishment led to fewer offenses.” Other papers cite that conclusion. Policymakers impose harsher penalties on the grounds that several studies have confirmed the effect of punishment.
 
 To avoid harsher penalties, people might get better at concealing what they do. The number of punishments could fall again even if the number of offenses stayed the same. Now the following year’s records seem to support the original conclusion, too.
 
 The researcher has changed the very society under observation. An interpretation of the records shaped the policy, and under the new policy people reconsidered what to disclose and what to conceal.
 
+People may take up a sociologist’s interpretation of their conduct and change how they act. This is one aspect of [Anthony Giddens’s double hermeneutic](https://books.google.com/books?id=D8R_QgAACAAJ). [Ian Hacking’s looping effect](https://doi.org/10.5871/bacad/9780197264249.003.0010) describes how a classification can affect the people it describes and how their responses can change the classification in turn.
+
+Suppose the researcher assumed that people were just as likely as before to admit fault. Does that assumption still hold once the study leads to harsher penalties? If the assumption changes, how far can we use code to check which conclusions still follow?
+
 Which papers repeated the original interpretation? Which contributed independent evidence? What evidence influenced the change in policy, and what did the next generation learn under it?
 
 **Those who study human behavior are human, too.** The principles we discover about people and societies should also apply to scholarship itself.
 
-Under what conditions did the researchers interpret a fall in punishments as a fall in wrongdoing? Why did later researchers accept or question that interpretation? We can study those judgments, too, along with their consequences for the community.
+What led the researcher to interpret a fall in punishments as a fall in wrongdoing? Why did later researchers accept or question that interpretation? We can study how they reached those judgments and what effects the judgments had on the community.
+
+## Can we foresee a break with scholarly convention?
+
+**Even departures from convention follow conventions.**
+
+We can explore that possibility in the history of ideas with a thought experiment.
+
+We could represent the content of each paper as a vector of numbers, an embedding. Using only the knowledge available before a particular theory appeared, could we have anticipated the direction in which it would challenge prevailing views?
+
+We would need to decide what counts as a successful prediction before reading any later work. If the model that produces the embeddings was trained on later papers, knowledge of what came next could enter the results even if we gave the model only earlier texts. The distance between vectors alone cannot tell us whether a claim is original or whether it is true.
+
+Some questions might have been predictable given the direction research was taking. Others only became conceivable once we found a new way to observe the world. How could we tell the two apart?
 
 ## Who needs to be able to live well for a community to flourish?
 
-I see human survival and the survival of our communities as inseparable. What kinds of behavior, then, should a community reward? Suppose the community in our example stops penalizing people for admitting fault. Could we go further and say that a community would always be better able to sustain itself if only people who take good care of one another remained?
+I see human survival and the survival of our communities as inseparable. That makes it important to ask what conduct a community rewards. Suppose we stop penalizing people for admitting their mistakes. Can we go further and say that a community will always fare better if only people who take good care of one another stay?
 
-People’s dispositions and motives may not vary independently. How often, for instance, does someone who intensely envies the achievements of others also have a strong drive to achieve something of their own? If the two tendencies occur together, must institutions always reward or discourage them together? Could we discourage people from belittling others’ achievements while encouraging their own drive to succeed?
+A person’s traits and motives may be related. How often, for instance, do people who feel strong envy at someone else’s success also have a strong drive to achieve something themselves? Even if the two often go together, it need not follow that institutions should reward or discourage both at once. Could we discourage people from belittling someone else’s achievements while encouraging them to pursue their own?
 
 Which traits tend to occur together in the same person? How do those traits translate into behavior? Studying both questions takes psychology and sociology.
 
@@ -96,22 +104,26 @@ Suppose someone who often started fights in peacetime distinguished themselves i
 
 The consequences of the same behavior may change, and so may the way society judges it. What a community needs can depend both on the circumstances and on the combination of traits among its members.
 
-When a community rewards a particular behavior, who benefits and who bears the costs? Under what conditions does the reward benefit the individual while also helping the community cooperate and survive in the long run? If the effects persist into the next generation, what did people learn, who stayed, and which institutions endured? If biological factors played a part, what evidence would distinguish their effects from those of other mechanisms?
+When a community rewards an action, we need to ask who benefits, who pays the cost and whether the individual gain also helps people cooperate and sustain the community over time. If the effects persist into the next generation, we need to trace what people learned, who stayed and which institutions endured. What evidence would distinguish a biological influence, if any, from these other pathways?
 
 The answer also depends on what we count as progress for a community.
 
 <a id="how-the-four-projects-approach-these-questions"></a>
 
-## How the four lines of research address these questions
+<a id="how-the-four-lines-of-research-address-these-questions"></a>
+
+## How the lines of research fit together
 
 - **First line of research** · In [**wom-research**](../../README.md), we take the rules of measurement and inference used in social science papers and implement them in several programming languages. We look for cases in which different explanations fit the same records and investigate why implementations sometimes yield different judgments.
-- **Second line of research** · [**wom**](https://github.com/Metasociology/wom/blob/main/README.md) is a programming language under development for social science research. The goal is to make explicit which assumptions and evidence each conclusion depends on, so that a computer can identify what needs to be checked again when one of them changes.
+- **Second line of research** · [**wom**](https://github.com/Metasociology/wom/blob/main/README.md) is a programming language we are designing for social science research. The goal is to make explicit which assumptions and evidence each conclusion depends on, so that a computer can identify what needs to be checked again when one of them changes.
 - **Third line of research** · In [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.md), we compare citation patterns with similarities in content and examine what each paper draws from the work it cites. To find out how many independent lines of evidence support a claim, we need to trace the data back to their sources.
 - **Fourth line of research** · [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) studies what people acknowledge or deny, in whose presence, and when they remain silent. We examine how dispositions and motives combine in one person and how other people’s responses and the social setting shape what that person says.
 
 If we learn more about when people admit fault, we can revisit the assumptions we made when we first interpreted the punishment records. We are still designing procedures for testing one project’s assumptions against another’s findings.
 
-**In observing the society we belong to, we change it. How accurately can we understand our own society as we change it?**
+Some questions will take longer to answer. They concern how biology and geography shape behavior, how far we can anticipate departures from established thought and what it means for a community to thrive. Pursuing them may open up further lines of research.
+
+**In observing the society we belong to, we can also change it. How accurately can we understand our own society as we change it?**
 
 ---
 

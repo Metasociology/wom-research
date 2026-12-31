@@ -4,7 +4,7 @@
 
 **O que mais precisamos observar para distinguir duas situações que parecem idênticas nos registros?**
 
-Lemos artigos de ciências sociais para entender como os pesquisadores chegam às suas conclusões a partir do que observam. Traduzimos os métodos de medição e as etapas do raciocínio em código e o executamos em várias linguagens de programação. Mantemos os dados fixos e verificamos se a conclusão muda quando alteramos uma premissa.
+Traduzimos para código os métodos de mensuração e as etapas do raciocínio de artigos de ciências sociais. Ao executar o código em várias linguagens de programação, verificamos se as conclusões decorrem das observações e das premissas dos pesquisadores. Depois, mantemos os dados fixos e verificamos se a conclusão muda quando alteramos uma premissa.
 
 [Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv)
 
@@ -12,17 +12,21 @@ Lemos artigos de ciências sociais para entender como os pesquisadores chegam à
 
 ## Primeira linha de pesquisa da Metasociology
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](references/wom-problem/README.pt-BR.md)
+Ao traduzir o raciocínio para código, podemos identificar premissas que o artigo deixa implícitas. Na segunda linha de pesquisa, esses casos nos ajudam a projetar a linguagem wom para registrar as premissas junto com as conclusões que dependem delas.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](references/wom-problem/README.pt-BR.md) · [O sentido do nome](references/wom-problem/README.pt-BR.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Relações entre os estudos e alcance da revisão editorial](RESEARCH.md#pt-br)
+[Registro de edição e revisão](RESEARCH.md#pt-br-dec31-edit)
 
 <a id="estudos"></a>
 <a id="os-quatro-temas-de-wom-research"></a>
 <a id="topics"></a>
 
 ## Temas de pesquisa
+
+A Parte I inclui exemplos que você pode executar e código para verificar o raciocínio dos estudos publicados. As partes II e III apresentam perguntas de pesquisa e leituras que ajudam a explorá-las.
 
 <a id="conexões"></a>
 
@@ -38,7 +42,7 @@ Podemos representar em rede tanto as relações entre as pessoas quanto as cita�
 
 ### Parte II · Simulação
 
-Imagine que as pessoas mudem a maneira de agir ao observar as escolhas dos outros e suas consequências. Como a comunidade mudaria se isso se repetisse ao longo do tempo?
+Imagine que, em uma rede como as da Parte I, as pessoas mudem a maneira de agir ao observar as escolhas dos outros e suas consequências. Como a comunidade mudaria se isso se repetisse ao longo do tempo?
 
 - **Tema 4** · [Teoria dos jogos e interação social](references/game-theory/README.pt-BR.md)
 - **Tema 5** · [Poder, punição e a confissão como instituição](INDEX.pt-BR.md#topic-5)
@@ -46,7 +50,7 @@ Imagine que as pessoas mudem a maneira de agir ao observar as escolhas dos outro
 
 ### Parte III · Atores e objetos
 
-Suponha que, em uma simulação, um único agente decida quem punir. Se várias pessoas, normas e registros influenciam a decisão, onde traçar os limites desse agente?
+Imagine que uma simulação da Parte II represente como um único agente o grupo que decide sobre a punição. Se várias pessoas, normas e registros influenciam a decisão, onde traçar os limites desse agente?
 
 - **Tema 7** · [Teoria ator-rede](INDEX.pt-BR.md#topic-7)
 - **Tema 8** · [Ontologia orientada a objetos](INDEX.pt-BR.md#topic-8)
@@ -104,7 +108,7 @@ B não fez nenhuma indicação. Não se sabe quantas indicações C fez (`UNKNOW
 
 ¹ Apenas para resumir o trabalho interrompido.
 
-[Página inicial e índice](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
+[Página inicial e índice originais](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
 
 Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
 

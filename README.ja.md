@@ -4,7 +4,7 @@
 
 **記録の上ではまったく同じに見える二つの状況を見分けるには、さらに何を観測すればよいだろうか？**
 
-社会科学の論文を読み、研究者が何を観測し、そこからどのように結論を導いたのかをたどる。論文で使われた測定方法と推論の手順を複数のプログラミング言語で記述し、実行する。同じデータでも仮定を変えると結論が変わるかどうかを確かめる。
+社会科学の論文で使われた測定方法と推論の手順を複数のプログラミング言語で記述し、実行する。研究者が観測した事実と置いた仮定からその結論が導けるか、同じデータでも仮定を一つ変えると結論が変わるかを確かめる。
 
 [一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
 
@@ -12,17 +12,21 @@
 
 ## Metasociologyの第一の柱
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md)
+推論をコードにすると、論文に明記されていない仮定が見えてくることがある。第二の柱では、こうした事例をもとに、仮定とそれに支えられた結論を一緒に記録するための言語 wom を設計している。
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md) · [名前の由来](references/wom-problem/README.ja.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
-[研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
+[編集・検討の記録](RESEARCH.md#ja-dec31-edit)
 
 <a id="研究資料"></a>
 <a id="wom-researchの四つの研究テーマ"></a>
 <a id="topics"></a>
 
 ## 研究テーマ一覧
+
+第1部には、論文の推論をたどるために自分で実行できる例と検証用のコードがある。第2部と第3部では、研究の問いと、その手がかりになる文献を紹介する。
 
 <a id="つながり"></a>
 
@@ -38,7 +42,7 @@
 
 ### 第2部　シミュレーション
 
-人々が互いの選択とその結果を見て、自分の行動を変えるとしよう。それが繰り返されると、共同体はどう変わるだろうか。
+第1部で見たようなネットワークの中で、人々が互いの選択とその結果を見て、自分の行動を変えるとしよう。それが繰り返されると、共同体はどう変わるだろうか。
 
 - **研究テーマ4**　[ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
 - **研究テーマ5**　[権力と処罰、告白の制度](INDEX.ja.md#topic-5)
@@ -46,7 +50,7 @@
 
 ### 第3部　行為者とオブジェクト
 
-シミュレーションでは、処罰を決める側を一つのエージェントとしたとしよう。実際の決定に複数の人や規則、記録が関わるとすれば、どこまでを一つの行為者とみなせるだろうか。
+第2部のシミュレーションで、処罰を決める側を一つのエージェントとして扱うとしよう。決定に複数の人や規則、記録が関わるとすれば、どこまでを一つの行為者とみなせるだろうか。
 
 - **研究テーマ7**　[アクターネットワーク理論](INDEX.ja.md#topic-7)
 - **研究テーマ8**　[オブジェクト指向存在論](INDEX.ja.md#topic-8)
@@ -104,7 +108,7 @@ Bが挙げた人数は0人で、Cが挙げた人数は不明（`UNKNOWN`）で�
 
 ¹ 中断した作業の要約にのみ使用。
 
-[トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
+[初版のトップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
 

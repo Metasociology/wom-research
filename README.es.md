@@ -4,7 +4,7 @@
 
 **¿Qué más tendríamos que observar para distinguir dos situaciones que parecen idénticas en los registros?**
 
-Leemos artículos de ciencias sociales para reconstruir cómo pasan los investigadores de sus observaciones a sus conclusiones. Traducimos sus métodos de medición y los pasos de su razonamiento a código y lo ejecutamos en varios lenguajes de programación. Así comprobamos si, con los mismos datos, la conclusión cambia al modificar un supuesto.
+Traducimos a código los métodos de medición y los pasos del razonamiento de artículos de ciencias sociales. Al ejecutar el código en varios lenguajes de programación, comprobamos si las conclusiones se siguen de las observaciones y los supuestos de los investigadores. Después, sin variar los datos, cambiamos un supuesto para ver si la conclusión se mantiene.
 
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
@@ -12,17 +12,21 @@ Leemos artículos de ciencias sociales para reconstruir cómo pasan los investig
 
 ## Primera línea de investigación de Metasociology
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md)
+Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. En la segunda línea de investigación, estos casos nos sirven para diseñar wom, un lenguaje para anotar los supuestos junto con las conclusiones que dependen de ellos.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md) · [El sentido del nombre](references/wom-problem/README.es.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
+[Registro de edición y revisión](RESEARCH.md#es-dec31-edit)
 
 <a id="estudios"></a>
 <a id="los-cuatro-temas-de-wom-research"></a>
 <a id="topics"></a>
 
 ## Temas de investigación
+
+La Parte I incluye ejemplos que se pueden ejecutar y código para comprobar el razonamiento de los estudios publicados. Las partes II y III presentan preguntas de investigación y lecturas que ayudan a abordarlas.
 
 <a id="conexiones"></a>
 
@@ -38,7 +42,7 @@ Podemos representar en forma de red tanto las relaciones entre personas como las
 
 ### Parte II · Simulación
 
-Supongamos que las personas cambian su forma de actuar al observar las decisiones de los demás y sus consecuencias. ¿Cómo cambiaría una comunidad si esto se repitiera una y otra vez?
+Supongamos que, en una red como las de la Parte I, las personas cambian su forma de actuar al observar las decisiones de los demás y sus consecuencias. ¿Cómo cambiaría una comunidad si esto se repitiera una y otra vez?
 
 - **Tema 4** · [Teoría de juegos e interacción social](references/game-theory/README.es.md)
 - **Tema 5** · [Poder, castigo y la confesión como institución](INDEX.es.md#topic-5)
@@ -46,7 +50,7 @@ Supongamos que las personas cambian su forma de actuar al observar las decisione
 
 ### Parte III · Actores y objetos
 
-Supongamos que en una simulación un solo agente decide a quién castigar. Si en la decisión intervienen varias personas, normas y registros, ¿dónde trazamos los límites de ese agente?
+Supongamos que en una simulación de la Parte II representamos a quienes deciden las sanciones como un solo agente. Si en la decisión intervienen varias personas, normas y registros, ¿dónde trazamos los límites de ese agente?
 
 - **Tema 7** · [Teoría del actor-red](INDEX.es.md#topic-7)
 - **Tema 8** · [Ontología orientada a objetos](INDEX.es.md#topic-8)
@@ -56,7 +60,7 @@ Supongamos que en una simulación un solo agente decide a quién castigar. Si en
 
 - [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)
 - [Identificación temprana de artículos muy citados](references/citation-ranks/README.es.md)
-- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [Registro de investigación y aportes de la IA](RESEARCH.md#es-input-checks)
+- [¿Cuántas veces contamos la misma entrada?](references/input-checks/README.es.md) · [Registro de investigación y contribuciones de la IA](RESEARCH.md#es-input-checks)
 - [Intentos de mediación declarados y centralidad de intermediación](examples/02-third-party/README.es.md)
 
 <details>
@@ -104,7 +108,7 @@ B no hizo ninguna nominación. Se desconoce cuántas hizo C (`UNKNOWN`). C recib
 
 ¹ Solo para resumir el trabajo interrumpido.
 
-[Página de inicio e índice](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
+[Portada e índice originales](RESEARCH.md#es) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sin revisión independiente
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
 

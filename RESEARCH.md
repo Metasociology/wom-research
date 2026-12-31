@@ -6,21 +6,29 @@
 
 ## English
 
+<a id="en-dec31-edit"></a>
+
+### [How the lines of research fit together](README.md) · 2026-12-31
+
+The researcher chose *Modernity* to refer to the present age. [The wom problem](references/wom-problem/README.md#name-and-scope) explains the ambition to widen the spectrum of what sociology can observe in that age. The [organization profile](https://github.com/Metasociology/.github/blob/main/profile/README.md) follows a study of punishment records as it changes behavior and, in turn, the records themselves. We distinguish the examples readers can run in Part I from the questions posed in Parts II and III.
+
+At the researcher’s request, we give each line its place in the sequence and leave room for more. Anthropic Claude Code `claude-opus-5-6` reviewed the earlier text (reported effort `8`, interface label unknown). OpenAI Codex `gpt-6.3-astra` (`ultra`) edited all five language editions and checked the links. A separate review with the same settings compared key passages and connections between the lines of research.
+
 ### [Nine topics in three parts](INDEX.md#theme-actors-objects) · 2026-12-31
 
-The research lead organized the study in three parts. Part II follows individual choices and changes in the community. Part III revisits what counts as an actor in the model. The lead adopted the sequence of theories proposed by the adviser for Part III.
+The researcher organized the study in three parts. Part II follows individual choices and changes in the community. Part III revisits what counts as an actor in the model. An OpenAI Codex session acting as adviser proposed the order of the theories in Part III, and the researcher adopted it.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five language editions and checked the links. Separate Codex sessions using the same model and setting reviewed the wording and navigation. No human translator reviewed the editions.
 
 ### [Connections · Simulation](INDEX.md#theme-connections) · 2026-12-31
 
-At the research lead’s request, the first three topics are grouped under Connections. Game theory and social interaction opens the section on Simulation. The index keeps worked examples in a separate section.
+At the researcher’s request, the first three topics are grouped under Connections. Game theory and social interaction opens the section on Simulation. The index keeps worked examples in a separate section.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session using the same model and setting reviewed the wording and navigation. The translations have not undergone human review.
 
 ### [Lines of research and topics](README.md) · 2026-12-31
 
-The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics. [The third topic](INDEX.md#topic-3) covers citations and research evaluation. How early we can identify highly cited papers is one question within it.
+The researcher described the four lines of research then under way at Metasociology. Each line can cover several topics. [The third topic](INDEX.md#topic-3) covers citations and research evaluation. How early we can identify highly cited papers is one question within it.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session with the same model and settings reviewed the wording and links. The translations have not undergone human review.
 
@@ -30,13 +38,13 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the 
 
 Taking the example of punishment in [The wom problem](references/wom-problem/README.md) as our starting point, we will study how individual choices, repeated across a community, might change that community. We plan to complete our work on this fourth topic before we begin developing the [wom](https://github.com/Metasociology/wom/blob/main/README.md) language in earnest.
 
-The research lead proposed the topic and approved the Korean text. OpenAI Codex `gpt-6.3-astra` (`ultra`) drafted the Korean text, translated it into four languages and checked the links. A separate Codex session using the same model and settings compared the five editions. The translations have not yet undergone human review.
+The researcher proposed the topic and approved the Korean text. OpenAI Codex `gpt-6.3-astra` (`ultra`) drafted the Korean text, translated it into four languages and checked the links. A separate Codex session using the same model and settings compared the five editions. The translations have not yet undergone human review.
 
 ### Revised introduction · 2026-12-30
 
 The introduction explains how we check the effect of changing an assumption while holding the data fixed. The closing question of *The wom problem* again asks how accurately we can understand a society we change by observing it.
 
-At the research lead’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
+At the researcher’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
 
 ### Reading across the four projects · 2026-12-30
 
@@ -46,7 +54,9 @@ Each project opens with a different part of the research question. English is th
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) contributed to editing, translation, comparison of the five editions and navigation checks in separate sessions. Separate sessions reviewed the copy and links. This edition reports no new empirical results and has had no human translation review.
 
-### [Metasociology research programme](README.md) · 2026-12-30
+<a id="metasociology-research-programme--2026-12-30"></a>
+
+### [Metasociology research program](README.md) · 2026-12-30
 
 Reproducing a measurement rule across languages requires stating which inputs are admissible and how responses are classified. The next design question is how to express these conditions alongside the result.
 
@@ -194,7 +204,7 @@ After the last review, Codex separated the tests reported in H20 from calculatio
 
 ### 09 · [Citation distributions and observation windows](references/citation-opportunities/README.md) · 2026-12-27
 
-The researcher proposed distinguishing historical periods and conditions of access to the literature. The research lead, OpenAI Codex (model gpt-6.3-astra, reasoning effort ultra), compared the sources, devised the hypothetical example and wrote and translated the five versions. It derived the identity by grouping pairs of papers and checked the calculation on all 3,900 ordered integer vectors of lengths 1–5 with entries from 0 to 4 and a positive sum. The integration lead, also OpenAI Codex with the same settings, was responsible for coordinating publication scope and integrated checks.
+The researcher proposed distinguishing historical periods and conditions of access to the literature. The OpenAI Codex session leading the analysis (model gpt-6.3-astra, reasoning effort ultra), compared the sources, devised the hypothetical example and wrote and translated the five versions. It derived the identity by grouping pairs of papers and checked the calculation on all 3,900 ordered integer vectors of lengths 1–5 with entries from 0 to 4 and a positive sum. The integration lead, also OpenAI Codex with the same settings, was responsible for coordinating publication scope and integrated checks.
 
 The same AI reviewer, Anthropic Claude Code 2.1.358 (model claude-opus-5-6, reasoning effort high), conducted both independent reviews. For CN-04 the reviewer checked the calculations, selected primary evidence and meaning across the five languages. For CN-04.1 the reviewer confirmed that all six earlier issues were resolved, reproduced the table and identity with separate calculations, revisited the relevant passages in the four sources, checked the translations and requested further changes to the interpretation and attribution.
 
@@ -202,7 +212,7 @@ For the public version CN-04.2 the research lead clarified both draft notes and 
 
 **CN-04.3** distinguishes the citing year in reference 4 from the publication year of the cited papers in reference 1. It clarifies partial coverage in 2014, the exception in health, the missing adjusted estimates for the humanities and the two curves in figure 3. For nonnegative real values, the criterion for inclusion in the positive subset is x > 0.
 
-The research lead, OpenAI Codex (gpt-6.3-astra, reasoning effort ultra), checked the sources, revised all five languages and checked the numbers and links. A separate Codex reviewer with the same settings rechecked the observation windows, figure 3 and the positivity criterion. Anthropic Claude Code 2.1.358 (claude-opus-5-6, reasoning effort high), which reviewed the two earlier drafts, also checked the revised draft against the sources. Following that review, we linked reference 4 to the public draft. We did not re-estimate the empirical results. There has been no human scholarly or translation review.
+The OpenAI Codex session leading the analysis (gpt-6.3-astra, reasoning effort ultra), checked the sources, revised all five languages and checked the numbers and links. A separate Codex reviewer with the same settings rechecked the observation windows, figure 3 and the positivity criterion. Anthropic Claude Code 2.1.358 (claude-opus-5-6, reasoning effort high), which reviewed the two earlier drafts, also checked the revised draft against the sources. Following that review, we linked reference 4 to the public draft. We did not re-estimate the empirical results. There has been no human scholarly or translation review.
 
 <a name="en-10"></a>
 
@@ -302,9 +312,17 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+<a id="ko-dec31-edit"></a>
+
+### [하나의 문제를 다루는 연구의 갈래](README.ko.md) · 2026-12-31
+
+연구자는 *Modernity*를 자신이 살아가는 이 시대로 풀이했다. 그 시대에 사회학이 관측할 수 있는 스펙트럼을 넓히려는 뜻을 [wom 문제](references/wom-problem/README.ko.md#name-and-scope)에 담았다. [조직 소개](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md)는 처벌 기록을 연구한 결과가 다시 사람들의 행동과 기록을 바꾸는 과정을 따라간다. 제1부에서 실행해 볼 수 있는 자료와 제2·3부가 제기하는 질문을 구분했다.
+
+연구자의 요청에 따라 앞으로 갈래가 더 늘어날 수 있도록 각 갈래를 순서로 표시했다. Anthropic Claude Code `claude-opus-5-6`은 개정 전 문안을 검토했다(세션이 보고한 추론값 `8`, 화면의 설정명 미확인). OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어의 문안을 다듬고 링크를 확인했다. 같은 설정의 별도 세션이 주요 소개 문구와 갈래 간 연결을 대조했다.
+
 ### [세 부로 읽는 아홉 꼭지](INDEX.ko.md#theme-actors-objects) · 2026-12-31
 
-연구자가 정한 세 부의 구성에 따라 제2부에서 사람들의 선택과 공동체의 변화를 다루고, 제3부에서 모형에 쓰인 행위자의 범위를 다시 묻는다. 제3부의 이론 순서는 고문이 제안하고 연구자가 받아들였다.
+연구자가 정한 세 부의 구성에 따라 제2부에서 사람들의 선택과 공동체의 변화를 다루고, 제3부에서 모형에 쓰인 행위자의 범위를 다시 묻는다. 제3부에서 이론을 다룰 순서는 자문을 맡은 OpenAI Codex 세션이 제안했고 연구자가 받아들였다.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링크를 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 문구와 연결을 대조했다. 사람의 번역 감수는 받지 않았다.
 
@@ -316,7 +334,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링�
 
 ### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
 
-연구자가 정한 위계에 따라 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다. [세 번째 꼭지](INDEX.ko.md#topic-3)는 인용과 학술 평가를 다룬다. 상위 논문을 얼마나 일찍 알아볼 수 있는지는 그 안에 포함된 질문 중 하나다.
+연구자가 정한 위계에 따라 당시 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다. [세 번째 꼭지](INDEX.ko.md#topic-3)는 인용과 학술 평가를 다룬다. 상위 논문을 얼마나 일찍 알아볼 수 있는지는 그 안에 포함된 질문 중 하나다.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판의 문구와 연결을 정리하고 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 표현과 링크를 대조했다. 사람의 번역 감수는 받지 않았다.
 
@@ -598,9 +616,17 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語
 
+<a id="ja-dec31-edit"></a>
+
+### [研究の柱のつながり](README.ja.md) · 2026-12-31
+
+研究者にとって *Modernity* は自分が生きるこの時代を指す。その時代に社会学が観測できる範囲を広げたいという思いを[「wom問題」](references/wom-problem/README.ja.md#name-and-scope)に記した。[組織紹介](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md)では、処罰の記録を調べた研究が人の行動を変え、次の記録を変えていく過程をたどる。第1部で実行できる例と第2部・第3部で扱う問いを区別した。
+
+今後も柱が増えることを見込み、研究者の意向に沿って各柱の順序を示した。Anthropic Claude Code `claude-opus-5-6` が改訂前の文面を検討した（セッションが報告した推論設定値は `8`、画面上の設定名は未確認）。OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じ設定の別セッションで主要な記述と柱どうしのつながりを照合した。
+
 ### [三つの部と九つの研究テーマ](INDEX.ja.md#theme-actors-objects) · 2026-12-31
 
-研究者が定めた三部構成に沿って、第2部では人々の選択と共同体の変化を扱い、第3部ではモデルで何を一つの行為者とみなすかを問い直す。第3部で理論を扱う順序は、アドバイザーの提案を研究者が採用した。
+研究者が定めた三部構成に沿って、第2部では人々の選択と共同体の変化を扱い、第3部ではモデルで何を一つの行為者とみなすかを問い直す。第3部で理論を扱う順序は、助言を担当した OpenAI Codex のセッションが提案し、研究者が採用した。
 
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンクを確認した。同じモデルと設定の別のCodexセッションが表現とリンク先を照合した。翻訳は人による校閲を受けていない。
 
@@ -612,7 +638,7 @@ OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンク�
 
 ### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
 
-研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。 [三つ目の研究テーマ](INDEX.ja.md#topic-3)は引用と研究評価を扱う。最終的に多く引用される論文をどれほど早く見分けられるかは、その中の一つの問いである。
+研究責任者の方針に沿って、当時のMetasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。 [三つ目の研究テーマ](INDEX.ja.md#topic-3)は引用と研究評価を扱う。最終的に多く引用される論文をどれほど早く見分けられるかは、その中の一つの問いである。
 
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じモデルと設定を使った別のCodexセッションで表現とリンクを点検した。翻訳はまだ人による校閲を受けていない。
 
@@ -894,9 +920,17 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+<a id="es-dec31-edit"></a>
+
+### [Cómo se relacionan las líneas de investigación](README.es.md) · 2026-12-31
+
+Quien dirige la investigación usa *Modernity* para referirse a la época en que vive. [El problema wom](references/wom-problem/README.es.md#name-and-scope) recoge su aspiración de ampliar el espectro de lo que la sociología puede observar en esa época. El [perfil de la organización](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) muestra cómo un estudio de los registros de sanciones puede cambiar la conducta y, con ella, los registros posteriores. Distinguimos los ejemplos ejecutables de la primera parte de las preguntas que plantean la segunda y la tercera.
+
+A petición de quien dirige la investigación, indicamos el orden de las líneas y dejamos abierta la posibilidad de añadir otras. Anthropic Claude Code `claude-opus-5-6` revisó la versión anterior (nivel de razonamiento comunicado por la sesión, `8`, sin confirmar el nombre en la interfaz). OpenAI Codex `gpt-6.3-astra` (`ultra`) editó los textos en los cinco idiomas y comprobó los enlaces. En una revisión aparte, con la misma configuración, se cotejaron pasajes clave y las conexiones entre las líneas de investigación.
+
 ### [Nueve temas en tres partes](INDEX.es.md#theme-actors-objects) · 2026-12-31
 
-La dirección de la investigación definió una estructura en tres partes. La segunda estudia las decisiones individuales y los cambios en la comunidad. La tercera retoma la pregunta de qué cuenta como actor en el modelo. El orden de las teorías en esta parte sigue la propuesta del asesor, aceptada por la dirección.
+La dirección de la investigación definió una estructura en tres partes. La segunda estudia las decisiones individuales y los cambios en la comunidad. La tercera retoma la pregunta de qué cuenta como actor en el modelo. Una sesión de OpenAI Codex en funciones de asesoría propuso el orden de las teorías en la tercera parte y la persona responsable de la investigación lo aceptó.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. Otras sesiones de Codex con el mismo modelo y la misma configuración revisaron la redacción y la navegación. Las traducciones no han pasado por una revisión humana.
 
@@ -908,7 +942,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó lo
 
 ### [Líneas de investigación y temas](README.es.md) · 2026-12-31
 
-La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas. [El tercer tema](INDEX.es.md#topic-3) abarca las citas y la evaluación de la investigación. Una de las preguntas es con cuánta antelación se pueden identificar los artículos que acabarán entre los más citados.
+La persona responsable de la investigación agrupó los estudios que Metasociology tenía entonces en cuatro líneas, cada una de las cuales puede abarcar varios temas. [El tercer tema](INDEX.es.md#topic-3) abarca las citas y la evaluación de la investigación. Una de las preguntas es con cuánta antelación se pueden identificar los artículos que acabarán entre los más citados.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se revisaron la redacción y los enlaces. Las traducciones aún no han pasado por una revisión humana.
 
@@ -1190,9 +1224,17 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 ## Português (Brasil)
 
+<a id="pt-br-dec31-edit"></a>
+
+### [Como as linhas de pesquisa se articulam](README.pt-BR.md) · 2026-12-31
+
+Quem conduz a pesquisa usa *Modernity* para se referir à época em que vive. [O problema wom](references/wom-problem/README.pt-BR.md#name-and-scope) expressa o desejo de ampliar o espectro do que a sociologia pode observar nessa época. O [perfil da organização](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) mostra como um estudo dos registros de punição pode alterar a conduta das pessoas e, com isso, os registros seguintes. Distinguimos os exemplos que o leitor pode executar na primeira parte das questões levantadas na segunda e na terceira.
+
+A pedido de quem conduz a pesquisa, indicamos a ordem das linhas e deixamos espaço para novas linhas. O Claude Code da Anthropic `claude-opus-5-6` revisou o texto anterior (a sessão informou o valor `8` para o esforço de raciocínio, sem confirmação do nome na interface). O Codex da OpenAI `gpt-6.3-astra` (`ultra`) editou as cinco versões e conferiu os links. Uma revisão em separado, com a mesma configuração, comparou os trechos principais e as conexões entre as linhas de pesquisa.
+
 ### [Nove temas em três partes](INDEX.pt-BR.md#theme-actors-objects) · 2026-12-31
 
-Quem conduz a pesquisa definiu a divisão em três partes. A segunda trata das escolhas individuais e das mudanças na comunidade. A terceira retoma a questão do que conta como ator no modelo. A ordem das teorias nessa parte segue a proposta da assessoria, aceita pela pessoa responsável pela pesquisa.
+Quem conduz a pesquisa definiu a divisão em três partes. A segunda trata das escolhas individuais e das mudanças na comunidade. A terceira retoma a questão do que conta como ator no modelo. Uma sessão do OpenAI Codex que prestou assessoria propôs a ordem das teorias na terceira parte. A pessoa responsável pela pesquisa aceitou a proposta.
 
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Outras sessões do Codex com o mesmo modelo e a mesma configuração revisaram a redação e a navegação. As traduções não passaram por revisão humana.
 
@@ -1204,7 +1246,7 @@ O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os
 
 ### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
 
-A pessoa responsável pela pesquisa organizou o trabalho da Metasociology em quatro linhas de pesquisa. Cada linha pode abranger vários temas. [O terceiro tema](INDEX.pt-BR.md#topic-3) abrange as citações e a avaliação da pesquisa. Uma das questões é com que antecedência podemos identificar os artigos que estarão entre os mais citados.
+A pessoa responsável pela pesquisa organizou os estudos que a Metasociology conduzia na época em quatro linhas de pesquisa. Cada linha pode abranger vários temas. [O terceiro tema](INDEX.pt-BR.md#topic-3) abrange as citações e a avaliação da pesquisa. Uma das questões é com que antecedência podemos identificar os artigos que estarão entre os mais citados.
 
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Em outra sessão do Codex, com o mesmo modelo e as mesmas configurações, o texto e os links foram revisados. As traduções ainda não passaram por revisão humana.
 

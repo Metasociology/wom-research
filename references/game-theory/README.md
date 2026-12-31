@@ -7,13 +7,15 @@
 
 [First line of research · wom-research](../../README.md#topics) › [Topic 4](../../INDEX.md#topic-4)
 
-Two people committed the same offense. One readily admitted it and apologized. The other denied it to the very end. Only the person who admitted it was punished.
+In [the wom problem](../wom-problem/README.md), two people commit the same offense. The one who denies it to the end escapes punishment. The one who admits it and apologizes is punished. Now consider the choice facing the person who decides on the penalty.
 
-If you saw this happen time and again, what would you do the next time you were at fault? How would society change if people across the community kept making such choices?
+Whether you admit fault may depend on how you expect someone else to respond. If the person deciding on punishment can choose what counts as evidence, that person is a player too. The choice may influence what the next person says.
 
-We will examine foundational models in game theory, including the prisoner’s dilemma, and the research that has built on them. We will implement each model in several programming languages to make its assumptions about human behavior and interaction explicit and check which conclusions follow.
+The prisoner’s dilemma gives us a model for comparison. In that game, each player’s payoff depends on both players’ choices. In our example, we do not even know what would happen if both people admitted the offense or both denied it.
 
-Our long-term aim is to lay the groundwork for large-scale simulations of society. We want to model how people act and interact, from apologizing and reflecting on their own conduct to punishing others and concealing wrongdoing, and see how these interactions play out across a whole society.
+We want to examine basic models in game theory and the research that builds on them. How do the conclusions change with what each player knows and the choices open to them? Implementing the rules in several programming languages would let us check what follows from each model’s assumptions.
+
+[Topic 5](../../INDEX.md#topic-5) asks how the grounds for punishment are established. [Topic 6](../../INDEX.md#topic-6) explores the foundations for large-scale social simulations. The aim is to understand how apologies, reflection on one’s actions, punishment and concealment interact across a community.
 
 ---
 

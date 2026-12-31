@@ -4,7 +4,7 @@
 
 **기록만 보면 똑같은 두 상황을 구별하려면 무엇을 더 관측해야 할까?**
 
-사회과학 논문을 읽고 연구자가 무엇을 관측했는지, 거기서 어떻게 결론을 이끌어 냈는지 살핀다. 논문에 쓰인 측정 방법과 추론 과정을 여러 프로그래밍 언어로 옮겨 실행하면서, 같은 자료를 두고도 가정에 따라 결론이 달라지는지 확인한다.
+사회과학 논문에 쓰인 측정 방법과 추론 과정을 여러 프로그래밍 언어로 옮겨 실행한다. 연구자가 관측한 사실과 세운 가정에서 결론이 따라 나오는지, 같은 자료를 두고도 가정 하나를 바꾸면 결론이 달라지는지 확인한다.
 
 [전체 목록](INDEX.ko.md) · [documents.tsv](documents.tsv)
 
@@ -12,17 +12,21 @@
 
 ## Metasociology의 첫 번째 갈래
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](references/wom-problem/README.ko.md)
+추론을 코드로 옮기다 보면 논문에 쓰이지 않은 가정이 드러나기도 한다. 두 번째 갈래에서는 이런 사례를 바탕으로 가정과 그 가정에 기댄 결론을 함께 적을 언어 wom을 설계한다.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](references/wom-problem/README.ko.md) · [이름에 담긴 뜻](references/wom-problem/README.ko.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 
-[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+[편집·검토 기록](RESEARCH.md#ko-dec31-edit)
 
 <a id="연구-자료"></a>
 <a id="wom-research의-네-꼭지"></a>
 <a id="topics"></a>
 
 ## 꼭지별 안내
+
+제1부에는 논문의 추론을 따라가며 직접 실행해 볼 수 있는 예제와 검증 코드가 있다. 제2부와 제3부에서는 연구 질문과 그 질문을 풀어 갈 실마리가 되는 문헌을 소개한다.
 
 <a id="연결"></a>
 
@@ -38,7 +42,7 @@
 
 ### 제2부 · 시뮬레이션
 
-사람들이 서로의 선택과 그 결과를 보고 행동을 바꾼다고 하자. 이런 일이 반복되면 공동체는 어떻게 달라질까?
+제1부에서 살핀 것과 같은 연결망 안에서 사람들이 서로의 선택과 그 결과를 보고 행동을 바꾼다고 하자. 이런 일이 반복되면 공동체는 어떻게 달라질까?
 
 - **네 번째 꼭지** · [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
 - **다섯 번째 꼭지** · [권력과 처벌, 고백의 제도](INDEX.ko.md#topic-5)
@@ -46,7 +50,7 @@
 
 ### 제3부 · 행위자와 객체
 
-모의실험에서 처벌을 결정하는 쪽을 하나의 행위자로 놓았다고 하자. 그 결정에 여러 사람과 규정, 기록이 관여한다면 어디까지를 하나의 행위자로 봐도 될까?
+제2부의 시뮬레이션에서 처벌을 결정하는 쪽을 하나의 행위자로 놓았다고 하자. 그 결정에 여러 사람과 규정, 기록이 관여한다면 어디까지를 하나의 행위자로 봐도 될까?
 
 - **일곱 번째 꼭지** · [행위자-연결망 이론](INDEX.ko.md#topic-7)
 - **여덟 번째 꼭지** · [객체지향존재론](INDEX.ko.md#topic-8)
@@ -104,7 +108,7 @@ B가 지명한 사람은 0명이다. C가 지명한 사람 수는 알 수 없다
 
 ¹ 중단된 작업의 정리에만 사용.
 
-[첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
+[초기 첫 화면과 색인](RESEARCH.md#ko) · OpenAI Codex `gpt-6.3-astra` (`high`) · 별도 검토 없음
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
 

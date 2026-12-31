@@ -42,16 +42,26 @@
 
 ### 研究テーマ3　引用と研究評価
 
-- [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [研究記録 14](RESEARCH.md#ja-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
-- [著者名と参考文献の一覧から、誰がどの論文を読んだかわかるだろうか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
-- [引用された論文が多い集団で、その論文間の被引用数の格差も大きくなることはあるか](references/citation-opportunities/README.ja.md) · [研究記録 09](RESEARCH.md#ja-09)
-- [最終的な上位論文をどれほど早く見分けられるか](references/citation-ranks/README.ja.md) · [研究記録 18](RESEARCH.md#ja-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
-- [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · [研究記録 13](RESEARCH.md#ja-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)
-- [引用の見落としの費用でモデルの選択は変わるか](references/citation-votes/README.ja.md) · [研究記録 17](RESEARCH.md#ja-17) · [claims.json](references/citation-votes/claims.json) · [check.py](references/citation-votes/check.py)
-- [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · [研究記録 16](RESEARCH.md#ja-16) · [claims.json](references/citation-window/claims.json) · [check.py](references/citation-window/check.py)
-- [編集者専用欄が空白なら意見は一致したといえるか](references/editor-comments/README.ja.md) · [研究記録 12](RESEARCH.md#ja-12) · [claims.json](references/editor-comments/claims.json) · [check.py](references/editor-comments/check.py)
+この研究テーマでは、引用や査読を扱った論文で、観測された事実と仮定からどのような結論が導けるかを確かめる。論文同士を引用で結んだネットワークと、意味の近さで結んだネットワークを比較するのは、第三の柱である [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) の役割だ。
+
+#### 論文の査読
+
 - [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [研究記録 11](RESEARCH.md#ja-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
+- [編集者専用欄が空白なら意見は一致したといえるか](references/editor-comments/README.ja.md) · [研究記録 12](RESEARCH.md#ja-12) · [claims.json](references/editor-comments/claims.json) · [check.py](references/editor-comments/check.py)
+- [査読者自身の著作を引用してほしいという要請は反映されやすいか](references/citation-requests/README.ja.md) · [研究記録 13](RESEARCH.md#ja-13) · [claims.json](references/citation-requests/claims.json) · [check.py](references/citation-requests/check.py)
 - [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [研究記録 15](RESEARCH.md#ja-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
+
+#### 引用の測定と予測
+
+- [引用された論文が多い集団で、その論文間の被引用数の格差も大きくなることはあるか](references/citation-opportunities/README.ja.md) · [研究記録 09](RESEARCH.md#ja-09)
+- [後から判明した引用で予測精度の優劣は変わるか](references/citation-window/README.ja.md) · [研究記録 16](RESEARCH.md#ja-16) · [claims.json](references/citation-window/claims.json) · [check.py](references/citation-window/check.py)
+- [引用の見落としの費用でモデルの選択は変わるか](references/citation-votes/README.ja.md) · [研究記録 17](RESEARCH.md#ja-17) · [claims.json](references/citation-votes/claims.json) · [check.py](references/citation-votes/check.py)
+- [最終的な上位論文をどれほど早く見分けられるか](references/citation-ranks/README.ja.md) · [研究記録 18](RESEARCH.md#ja-18) · [claims.json](references/citation-ranks/claims.json) · [check.py](references/citation-ranks/check.py)
+
+#### 著者と読者
+
+- [著者名と参考文献の一覧から、誰がどの論文を読んだかわかるだろうか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
+- [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [研究記録 14](RESEARCH.md#ja-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 
 <a id="theme-simulation"></a>
 
@@ -59,46 +69,52 @@
 
 ## 第2部　シミュレーション
 
+第1部では、誰と誰がつながっているかを記録したデータを読み、論文の推論をコードで確かめた。今度はそのつながりを通じて、誰が誰の選択とその結果を目にするのかを考える。第2部と第3部では、ここから生まれる研究の問いと、手がかりになる文献を紹介する。
+
 <a id="ゲーム理論と社会的相互作用"></a>
 <a id="topic-4"></a>
 
 ### 研究テーマ4　ゲーム理論と社会的相互作用
 
-- [研究概要](references/game-theory/README.ja.md) · [研究記録](RESEARCH.md#ja-game-theory)
+- [事例と研究の問い](references/game-theory/README.ja.md) · [研究記録](RESEARCH.md#ja-game-theory)
 
 <a id="topic-5"></a>
 
 ### 研究テーマ5　権力と処罰、告白の制度
 
-処罰を決める人もゲームの参加者だ。同じ過ちを犯した二人のうち、一人だけがそれを認めて謝ったとき、処罰を決める側はそれぞれについて何を知っているのか。[ミシェル・フーコーのルーヴァン講義](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html)を手がかりに、自分の過ちを認めた言葉がどのような手続きを経て処罰の根拠になるのかを問う。
+何を根拠に処罰するかを選べるなら、処罰を決める側もゲームの参加者だ。同じ過ちを犯した二人のうち、一人だけがそれを認めて謝ったとき、処罰を決める側はそれぞれについて何を知っているのか。[ミシェル・フーコーのルーヴァン講義](https://press.uchicago.edu/ucp/books/book/chicago/W/bo8479677.html)を手がかりに、自分の過ちを認めた言葉がどのような手続きを経て処罰の根拠になるのかを問う。
 
 <a id="topic-6"></a>
 
 ### 研究テーマ6　エージェントベースの社会シミュレーション
 
-過ちを認めた人だけが処罰されるのを、誰が見ていたのか。[エージェントベースモデル](https://www.brookings.edu/books/growing-artificial-societies/)では、誰と誰がつながっているか、人が何を見て次の行動を変えるかを設定する。やがて過ちを認める人が減ったとすれば、残った人たちが行動を変えたのか。それとも、率直に話していた人たちが共同体を離れたのか。
+誰と誰がつながっているか、人が何を見て次の行動を変えるかを定めた[エージェントベースモデル](https://www.brookings.edu/books/growing-artificial-societies/)を考えてみよう。まず、処罰を決める側を一つのエージェントとして扱うと仮定する。この仮定は[研究テーマ9](#topic-9)で問い直す。
+
+ある共同体で、過ちを認めた人だけが罰を受けるのを人々が目にしたとしよう。やがて過ちを認める人が減ったとき、残った人たちが行動を変えた影響と、率直に話していた人たちが共同体を離れた影響をどう見分けられるだろうか。
 
 <a id="theme-actors-objects"></a>
 
 ## 第3部　行為者とオブジェクト
 
+まず、人の言葉がどのように記録に残るのかをたどる。次に、人と記録の関係だけで記録そのものをどこまで説明できるかを問う。最後に、複数の人や規則、記録がどのようなときに一つの行為者として働くかを考える。
+
 <a id="topic-7"></a>
 
 ### 研究テーマ7　アクターネットワーク理論
 
-ある人の言葉が記録され、処罰の根拠となるまでに、誰が何をしたのか。記録の仕方はどんな違いをもたらしたのか。[ブルーノ・ラトゥール](https://academic.oup.com/book/52349)のアクターネットワーク理論を手がかりに、この過程をたどる。
+[ブルーノ・ラトゥール](https://academic.oup.com/book/52349)のアクターネットワーク理論を手がかりに、ある人の言葉が記録され、処罰の根拠となるまでに、誰が何をしたのかをたどる。記録の仕方は決定にどんな違いをもたらしただろうか。
 
 <a id="topic-8"></a>
 
 ### 研究テーマ8　オブジェクト指向存在論
 
-記録として保管されていた文書が、後に処罰の根拠となることがある。その文書がどのように使われたかをすべて知れば、文書そのものを説明し尽くせるだろうか。[グレアム・ハーマン](https://philosophynow.org/issues/139/Graham_Harman)がオブジェクトとそれが結ぶ関係をどう区別するかを検討する。
+何があったかを書き残すために作られた文書が、後に処罰の根拠になることがある。その文書がどのように使われたかをすべて知れば、文書そのものを説明し尽くせるだろうか。[グレアム・ハーマン](https://philosophynow.org/issues/139/Graham_Harman)がオブジェクトとそれが結ぶ関係をどう区別するかを考える。
 
 <a id="topic-9"></a>
 
 ### 研究テーマ9　アセンブリッジ理論
 
-処罰を決める人が入れ替わっても、同じ制度だと言えるだろうか。[マニュエル・デランダ](https://edinburghuniversitypress.com/book-assemblage-theory.html)のアセンブリッジ理論を手がかりに、複数の要素がともに働くとき、どのような条件で全体を一つの行為者とみなせるかを問う。この問いを[研究テーマ6](#topic-6)のモデルに当てはめて考え直す。
+処罰を決める人が入れ替わっても、同じ制度だと言えるだろうか。[マニュエル・デランダ](https://edinburghuniversitypress.com/book-assemblage-theory.html)のアセンブリッジ理論（*assemblage theory*）を手がかりに、複数の要素がともに働くとき、どのような条件で全体を一つの行為者とみなせるかを問う。そのうえで[研究テーマ6](#topic-6)のモデルに戻り、処罰を決める側を引き続き一つのエージェントとして扱えるかを問い直す。
 
 <a id="調査回答と測定"></a>
 

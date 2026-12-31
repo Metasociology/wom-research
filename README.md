@@ -4,7 +4,7 @@
 
 **When two situations look identical on paper, what else would we need to observe to tell them apart?**
 
-We read social science papers to trace how researchers draw conclusions from their observations. We turn their methods of measurement and the steps in their reasoning into code and run it in several programming languages. With the data held constant, we check whether changing an assumption changes the conclusion.
+We turn the measurement methods and reasoning in social science papers into code and run it in several programming languages. We check whether the conclusions follow from the researchers’ observations and assumptions. Then we hold the data constant and see what changes when we vary one assumption.
 
 [Full index](INDEX.md) · [documents.tsv](documents.tsv)
 
@@ -12,17 +12,21 @@ We read social science papers to trace how researchers draw conclusions from the
 
 ## Metasociology · First line of research
 
-[Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md)
+Writing out the steps in code can reveal assumptions a paper leaves unstated. In the second line of research, we use these cases to design wom, a language for recording assumptions alongside the conclusions that depend on them.
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md) · [The meaning of the name](references/wom-problem/README.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Connections between studies and scope of editorial review](RESEARCH.md#en)
+[Editorial and review record](RESEARCH.md#en-dec31-edit)
 
 <a id="research"></a>
 <a id="four-topics-in-wom-research"></a>
 <a id="topics"></a>
 
 ## Research topics
+
+Part I includes examples you can run and code for checking the reasoning in published studies. Parts II and III introduce research questions and readings that help us explore them.
 
 <a id="connections"></a>
 
@@ -38,7 +42,7 @@ Social ties link people. Citations link papers. What can we learn by mapping the
 
 ### Part II · Simulation
 
-Suppose people change how they act after seeing the choices others make and what happens as a result. How might that pattern reshape a community over time?
+Suppose people in a network like those in Part I change how they act after seeing the choices others make and what happens as a result. How might that pattern reshape a community over time?
 
 - **Topic 4** · [Game theory and social interaction](references/game-theory/README.md)
 - **Topic 5** · [Power, punishment and the institution of avowal](INDEX.md#topic-5)
@@ -46,7 +50,7 @@ Suppose people change how they act after seeing the choices others make and what
 
 ### Part III · Actors and objects
 
-Suppose a simulation represents the decision to punish as the act of a single agent. If several people, rules and records shape the decision, where should we draw the boundary around that agent?
+Suppose a simulation in Part II represents those who decide on punishment as a single agent. If several people, rules and records shape the decision, where should we draw the boundary around that agent?
 
 - **Topic 7** · [Actor-network theory](INDEX.md#topic-7)
 - **Topic 8** · [Object-oriented ontology](INDEX.md#topic-8)
@@ -104,7 +108,7 @@ B made zero nominations. The number C made is unknown (`UNKNOWN`). C received on
 
 ¹ Only for summarizing interrupted work.
 
-[README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
+[Original README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
 
 The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
 
