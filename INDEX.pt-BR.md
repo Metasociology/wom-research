@@ -82,33 +82,23 @@ Quem viu que só a pessoa que admitiu a falta foi punida? Em um [modelo baseado 
 
 ## Parte III · Atores e objetos
 
-<a id="capstone-2024"></a>
-
-**Material de pesquisa · Portfólio inacabado do projeto de conclusão de curso**
-
-Em 2024, quem conduz a pesquisa no wom-research elaborou um portfólio para seu projeto de conclusão de curso. O portfólio ficou inacabado. Analisamos o portfólio com os mesmos critérios que usamos para os demais estudos. O rascunho de um artigo sobre os primórdios do Bitcoin propunha combinar a teoria ator-rede e a ontologia orientada a objetos para explicar o desenvolvimento da tecnologia blockchain.
-
-- Rascunho do artigo (2024), título original em coreano · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
-
-Distinguimos o que foi analisado no rascunho do que ficou apenas no esboço. No tema 9, fazemos uma nova pergunta sobre esse material.
-
 <a id="topic-7"></a>
 
 ### Tema 7 · Teoria ator-rede
 
-Quem fez o quê para que as palavras de uma pessoa fossem registradas e servissem de fundamento para aplicar uma punição? Que diferença fez a forma de registro? Acompanhamos esse processo com base na teoria ator-rede de [Bruno Latour](https://academic.oup.com/book/52349). No caso do Bitcoin, perguntamos que pessoas e tecnologias participam do processo desde o envio do dinheiro de uma pessoa a outra até o registro da transação.
+Quem fez o quê para que as palavras de uma pessoa fossem registradas e servissem de fundamento para aplicar uma punição? Que diferença fez a forma de registro? Acompanhamos esse processo com base na teoria ator-rede de [Bruno Latour](https://academic.oup.com/book/52349).
 
 <a id="topic-8"></a>
 
 ### Tema 8 · Ontologia orientada a objetos
 
-Suponha que algumas pessoas tenham visto no Bitcoin uma alternativa às moedas existentes e outras, uma oportunidade de lucro. Se reuníssemos tudo o que viram no Bitcoin, conseguiríamos explicar por completo o que ele é? Examinamos como [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue um objeto das relações que ele estabelece.
+Um documento guardado para consulta pode, mais tarde, servir de fundamento para uma punição. Conhecer todos os seus usos bastaria para explicar por completo o que é esse documento? Examinamos como [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue um objeto das relações que ele estabelece.
 
 <a id="topic-9"></a>
 
 ### Tema 9 · Teoria do agenciamento
 
-Se mudam as pessoas que decidem quem punir, a instituição continua sendo a mesma? Se mudam os participantes e o software do Bitcoin, a rede continua sendo a mesma? Com base na teoria do agenciamento (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), perguntamos em que condições podemos tratar como um único ator vários elementos que atuam em conjunto. Voltamos ao modelo do [tema 6](#topic-6) com essa pergunta.
+Se mudam as pessoas que decidem quem punir, a instituição continua sendo a mesma? Com base na teoria do agenciamento (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), perguntamos em que condições podemos tratar como um único ator vários elementos que atuam em conjunto. Voltamos ao modelo do [tema 6](#topic-6) com essa pergunta.
 
 <a id="respostas-a-questionários-e-mensuração"></a>
 

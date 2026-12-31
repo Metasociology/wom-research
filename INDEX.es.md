@@ -82,33 +82,23 @@ Quien decide si se impone un castigo también participa en el juego. Si dos pers
 
 ## Parte III · Actores y objetos
 
-<a id="capstone-2024"></a>
-
-**Material de investigación · Portafolio inconcluso del proyecto de fin de estudios**
-
-En 2024, quien dirige wom-research elaboró un portafolio para su proyecto de fin de estudios. El portafolio quedó inconcluso. Lo examinamos con los mismos criterios que aplicamos a los demás estudios. El borrador de un artículo sobre los orígenes de Bitcoin se proponía combinar la teoría del actor-red y la ontología orientada a objetos para explicar el desarrollo de la tecnología de cadena de bloques.
-
-- Borrador del artículo (2024), título original en coreano · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
-
-Distinguimos el análisis que figura en el borrador del que solo se esbozó. En el tema 9 planteamos una nueva pregunta sobre este material.
-
 <a id="topic-7"></a>
 
 ### Tema 7 · Teoría del actor-red
 
-¿Quién hizo qué para que las palabras de una persona quedaran registradas y sirvieran de fundamento para imponer un castigo? ¿Cómo influyó la manera de registrarlas? Seguimos este proceso con ayuda de la teoría del actor-red de [Bruno Latour](https://academic.oup.com/book/52349). En el caso de Bitcoin, preguntamos qué personas y tecnologías intervienen desde que alguien envía dinero a otra persona hasta que se registra la transacción.
+¿Quién hizo qué para que las palabras de una persona quedaran registradas y sirvieran de fundamento para imponer un castigo? ¿Cómo influyó la manera de registrarlas? Seguimos este proceso con ayuda de la teoría del actor-red de [Bruno Latour](https://academic.oup.com/book/52349).
 
 <a id="topic-8"></a>
 
 ### Tema 8 · Ontología orientada a objetos
 
-Supongamos que algunas personas vieron en Bitcoin una alternativa a las monedas existentes y otras, una oportunidad de obtener beneficios. Si reuniéramos todo lo que vieron en Bitcoin, ¿podríamos explicar por completo qué es? Examinamos cómo [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue un objeto de las relaciones que mantiene.
+Un documento que se conserva para futuras consultas puede llegar a servir de fundamento para imponer un castigo. ¿Bastaría con conocer todos sus usos para explicar por completo qué es ese documento? Examinamos cómo [Graham Harman](https://philosophynow.org/issues/139/Graham_Harman) distingue un objeto de las relaciones que mantiene.
 
 <a id="topic-9"></a>
 
 ### Tema 9 · Teoría de los ensamblajes
 
-Si cambian las personas que deciden a quién castigar, ¿sigue siendo la misma institución? Si cambian los participantes y el software de Bitcoin, ¿sigue siendo la misma red? A partir de la teoría de los ensamblajes de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor varios elementos que actúan en conjunto. Volvemos al modelo del [tema 6](#topic-6) con esa pregunta.
+Si cambian las personas que deciden a quién castigar, ¿sigue siendo la misma institución? A partir de la teoría de los ensamblajes de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor varios elementos que actúan en conjunto. Volvemos al modelo del [tema 6](#topic-6) con esa pregunta.
 
 <a id="respuestas-a-encuestas-y-medición"></a>
 

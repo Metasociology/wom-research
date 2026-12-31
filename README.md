@@ -52,8 +52,6 @@ Suppose a simulation represents the decision to punish as the act of a single ag
 - **Topic 8** · [Object-oriented ontology](INDEX.md#topic-8)
 - **Topic 9** · [Assemblage theory](INDEX.md#topic-9)
 
-[Research material · An unfinished capstone portfolio](INDEX.md#capstone-2024)
-
 ## Examples and checks
 
 - [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)

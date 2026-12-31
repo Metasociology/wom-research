@@ -52,8 +52,6 @@ Supongamos que en una simulación un solo agente decide a quién castigar. Si en
 - **Tema 8** · [Ontología orientada a objetos](INDEX.es.md#topic-8)
 - **Tema 9** · [Teoría de los ensamblajes](INDEX.es.md#topic-9)
 
-[Material de investigación · Portafolio inconcluso del proyecto de fin de estudios](INDEX.es.md#capstone-2024)
-
 ## Ejemplos y comprobaciones
 
 - [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)

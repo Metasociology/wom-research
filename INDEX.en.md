@@ -82,33 +82,23 @@ Who saw that only the person who admitted wrongdoing was punished? In an [agent-
 
 ## Part III · Actors and objects
 
-<a id="capstone-2024"></a>
-
-**Research material · An unfinished capstone portfolio**
-
-We examine the research lead’s unfinished 2024 capstone portfolio by the same standards we apply to other studies. A draft paper on the early days of Bitcoin set out to combine actor-network theory and object-oriented ontology to explain the development of blockchain technology.
-
-- Draft paper (2024), original Korean title · 행위자-연결망 이론 · 객체지향존재론을 통해 고찰한 비트코인 태동기와 블록체인의 발전사
-
-We distinguish the analysis in the draft from what the author outlined but did not carry out. Topic 9 brings a new question to this material.
-
 <a id="topic-7"></a>
 
 ### Topic 7 · Actor-network theory
 
-Who did what as a person’s words entered a record and became grounds for punishment? What difference did the way those words were recorded make? We trace this process using [Bruno Latour’s](https://academic.oup.com/book/52349) actor-network theory. In the case of Bitcoin, we ask which people and technologies are involved between one person sending money to another and the transaction being recorded.
+Who did what as a person’s words entered a record and became grounds for punishment? What difference did the way those words were recorded make? We trace this process using [Bruno Latour’s](https://academic.oup.com/book/52349) actor-network theory.
 
 <a id="topic-8"></a>
 
 ### Topic 8 · Object-oriented ontology
 
-Suppose some people saw Bitcoin as an alternative to existing currencies and others as an opportunity for profit. Would a complete account of what people saw in Bitcoin tell us everything about what Bitcoin is? We examine [Graham Harman’s](https://philosophynow.org/issues/139/Graham_Harman) distinction between an object and its relations.
+A document kept for reference may later serve as grounds for punishment. Would knowing every use of that document tell us everything about what it is? We examine [Graham Harman’s](https://philosophynow.org/issues/139/Graham_Harman) distinction between an object and its relations.
 
 <a id="topic-9"></a>
 
 ### Topic 9 · Assemblage theory
 
-If the people who decide whom to punish change, is it still the same institution? If Bitcoin’s participants and software change, is it still the same network? Drawing on [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) theory of assemblages, we ask when several elements acting together can be treated as a single actor. We take that question back to the model in [Topic 6](#topic-6).
+If the people who decide whom to punish change, is it still the same institution? Drawing on [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) theory of assemblages, we ask when several elements acting together can be treated as a single actor. We take that question back to the model in [Topic 6](#topic-6).
 
 <a id="survey-responses-and-measurement"></a>
 

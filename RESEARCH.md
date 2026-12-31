@@ -8,7 +8,7 @@
 
 ### [Nine topics in three parts](INDEX.md#theme-actors-objects) · 2026-12-31
 
-The research lead organized the study in three parts. Part II follows individual choices and changes in the community. Part III revisits what counts as an actor in the model and includes the lead’s own unfinished work as research material. The lead adopted the sequence of theories proposed by the adviser for Part III.
+The research lead organized the study in three parts. Part II follows individual choices and changes in the community. Part III revisits what counts as an actor in the model. The lead adopted the sequence of theories proposed by the adviser for Part III.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five language editions and checked the links. Separate Codex sessions using the same model and setting reviewed the wording and navigation. No human translator reviewed the editions.
 
@@ -304,7 +304,7 @@ The researcher chose to retain the research archive and its history here, with l
 
 ### [세 부로 읽는 아홉 꼭지](INDEX.ko.md#theme-actors-objects) · 2026-12-31
 
-연구자가 정한 세 부의 구성에 따라 제2부에서 사람들의 선택과 공동체의 변화를 다루고, 제3부에서 모형에 쓰인 행위자의 범위를 다시 묻는다. 연구자 자신의 미완성 연구도 분석 대상에 포함했다. 제3부의 이론 순서는 고문이 제안하고 연구자가 받아들였다.
+연구자가 정한 세 부의 구성에 따라 제2부에서 사람들의 선택과 공동체의 변화를 다루고, 제3부에서 모형에 쓰인 행위자의 범위를 다시 묻는다. 제3부의 이론 순서는 고문이 제안하고 연구자가 받아들였다.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링크를 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 문구와 연결을 대조했다. 사람의 번역 감수는 받지 않았다.
 
@@ -600,7 +600,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ### [三つの部と九つの研究テーマ](INDEX.ja.md#theme-actors-objects) · 2026-12-31
 
-研究者が定めた三部構成に沿って、第2部では人々の選択と共同体の変化を扱い、第3部ではモデルで何を一つの行為者とみなすかを問い直す。研究者自身の未完の研究も分析対象に含めた。第3部で理論を扱う順序は、アドバイザーの提案を研究者が採用した。
+研究者が定めた三部構成に沿って、第2部では人々の選択と共同体の変化を扱い、第3部ではモデルで何を一つの行為者とみなすかを問い直す。第3部で理論を扱う順序は、アドバイザーの提案を研究者が採用した。
 
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンクを確認した。同じモデルと設定の別のCodexセッションが表現とリンク先を照合した。翻訳は人による校閲を受けていない。
 
@@ -896,7 +896,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ### [Nueve temas en tres partes](INDEX.es.md#theme-actors-objects) · 2026-12-31
 
-La dirección de la investigación definió una estructura en tres partes. La segunda estudia las decisiones individuales y los cambios en la comunidad. La tercera retoma la pregunta de qué cuenta como actor en el modelo e incluye como material de análisis un trabajo inconcluso de quien dirige la investigación. El orden de las teorías en esta parte sigue la propuesta del asesor, aceptada por la dirección.
+La dirección de la investigación definió una estructura en tres partes. La segunda estudia las decisiones individuales y los cambios en la comunidad. La tercera retoma la pregunta de qué cuenta como actor en el modelo. El orden de las teorías en esta parte sigue la propuesta del asesor, aceptada por la dirección.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. Otras sesiones de Codex con el mismo modelo y la misma configuración revisaron la redacción y la navegación. Las traducciones no han pasado por una revisión humana.
 
@@ -1192,7 +1192,7 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 ### [Nove temas em três partes](INDEX.pt-BR.md#theme-actors-objects) · 2026-12-31
 
-Quem conduz a pesquisa definiu a divisão em três partes. A segunda trata das escolhas individuais e das mudanças na comunidade. A terceira retoma a questão do que conta como ator no modelo e inclui na análise um trabalho inacabado de autoria de quem conduz a pesquisa. A ordem das teorias nessa parte segue a proposta da assessoria, aceita pela pessoa responsável pela pesquisa.
+Quem conduz a pesquisa definiu a divisão em três partes. A segunda trata das escolhas individuais e das mudanças na comunidade. A terceira retoma a questão do que conta como ator no modelo. A ordem das teorias nessa parte segue a proposta da assessoria, aceita pela pessoa responsável pela pesquisa.
 
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Outras sessões do Codex com o mesmo modelo e a mesma configuração revisaram a redação e a navegação. As traduções não passaram por revisão humana.
 

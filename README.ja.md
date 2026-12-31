@@ -52,8 +52,6 @@
 - **研究テーマ8**　[オブジェクト指向存在論](INDEX.ja.md#topic-8)
 - **研究テーマ9**　[アセンブリッジ理論](INDEX.ja.md#topic-9)
 
-[研究資料　未完のキャップストーン・ポートフォリオ](INDEX.ja.md#capstone-2024)
-
 ## 例と検証資料
 
 - [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)

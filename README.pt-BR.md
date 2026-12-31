@@ -52,8 +52,6 @@ Suponha que, em uma simulação, um único agente decida quem punir. Se várias 
 - **Tema 8** · [Ontologia orientada a objetos](INDEX.pt-BR.md#topic-8)
 - **Tema 9** · [Teoria do agenciamento](INDEX.pt-BR.md#topic-9)
 
-[Material de pesquisa · Portfólio inacabado do projeto de conclusão de curso](INDEX.pt-BR.md#capstone-2024)
-
 ## Exemplos e verificações
 
 - [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)

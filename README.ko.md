@@ -52,8 +52,6 @@
 - **여덟 번째 꼭지** · [객체지향존재론](INDEX.ko.md#topic-8)
 - **아홉 번째 꼭지** · [어셈블리지 이론](INDEX.ko.md#topic-9)
 
-[연구 자료 · 미완성 캡스톤 포트폴리오](INDEX.ko.md#capstone-2024)
-
 ## 예제와 검증 자료
 
 - [빈 명단과 판정할 수 없는 응답](references/health-networks/README.ko.md#input-boundaries)
