@@ -4,12 +4,16 @@
 
 第一の柱 · [wom-research](README.ja.md) · [documents.tsv](documents.tsv) · [文献目録](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [ネットワークと健康](references/health-networks/STUDIES.ja.md)
 
-- [wom問題](references/wom-problem/README.ja.md)
+[wom問題](references/wom-problem/README.ja.md) · [つながり](#theme-connections) · [シミュレーション](#theme-simulation) · [調査への回答と測定の例](#調査回答と測定)
+
+<a id="theme-connections"></a>
+
+## つながり
 
 <a id="ネットワークの理論と測定"></a>
 <a id="topic-1"></a>
 
-## 研究テーマ1　社会ネットワークの測定と推論
+### 研究テーマ1　社会ネットワークの測定と推論
 
 - [研究概要](references/social-capital/README.ja.md)
 - [仲介・移動・健康](references/social-capital/studies/applied/README.ja.md)
@@ -26,7 +30,7 @@
 <a id="ネットワークと健康"></a>
 <a id="topic-2"></a>
 
-## 研究テーマ2　社会関係と健康
+### 研究テーマ2　社会関係と健康
 
 - [研究概要](references/health-networks/README.ja.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [地域、社会関係と健康](references/social-capital/studies/claims/health/README.ja.md) · [check.py](references/social-capital/studies/claims/health/check.py)
@@ -34,7 +38,7 @@
 <a id="引用と研究評価"></a>
 <a id="topic-3"></a>
 
-## 研究テーマ3　引用と研究評価
+### 研究テーマ3　引用と研究評価
 
 - [同じ分野でも著者名がアルファベット順の論文はチームが小さいか](references/author-order/README.ja.md) · [研究記録 14](RESEARCH.md#ja-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [著者名と参考文献の一覧から、誰がどの論文を読んだかわかるだろうか](references/citation-networks/README.ja.md) · [研究記録 10](RESEARCH.md#ja-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -47,10 +51,14 @@
 - [著名な著者の論文は採択されやすいか](references/prestige-review/README.ja.md) · [研究記録 11](RESEARCH.md#ja-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [計量書誌評価で判定を保留した論文では、査読者間の一致度が低いのか](references/review-agreement/README.ja.md) · [研究記録 15](RESEARCH.md#ja-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
+<a id="theme-simulation"></a>
+
+## シミュレーション
+
 <a id="ゲーム理論と社会的相互作用"></a>
 <a id="topic-4"></a>
 
-## 研究テーマ4　ゲーム理論と社会的相互作用
+### 研究テーマ4　ゲーム理論と社会的相互作用
 
 - [研究概要](references/game-theory/README.ja.md) · [研究記録](RESEARCH.md#ja-game-theory)
 

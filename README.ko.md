@@ -19,13 +19,23 @@
 [연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
 
 <a id="연구-자료"></a>
+<a id="wom-research의-네-꼭지"></a>
 <a id="topics"></a>
 
-## wom-research의 네 꼭지
+## 꼭지별 안내
+
+### 연결
+
+사람과 사람을 잇는 사회적 관계도, 논문과 논문을 잇는 인용도 연결망으로 그릴 수 있다. 이 연결망을 보면 무엇을 알 수 있을까?
 
 - **첫 번째 꼭지** · [사회연결망의 측정과 추론](references/social-capital/README.ko.md)
 - **두 번째 꼭지** · [사회적 관계와 건강](references/health-networks/README.ko.md)
 - **세 번째 꼭지** · [인용과 학술 평가](INDEX.ko.md#topic-3)
+
+### 시뮬레이션
+
+사람들이 서로의 선택과 그 결과를 보고 행동을 바꾼다고 하자. 이런 일이 반복되면 공동체는 어떻게 달라질까?
+
 - **네 번째 꼭지** · [게임이론과 사회적 상호작용](references/game-theory/README.ko.md)
 
 ## 예제와 검증 자료

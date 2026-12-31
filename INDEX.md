@@ -4,12 +4,16 @@
 
 First line of research · [wom-research](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
-- [The wom problem](references/wom-problem/README.md)
+[The wom problem](references/wom-problem/README.md) · [Connections](#theme-connections) · [Simulation](#theme-simulation) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
+
+<a id="theme-connections"></a>
+
+## Connections
 
 <a id="network-theory-and-measurement"></a>
 <a id="topic-1"></a>
 
-## Topic 1 · Measurement and inference in social networks
+### Topic 1 · Measurement and inference in social networks
 
 - [Study overview](references/social-capital/README.md)
 - [Brokerage, mobility and health](references/social-capital/studies/applied/README.md)
@@ -26,7 +30,7 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 <a id="networks-and-health"></a>
 <a id="topic-2"></a>
 
-## Topic 2 · Social relationships and health
+### Topic 2 · Social relationships and health
 
 - [Study overview](references/health-networks/README.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [Place, social relations and health](references/social-capital/studies/claims/health/README.md) · [check.py](references/social-capital/studies/claims/health/check.py)
@@ -34,7 +38,7 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 <a id="citations-and-research-evaluation"></a>
 <a id="topic-3"></a>
 
-## Topic 3 · Citations and research evaluation
+### Topic 3 · Citations and research evaluation
 
 - [Are teams smaller on papers with alphabetical bylines within the same field?](references/author-order/README.md) · [Research record 14](RESEARCH.md#en-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [Can lists of authors and references tell us who read which papers?](references/citation-networks/README.md) · [Research record 10](RESEARCH.md#en-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -47,10 +51,14 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 - [Are papers by prominent authors more likely to be accepted?](references/prestige-review/README.md) · [Research record 11](RESEARCH.md#en-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [Do reviewers agree less when the bibliometric rating is inconclusive?](references/review-agreement/README.md) · [Research record 15](RESEARCH.md#en-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
+<a id="theme-simulation"></a>
+
+## Simulation
+
 <a id="game-theory-and-social-interaction"></a>
 <a id="topic-4"></a>
 
-## Topic 4 · Game theory and social interaction
+### Topic 4 · Game theory and social interaction
 
 - [Study overview](references/game-theory/README.md) · [Research record](RESEARCH.md#en-game-theory)
 

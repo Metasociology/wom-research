@@ -4,12 +4,16 @@
 
 첫 번째 갈래 · [wom-research](README.ko.md) · [documents.tsv](documents.tsv) · [원문 서지](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [연결망과 건강](references/health-networks/STUDIES.ko.md)
 
-- [wom 문제](references/wom-problem/README.ko.md)
+[wom 문제](references/wom-problem/README.ko.md) · [연결](#theme-connections) · [시뮬레이션](#theme-simulation) · [조사 응답과 측정 예제](#조사-응답과-측정)
+
+<a id="theme-connections"></a>
+
+## 연결
 
 <a id="연결망-이론과-측정"></a>
 <a id="topic-1"></a>
 
-## 첫 번째 꼭지 · 사회연결망의 측정과 추론
+### 첫 번째 꼭지 · 사회연결망의 측정과 추론
 
 - [연구 개요](references/social-capital/README.ko.md)
 - [중개, 이동과 건강](references/social-capital/studies/applied/README.ko.md)
@@ -26,7 +30,7 @@
 <a id="연결망과-건강"></a>
 <a id="topic-2"></a>
 
-## 두 번째 꼭지 · 사회적 관계와 건강
+### 두 번째 꼭지 · 사회적 관계와 건강
 
 - [연구 개요](references/health-networks/README.ko.md) · [works.tsv](references/health-networks/works.tsv) · [check.py](references/health-networks/check.py)
 - [지역, 사회적 관계와 건강](references/social-capital/studies/claims/health/README.ko.md) · [check.py](references/social-capital/studies/claims/health/check.py)
@@ -34,7 +38,7 @@
 <a id="인용과-학술-평가"></a>
 <a id="topic-3"></a>
 
-## 세 번째 꼭지 · 인용과 학술 평가
+### 세 번째 꼭지 · 인용과 학술 평가
 
 - [저자 이름이 알파벳순인 논문은 같은 분야에서도 팀이 작을까?](references/author-order/README.ko.md) · [연구 기록 14](RESEARCH.md#ko-14) · [claims.json](references/author-order/claims.json) · [check.py](references/author-order/check.py)
 - [저자 명단과 참고문헌으로 누가 어떤 논문을 읽었는지 알 수 있을까?](references/citation-networks/README.ko.md) · [연구 기록 10](RESEARCH.md#ko-10) · [claims.json](references/citation-networks/claims.json) · [check.py](references/citation-networks/check.py)
@@ -47,10 +51,14 @@
 - [유명 저자의 논문은 더 잘 채택되는가?](references/prestige-review/README.ko.md) · [연구 기록 11](RESEARCH.md#ko-11) · [claims.json](references/prestige-review/claims.json) · [check.py](references/prestige-review/check.py)
 - [서지계량 판정이 보류된 논문에서 두 심사자의 의견은 덜 일치할까?](references/review-agreement/README.ko.md) · [연구 기록 15](RESEARCH.md#ko-15) · [claims.json](references/review-agreement/claims.json) · [check.py](references/review-agreement/check.py)
 
+<a id="theme-simulation"></a>
+
+## 시뮬레이션
+
 <a id="게임이론과-사회적-상호작용"></a>
 <a id="topic-4"></a>
 
-## 네 번째 꼭지 · 게임이론과 사회적 상호작용
+### 네 번째 꼭지 · 게임이론과 사회적 상호작용
 
 - [연구 개요](references/game-theory/README.ko.md) · [연구 기록](RESEARCH.md#ko-game-theory)
 

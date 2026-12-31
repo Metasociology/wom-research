@@ -19,13 +19,23 @@
 [研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 
 <a id="研究資料"></a>
+<a id="wom-researchの四つの研究テーマ"></a>
 <a id="topics"></a>
 
-## wom-researchの四つの研究テーマ
+## 研究テーマ一覧
+
+### つながり
+
+人と人を結ぶ社会的な関係も、引用による論文同士のつながりも、ネットワークとして描くことができる。そこから何がわかるだろうか。
 
 - **研究テーマ1**　[社会ネットワークの測定と推論](references/social-capital/README.ja.md)
 - **研究テーマ2**　[社会関係と健康](references/health-networks/README.ja.md)
 - **研究テーマ3**　[引用と研究評価](INDEX.ja.md#topic-3)
+
+### シミュレーション
+
+人々が互いの選択とその結果を見て、自分の行動を変えるとしよう。それが繰り返されると、共同体はどう変わるだろうか。
+
 - **研究テーマ4**　[ゲーム理論と社会的相互作用](references/game-theory/README.ja.md)
 
 ## 例と検証資料

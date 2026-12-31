@@ -6,6 +6,12 @@
 
 ## English
 
+### [Connections · Simulation](INDEX.md#theme-connections) · 2026-12-31
+
+At the research lead’s request, the first three topics are grouped under Connections. Game theory and social interaction opens the section on Simulation. The index keeps worked examples in a separate section.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session using the same model and setting reviewed the wording and navigation. The translations have not undergone human review.
+
 ### [Lines of research and topics](README.md) · 2026-12-31
 
 The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics. [The third topic](INDEX.md#topic-3) covers citations and research evaluation. How early we can identify highly cited papers is one question within it.
@@ -289,6 +295,12 @@ The researcher chose to retain the research archive and its history here, with l
 <a name="ko"></a>
 
 ## 한국어
+
+### [연결 · 시뮬레이션](INDEX.ko.md#theme-connections) · 2026-12-31
+
+연구자가 정한 주제에 따라 첫 세 꼭지를 ‘연결’로 묶었다. ‘시뮬레이션’은 네 번째 꼭지인 ‘게임이론과 사회적 상호작용’으로 시작한다. 전체 목록에서 예제는 별도로 모았다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링크를 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 문구와 이동 경로를 대조했다. 사람의 번역 감수는 받지 않았다.
 
 ### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
 
@@ -574,6 +586,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語
 
+### [つながり · シミュレーション](INDEX.ja.md#theme-connections) · 2026-12-31
+
+研究責任者の方針に沿って、最初の三つの研究テーマを「つながり」にまとめた。「シミュレーション」は、四つ目の研究テーマ「ゲーム理論と社会的相互作用」から始まる。一覧では、例題を別の節にまとめた。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンクを確認した。同じモデルと設定を使った別のCodexセッションが表現とリンク先を照合した。人による翻訳の確認は受けていない。
+
 ### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
 
 研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。 [三つ目の研究テーマ](INDEX.ja.md#topic-3)は引用と研究評価を扱う。最終的に多く引用される論文をどれほど早く見分けられるかは、その中の一つの問いである。
@@ -858,6 +876,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+### [Conexiones · Simulación](INDEX.es.md#theme-connections) · 2026-12-31
+
+Siguiendo el criterio de quien dirige la investigación, agrupamos los tres primeros temas en «Conexiones». «Simulación» comienza con el cuarto tema, «Teoría de juegos e interacción social». El índice reúne los ejemplos en una sección aparte.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se revisaron la redacción y la navegación. Las traducciones no han pasado por una revisión humana.
+
 ### [Líneas de investigación y temas](README.es.md) · 2026-12-31
 
 La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas. [El tercer tema](INDEX.es.md#topic-3) abarca las citas y la evaluación de la investigación. Una de las preguntas es con cuánta antelación se pueden identificar los artículos que acabarán entre los más citados.
@@ -1141,6 +1165,12 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+### [Conexões · Simulação](INDEX.pt-BR.md#theme-connections) · 2026-12-31
+
+Por orientação de quem coordena a pesquisa, reunimos os três primeiros temas em “Conexões”. “Simulação” começa com o quarto tema, “Teoria dos jogos e interação social”. O índice reúne os exemplos em uma seção à parte.
+
+O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Outra sessão do Codex, com o mesmo modelo e a mesma configuração, revisou a redação e a navegação. As traduções não passaram por revisão humana.
 
 ### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
 

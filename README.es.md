@@ -19,13 +19,23 @@ Leemos artículos de ciencias sociales para reconstruir cómo pasan los investig
 [Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
 
 <a id="estudios"></a>
+<a id="los-cuatro-temas-de-wom-research"></a>
 <a id="topics"></a>
 
-## Los cuatro temas de wom-research
+## Temas de investigación
+
+### Conexiones
+
+Podemos representar en forma de red tanto las relaciones entre personas como las citas que vinculan unos artículos con otros. ¿Qué podemos aprender de esas redes?
 
 - **Tema 1** · [Medición e inferencia en redes sociales](references/social-capital/README.es.md)
 - **Tema 2** · [Relaciones sociales y salud](references/health-networks/README.es.md)
 - **Tema 3** · [Citas y evaluación de la investigación](INDEX.es.md#topic-3)
+
+### Simulación
+
+Supongamos que las personas cambian su forma de actuar al observar las decisiones de los demás y sus consecuencias. ¿Cómo cambiaría una comunidad si esto se repitiera una y otra vez?
+
 - **Tema 4** · [Teoría de juegos e interacción social](references/game-theory/README.es.md)
 
 ## Ejemplos y comprobaciones
