@@ -6,11 +6,21 @@
 
 ## English
 
+<a id="en-research-design"></a>
+
+### Prior work and the scope of the nine-language comparison · 2027-01-01
+
+The researcher chose to survey languages and tools developed for the social sciences and to implement the same studies in as many languages as possible to guide the design of wom. The comparison of [157 rules](examples/nine-languages/README.md#design) covered nine languages already in use in this project.
+
+We studied the literature on how [DeclareDesign](https://declaredesign.org/r/declaredesign/) expresses research designs in code. Although we implemented the rules in R, the comparison did not include an implementation using that package. Nor did we test the rules in [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) and [SDML](https://cfpm.org/sdml/), all used in social simulation. The comparison leaves open which rules these tools can express.
+
+The researcher explained how the two lines of research fit together and why reducing the time needed for verification matters. Anthropic Claude Code `claude-fable-5-2` (`medium`, as reported by the researcher) identified gaps in the previous public text. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) checked the research record and examples, wrote the five editions and reviewed its own work. The new text has had no independent review or native-speaker editing.
+
 <a id="en-nine-languages"></a>
 
 ### [157 rules in nine programming languages](examples/nine-languages/README.md) · 2027-01-01
 
-The researcher requested a nine-language comparison and the correction of failures found during reproduction. Anthropic Claude Code `claude-opus-5-6` (`high`) implemented the rules, wrote the reference calculations and tested both editions. An independent OpenAI Codex review with `gpt-6.3-astra` (`ultra`) identified precision loss in the path coefficients and incorrect rounding at a midpoint. The second edition corrected both. A separate Codex session with the same model and setting fixed the input paths for batches 24–26, stabilized the order of the site categories and prepared and checked all five guides.
+The researcher asked for broad coverage across languages and for errors found during reproduction to be corrected. OpenAI Codex scoped this implementation task to the nine languages already used for the comparison. Anthropic Claude Code `claude-opus-5-6` (`high`) implemented the rules, wrote the reference calculations and tested both editions. An independent OpenAI Codex review with `gpt-6.3-astra` (`ultra`) identified precision loss in the path coefficients and incorrect rounding at a midpoint. The second edition corrected both. A separate Codex session with the same model and setting fixed the input paths for batches 24–26, stabilized the order of the site categories and prepared and checked all five guides.
 
 All 26 sets of cases were regenerated and the nine implementations rerun locally. The comparison includes every input from 5,653 review rows (5,624 distinct rule and input pairs). Cases already present are counted once. The checks cover synthetic examples and published aggregates. They do not establish the empirical claims. The translations have had no human review.
 
@@ -320,11 +330,21 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+<a id="ko-research-design"></a>
+
+### 선행연구와 아홉 언어 비교의 범위 · 2027-01-01
+
+연구자는 사회과학을 위해 개발된 언어와 도구를 먼저 조사하고, 같은 연구를 가능한 한 여러 언어로 구현해 wom의 설계에 반영하기로 했다. 이번 [157개 규칙](examples/nine-languages/README.ko.md#design)의 비교 결과는 이 연구에서 이미 쓰던 아홉 언어에 한정된다.
+
+연구 설계를 코드로 표현하는 [DeclareDesign](https://declaredesign.org/r/declaredesign/)의 방법론은 문헌으로 검토했다. R로도 규칙을 구현했지만 이때 DeclareDesign 패키지를 쓰지는 않았다. 사회 현상을 모의실험하는 데 쓰이는 [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747), [SDML](https://cfpm.org/sdml/)을 사용한 비교도 이번에는 하지 않았다. 따라서 이번 결과로 이 도구들이 어떤 규칙을 표현할 수 있는지 판단할 수 없다.
+
+연구자가 두 갈래의 관계와 검증에 드는 시간을 줄이려는 목적을 설명했다. Anthropic Claude Code `claude-fable-5-2`(`medium`, 연구자 제공 정보)가 이전 공개본을 읽고 설명이 빠진 곳을 지적했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 연구 기록과 사례를 대조하고 다섯 언어로 문안을 작성해 자체 점검했다. 이번 문안은 별도의 독립 검토나 원어민 감수를 받지 않았다.
+
 <a id="ko-nine-languages"></a>
 
 ### [아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md) · 2027-01-01
 
-연구자가 아홉 언어로 비교하고 재현할 때 드러난 오류를 고치도록 요청했다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 규칙과 별도 기준 계산을 구현하고 두 판을 자체 검사했다. OpenAI Codex `gpt-6.3-astra`(`ultra`)가 독립적으로 검토해 경로계수 계산의 정밀도 손실과 정확히 중간인 값의 반올림 오류를 찾았다. 두 오류는 2판에서 고쳤다. 같은 모델과 설정의 별도 Codex 세션이 24~26묶음의 자료 경로를 고치고 장소 분류의 출력 순서를 고정했으며 다섯 언어 안내를 작성하고 점검했다.
+연구자는 가능한 한 여러 언어로 구현하고 재현 과정에서 드러난 오류를 고치도록 요청했다. OpenAI Codex가 구현 의뢰서를 작성하면서 기존 비교에 쓰던 아홉 언어로 범위를 정했다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 규칙과 별도 기준 계산을 구현하고 두 판을 자체 검사했다. OpenAI Codex `gpt-6.3-astra`(`ultra`)가 독립적으로 검토해 경로계수 계산의 정밀도 손실과 정확히 중간인 값의 반올림 오류를 찾았다. 두 오류는 2판에서 고쳤다. 같은 모델과 설정의 별도 Codex 세션이 24~26묶음의 자료 경로를 고치고 장소 분류의 출력 순서를 고정했으며 다섯 언어 안내를 작성하고 점검했다.
 
 26묶음의 사례를 전부 재생성하고 아홉 언어 구현을 로컬에서 다시 실행했다. 검토 입력 5,653행의 규칙과 입력 조합 5,624개를 모두 포함하고 중복은 한 번만 셌다. 검사는 가상 사례와 공개 집계값을 다뤘다. 연구의 경험적 주장까지 검증하지 않았으며 번역은 사람의 감수를 거치지 않았다.
 
@@ -632,11 +652,21 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語
 
+<a id="ja-research-design"></a>
+
+### 先行研究と9言語の比較範囲 · 2027-01-01
+
+研究者は、社会科学のために開発された言語やツールをまず調べ、同じ研究をできるだけ多くの言語で実装し、wom の設計に生かす方針を立てた。[157の規則](examples/nine-languages/README.ja.md#design)の比較結果は、このプロジェクトですでに使っていた9言語に限られる。
+
+[DeclareDesign](https://declaredesign.org/r/declaredesign/) で研究計画をコードに記述する方法は文献で調べた。R で各規則を実装したが、このパッケージを使った実装は比較に含めていない。社会シミュレーションで使われる [MIMOSE](https://www.jasss.org/4/3/1.html)、[ML3](https://zenodo.org/records/5414747)、[SDML](https://cfpm.org/sdml/) でも照合していない。これらのツールでどの規則を表現できるかは、今回の比較からは判断できない。
+
+研究者は、二つの柱がどうつながるか、検証にかかる時間をなぜ短縮したいのかを説明した。Anthropic Claude Code `claude-fable-5-2`（`medium`、研究者の申告による）が以前の公開版で説明が足りない箇所を指摘した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が研究記録と事例を照合し、5言語の原稿を作成して自ら点検した。今回の原稿は独立した査読や母語話者による校閲を受けていない。
+
 <a id="ja-nine-languages"></a>
 
 ### [9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md) · 2027-01-01
 
-研究者の依頼で9言語の実装を比較し、再現時に判明した不具合を修正した。Anthropic Claude Code `claude-opus-5-6`（`high`）が規則と独立した基準計算を実装し、両版を自己検査した。OpenAI Codex `gpt-6.3-astra`（`ultra`）の独立検証で、パス係数の計算における精度低下と中間値の丸めの誤りが判明し、第2版で修正した。同じモデルと設定の別の Codex セッションが、24〜26組の参照先と場所の区分の出力順を修正し、5言語の案内を作成して点検した。
+研究者は、できるだけ多くの言語で実装し、再現時に判明した不具合を修正するよう求めた。今回の実装を依頼する際、OpenAI Codex が従来の比較で使っていた9言語を対象に選んだ。Anthropic Claude Code `claude-opus-5-6`（`high`）が規則と独立した基準計算を実装し、両版を自己検査した。OpenAI Codex `gpt-6.3-astra`（`ultra`）の独立検証で、パス係数の計算における精度低下と中間値の丸めの誤りが判明し、第2版で修正した。同じモデルと設定の別の Codex セッションが、24〜26組の参照先と場所の区分の出力順を修正し、5言語の案内を作成して点検した。
 
 全26組の事例を再生成し、9言語の実装をローカルで再実行した。検証用の5,653行に含まれる規則と入力の組み合わせ5,624通りをすべて含め、重複は一度だけ数えた。検査対象は架空の事例と公表済みの集計値である。研究の実証的な主張は検証しておらず、翻訳は人の校閲を受けていない。
 
@@ -944,11 +974,21 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+<a id="es-research-design"></a>
+
+### Antecedentes y alcance de la comparación de nueve lenguajes · 2027-01-01
+
+El investigador decidió estudiar primero los lenguajes y las herramientas que se desarrollaron para las ciencias sociales y reproducir cada estudio en tantos lenguajes como fuera posible para orientar el diseño de wom. La comparación de las [157 reglas](examples/nine-languages/README.es.md#design) abarcó nueve lenguajes que ya se usaban en el proyecto.
+
+Consultamos la bibliografía sobre el modo en que [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite expresar en código el diseño de una investigación. Implementamos las reglas en R, pero la comparación no incluyó una implementación con ese paquete. Tampoco probamos las reglas en [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) y [SDML](https://cfpm.org/sdml/), que se utilizan en simulación social. Los resultados no permiten determinar qué reglas se pueden expresar con esas herramientas.
+
+El investigador explicó cómo se relacionan las dos líneas de investigación y por qué se busca reducir el tiempo de verificación. Anthropic Claude Code `claude-fable-5-2` (`medium`, según el investigador) señaló lagunas en la versión pública anterior. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) contrastó los ejemplos con el registro de investigación y redactó y revisó las cinco versiones. El nuevo texto no ha pasado por una revisión independiente ni por una corrección de hablantes nativos.
+
 <a id="es-nine-languages"></a>
 
 ### [157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · 2027-01-01
 
-El investigador solicitó comparar nueve lenguajes y corregir los fallos detectados al reproducir los cálculos. Anthropic Claude Code `claude-opus-5-6` (`high`) implementó las reglas, escribió los cálculos de referencia y comprobó ambas ediciones. Una revisión independiente de OpenAI Codex `gpt-6.3-astra` (`ultra`) detectó una pérdida de precisión en los coeficientes de trayectoria y un error al redondear valores equidistantes. La segunda edición corrigió ambos problemas. Otra sesión de Codex con el mismo modelo y configuración corrigió las rutas de los lotes 24 a 26, fijó el orden de las categorías de lugar y redactó y comprobó las cinco guías.
+El investigador pidió implementar las reglas en tantos lenguajes como fuera posible y corregir los errores detectados al reproducir los cálculos. Al preparar el encargo, OpenAI Codex seleccionó los nueve lenguajes que ya se usaban en la comparación. Anthropic Claude Code `claude-opus-5-6` (`high`) implementó las reglas, escribió los cálculos de referencia y comprobó ambas ediciones. Una revisión independiente de OpenAI Codex `gpt-6.3-astra` (`ultra`) detectó una pérdida de precisión en los coeficientes de trayectoria y un error al redondear valores equidistantes. La segunda edición corrigió ambos problemas. Otra sesión de Codex con el mismo modelo y configuración corrigió las rutas de los lotes 24 a 26, fijó el orden de las categorías de lugar y redactó y comprobó las cinco guías.
 
 Se regeneraron los 26 lotes y se volvieron a ejecutar las nueve implementaciones en un equipo local. Se incluyeron las 5.624 combinaciones distintas de regla y entrada de las 5.653 filas de la revisión, sin contar dos veces los casos repetidos. Se comprobaron ejemplos ficticios y cifras agregadas publicadas. Los resultados no validan las afirmaciones empíricas de los estudios. Las traducciones no han pasado por una revisión humana.
 
@@ -1256,11 +1296,21 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 ## Português (Brasil)
 
+<a id="pt-br-research-design"></a>
+
+### Estudos anteriores e alcance da comparação entre nove linguagens · 2027-01-01
+
+O pesquisador decidiu primeiro investigar as linguagens e ferramentas desenvolvidas para as ciências sociais e reproduzir cada estudo no maior número possível de linguagens para orientar o projeto de wom. A comparação das [157 regras](examples/nine-languages/README.pt-BR.md#design) abrangeu nove linguagens já utilizadas no projeto.
+
+Consultamos a literatura sobre como o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite descrever o desenho de uma pesquisa em código. Implementamos as regras em R, mas a comparação não incluiu uma implementação com esse pacote. Também não testamos as regras em [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) e [SDML](https://cfpm.org/sdml/), usados em simulações sociais. Os resultados não permitem determinar quais regras essas ferramentas conseguem expressar.
+
+O pesquisador explicou como as duas linhas de pesquisa se relacionam e por que é importante reduzir o tempo de verificação. O Anthropic Claude Code `claude-fable-5-2` (`medium`, segundo o pesquisador) apontou lacunas na versão pública anterior. O OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) conferiu os exemplos e os registros da pesquisa, redigiu as cinco versões e fez a própria revisão. O novo texto ainda não passou por revisão independente nem por revisão de falantes nativos.
+
 <a id="pt-br-nine-languages"></a>
 
 ### [157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md) · 2027-01-01
 
-O pesquisador pediu a comparação de nove linguagens e a correção das falhas encontradas ao reproduzir os cálculos. O Anthropic Claude Code `claude-opus-5-6` (`high`) implementou as regras, escreveu os cálculos de referência e verificou as duas edições. Uma revisão independente do OpenAI Codex `gpt-6.3-astra` (`ultra`) encontrou perda de precisão nos coeficientes de caminho e um erro no arredondamento de valores equidistantes. A segunda edição corrigiu os dois problemas. Outra sessão do Codex com o mesmo modelo e configuração corrigiu os caminhos de acesso aos dados dos lotes 24 a 26, fixou a ordem das categorias de local e redigiu e verificou os cinco guias.
+O pesquisador pediu que as regras fossem implementadas no maior número possível de linguagens e que se corrigissem as falhas encontradas ao reproduzir os cálculos. Ao preparar a tarefa, o OpenAI Codex selecionou as nove linguagens já usadas na comparação. O Anthropic Claude Code `claude-opus-5-6` (`high`) implementou as regras, escreveu os cálculos de referência e verificou as duas edições. Uma revisão independente do OpenAI Codex `gpt-6.3-astra` (`ultra`) encontrou perda de precisão nos coeficientes de caminho e um erro no arredondamento de valores equidistantes. A segunda edição corrigiu os dois problemas. Outra sessão do Codex com o mesmo modelo e configuração corrigiu os caminhos de acesso aos dados dos lotes 24 a 26, fixou a ordem das categorias de local e redigiu e verificou os cinco guias.
 
 Os 26 lotes foram gerados novamente e as nove implementações foram executadas de novo em um computador local. Incluímos todas as 5.624 combinações distintas de regra e entrada das 5.653 linhas da revisão, sem contar os casos repetidos duas vezes. Verificamos exemplos fictícios e números agregados publicados. Os resultados não validam as afirmações empíricas dos estudos. As traduções não passaram por revisão humana.
 

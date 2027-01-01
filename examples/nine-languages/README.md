@@ -39,6 +39,14 @@ Each implementation receives the same raw JSON. The [runner](kit/harness.py) com
 
 All nine implementations met the criteria for **46,778 cases each**, including 25,468 expected rejections. We report 23 more cases separately (`look:`). Twenty probe numerical precision and three use U+0000 in a name, which R cannot store in a string. The examples use synthetic inputs or published numbers. Agreement covers these calculations and says nothing about whether the studies established a causal effect.
 
-The [boundary checks](regression/boundary.py) test whether the determinant in `1/C09.pathway` can equal −10⁻¹². It can. [R13.adjusted](batch22/cases.py) rounds a percentage to six decimal places, with exact ties going toward the greater value (−0.1953125 → −0.195312). For these two rules, decimal precision matters. SQLite may interpret long decimal literals differently. In R, SQL, Rust and Perl, percentages with a magnitude over nine billion use floating-point arithmetic.
+The [boundary checks](regression/boundary.py) verify that `1/C09.pathway` accepts an input when the determinant is exactly −10⁻¹². [R13.adjusted](batch22/cases.py) rounds a percentage to six decimal places, with exact ties going toward the greater value (−0.1953125 → −0.195312). For these two rules, decimal precision matters. SQLite may interpret long decimal literals differently. In R, SQL, Rust and Perl, percentages with a magnitude over nine billion use floating-point arithmetic.
 
 In a count field, `1.0` can represent one. Neither `true` nor `"1"` can. An undefined mean for an empty group is `null`. Some rules also impose implementation limits, including 1,000,000 people for `1/C09` and a list of 50 entries for `R30.losses`. The input contracts in each `cases.py` specify the remaining constraints.
+
+<a id="design"></a>
+
+## What the comparison tells us about designing wom
+
+In case 734, the point at which we rounded the numbers determined whether we could estimate the two coefficients separately. Another researcher could use the same equations and still fail to reproduce the calculation if the software rounded the correlation to 1 as it read the data.
+
+How should researchers record in [wom](https://github.com/Metasociology/wom/blob/main/README.md) the precision used to read the inputs and the step at which they rounded the values? If either changes, which estimates need another look? Questions like these shape the language as we work through more studies.

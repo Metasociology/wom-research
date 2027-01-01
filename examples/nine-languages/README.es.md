@@ -42,3 +42,11 @@ Las nueve implementaciones cumplieron los criterios en **46 778 casos cada una**
 Las [pruebas de frontera](regression/boundary.py) comprueban que `1/C09.pathway` acepta un determinante igual a −10⁻¹². [R13.adjusted](batch22/cases.py) redondea el porcentaje a seis decimales y en caso de empate elige el valor mayor (−0,1953125 → −0,195312). En ambas reglas importa la precisión decimal. SQLite puede leer de otra forma los decimales largos. R, SQL, Rust y Perl usan aritmética de coma flotante para porcentajes cuyo valor absoluto supera los nueve mil millones.
 
 Un recuento admite `1.0` y excluye `true` y `"1"`. Una media indefinida para un grupo vacío se representa con `null`. La implementación limita `1/C09` a un millón de personas y `R30.losses` a una lista de 50 elementos. Las reglas de entrada de cada `cases.py` detallan las demás condiciones.
+
+<a id="design"></a>
+
+## Qué aporta esta comparación al diseño de wom
+
+En el caso 734, la posibilidad de estimar los dos coeficientes por separado dependía del momento en que redondeábamos los valores. Aunque otra persona usara las mismas ecuaciones, no podría reproducir el cálculo si el programa redondeara la correlación a 1 al leer los datos.
+
+¿Cómo indicar en [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) con qué precisión se leyeron los datos y en qué paso se redondearon los valores? Si cambia una de esas decisiones, ¿qué estimaciones habrá que revisar? El lenguaje va tomando forma a medida que cada estudio plantea preguntas como estas.

@@ -14,11 +14,13 @@ We turn the measurement methods and reasoning in social science papers into code
 
 Writing out the steps in code can reveal assumptions a paper leaves unstated. In the second line of research, we use these cases to design wom, a language for recording assumptions alongside the conclusions that depend on them.
 
+Implementing the same study in several languages helps us distinguish choices the researcher made from the effects of language defaults. As we identify those differences, we decide which rules researchers should be able to specify in wom. Our [comparison across nine languages](examples/nine-languages/README.md#design) illustrates how this works.
+
 [Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md) · [The meaning of the name](references/wom-problem/README.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
-[Editorial and review record](RESEARCH.md#en-dec31-edit)
+[Editorial and review record](RESEARCH.md#en-research-design)
 
 <a id="research"></a>
 <a id="four-topics-in-wom-research"></a>

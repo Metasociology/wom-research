@@ -14,11 +14,13 @@
 
 추론을 코드로 옮기다 보면 논문에 쓰이지 않은 가정이 드러나기도 한다. 두 번째 갈래에서는 이런 사례를 바탕으로 가정과 그 가정에 기댄 결론을 함께 적을 언어 wom을 설계한다.
 
+같은 연구를 여러 언어로 구현해 보면 연구자가 정한 조건과 프로그램의 기본 설정을 구별할 수 있다. [아홉 언어로 비교한 사례](examples/nine-languages/README.ko.md#design)에서 보듯, 어떤 선택을 프로그램에 맡기느냐에 따라 결과가 달라지기도 한다. 이런 사례를 통해 연구자가 wom에서 직접 정할 수 있어야 하는 규칙을 찾아간다.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](references/wom-problem/README.ko.md) · [이름에 담긴 뜻](references/wom-problem/README.ko.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 
-[편집·검토 기록](RESEARCH.md#ko-dec31-edit)
+[편집·검토 기록](RESEARCH.md#ko-research-design)
 
 <a id="연구-자료"></a>
 <a id="wom-research의-네-꼭지"></a>

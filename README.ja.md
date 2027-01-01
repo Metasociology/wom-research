@@ -14,11 +14,13 @@
 
 推論をコードにすると、論文に明記されていない仮定が見えてくることがある。第二の柱では、こうした事例をもとに、仮定とそれに支えられた結論を一緒に記録するための言語 wom を設計している。
 
+同じ研究を複数の言語で実装すると、研究者が決めた条件と、言語の初期設定が結果に及ぼす影響とを区別しやすくなる。[9言語での比較](examples/nine-languages/README.ja.md#design)のように、一つずつ違いを確かめながら、どの規則を wom で明示できるようにするかを決めていく。
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md) · [名前の由来](references/wom-problem/README.ja.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
-[編集・検討の記録](RESEARCH.md#ja-dec31-edit)
+[編集・検討の記録](RESEARCH.md#ja-research-design)
 
 <a id="研究資料"></a>
 <a id="wom-researchの四つの研究テーマ"></a>

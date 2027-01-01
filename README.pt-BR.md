@@ -14,11 +14,13 @@ Traduzimos para código os métodos de mensuração e as etapas do raciocínio d
 
 Ao traduzir o raciocínio para código, podemos identificar premissas que o artigo deixa implícitas. Na segunda linha de pesquisa, esses casos nos ajudam a projetar a linguagem wom para registrar as premissas junto com as conclusões que dependem delas.
 
+Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as escolhas de quem pesquisa dos efeitos das configurações padrão de cada linguagem. Como mostra a [comparação entre nove linguagens](examples/nine-languages/README.pt-BR.md#design), essas diferenças nos ajudam a decidir quais regras o pesquisador deve poder explicitar em wom.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](references/wom-problem/README.pt-BR.md) · [O sentido do nome](references/wom-problem/README.pt-BR.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
-[Registro de edição e revisão](RESEARCH.md#pt-br-dec31-edit)
+[Registro de edição e revisão](RESEARCH.md#pt-br-research-design)
 
 <a id="estudos"></a>
 <a id="os-quatro-temas-de-wom-research"></a>

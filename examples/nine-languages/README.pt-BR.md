@@ -42,3 +42,11 @@ As nove implementações atenderam aos critérios em **46.778 casos cada uma**, 
 Os [testes de limite](regression/boundary.py) verificam se `1/C09.pathway` aceita um determinante igual a −10⁻¹². [R13.adjusted](batch22/cases.py) arredonda a porcentagem para seis casas decimais e, em caso de empate, escolhe o valor maior (−0,1953125 → −0,195312). Nas duas regras a precisão decimal é importante. O SQLite pode ler números com muitas casas decimais de outra forma. R, SQL, Rust e Perl usam aritmética de ponto flutuante para porcentagens cujo valor absoluto ultrapassa nove bilhões.
 
 Uma contagem aceita `1.0` e exclui `true` e `"1"`. Uma média indefinida para um grupo vazio é representada por `null`. A implementação limita `1/C09` a um milhão de pessoas e `R30.losses` a uma lista de 50 elementos. As regras de entrada de cada `cases.py` detalham as demais condições.
+
+<a id="design"></a>
+
+## O que a comparação traz para o projeto de wom
+
+No caso 734, a possibilidade de estimar os dois coeficientes separadamente dependia do momento em que arredondávamos os valores. Mesmo usando as mesmas equações, outro pesquisador não conseguiria reproduzir o cálculo se o programa arredondasse a correlação para 1 ao ler os dados.
+
+Como registrar em [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) a precisão usada na leitura dos dados e a etapa em que os valores foram arredondados? Se uma dessas escolhas mudar, quais estimativas teremos de rever? A linguagem vai tomando forma à medida que cada estudo levanta questões como essas.

@@ -14,11 +14,13 @@ Traducimos a código los métodos de medición y los pasos del razonamiento de a
 
 Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. En la segunda línea de investigación, estos casos nos sirven para diseñar wom, un lenguaje para anotar los supuestos junto con las conclusiones que dependen de ellos.
 
+Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/nine-languages/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas conviene poder especificar en wom.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md) · [El sentido del nombre](references/wom-problem/README.es.md#name-and-scope)
 
 **wom-research** · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
-[Registro de edición y revisión](RESEARCH.md#es-dec31-edit)
+[Registro de edición y revisión](RESEARCH.md#es-research-design)
 
 <a id="estudios"></a>
 <a id="los-cuatro-temas-de-wom-research"></a>
