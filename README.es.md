@@ -12,7 +12,7 @@ Traducimos a código los métodos de medición y los pasos del razonamiento de a
 
 ## Primera línea de investigación de Metasociology
 
-Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. En la segunda línea de investigación, estos casos nos sirven para diseñar wom, un lenguaje para anotar los supuestos junto con las conclusiones que dependen de ellos.
+Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. Si una IA añade uno de esos supuestos al reproducir un estudio, otros investigadores deben poder identificar dónde intervino su interpretación. Los casos que reunimos en la primera línea sirven de punto de partida para la segunda. Nos ayudan a decidir qué necesitan expresar tanto los investigadores como la IA en wom, el lenguaje que diseñamos para que ambos lo usen.
 
 Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/nine-languages/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas conviene poder especificar en wom.
 

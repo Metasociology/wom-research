@@ -14,6 +14,8 @@ The researcher chose to survey languages and tools developed for the social scie
 
 We studied the literature on how [DeclareDesign](https://declaredesign.org/r/declaredesign/) expresses research designs in code. Although we implemented the rules in R, the comparison did not include an implementation using that package. Nor did we test the rules in [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) and [SDML](https://cfpm.org/sdml/), all used in social simulation. The comparison leaves open which rules these tools can express.
 
+The researcher emphasized that wom is being designed for research with AI. The first line of research supplies examples of assumptions whose origin matters when AI reproduces a study.
+
 The researcher explained how the two lines of research fit together and why reducing the time needed for verification matters. Anthropic Claude Code `claude-fable-5-2` (`medium`, as reported by the researcher) identified gaps in the previous public text. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) checked the research record and examples, wrote the five editions and reviewed its own work. The new text has had no independent review or native-speaker editing.
 
 <a id="en-nine-languages"></a>
@@ -338,6 +340,8 @@ The researcher chose to retain the research archive and its history here, with l
 
 연구 설계를 코드로 표현하는 [DeclareDesign](https://declaredesign.org/r/declaredesign/)의 방법론은 문헌으로 검토했다. R로도 규칙을 구현했지만 이때 DeclareDesign 패키지를 쓰지는 않았다. 사회 현상을 모의실험하는 데 쓰이는 [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747), [SDML](https://cfpm.org/sdml/)을 사용한 비교도 이번에는 하지 않았다. 따라서 이번 결과로 이 도구들이 어떤 규칙을 표현할 수 있는지 판단할 수 없다.
 
+연구자는 처음부터 AI가 쓰기 쉽게 wom을 설계한다는 점을 강조했다. 첫 번째 갈래에서는 AI가 연구를 재현할 때 누가 가정을 보탰는지 확인해야 하는 사례를 모은다.
+
 연구자가 두 갈래의 관계와 검증에 드는 시간을 줄이려는 목적을 설명했다. Anthropic Claude Code `claude-fable-5-2`(`medium`, 연구자 제공 정보)가 이전 공개본을 읽고 설명이 빠진 곳을 지적했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 연구 기록과 사례를 대조하고 다섯 언어로 문안을 작성해 자체 점검했다. 이번 문안은 별도의 독립 검토나 원어민 감수를 받지 않았다.
 
 <a id="ko-nine-languages"></a>
@@ -659,6 +663,8 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 研究者は、社会科学のために開発された言語やツールをまず調べ、同じ研究をできるだけ多くの言語で実装し、wom の設計に生かす方針を立てた。[157の規則](examples/nine-languages/README.ja.md#design)の比較結果は、このプロジェクトですでに使っていた9言語に限られる。
 
 [DeclareDesign](https://declaredesign.org/r/declaredesign/) で研究計画をコードに記述する方法は文献で調べた。R で各規則を実装したが、このパッケージを使った実装は比較に含めていない。社会シミュレーションで使われる [MIMOSE](https://www.jasss.org/4/3/1.html)、[ML3](https://zenodo.org/records/5414747)、[SDML](https://cfpm.org/sdml/) でも照合していない。これらのツールでどの規則を表現できるかは、今回の比較からは判断できない。
+
+研究者は当初から AI による利用を想定していることを明記するよう求めた。第一の柱では、AI が研究を再現する際に、誰が仮定を加えたのかを確かめる必要がある事例を集める。
 
 研究者は、二つの柱がどうつながるか、検証にかかる時間をなぜ短縮したいのかを説明した。Anthropic Claude Code `claude-fable-5-2`（`medium`、研究者の申告による）が以前の公開版で説明が足りない箇所を指摘した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が研究記録と事例を照合し、5言語の原稿を作成して自ら点検した。今回の原稿は独立した査読や母語話者による校閲を受けていない。
 
@@ -982,6 +988,8 @@ El investigador decidió estudiar primero los lenguajes y las herramientas que s
 
 Consultamos la bibliografía sobre el modo en que [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite expresar en código el diseño de una investigación. Implementamos las reglas en R, pero la comparación no incluyó una implementación con ese paquete. Tampoco probamos las reglas en [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) y [SDML](https://cfpm.org/sdml/), que se utilizan en simulación social. Los resultados no permiten determinar qué reglas se pueden expresar con esas herramientas.
 
+El investigador pidió explicar que wom se diseña desde el principio para que lo use la IA. La primera línea aporta casos en los que importa saber quién introdujo un supuesto al reproducir un estudio con IA.
+
 El investigador explicó cómo se relacionan las dos líneas de investigación y por qué se busca reducir el tiempo de verificación. Anthropic Claude Code `claude-fable-5-2` (`medium`, según el investigador) señaló lagunas en la versión pública anterior. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) contrastó los ejemplos con el registro de investigación y redactó y revisó las cinco versiones. El nuevo texto no ha pasado por una revisión independiente ni por una corrección de hablantes nativos.
 
 <a id="es-nine-languages"></a>
@@ -1303,6 +1311,8 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 O pesquisador decidiu primeiro investigar as linguagens e ferramentas desenvolvidas para as ciências sociais e reproduzir cada estudo no maior número possível de linguagens para orientar o projeto de wom. A comparação das [157 regras](examples/nine-languages/README.pt-BR.md#design) abrangeu nove linguagens já utilizadas no projeto.
 
 Consultamos a literatura sobre como o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite descrever o desenho de uma pesquisa em código. Implementamos as regras em R, mas a comparação não incluiu uma implementação com esse pacote. Também não testamos as regras em [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) e [SDML](https://cfpm.org/sdml/), usados em simulações sociais. Os resultados não permitem determinar quais regras essas ferramentas conseguem expressar.
+
+O pesquisador pediu que se explicasse que wom é uma linguagem pensada desde o início para uso pela IA. A primeira linha reúne casos em que é importante saber quem introduziu uma premissa ao reproduzir um estudo com IA.
 
 O pesquisador explicou como as duas linhas de pesquisa se relacionam e por que é importante reduzir o tempo de verificação. O Anthropic Claude Code `claude-fable-5-2` (`medium`, segundo o pesquisador) apontou lacunas na versão pública anterior. O OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) conferiu os exemplos e os registros da pesquisa, redigiu as cinco versões e fez a própria revisão. O novo texto ainda não passou por revisão independente nem por revisão de falantes nativos.
 

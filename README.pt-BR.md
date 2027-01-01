@@ -12,7 +12,7 @@ Traduzimos para código os métodos de mensuração e as etapas do raciocínio d
 
 ## Primeira linha de pesquisa da Metasociology
 
-Ao traduzir o raciocínio para código, podemos identificar premissas que o artigo deixa implícitas. Na segunda linha de pesquisa, esses casos nos ajudam a projetar a linguagem wom para registrar as premissas junto com as conclusões que dependem delas.
+Ao traduzir o raciocínio para código, podemos identificar premissas que o artigo deixa implícitas. Se uma IA acrescenta uma dessas premissas ao reproduzir um estudo, outros pesquisadores precisam saber em que ponto a interpretação da IA entrou na análise. Os casos que reunimos na primeira linha orientam as escolhas da segunda. É com base neles que decidimos o que será preciso expressar em wom, uma linguagem de programação pensada desde o início para ser usada pela IA.
 
 Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as escolhas de quem pesquisa dos efeitos das configurações padrão de cada linguagem. Como mostra a [comparação entre nove linguagens](examples/nine-languages/README.pt-BR.md#design), essas diferenças nos ajudam a decidir quais regras o pesquisador deve poder explicitar em wom.
 
