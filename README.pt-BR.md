@@ -54,7 +54,7 @@ Imagine que, em uma rede como as da Parte I, as pessoas mudem a maneira de agir 
 
 ### Parte III · Atores e objetos
 
-Imagine que uma simulação da Parte II represente como um único agente o grupo que decide sobre a punição. Se várias pessoas, normas e registros influenciam a decisão, onde traçar os limites desse agente?
+Imagine que, em uma simulação da Parte II, um único agente decida sobre a punição. Se várias pessoas seguem normas para examinar os registros e tomar a decisão, onde traçar os limites desse agente?
 
 - **Tema 7** · [Teoria ator-rede](INDEX.pt-BR.md#topic-7)
 - **Tema 8** · [Ontologia orientada a objetos](INDEX.pt-BR.md#topic-8)

@@ -90,9 +90,9 @@ Se quem decide a punição pode escolher o que aceita como prova, também partic
 
 ### Tema 6 · Simulação social baseada em agentes
 
-Imagine um [modelo baseado em agentes](https://www.brookings.edu/books/growing-artificial-societies/) que especifique quem se relaciona com quem e como aquilo que cada pessoa observa influencia sua próxima decisão. Suponha que um só agente represente o grupo que decide se haverá punição. O [tema 9](#topic-9) retoma essa premissa.
+Imagine um [modelo baseado em agentes](https://www.brookings.edu/books/growing-artificial-societies/) que especifique quem se relaciona com quem e como aquilo que cada pessoa observa influencia sua próxima decisão. Suponha que um só agente represente as pessoas que decidem sobre a punição, os procedimentos que elas seguem e os registros que consultam. O [tema 9](#topic-9) retoma essa premissa.
 
-Nesse exemplo, os membros de uma comunidade veem que só quem admitiu a falta recebeu uma punição. Com o tempo, menos pessoas admitem suas faltas. Como distinguir o efeito das mudanças de comportamento de quem ficou do efeito da saída de quem falava abertamente?
+Suponha que os membros de uma comunidade vejam que só quem admitiu a falta recebeu uma punição. Se, com o tempo, menos pessoas admitirem suas faltas, como distinguir o efeito das mudanças de comportamento de quem ficou do efeito da saída de quem falava abertamente?
 
 <a id="theme-actors-objects"></a>
 
@@ -116,7 +116,7 @@ Um documento redigido apenas para registrar o que aconteceu pode, mais tarde, se
 
 ### Tema 9 · Teoria do agenciamento
 
-Se mudam as pessoas que decidem quem punir, a instituição continua sendo a mesma? Com base na teoria do agenciamento (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), perguntamos em que condições podemos tratar como um único ator vários elementos que atuam em conjunto. Voltamos ao modelo do [tema 6](#topic-6) para reexaminar se um só agente pode representar o grupo que decide sobre a punição.
+Se mudam as pessoas que decidem quem punir, a instituição continua sendo a mesma? Com base na teoria do agenciamento (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), perguntamos em que condições podemos tratar como um único ator vários elementos que atuam em conjunto. À luz dessas condições, voltemos ao modelo do [tema 6](#topic-6). Podemos tratar as pessoas, os procedimentos e os registros envolvidos na decisão como um só agente?
 
 <a id="respostas-a-questionários-e-mensuração"></a>
 

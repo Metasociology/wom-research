@@ -7,9 +7,11 @@
 
 [Primeira linha de pesquisa · wom-research](../../README.pt-BR.md#topics) › [Tema 4](../../INDEX.pt-BR.md#topic-4)
 
-No [problema wom](../wom-problem/README.pt-BR.md), duas pessoas cometem a mesma falta. Quem nega até o fim escapa da punição. Só quem admite o que fez e pede desculpas é punido. Pensemos agora na escolha de quem aplica a punição.
+No [problema wom](../wom-problem/README.pt-BR.md), duas pessoas cometem a mesma falta. Quem nega até o fim escapa da punição. Só quem admite prontamente o que fez e pede desculpas é punido. Pensemos agora na escolha de quem aplica a punição.
 
-A decisão de admitir uma falta pode depender de como se espera que a outra parte reaja. Se quem decide a punição pode escolher o que aceita como prova, também participa do jogo. Essa escolha pode influenciar o que a próxima pessoa vai dizer.
+Quem decide se vai punir alguém pode considerar suficiente que a pessoa tenha admitido o erro ou procurar outras provas. Se pode escolher em que basear a punição, também participa do jogo.
+
+Quando alguém admite o próprio erro e pede desculpas, como saber se de fato se arrependeu do que fez? Por outro lado, mesmo quem se arrepende pode esconder o que fez por medo de ser punido. Com o tempo, como essas escolhas se refletiriam nos registros de punições da comunidade?
 
 O dilema do prisioneiro oferece um modelo para comparação. Nesse jogo, o que cada pessoa ganha ou perde depende das escolhas das duas. No nosso exemplo, nem sequer sabemos o que aconteceria se ambas admitissem a falta ou se ambas a negassem.
 

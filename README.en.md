@@ -54,7 +54,7 @@ Suppose people in a network like those in Part I change how they act after seein
 
 ### Part III · Actors and objects
 
-Suppose a simulation in Part II represents those who decide on punishment as a single agent. If several people, rules and records shape the decision, where should we draw the boundary around that agent?
+Suppose a simulation in Part II uses a single agent to decide on punishment. If several people follow a set of rules to review the records and reach a decision, where should we draw the boundary around that agent?
 
 - **Topic 7** · [Actor-network theory](INDEX.md#topic-7)
 - **Topic 8** · [Object-oriented ontology](INDEX.md#topic-8)

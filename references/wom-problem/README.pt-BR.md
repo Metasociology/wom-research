@@ -36,11 +36,13 @@ As pessoas deixam registros da própria vida na fala e na escrita. Para interpre
 
 Quero ajudar as IAs que um dia estudarão o ser humano e a sociedade a fazer perguntas como essas e a verificar as respostas. Para isso, precisamos investigar desde já em que condições as pessoas falam e agem. Precisamos também descobrir o que, de tudo o que elas dizem e fazem, chega aos registros e por quais caminhos.
 
+Mas com que rapidez conseguimos verificar as respostas de uma IA? Mesmo uma resposta correta pode influenciar uma decisão que mude a vida de alguém antes que tenhamos examinado as evidências. Quero que nos preparemos desde já para verificar as conclusões da IA e decidir até onde ela pode agir com base nelas.
+
 Quero saber até que ponto é possível explicar o comportamento humano em termos deterministas. Até numa conversa breve entre duas pessoas, entram em jogo o estado físico de cada uma, suas disposições, o ambiente em que viveu e a relação que as duas construíram ao longo do tempo. As palavras de uma delas podem ser exatamente as mesmas, mas o que se diz em seguida muda conforme a outra as recebe.
 
 É por isso que quero estudar em conjunto a biologia, a geografia, a psicologia e a sociologia. Quero decompor os fatores que influenciam o que as pessoas dizem e fazem até chegar aos menores “elementos” possíveis. Quero entender, uma a uma, as relações entre eles e recompor o conjunto. Será que assim conseguiríamos explicar por que aquelas duas pessoas disseram uma à outra justamente aquilo, naquela situação?
 
-Se, depois de recompor o conjunto, ainda restar algo na conversa que não conseguimos explicar, vale a pena rever o que consideramos uma unidade. Essa questão percorre a [terceira parte de wom-research](../../INDEX.pt-BR.md#theme-actors-objects).
+Se, depois de recompor o conjunto, ainda restar algo na conversa que não conseguimos explicar, precisamos rever o que consideramos uma unidade. Essa questão percorre a [terceira parte de wom-research](../../INDEX.pt-BR.md#theme-actors-objects).
 
 Acredito que, quando essa tentativa começar a dar frutos, poderei refletir mais a fundo sobre o que constitui o valor intrínseco do ser humano.
 
@@ -61,6 +63,8 @@ Duas comunidades podem ter registros de punições idênticos mesmo que o númer
 Se ambas passarem no teste, uma coisa fica clara. Só com essas regras e esses registros, não há como determinar quantas faltas foram de fato cometidas.
 
 Novos dados talvez nos permitam descartar uma das duas situações. Ainda assim, haverá outras compatíveis com os mesmos dados? Se abandonarmos uma das premissas iniciais, quais conclusões teremos de reexaminar primeiro? Para saber até que ponto as regras usadas nesse cálculo refletem a realidade da comunidade, precisamos ir a campo.
+
+Mesmo que se confirme que houve menos faltas, ainda é preciso investigar se a queda se deveu às punições.
 
 ## Como o conhecimento que a sociedade produz sobre si mesma a transforma?
 
@@ -98,7 +102,7 @@ Como distinguir as perguntas que poderíamos ter antecipado acompanhando os rumo
 
 Vejo a sobrevivência humana e a das nossas comunidades como inseparáveis. Daí a importância de saber quais condutas a comunidade recompensa. Suponha que deixemos de prejudicar quem admite com franqueza as próprias faltas. Podemos ir além e dizer que a comunidade sempre se sustentará melhor se só ficarem nela as pessoas que cuidam umas das outras?
 
-As características e motivações de uma pessoa podem estar relacionadas. Cabe investigar, por exemplo, com que frequência uma forte inveja das conquistas alheias vem acompanhada de uma grande vontade de alcançar os próprios objetivos. Ainda que as duas sejam comuns na mesma pessoa, isso não significa que as instituições devam estimular ou inibir ambas ao mesmo tempo. Seria possível desestimular o hábito de menosprezar as conquistas alheias e incentivar cada um a buscar as suas?
+As características e motivações de uma pessoa podem estar relacionadas. Cabe investigar, por exemplo, com que frequência a mesma pessoa sente muita inveja das conquistas alheias e, ao mesmo tempo, uma forte motivação para alcançar os próprios objetivos. Ainda que as duas sejam comuns na mesma pessoa, isso não significa que as instituições devam estimular ou inibir ambas ao mesmo tempo. Seria possível desestimular o hábito de menosprezar as conquistas alheias e incentivar cada um a buscar as suas?
 
 Saber quais características se manifestam juntas em uma pessoa é uma questão. Saber a que comportamentos elas levam é outra. Para tratar das duas em conjunto, precisamos tanto da psicologia quanto da sociologia.
 

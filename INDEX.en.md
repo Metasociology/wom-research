@@ -90,9 +90,9 @@ If the person deciding on punishment can choose what counts as evidence, that pe
 
 ### Topic 6 · Agent-based social simulation
 
-Imagine an [agent-based model](https://www.brookings.edu/books/growing-artificial-societies/) that specifies who is connected to whom and how people respond to what they see. Suppose we start by representing everyone who decides on punishment as a single agent. [Topic 9](#topic-9) revisits that assumption.
+Imagine an [agent-based model](https://www.brookings.edu/books/growing-artificial-societies/) that specifies who is connected to whom and how people respond to what they see. Suppose we start by treating the people who decide on punishment, the procedures they follow and the records they consult as a single agent. [Topic 9](#topic-9) revisits that assumption.
 
-Suppose members of a community see that only the person who admitted fault was punished. Over time fewer people admit fault. How could we distinguish the effect of changes in the behavior of those who stayed from the effect of losing members who used to speak openly?
+Suppose members of a community see that only the person who admitted fault was punished. If fewer people admit fault over time, how could we distinguish the effect of changes in the behavior of those who stayed from the effect of losing members who used to speak openly?
 
 <a id="theme-actors-objects"></a>
 
@@ -116,7 +116,7 @@ A document written simply to record what happened may later serve as grounds for
 
 ### Topic 9 · Assemblage theory
 
-If the people who decide whom to punish change, is it still the same institution? [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) assemblage theory gives us a way to ask when several elements working together can be treated as a single actor. Returning to the model in [Topic 6](#topic-6), we can then reconsider whether one agent can represent everyone involved in deciding on punishment.
+If the people who decide whom to punish change, is it still the same institution? [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) assemblage theory gives us a way to ask when several elements working together can be treated as a single actor. Returning to the model in [Topic 6](#topic-6), we can then reconsider whether one agent can represent the people, procedures and records involved in deciding on punishment.
 
 <a id="survey-responses-and-measurement"></a>
 

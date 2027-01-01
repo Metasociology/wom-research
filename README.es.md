@@ -14,7 +14,7 @@ Traducimos a código los métodos de medición y los pasos del razonamiento de a
 
 Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. Si una IA añade uno de esos supuestos al reproducir un estudio, otros investigadores deben poder identificar dónde intervino su interpretación. Los casos que reunimos en la primera línea sirven de punto de partida para la segunda. Nos ayudan a decidir qué necesitan expresar tanto los investigadores como la IA en wom, el lenguaje que diseñamos para que ambos lo usen.
 
-Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/nine-languages/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas conviene poder especificar en wom.
+Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/nine-languages/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas deben poder definir los propios investigadores en wom.
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md) · [El sentido del nombre](references/wom-problem/README.es.md#name-and-scope)
 
@@ -54,7 +54,7 @@ Supongamos que, en una red como las de la Parte I, las personas cambian su forma
 
 ### Parte III · Actores y objetos
 
-Supongamos que en una simulación de la Parte II representamos a quienes deciden las sanciones como un solo agente. Si en la decisión intervienen varias personas, normas y registros, ¿dónde trazamos los límites de ese agente?
+Supongamos que en una simulación de la Parte II un solo agente decide las sanciones. Si varias personas siguen unas normas para examinar los registros y tomar la decisión, ¿dónde trazamos los límites de ese agente?
 
 - **Tema 7** · [Teoría del actor-red](INDEX.es.md#topic-7)
 - **Tema 8** · [Ontología orientada a objetos](INDEX.es.md#topic-8)

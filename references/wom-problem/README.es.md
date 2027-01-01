@@ -36,11 +36,13 @@ Las personas dejan constancia de su vida de palabra y por escrito. Para interpre
 
 Quiero ayudar a las futuras IA a plantearse estas preguntas y verificar las respuestas cuando estudien a los seres humanos y a la sociedad. Para ello tenemos que empezar a averiguar desde ahora en qué condiciones hablamos y actuamos, qué parte de lo que decimos y hacemos queda registrada y por qué vías.
 
+Pero ¿con qué rapidez podemos comprobar las respuestas de una IA? Incluso una respuesta correcta podría influir en una decisión que cambie la vida de alguien antes de que hayamos examinado las pruebas. Quiero que nos preparemos desde ahora para poder verificar las conclusiones de la IA y decidir hasta dónde puede actuar a partir de ellas.
+
 Quiero saber hasta dónde puede llegar una explicación determinista de la conducta humana. Hasta en una conversación breve entre dos personas influyen el estado físico y las disposiciones de cada una, el entorno en el que han vivido y la relación que han ido construyendo. Incluso ante las mismas palabras, lo que se diga después dependerá de cómo las interprete la otra persona.
 
 Por eso quiero estudiar conjuntamente la biología, la geografía, la psicología y la sociología. Me gustaría descomponer los factores que influyen en lo que decimos y hacemos hasta llegar a los «elementos» más pequeños posibles, esclarecer una a una las relaciones entre ellos y volver a ensamblarlos. ¿Podríamos explicar así por qué esas dos personas se dijeron precisamente eso en aquella situación?
 
-Si al reunir los elementos aún queda algo de esa conversación sin explicar, conviene revisar qué hemos considerado una unidad. Esta cuestión recorre la [tercera parte de wom-research](../../INDEX.es.md#theme-actors-objects).
+Si al reunir los elementos aún queda algo de esa conversación sin explicar, tenemos que revisar qué hemos considerado una unidad. Esta cuestión recorre la [tercera parte de wom-research](../../INDEX.es.md#theme-actors-objects).
 
 Creo que, cuando este intento empiece a dar frutos, podré dedicarme a reflexionar a fondo sobre qué constituye el valor intrínseco del ser humano.
 
@@ -61,6 +63,8 @@ Ni siquiera un registro completo de las sanciones recoge las faltas que nunca sa
 Si ambos pasan la prueba, una cosa queda clara. Las reglas y el registro por sí solos no permiten determinar cuántas faltas se cometieron en realidad.
 
 Con nuevos datos quizá podamos descartar uno de los dos casos. ¿Quedarán aun así otros casos compatibles con los mismos datos? Si retiramos uno de los supuestos iniciales, ¿qué conclusiones tendremos que revisar primero? Habrá que comprobar sobre el terreno en qué medida las reglas empleadas en este cálculo reflejan la realidad de la comunidad.
+
+Aunque comprobemos que se cometieron menos faltas, aún queda por averiguar si las sanciones causaron ese descenso.
 
 ## ¿Cómo cambia una sociedad a raíz del conocimiento que produce sobre sí misma?
 

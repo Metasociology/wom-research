@@ -7,9 +7,11 @@
 
 [Primera línea de investigación · wom-research](../../README.es.md#topics) › [Tema 4](../../INDEX.es.md#topic-4)
 
-En [el problema wom](../wom-problem/README.es.md), dos personas cometen la misma falta. Quien la niega hasta el final se libra de la sanción. Solo se sanciona a quien la reconoce y se disculpa. Pensemos ahora en la decisión de quien impone la sanción.
+En [el problema wom](../wom-problem/README.es.md), dos personas cometen la misma falta. Quien la niega hasta el final se libra de la sanción. Solo se sanciona a quien la reconoce sin reparos y se disculpa. Pensemos ahora en la decisión de quien impone la sanción.
 
-La decisión de reconocer una falta puede depender de cómo se espera que reaccione la otra parte. Si quien decide la sanción puede elegir qué acepta como prueba, también participa en el juego. Su elección puede influir en lo que diga la siguiente persona.
+Quien decide si sancionar a alguien puede considerar suficiente que esa persona haya reconocido su falta o buscar otras pruebas. Si puede elegir en qué basar la sanción, también participa en el juego.
+
+Si alguien reconoce su falta y pide disculpas, ¿cómo podemos saber si de verdad se arrepiente de lo que hizo? A su vez, alguien que sí se arrepiente podría ocultar lo ocurrido por miedo a la sanción. Con el tiempo, ¿cómo se reflejarían esas decisiones en el registro de sanciones de la comunidad?
 
 El dilema del prisionero nos ofrece un modelo de comparación. En ese juego, lo que gana o pierde cada persona depende de las decisiones de ambas. En nuestro ejemplo ni siquiera sabemos qué ocurriría si las dos reconocieran la falta o si ambas la negaran.
 

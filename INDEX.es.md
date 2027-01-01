@@ -90,9 +90,9 @@ Si quien decide la sanción puede elegir qué acepta como prueba, también parti
 
 ### Tema 6 · Simulación social basada en agentes
 
-Imaginemos un [modelo basado en agentes](https://www.brookings.edu/books/growing-artificial-societies/) en el que se especifica quién se relaciona con quién y cómo influye lo que cada persona observa en su próxima decisión. Supongamos que un único agente representa a quienes deciden si se impone una sanción. En el [tema 9](#topic-9) volveremos sobre este supuesto.
+Imaginemos un [modelo basado en agentes](https://www.brookings.edu/books/growing-artificial-societies/) en el que se especifica quién se relaciona con quién y cómo influye lo que cada persona observa en su próxima decisión. Supongamos que un único agente representa al conjunto formado por las personas que deciden las sanciones, los procedimientos que siguen y los registros que consultan. En el [tema 9](#topic-9) volveremos sobre este supuesto.
 
-En el ejemplo, los miembros de una comunidad ven que solo se sanciona a quien reconoce su falta. Con el tiempo, menos personas reconocen sus faltas. ¿Cómo distinguir el efecto de los cambios de conducta de quienes se quedaron del efecto de la salida de quienes hablaban con franqueza?
+Supongamos que los miembros de una comunidad ven que solo se sanciona a quien reconoce su falta. Si con el tiempo menos personas reconocieran sus faltas, ¿cómo distinguir el efecto de los cambios de conducta de quienes se quedaron del efecto de la salida de quienes hablaban con franqueza?
 
 <a id="theme-actors-objects"></a>
 
@@ -116,7 +116,7 @@ Un documento redactado para dejar constancia de lo ocurrido puede acabar sirvien
 
 ### Tema 9 · Teoría de los ensamblajes
 
-Si cambian las personas que deciden a quién sancionar, ¿sigue siendo la misma institución? A partir de la teoría de los ensamblajes (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor a varios elementos que actúan en conjunto. Volvemos al modelo del [tema 6](#topic-6) para reconsiderar si un único agente puede representar a quienes deciden las sanciones.
+Si cambian las personas que deciden a quién sancionar, ¿sigue siendo la misma institución? A partir de la teoría de los ensamblajes (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor a varios elementos que actúan en conjunto. Volvamos al modelo del [tema 6](#topic-6). ¿Se dan esas condiciones para tratar como un solo agente al conjunto de personas, procedimientos y registros que intervienen en la decisión?
 
 <a id="respuestas-a-encuestas-y-medición"></a>
 

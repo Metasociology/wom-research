@@ -6,6 +6,14 @@
 
 ## English
 
+<a id="en-meaning"></a>
+
+### [Who stays and whose actions enter the record](README.md) · 2027-01-01
+
+The organization profile and the wom problem distinguish a change in behavior from a change in who stays in a community. In the game theory example, the person deciding whether an admission warrants punishment is also a player. We ask what an apology tells us about remorse and what evidence would establish the cause of an observed change.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) edited and checked the five editions against the researcher’s comparisons. A separate reviewer using the same configuration checked the revised explanations and translations. The review covered the documentation only.
+
 <a id="en-research-design"></a>
 
 ### Prior work and the scope of the nine-language comparison · 2027-01-01
@@ -332,6 +340,14 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+<a id="ko-meaning"></a>
+
+### [누가 남고 어떤 행동이 기록되는가](README.ko.md) · 2027-01-01
+
+조직 소개와 wom 문제에서 한 사람이 행동을 바꾼 경우와 공동체에 남은 사람이 달라진 경우를 구분했다. 게임이론에서는 잘못을 인정한 사실을 처벌의 근거로 삼을지 결정하는 사람도 참여자로 본다. 사과만으로 반성 여부를 판단할 수 있는지, 관측한 변화의 원인을 무엇으로 확인할지도 묻는다.
+
+연구자가 정한 비교 조건과 다섯 언어의 뜻을 대조했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 문안을 편집하고 자체 점검했다. 같은 설정의 별도 검토자가 변경된 설명과 번역을 확인했다. 이번 검토는 문서에 한정했다.
+
 <a id="ko-research-design"></a>
 
 ### 선행연구와 아홉 언어 비교의 범위 · 2027-01-01
@@ -655,6 +671,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="ja"></a>
 
 ## 日本語
+
+<a id="ja-meaning"></a>
+
+### [誰が残り、誰の行動が記録されるのか](README.ja.md) · 2027-01-01
+
+組織紹介とwom問題では、同じ人の行動が変わる場合と、共同体に残る人の顔ぶれが変わる場合を区別した。ゲーム理論の例では、本人が過ちを認めたことを処罰の根拠とするかどうかを決める人も参加者とみなす。謝罪から反省の有無を判断できるのか、観測された変化の原因を何で確かめるのかも問う。
+
+研究者が指定した比較条件をもとに、OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文面を編集し、自己点検した。同じ設定の別の担当が、変更した説明と翻訳を確認した。今回の検討は文書に限った。
 
 <a id="ja-research-design"></a>
 
@@ -980,6 +1004,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+<a id="es-meaning"></a>
+
+### [Quién se queda y de quién quedan registradas las acciones](README.es.md) · 2027-01-01
+
+En la presentación de la organización y en el problema wom distinguimos los cambios de conducta de los cambios en la composición de la comunidad. En el ejemplo de teoría de juegos también participa quien decide si reconocer la falta justifica una sanción. Preguntamos qué revela una disculpa sobre el arrepentimiento y cómo averiguar qué causó el cambio observado.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editó y comprobó las cinco versiones a partir de las comparaciones que planteó el investigador. Una segunda instancia con la misma configuración revisó las explicaciones y las traducciones modificadas. La revisión se limitó a la documentación.
+
 <a id="es-research-design"></a>
 
 ### Antecedentes y alcance de la comparación de nueve lenguajes · 2027-01-01
@@ -1303,6 +1335,14 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+<a id="pt-br-meaning"></a>
+
+### [Quem fica e de quem são as ações registradas](README.pt-BR.md) · 2027-01-01
+
+Na apresentação da organização e no problema wom, distinguimos mudanças de comportamento de mudanças na composição da comunidade. No exemplo da teoria dos jogos, quem decide se a admissão da falta justifica uma punição também participa do jogo. Perguntamos o que um pedido de desculpas revela sobre o arrependimento e como identificar a causa da mudança observada.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editou e conferiu as cinco versões com base nas comparações propostas pelo pesquisador. Outra instância com a mesma configuração revisou as explicações e as traduções alteradas. A revisão se limitou à documentação.
 
 <a id="pt-br-research-design"></a>
 

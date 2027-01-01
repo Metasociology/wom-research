@@ -36,11 +36,13 @@ People leave accounts of their lives in speech and writing. To interpret those a
 
 I want to help future AI systems that study people and societies ask questions like these and test the answers. We need to start now by investigating the conditions under which people speak and act, what gets recorded, and how it enters the record.
 
+But how quickly can we check the answers AI gives us? Even a correct answer could shape a decision that changes someone’s life before we have examined the evidence. I want us to prepare now so that we can check an AI’s judgment and decide how far it may go in acting on it.
+
 I want to know how far a deterministic account of human behavior can take us. Even a brief exchange is shaped by how each person feels physically, their disposition, the environments they have lived in, and the history they share. The same opening words can lead to very different replies, which in turn shape what the first speaker says next.
 
 That is why I want to study biology and geography alongside psychology and sociology. I want to break down the influences on human speech and action into the smallest “elements” I can identify, work out how they relate to one another, and put them back together. Could we then explain why those two people exchanged those particular words on that occasion?
 
-If we put the elements back together and still cannot explain part of the exchange, we may need to reconsider what we counted as an element in the first place. That question runs through [Part III of wom-research](../../INDEX.md#theme-actors-objects).
+If we put the elements back together and still cannot explain part of the exchange, we need to reconsider what we counted as an element in the first place. That question runs through [Part III of wom-research](../../INDEX.md#theme-actors-objects).
 
 I think that once we have made some headway, we can begin to ask in earnest what the intrinsic worth of a human being is.
 
@@ -61,6 +63,8 @@ Could two communities have identical punishment records even though the number o
 If both cases pass the test, we have shown that the rules and records alone cannot tell us exactly how many offenses took place.
 
 New evidence might rule out one of the two cases. Could another case still fit all the evidence? If we withdraw one of our original assumptions, which conclusions should we reconsider first? How closely the rules used in the calculation match what happens in a real community is a question for field research.
+
+Even if we establish that people committed fewer offenses, we still have to find out whether punishment caused the decline.
 
 ## How does the knowledge a society produces about itself change that society?
 
@@ -96,7 +100,7 @@ Some questions might have been predictable given the direction research was taki
 
 I see human survival and the survival of our communities as inseparable. That makes it important to ask what conduct a community rewards. Suppose we stop penalizing people for admitting their mistakes. Can we go further and say that a community will always fare better if only people who take good care of one another stay?
 
-A person’s traits and motives may be related. How often, for instance, do people who feel strong envy at someone else’s success also have a strong drive to achieve something themselves? Even if the two often go together, it need not follow that institutions should reward or discourage both at once. Could we discourage people from belittling someone else’s achievements while encouraging them to pursue their own?
+A person’s traits and motives may be related. How often, for instance, do intense envy of others’ success and a strong drive to succeed go together in the same person? Even if they often do, it need not follow that institutions should reward or discourage both at once. Could we discourage people from belittling someone else’s achievements while encouraging them to pursue their own?
 
 Which traits tend to occur together in the same person? How do those traits translate into behavior? Studying both questions takes psychology and sociology.
 
