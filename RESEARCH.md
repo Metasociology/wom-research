@@ -12,7 +12,7 @@
 
 In Topic 14, *status attainment* includes the wider process of reaching a social position. A promotion is one example. See [Nan Lin’s review of social networks and status attainment](https://www.annualreviews.org/content/journals/10.1146/annurev.soc.25.1.467).
 
-The researcher framed the questions and chose the order of the two parts. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) compared the two outlines, drafted and translated the text, and checked the five editions and their links. Two other Codex reviewers using the same model and reasoning setting compared the drafts with the Korean text, one for Japanese and one for Spanish and Brazilian Portuguese. These were editorial checks. We consulted academic usage in each language without verifying a parallel set of published translations. No native-speaker review was conducted. The same Codex editor moved the discussion of the sequence to Part IV and checked the links in all five editions.
+The researcher framed the questions and chose the order of the two parts. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) compared the two outlines, drafted and translated the text, and checked the five editions and their links. Two other Codex reviewers using the same model and reasoning setting compared the drafts with the Korean text, one for Japanese and one for Spanish and Brazilian Portuguese. These were editorial checks. We consulted academic usage in each language without verifying a parallel set of published translations. No native-speaker review was conducted. The same Codex editor revised the introductions to all five parts in each language and checked the links. A second Codex editor with the same settings contributed to the Japanese draft.
 
 <a id="en-meaning"></a>
 
@@ -354,7 +354,7 @@ The researcher chose to retain the research archive and its history here, with l
 
 열네 번째 꼭지에서 ‘지위 획득’은 한 사람이 사회적 지위를 얻는 과정을 가리킨다. 승진은 그 과정을 설명하는 한 가지 예다. 이 용어가 쓰인 맥락은 [김두환의 교육사회학 논문 초록](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001162761)에서도 확인할 수 있다.
 
-연구자가 두 부의 문제를 제기하고 순서를 정했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 두 가지 구성을 비교해 제안하고 다섯 언어의 문안을 작성·번역한 뒤 링크와 함께 점검했다. 같은 모델과 추론 설정을 사용한 별도의 Codex 검토자 두 명이 각각 일본어 초안과 스페인어·브라질 포르투갈어 초안을 한국어와 대조했다. 검토 범위는 문서에 한정했다. 언어별 학술 용례는 확인했으며 같은 논문의 번역본 대조나 원어민 감수는 거치지 않았다. 같은 Codex 편집자가 두 부의 순서를 정한 이유를 제4부로 옮기고 다섯 언어의 링크를 확인했다.
+연구자가 두 부의 문제를 제기하고 순서를 정했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 두 가지 구성을 비교해 제안하고 다섯 언어의 문안을 작성·번역한 뒤 링크와 함께 점검했다. 같은 모델과 추론 설정을 사용한 별도의 Codex 검토자 두 명이 각각 일본어 초안과 스페인어·브라질 포르투갈어 초안을 한국어와 대조했다. 검토 범위는 문서에 한정했다. 언어별 학술 용례는 확인했으며 같은 논문의 번역본 대조나 원어민 감수는 거치지 않았다. 같은 Codex 편집자가 제1부의 출발점과 각 부를 잇는 설명을 다섯 언어로 다듬고 링크를 확인했다. 일본어 초안에는 같은 설정의 별도 Codex 편집자가 참여했다.
 
 <a id="ko-meaning"></a>
 
@@ -694,7 +694,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 研究テーマ14の「地位達成」は、ある人が社会的地位を得る過程を指す。昇進はその一例である。ネットワークとの関係でこの語を用いた例は、[関東社会学会第54回大会のテーマセッションの趣旨](https://www.kantohsociologicalsociety.jp/congress/54/points_theme-session.html)にも見られる。
 
-研究者が二つの部の問いを提起し、順序を決めた。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が二つの構成案を比較・提案し、5言語の文面を執筆・翻訳してリンクとともに点検した。別の二つのCodexセッションでも同じモデルと推論設定を用い、一方で日本語の草稿を、もう一方でスペイン語とブラジルポルトガル語の草稿を韓国語と照合した。点検の対象は文書に限った。各言語の学術的な用例は確認したが、同一論文の翻訳との照合や母語話者による校閲は行っていない。同じCodexの編集担当が、二つの部をこの順に置いた理由を第4部に移し、5言語のリンクを確認した。
+研究者が二つの部の問いを提起し、順序を決めた。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が二つの構成案を比較・提案し、5言語の文面を執筆・翻訳してリンクとともに点検した。別の二つのCodexセッションでも同じモデルと推論設定を用い、一方で日本語の草稿を、もう一方でスペイン語とブラジルポルトガル語の草稿を韓国語と照合した。点検の対象は文書に限った。各言語の学術的な用例は確認したが、同一論文の翻訳との照合や母語話者による校閲は行っていない。同じ編集担当のCodexが、第1部の出発点を示す文章と各部をつなぐ説明を5言語で推敲し、リンクを確認した。日本語の草稿には、同じ設定の別のCodexも参加した。
 
 <a id="ja-meaning"></a>
 
@@ -1034,7 +1034,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 En el tema 14, el *logro de estatus* se refiere al proceso por el que una persona alcanza una posición social. Un ascenso laboral es solo un ejemplo. Véase el apartado sobre [capital social, logro de estatus y acceso al empleo](https://memoria.fahce.unlp.edu.ar/trab_eventos/ev.11416/ev.11416.pdf) para un ejemplo de uso.
 
-La persona responsable de la investigación planteó las preguntas y eligió el orden de las dos partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propuso y comparó las dos opciones, redactó y tradujo los textos y comprobó las cinco versiones y sus enlaces. En dos sesiones adicionales de Codex se compararon los borradores con el texto coreano, con el mismo modelo y nivel de razonamiento. En una se revisó la versión japonesa y en la otra, las versiones en español y portugués de Brasil. La revisión se limitó a los documentos. Se consultaron usos académicos en cada idioma, sin cotejar traducciones de un mismo artículo ni recurrir a una revisión por hablantes nativos. El mismo editor de Codex trasladó la explicación del orden de las dos partes a la parte IV y revisó los enlaces en los cinco idiomas.
+La persona responsable de la investigación planteó las preguntas y eligió el orden de las dos partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propuso y comparó las dos opciones, redactó y tradujo los textos y comprobó las cinco versiones y sus enlaces. En dos sesiones adicionales de Codex se compararon los borradores con el texto coreano, con el mismo modelo y nivel de razonamiento. En una se revisó la versión japonesa y en la otra, las versiones en español y portugués de Brasil. La revisión se limitó a los documentos. Se consultaron usos académicos en cada idioma, sin cotejar traducciones de un mismo artículo ni recurrir a una revisión por hablantes nativos. El mismo editor de Codex revisó las introducciones de las cinco partes en cada idioma y comprobó los enlaces. Otro editor de Codex con la misma configuración colaboró en el borrador en japonés.
 
 <a id="es-meaning"></a>
 
@@ -1374,7 +1374,7 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 No tema 14, a *aquisição de status* é o processo pelo qual uma pessoa alcança uma posição social. Uma promoção no trabalho é um exemplo. O termo também aparece na seção “A Análise da Realização de Êxito” do artigo [O Brasil que sobe e desce](https://www.scielo.br/j/dados/a/GLK96ZNyDjPpxfNz35MmXZs/?lang=pt).
 
-A pessoa responsável pela pesquisa formulou as perguntas e escolheu a ordem das duas partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propôs e comparou as duas opções, redigiu e traduziu os textos e conferiu as cinco versões e seus links. Duas outras sessões do Codex, com o mesmo modelo e nível de raciocínio, compararam os rascunhos com o texto em coreano. Uma examinou a versão em japonês e a outra, as versões em espanhol e português do Brasil. A revisão se limitou aos documentos. Foram consultados usos acadêmicos em cada idioma, sem cotejo de traduções de um mesmo artigo nem revisão por falantes nativos. O mesmo editor do Codex transferiu para a parte IV a explicação sobre a ordem das duas partes e conferiu os links nos cinco idiomas.
+A pessoa responsável pela pesquisa formulou as perguntas e escolheu a ordem das duas partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propôs e comparou as duas opções, redigiu e traduziu os textos e conferiu as cinco versões e seus links. Duas outras sessões do Codex, com o mesmo modelo e nível de raciocínio, compararam os rascunhos com o texto em coreano. Uma examinou a versão em japonês e a outra, as versões em espanhol e português do Brasil. A revisão se limitou aos documentos. Foram consultados usos acadêmicos em cada idioma, sem cotejo de traduções de um mesmo artigo nem revisão por falantes nativos. O mesmo editor do Codex revisou as introduções das cinco partes nos cinco idiomas e conferiu os links. Outro editor do Codex com a mesma configuração colaborou na versão preliminar em japonês.
 
 <a id="pt-br-meaning"></a>
 

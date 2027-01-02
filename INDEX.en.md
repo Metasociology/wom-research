@@ -12,6 +12,10 @@ First line of research · [wom-research](README.md) · [documents.tsv](documents
 
 ## Part I · Connections
 
+The [wom problem](references/wom-problem/README.md) starts from the idea that what we learn about a society can change it. To trace how that knowledge travels and whom it reaches, we look at ties between people and citations between papers.
+
+If two people know each other, can we infer that one followed the other’s advice? If one paper cites another, does that mean its authors agree with the conclusions of the paper they cite?
+
 [157 rules in nine programming languages](examples/nine-languages/README.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
 
 <a id="network-theory-and-measurement"></a>
@@ -71,7 +75,7 @@ This topic checks what conclusions follow from the observations and assumptions 
 
 ## Part II · Simulation
 
-Part I uses records of who is connected to whom and code that checks the reasoning in published studies. Now consider what travels along those ties. Who can see the choices others make and the consequences? Parts II and III set out the research questions that grow out of this example and suggest readings for each.
+Take a network from [Part I](#theme-connections) and change only what people can observe. Some see a person admit wrongdoing and face punishment. Others also see a second person persistently deny the same wrongdoing and escape punishment. How might that difference shape what each observer does next? How might those choices change the community over time?
 
 <a id="game-theory-and-social-interaction"></a>
 <a id="topic-4"></a>
@@ -98,7 +102,7 @@ Suppose members of a community see that only the person who admitted fault was p
 
 ## Part III · Actors and objects
 
-First we trace how someone’s words become part of a record. Then we ask how much the record’s relationships with people can tell us about the record itself. Finally, we consider when people, rules and records can act together as a single actor.
+Suppose we represent everyone who decides on a punishment as a single agent in [the simulation in Part II](#topic-6). If one person records a statement and another applies the rules to what was written down, what do we miss by treating them as one?
 
 <a id="topic-7"></a>
 
@@ -122,32 +126,15 @@ If the people who decide whom to punish change, is it still the same institution
 
 ## Part IV · Entrepreneurship
 
+In [Part III](#theme-actors-objects) we asked when we can treat several people as a single actor. When we credit one person with an innovation that many helped bring about, we need to examine what possibilities each person saw and what each created.
+
 How do people who make the most of the opportunities their society offers differ from those who create opportunities that never existed there before?
-
-<details>
-<summary>How Parts IV and V fit together</summary>
-
-We conceived Parts IV and V together. If social position shapes whom people meet, and those encounters shape the opportunities open to them, how do people create new opportunities through those same relationships? We first considered devoting a single topic to entrepreneurship, between status attainment and the structure of rewards. We gave it a part of its own to explore how entrepreneurship develops, how it changes society, and whether we can recognize it in science and the arts as well as in business.
-
-1. [How are people connected?](#theme-connections)
-2. [What happens when people in a network interact?](#theme-simulation)
-3. [What counts as a single actor in those interactions?](#theme-actors-objects)
-4. [How do actors create possibilities that did not exist before?](#theme-entrepreneurship)
-5. [Who gets opportunities in a society, and who is rewarded for which actions?](#theme-opportunities-rewards)
-
-Starting with opportunities and rewards would make it easier to see whom each person could meet and what resources they could draw on at the outset. Without that information, we might attribute differences in outcomes entirely to personal qualities, even when people started from very different positions.
-
-We chose to put entrepreneurship first for two reasons. Part III asks when several people can act as one. That leads us to ask why we credit one person with an innovation that many helped bring about. We also want to avoid circular reasoning. If we define entrepreneurship by the traits successful people share and then attribute their success to entrepreneurship, we end up where we started. To test that explanation, we need to be able to recognize entrepreneurship before we know whether a venture succeeded.
-
-Part IV follows an initiative far enough to see what it made possible for others. Part V asks who gained access to those opportunities and who received the rewards. Even though we address these questions in that order, the first step in the study is to establish what opportunities and resources each person had at the outset.
-
-</details>
 
 <a id="topic-10"></a>
 
 ### Topic 10 · The nature and development of entrepreneurship
 
-When several people launch a project together, whom would we describe as entrepreneurial? [Part III](#theme-actors-objects) asks when a group can be treated as a single actor. One person sees a possibility, another develops the technology it calls for, and a third brings the team together. What qualities did each bring to the venture, and what did they learn by working together?
+When several people launch a project together, whom would we describe as entrepreneurial? One person sees a possibility, another develops the technology it calls for, and a third brings the team together. What qualities did each bring to the venture, and what did they learn by working together?
 
 We also ask how a willingness to take risks, achievement motivation, competitiveness and empathy combine in one person.
 
@@ -155,7 +142,9 @@ We also ask how a willingness to take risks, achievement motivation, competitive
 
 ### Topic 11 · Opportunity discovery, opportunity creation and innovation
 
-How can we tell whether someone spotted an opportunity that others had missed or created an opportunity through their own initiative? The question applies to scientific research and the arts as well as to starting a business. Could we recognize entrepreneurship before we knew whether the attempt would succeed?
+How can we tell whether someone spotted an opportunity that others had missed or created an opportunity through their own initiative? The question applies to scientific research and the arts as well as to starting a business.
+
+Defining entrepreneurship by the traits successful people share and then attributing their success to entrepreneurship would be circular. Could we recognize entrepreneurship before we knew whether the attempt would succeed?
 
 Do encounters with people unlike us help us discover opportunities, while ties to people like us help us act on them? Under what conditions might the reverse hold?
 
@@ -172,6 +161,8 @@ The first venture may have opened up possibilities for others that outlasted the
 <a id="theme-opportunities-rewards"></a>
 
 ## Part V · Opportunities and rewards
+
+In [the last example in Part IV](#topic-12), one person’s business failed and someone else built a fortune on that attempt. Who had the chance to build on it? Unless we know whom each person could meet and what resources they could draw on at the outset, we may attribute the difference in outcomes entirely to personal qualities.
 
 Which traits helped people succeed in a given society, and which did they acquire only after they succeeded? Which of these traits does the community have reason to encourage?
 

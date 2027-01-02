@@ -12,6 +12,10 @@ Primera línea de investigación · [wom-research](README.es.md) · [documents.t
 
 ## Parte I · Conexiones
 
+El [problema wom](references/wom-problem/README.es.md) parte de la idea de que lo que aprendemos sobre una sociedad puede transformarla. Para saber a quién llega ese conocimiento y por qué vías, estudiamos las relaciones entre personas y las citas entre artículos.
+
+Si dos personas se conocen, ¿podemos deducir que una siguió el consejo de la otra? Si un artículo cita a otro, ¿significa que sus autores están de acuerdo con las conclusiones del artículo citado?
+
 [157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
 
 <a id="teoría-y-medición-de-redes"></a>
@@ -71,7 +75,7 @@ En este tema comprobamos qué conclusiones se siguen de las observaciones y los 
 
 ## Parte II · Simulación
 
-En la Parte I leemos registros que muestran quién se relaciona con quién y usamos código para comprobar el razonamiento de los estudios publicados. Pensemos ahora en lo que se puede observar a través de esos vínculos. ¿Quién puede ver las decisiones de los demás y sus consecuencias? Las partes II y III presentan las preguntas que surgen de este ejemplo y las lecturas que ayudan a explorarlas.
+Tomemos una red de la [Parte I](#theme-connections) y cambiemos solo lo que las personas pueden observar. Algunas ven cómo alguien admite una falta y recibe una sanción. Otras ven además que una segunda persona, pese a haber cometido la misma falta, lo niega hasta el final y evita la sanción. ¿Cómo influye esa diferencia en la siguiente decisión de cada observador? ¿Cómo cambia la comunidad a medida que se acumulan esas decisiones?
 
 <a id="teoría-de-juegos-e-interacción-social"></a>
 <a id="topic-4"></a>
@@ -98,7 +102,7 @@ Supongamos que los miembros de una comunidad ven que solo se sanciona a quien re
 
 ## Parte III · Actores y objetos
 
-Primero seguimos el recorrido de las palabras de una persona hasta que quedan registradas. Luego preguntamos hasta qué punto las relaciones de ese registro con las personas explican qué es el registro en sí. Por último, examinamos cuándo varias personas, normas y registros pueden actuar como un solo actor.
+Supongamos que en [la simulación de la Parte II](#topic-6) representamos a quienes deciden las sanciones como un solo agente. Si una persona deja constancia escrita de una declaración y otra aplica las normas basándose en ese registro, ¿qué perdemos de vista al tratarlas como un solo agente?
 
 <a id="topic-7"></a>
 
@@ -122,32 +126,15 @@ Si cambian las personas que deciden a quién sancionar, ¿sigue siendo la misma 
 
 ## Parte IV · Emprendimiento
 
+En la [Parte III](#theme-actors-objects) nos preguntamos cuándo podemos considerar a varias personas como un solo actor. Cuando una innovación lleva el nombre de una sola persona y es fruto del trabajo de muchas, conviene examinar qué posibilidades vislumbró cada una y qué creó.
+
 ¿En qué se diferencian quienes saben aprovechar las oportunidades que les ofrece su sociedad de quienes crean oportunidades que antes no existían en ella?
-
-<details>
-<summary>Cómo se articulan las partes IV y V</summary>
-
-Las partes IV y V se concibieron juntas. Si la posición social condiciona a quién podemos conocer y esos encuentros influyen en las oportunidades a nuestro alcance, ¿cómo creamos nuevas oportunidades a través de esas mismas relaciones? En un principio consideramos dedicar al emprendimiento un tema entre el logro de estatus y la estructura de las recompensas. Decidimos dedicarle una parte entera para explorar cómo se forma el espíritu emprendedor, cómo transforma la sociedad y si también se manifiesta en la ciencia y las artes, más allá de la creación de empresas.
-
-1. [¿Cómo se relacionan las personas?](#theme-connections)
-2. [¿Qué consecuencias tienen las interacciones entre personas vinculadas entre sí?](#theme-simulation)
-3. [¿Qué podemos considerar un solo actor en esas interacciones?](#theme-actors-objects)
-4. [¿Cómo crean los actores posibilidades que antes no existían?](#theme-entrepreneurship)
-5. [¿A quién ofrece oportunidades la sociedad, a quién recompensa y por qué acciones?](#theme-opportunities-rewards)
-
-Empezar por las oportunidades y las recompensas permite apreciar con quién podía relacionarse cada persona y de qué recursos disponía desde el principio. Si desconocemos esas diferencias de partida, podemos caer en la tentación de atribuir la disparidad de resultados únicamente a las cualidades personales.
-
-Dos razones nos llevaron a comenzar por el emprendimiento. En la Parte III examinamos cuándo varias personas pueden actuar como una sola. Esto nos lleva a preguntar por qué atribuimos a una sola persona una innovación que muchas hicieron posible. También queremos evitar un razonamiento circular. Si definimos el espíritu emprendedor a partir de los rasgos comunes a quienes tuvieron éxito y luego explicamos ese éxito por su espíritu emprendedor, volvemos al punto de partida. Para poner a prueba esa explicación necesitamos reconocer el espíritu emprendedor antes de conocer el resultado de la iniciativa.
-
-Por eso, en la Parte IV seguimos la trayectoria de una iniciativa hasta ver qué hizo posible para otras personas. En la Parte V examinamos quién tuvo acceso a esas oportunidades y quién recibió las recompensas. Aunque leamos las dos partes en este orden, la investigación comienza por averiguar con qué oportunidades y recursos contaba cada persona antes de que empezara el proyecto.
-
-</details>
 
 <a id="topic-10"></a>
 
 ### Tema 10 · Naturaleza y formación del espíritu emprendedor
 
-Cuando varias personas ponen en marcha una iniciativa, ¿a quién atribuimos el espíritu emprendedor? En la [Parte III](#theme-actors-objects) nos preguntamos en qué condiciones podemos considerar a varias personas como un solo actor. Imaginemos que una vislumbra una posibilidad, otra desarrolla la tecnología necesaria y una tercera reúne al equipo. ¿Qué cualidades tenía cada una al principio y qué aprendió al trabajar con las demás?
+Cuando varias personas ponen en marcha una iniciativa, ¿a quién atribuimos el espíritu emprendedor? Imaginemos que una vislumbra una posibilidad, otra desarrolla la tecnología necesaria y una tercera reúne al equipo. ¿Qué cualidades tenía cada una al principio y qué aprendió al trabajar con las demás?
 
 También nos interesa cómo se combinan en una persona la disposición a asumir riesgos, la motivación de logro, la competitividad y la empatía.
 
@@ -155,7 +142,9 @@ También nos interesa cómo se combinan en una persona la disposición a asumir 
 
 ### Tema 11 · Innovación, descubrimiento y creación de oportunidades
 
-¿Cómo distinguir una oportunidad que siempre estuvo ahí y pasó inadvertida de otra que solo llegó a existir gracias a la iniciativa de alguien? La pregunta se plantea tanto en la investigación científica y en las artes como en la creación de empresas. ¿Podríamos reconocer el espíritu emprendedor antes de saber si el intento tuvo éxito?
+¿Cómo distinguir una oportunidad que siempre estuvo ahí y pasó inadvertida de otra que solo llegó a existir gracias a la iniciativa de alguien? La pregunta se plantea tanto en la investigación científica y en las artes como en la creación de empresas.
+
+Si definimos el espíritu emprendedor a partir de los rasgos comunes a quienes tuvieron éxito y luego explicamos ese éxito por su espíritu emprendedor, caemos en un razonamiento circular. ¿Podríamos reconocer el espíritu emprendedor antes de saber si el intento tuvo éxito?
 
 ¿Nos ayuda el trato con personas distintas de nosotros a descubrir oportunidades y el trato con personas afines a aprovecharlas? ¿En qué condiciones podría ocurrir lo contrario?
 
@@ -172,6 +161,8 @@ Las posibilidades que una empresa abre a otras personas pueden perdurar tras su 
 <a id="theme-opportunities-rewards"></a>
 
 ## Parte V · Oportunidades y recompensas
+
+En [el último ejemplo de la Parte IV](#topic-12), una persona hizo fortuna a partir del negocio fallido de otra. ¿Quién tuvo la oportunidad de retomar aquella iniciativa? Si ignoramos con quién podía relacionarse cada una y de qué recursos disponía al principio, corremos el riesgo de atribuir la diferencia de resultados únicamente a sus cualidades personales.
 
 Entre los rasgos de las personas que tienen éxito en una sociedad, ¿cuáles contribuyeron a su éxito y cuáles adquirieron después? ¿Cuáles de esos rasgos tiene motivos la comunidad para fomentar?
 

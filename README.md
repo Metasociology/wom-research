@@ -28,13 +28,13 @@ Implementing the same study in several languages helps us distinguish choices th
 
 ## Research topics
 
-Part I includes examples you can run and code for checking the reasoning in published studies. Parts II and III introduce research questions and readings that help us explore them.
+Part I includes examples you can run and code for checking the reasoning in published studies. Parts II through V introduce the research questions for each topic. Parts II and III also include suggested readings.
 
 <a id="connections"></a>
 
 ### Part I · Connections
 
-Social ties link people. Citations link papers. What can we learn by mapping these connections?
+To explain how a study influenced people’s behavior, we first need to know whom its findings reached and how. Social ties link people. Citations link papers. What can we learn by mapping these connections?
 
 - **Topic 1** · [Measurement and inference in social networks](references/social-capital/README.md)
 - **Topic 2** · [Social relationships and health](references/health-networks/README.md)
@@ -62,7 +62,7 @@ Suppose a simulation in Part II uses a single agent to decide on punishment. If 
 
 ### Part IV · Entrepreneurship
 
-When we credit a single entrepreneur with an innovation, how much did that person achieve on their own?
+Part III asks when we can treat several people as a single actor. Suppose one person saw a possibility and another found a way to make it a reality. When we credit a single entrepreneur with an innovation, how much did that person achieve on their own?
 
 - **Topic 10** · [The nature and development of entrepreneurship](INDEX.md#topic-10)
 - **Topic 11** · [Opportunity discovery, opportunity creation and innovation](INDEX.md#topic-11)
@@ -70,7 +70,7 @@ When we credit a single entrepreneur with an innovation, how much did that perso
 
 ### Part V · Opportunities and rewards
 
-Does the person who creates an opportunity also reap the greatest reward from it?
+As [the example in Part IV](INDEX.md#topic-12) suggests, one person’s failure can open up an opportunity for someone else. Does the person who creates an opportunity also reap the greatest reward from it?
 
 - **Topic 13** · [Social position and the formation of ties](INDEX.md#topic-13)
 - **Topic 14** · [Social networks and status attainment](INDEX.md#topic-14)

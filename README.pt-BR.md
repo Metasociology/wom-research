@@ -28,13 +28,13 @@ Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as es
 
 ## Temas de pesquisa
 
-A Parte I inclui exemplos que você pode executar e código para verificar o raciocínio dos estudos publicados. As partes II e III apresentam perguntas de pesquisa e leituras que ajudam a explorá-las.
+A Parte I inclui exemplos que você pode executar e código para verificar o raciocínio dos estudos publicados. As partes II a V apresentam as perguntas de cada tema. As partes II e III também trazem sugestões de leitura.
 
 <a id="conexões"></a>
 
 ### Parte I · Conexões
 
-Podemos representar em rede tanto as relações entre as pessoas quanto as citações que ligam um artigo a outro. O que essas redes nos permitem entender?
+Para explicar como os resultados de uma pesquisa influenciaram o comportamento das pessoas, precisamos saber primeiro a quem chegaram e por quais caminhos. Podemos representar em rede tanto as relações entre as pessoas quanto as citações que ligam um artigo a outro. O que essas redes nos permitem entender?
 
 - **Tema 1** · [Mensuração e inferência em redes sociais](references/social-capital/README.pt-BR.md)
 - **Tema 2** · [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
@@ -62,7 +62,7 @@ Imagine que, em uma simulação da Parte II, um único agente decida sobre a pun
 
 ### Parte IV · Empreendedorismo
 
-Quando atribuímos uma inovação a um único empreendedor, até que ponto o mérito é dele?
+Na Parte III, perguntamos em que condições podemos tratar várias pessoas como um único ator. Imagine que uma pessoa tenha percebido uma possibilidade e outra tenha encontrado uma forma de concretizá-la. Quando atribuímos uma inovação a um único empreendedor, até que ponto o mérito é dele?
 
 - **Tema 10** · [A natureza e a formação do espírito empreendedor](INDEX.pt-BR.md#topic-10)
 - **Tema 11** · [Inovação, descoberta e criação de oportunidades](INDEX.pt-BR.md#topic-11)
@@ -70,7 +70,7 @@ Quando atribuímos uma inovação a um único empreendedor, até que ponto o mé
 
 ### Parte V · Oportunidades e recompensas
 
-Quem cria uma oportunidade é também quem recebe a maior recompensa por ela?
+Como sugere [o exemplo da Parte IV](INDEX.pt-BR.md#topic-12), o fracasso de uma pessoa pode abrir uma oportunidade para outra. Quem cria uma oportunidade é também quem recebe a maior recompensa por ela?
 
 - **Tema 13** · [Posição social e formação de laços](INDEX.pt-BR.md#topic-13)
 - **Tema 14** · [Redes sociais e aquisição de status](INDEX.pt-BR.md#topic-14)
