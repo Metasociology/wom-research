@@ -47,9 +47,9 @@ def look(b):
     return {k: [p for p in places(t) if p not in seen[k]] for k, t in table.items() if hasattr(t, "ok")}, unknown
 
 if __name__ == "__main__":
-    for name in sys.argv[1:] or [f"batch{i:02d}" for i in range(1, 27)]:
-        try: gaps, unknown = look(WORK / name)
-        except Exception as e: print(name, "!!", type(e).__name__, e); continue
+    from registry import PLANS
+    for name in sys.argv[1:] or PLANS:
+        gaps, unknown = look(WORK / name)
         for k, g in gaps.items():
             if g: print(name, k, "; ".join(".".join(map(str, p)) + " " + w for p, w in g))
         print(name, len(gaps), "contracts,", sum(map(bool, gaps.values())), "with gaps", dict(unknown) or "")

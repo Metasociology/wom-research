@@ -16,7 +16,7 @@
 
 二人が知り合いだからといって、一方がもう一方の助言に従ったと言えるだろうか。ある論文が別の論文を引用したというだけで、引用した側がその論文の結論に同意したと言えるだろうか。
 
-[9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+[9つのプログラミング言語で比べる157の規則](examples/cross-language/README.ja.md) · [index.tsv](examples/cross-language/index.tsv) · [check.py](examples/cross-language/check.py) · [実行と検証の範囲](examples/cross-language/README.ja.md#replay) · [旧アドレス](examples/nine-languages/README.ja.md)
 
 <a id="ネットワークの理論と測定"></a>
 <a id="topic-1"></a>

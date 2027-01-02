@@ -1,0 +1,250 @@
+{
+  "batch01": {
+    "python": [
+      "Outside the example's domain",
+      "Outside the model domain",
+      "outside the case domain"
+    ],
+    "javascript": [
+      "Outside the example's domain",
+      "Outside the model domain",
+      "outside the case domain"
+    ]
+  },
+  "batch02": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch03": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch04": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch05": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch06": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch07": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch08": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch09": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch10": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch11": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch12": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch13": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch14": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch15": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch16": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch17": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch18": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch19": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch20": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch21": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch22": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch23": {
+    "python": [
+      "Outside the model domain"
+    ],
+    "javascript": [
+      "Outside the model domain"
+    ]
+  },
+  "batch24": {
+    "python": [
+      "Not a set of printed tables",
+      "Not a table of this kind",
+      "argument count",
+      "companion",
+      "dimensions",
+      "empty or overlong ranking",
+      "empty sample",
+      "expected array",
+      "expected boolean or missing",
+      "impossible survey flow",
+      "invalid",
+      "invalid code or quantity",
+      "invalid counts or codes",
+      "invalid length",
+      "invalid panel row",
+      "invalid response length",
+      "invalid wave",
+      "missing or duplicate respondent",
+      "operation",
+      "repeated response",
+      "response contradicts printed skip instruction",
+      "ticks",
+      "unknown specification"
+    ],
+    "javascript": [
+      "Not a set of printed tables",
+      "Not a table of this kind",
+      "companion",
+      "dimensions",
+      "invalid",
+      "invalid input",
+      "request",
+      "ticks",
+      "H20 fixed-point overflow"
+    ]
+  },
+  "batch25": {
+    "python": [
+      "argument count",
+      "invalid",
+      "operation"
+    ],
+    "javascript": [
+      "invalid",
+      "request"
+    ]
+  },
+  "batch26": {
+    "python": [
+      "argument count",
+      "invalid",
+      "operation"
+    ],
+    "javascript": [
+      "invalid",
+      "request"
+    ]
+  }
+}

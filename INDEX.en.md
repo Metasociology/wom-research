@@ -16,7 +16,7 @@ The [wom problem](references/wom-problem/README.md) starts from the idea that wh
 
 If two people know each other, can we infer that one followed the other’s advice? If one paper cites another, does that mean its authors agree with the conclusions of the paper they cite?
 
-[157 rules in nine programming languages](examples/nine-languages/README.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+[157 rules in nine programming languages](examples/cross-language/README.md) · [index.tsv](examples/cross-language/index.tsv) · [check.py](examples/cross-language/check.py) · [Execution and coverage](examples/cross-language/README.md#replay) · [Earlier address](examples/nine-languages/README.md)
 
 <a id="network-theory-and-measurement"></a>
 <a id="topic-1"></a>

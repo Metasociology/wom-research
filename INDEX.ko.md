@@ -16,7 +16,7 @@
 
 두 사람이 서로 안다는 사실만으로 한 사람이 다른 사람의 조언을 따랐다고 볼 수 있을까? 한 논문이 다른 논문을 인용했다면 그 결론에도 동의한 것일까?
 
-[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/cross-language/README.ko.md) · [index.tsv](examples/cross-language/index.tsv) · [check.py](examples/cross-language/check.py) · [실행과 검증 범위](examples/cross-language/README.ko.md#replay) · [이전 주소](examples/nine-languages/README.ko.md)
 
 <a id="연결망-이론과-측정"></a>
 <a id="topic-1"></a>

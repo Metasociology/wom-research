@@ -1,4 +1,4 @@
-"""usage: python -I -B -X utf8 regression/boundary.py   (from examples/nine-languages/)
+"""usage: python -I -B -X utf8 regression/boundary.py   (from examples/cross-language/)
 
 The first edition did not notice when the edge -1e-12 of 1/C09.pathway moved from "at least" to "more than" in Java and JavaScript.
 The same change is made here in a temporary copy of this edition, one language at a time, and the frozen cases judge it."""

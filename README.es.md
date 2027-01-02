@@ -14,7 +14,7 @@ Traducimos a código los métodos de medición y los pasos del razonamiento de a
 
 Al pasar del razonamiento al código pueden salir a la luz supuestos que el artículo deja implícitos. Si una IA añade uno de esos supuestos al reproducir un estudio, otros investigadores deben poder identificar dónde intervino su interpretación. Los casos que reunimos en la primera línea sirven de punto de partida para la segunda. Nos ayudan a decidir qué necesitan expresar tanto los investigadores como la IA en wom, el lenguaje que diseñamos para que ambos lo usen.
 
-Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/nine-languages/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas deben poder definir los propios investigadores en wom.
+Al reproducir un mismo estudio en varios lenguajes, podemos distinguir las decisiones de quien investiga de los efectos de la configuración predeterminada de cada lenguaje. Como muestra la [comparación de nueve lenguajes](examples/cross-language/README.es.md#design), esas diferencias nos ayudan a decidir qué reglas deben poder definir los propios investigadores en wom.
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](references/wom-problem/README.es.md) · [El sentido del nombre](references/wom-problem/README.es.md#name-and-scope)
 
@@ -40,7 +40,7 @@ Para explicar cómo influyeron los resultados de un estudio en la conducta de la
 - **Tema 2** · [Relaciones sociales y salud](references/health-networks/README.es.md)
 - **Tema 3** · [Citas y evaluación de la investigación](INDEX.es.md#topic-3)
 
-[157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md)
+[157 reglas en nueve lenguajes de programación](examples/cross-language/README.es.md) · [Ejecución y alcance de las verificaciones](examples/cross-language/README.es.md#replay)
 
 <a id="simulación"></a>
 

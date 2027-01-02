@@ -13,7 +13,9 @@ answers = []
 def test(name, args, answer):
     try:
         got = dict(classify=classify, compare=compare)[name](*args)
-    except ValueError:
+    except ValueError as exc:
+        if type(exc) is not ValueError or str(exc) not in ('ticks','dimensions','companion'):
+            raise
         got = 'invalid'
     assert answer == got, (args, got, answer)
     cases.append([name, args])
@@ -44,7 +46,10 @@ js = """
 import * as rules from './rules.mjs';
 import {readFileSync} from 'node:fs';
 console.log(JSON.stringify(JSON.parse(readFileSync(0,'utf8')).map(([fn,args]) => {
-  try { return rules[fn](...args); } catch (e) { return 'invalid'; }
+  try { return rules[fn](...args); } catch (e) {
+    if (e.constructor === Error && ['ticks','dimensions','companion'].includes(e.message)) return 'invalid';
+    throw e;
+  }
 })));
 """
 run = subprocess.run(['node','--input-type=module','-e',js],input=json.dumps(cases),

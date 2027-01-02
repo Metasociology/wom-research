@@ -51,8 +51,8 @@ jobs:
       - name: Check five-language navigation, local links and claim schemas
         run: python3.12 -B ci/check.py documents
 
-      - name: Reproduce public examples and cross-language comparisons
-        run: python3.12 -B ci/check.py examples
+      - name: Reproduce indexed study checks and public examples
+        run: python3.12 -B ci/check.py studies
 
       - name: Run Lean proofs, generated propositions and rejection cases
         shell: bash
@@ -67,6 +67,106 @@ jobs:
           python3.12 -B references/health-networks/proofs/check.py --lean "$lean"
 
       - name: Confirm the checkout is unchanged
+        run: |
+          git diff --exit-code HEAD
+          test -z "$(git ls-files --others --exclude-standard)"
+
+  comparison:
+    if: github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUTF8: "1"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "1"
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_ANALYTICS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Locate the image's Python 3.12
+        shell: pwsh
+        run: |
+          $python = Get-Command python3.12 -ErrorAction SilentlyContinue
+          if ($python) {
+            $exe = $python.Source
+          } else {
+            $arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString().ToLowerInvariant()
+            $target = if ($IsWindows) { 'python.exe' } else { 'bin/python3' }
+            $match = Get-ChildItem -Path "$env:RUNNER_TOOL_CACHE/Python/3.12.*/$arch/$target" -File |
+              Sort-Object FullName -Descending | Select-Object -First 1
+            if (!$match) { throw 'Python 3.12 required' }
+            $exe = $match.FullName
+          }
+          & $exe -c "import sys; assert sys.version_info[:2] == (3, 12)"
+          if ($LASTEXITCODE) { throw 'Unexpected Python version' }
+          "REPLAY_PYTHON=$exe" >> $env:GITHUB_ENV
+
+      - name: Prepare base R when absent on Ubuntu
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          if ! command -v Rscript; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends r-base-core
+          fi
+
+      - name: Prepare R and Julia when absent on macOS
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          if ! command -v Rscript; then
+            if [[ ! -x /Library/Frameworks/R.framework/Resources/bin/Rscript ]]; then
+              brew install --cask r-app
+            fi
+            test -x /Library/Frameworks/R.framework/Resources/bin/Rscript
+            echo "/Library/Frameworks/R.framework/Resources/bin" >> "$GITHUB_PATH"
+          fi
+          case "$(uname -m)" in
+            arm64)
+              archive=aarch64/1.13/julia-1.13.6-macaarch64.tar.gz
+              checksum=558aedc261c9311fd79bea23794e0874c0c79a95b776207d1b0ef3ffc287d0f8
+              ;;
+            x86_64)
+              archive=x64/1.13/julia-1.13.6-mac64.tar.gz
+              checksum=6c096cfadfe33687c7b5ebaf805b98d4f42c6facacbea12da179dcd0f17f7314
+              ;;
+            *) exit 1 ;;
+          esac
+          # Julia's macOS tarball contains an application bundle. Discover its CLI
+          # in the verified archive instead of depending on a particular app name.
+          if ! command -v julia; then
+            file="$RUNNER_TEMP/julia.tar.gz"
+            julia_root="$RUNNER_TEMP/replay-julia"
+            curl --fail --show-error --silent --location --max-time 240 \
+              "https://julialang-s3.julialang.org/bin/mac/$archive" -o "$file"
+            echo "$checksum  $file" | shasum -a 256 -c -
+            mkdir "$julia_root"
+            tar -tzf "$file" | grep -E '(^|/)bin/julia$' > "$RUNNER_TEMP/julia-cli.txt"
+            test "$(wc -l < "$RUNNER_TEMP/julia-cli.txt")" -eq 1
+            tar -xzf "$file" -C "$julia_root"
+            exe="$julia_root/$(cat "$RUNNER_TEMP/julia-cli.txt")"
+            test -x "$exe"
+            "$exe" --startup-file=no --history-file=no --version
+            dirname "$exe" >> "$GITHUB_PATH"
+          fi
+
+      - name: Regenerate and compare every required implementation
+        shell: pwsh
+        run: |
+          & $env:REPLAY_PYTHON -B -X utf8 ci/check.py core --ci
+          if ($LASTEXITCODE) { throw "Reproduction failed or incomplete ($LASTEXITCODE)" }
+
+      - name: Confirm the checkout is unchanged
+        shell: bash
         run: |
           git diff --exit-code HEAD
           test -z "$(git ls-files --others --exclude-standard)"

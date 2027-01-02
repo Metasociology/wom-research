@@ -26,7 +26,7 @@ OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) edited and checked the five editi
 
 ### Prior work and the scope of the nine-language comparison · 2027-01-01
 
-The researcher chose to survey languages and tools developed for the social sciences and to implement the same studies in as many languages as possible to guide the design of wom. The comparison of [157 rules](examples/nine-languages/README.md#design) covered nine languages already in use in this project.
+The researcher chose to survey languages and tools developed for the social sciences and to implement the same studies in as many languages as possible to guide the design of wom. The comparison of [157 rules](examples/cross-language/README.md#design) covered nine languages already in use in this project.
 
 We studied the literature on how [DeclareDesign](https://declaredesign.org/r/declaredesign/) expresses research designs in code. Although we implemented the rules in R, the comparison did not include an implementation using that package. Nor did we test the rules in [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) and [SDML](https://cfpm.org/sdml/), all used in social simulation. The comparison leaves open which rules these tools can express.
 
@@ -34,9 +34,15 @@ The researcher emphasized that wom is being designed for research with AI. The f
 
 The researcher explained how the two lines of research fit together and why reducing the time needed for verification matters. Anthropic Claude Code `claude-fable-5-2` (`medium`, as reported by the researcher) identified gaps in the previous public text. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) checked the research record and examples, wrote the five editions and reviewed its own work. The new text has had no independent review or native-speaker editing.
 
+<a id="en-cross-language"></a>
+
+### [Execution and coverage](examples/cross-language/README.md#replay) · 2027-01-02
+
+The researcher requested broader coverage. The counts describe one edition. A separate registry lets each batch specify the implementations it uses. The maintenance work covers execution, rejection criteria, links and checks. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) served in four roles. The adviser raised the design issue and coordinated the scope, the author implemented and checked the changes, a separate reviewer handles independent comparisons, and the coordinator manages integration and publication checks. The instructions describe required runs. They do not certify results on any host.
+
 <a id="en-nine-languages"></a>
 
-### [157 rules in nine programming languages](examples/nine-languages/README.md) · 2027-01-01
+### [157 rules in nine programming languages](examples/cross-language/README.md) · 2027-01-01
 
 The researcher asked for broad coverage across languages and for errors found during reproduction to be corrected. OpenAI Codex scoped this implementation task to the nine languages already used for the comparison. Anthropic Claude Code `claude-opus-5-6` (`high`) implemented the rules, wrote the reference calculations and tested both editions. An independent OpenAI Codex review with `gpt-6.3-astra` (`ultra`) identified precision loss in the path coefficients and incorrect rounding at a midpoint. The second edition corrected both. A separate Codex session with the same model and setting fixed the input paths for batches 24–26, stabilized the order of the site categories and prepared and checked all five guides.
 
@@ -304,11 +310,11 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (ultra) checked t
 
 The researcher requested automated checks of public examples. OpenAI Codex `gpt-6.3-astra` (ultra) chose the coverage, implemented it, wrote five language versions and performed local self-checks. Automation does not assess scholarly validity or translation meaning.
 
-On standard Ubuntu 24.04 the [workflow](.github/workflows/reproduce.yml) and [checker](ci/check.py) check navigation in five languages, local links, claim indexes and schemas. Examples include comparisons using Python, JavaScript, SQLite, Perl, NetworkX and Rust. Separately from checking saved evidence, Lean 4.8.0 runs 26 theorems, 566 computations and 5 variants expected to fail. Past R, Julia, C#, Java and Rattle runs are not repeated. External links are checked for format only. Check every step on the relevant commit to determine success.
+On standard Ubuntu 24.04 the [workflow](.github/workflows/reproduce.yml) and [checker](ci/check.py) check navigation in five languages, local links, claim indexes and schemas. Examples include comparisons using Python, JavaScript, SQLite, Perl, NetworkX and Rust. Separately from checking saved evidence, Lean 4.8.0 runs 26 theorems, 566 computations and 5 variants expected to fail. The [cross-language job](examples/cross-language/README.md#replay) requires fresh runs on Ubuntu, Windows and macOS, including R, Julia, C# and Java. The historical Rattle runs remain outside that job. External links are checked for format only. Check every step on the relevant commit to determine success.
 
 A separate OpenAI Codex reviewer using `gpt-6.3-astra` (ultra) reran document checks and 30 example entry points on an isolated copy of the public files, tested rejection and failure propagation, and inspected the workflow configuration. This local review did not run the Linux workflow, actionlint or the Lean prover. Only the saved Lean evidence was checked. There was no human review.
 
-[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py studies` · `python3.12 -B ci/check.py core --ci` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="en-18"></a>
 
@@ -368,7 +374,7 @@ The researcher chose to retain the research archive and its history here, with l
 
 ### 선행연구와 아홉 언어 비교의 범위 · 2027-01-01
 
-연구자는 사회과학을 위해 개발된 언어와 도구를 먼저 조사하고, 같은 연구를 가능한 한 여러 언어로 구현해 wom의 설계에 반영하기로 했다. 이번 [157개 규칙](examples/nine-languages/README.ko.md#design)의 비교 결과는 이 연구에서 이미 쓰던 아홉 언어에 한정된다.
+연구자는 사회과학을 위해 개발된 언어와 도구를 먼저 조사하고, 같은 연구를 가능한 한 여러 언어로 구현해 wom의 설계에 반영하기로 했다. 이번 [157개 규칙](examples/cross-language/README.ko.md#design)의 비교 결과는 이 연구에서 이미 쓰던 아홉 언어에 한정된다.
 
 연구 설계를 코드로 표현하는 [DeclareDesign](https://declaredesign.org/r/declaredesign/)의 방법론은 문헌으로 검토했다. R로도 규칙을 구현했지만 이때 DeclareDesign 패키지를 쓰지는 않았다. 사회 현상을 모의실험하는 데 쓰이는 [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747), [SDML](https://cfpm.org/sdml/)을 사용한 비교도 이번에는 하지 않았다. 따라서 이번 결과로 이 도구들이 어떤 규칙을 표현할 수 있는지 판단할 수 없다.
 
@@ -376,9 +382,15 @@ The researcher chose to retain the research archive and its history here, with l
 
 연구자가 두 갈래의 관계와 검증에 드는 시간을 줄이려는 목적을 설명했다. Anthropic Claude Code `claude-fable-5-2`(`medium`, 연구자 제공 정보)가 이전 공개본을 읽고 설명이 빠진 곳을 지적했다. OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)가 연구 기록과 사례를 대조하고 다섯 언어로 문안을 작성해 자체 점검했다. 이번 문안은 별도의 독립 검토나 원어민 감수를 받지 않았다.
 
+<a id="ko-cross-language"></a>
+
+### [실행과 검증 범위](examples/cross-language/README.ko.md#replay) · 2027-01-02
+
+연구자는 비교 대상을 넓히도록 요청했다. 기존 수치는 해당 판에서 비교한 범위를 가리킨다. 새 묶음마다 적용할 구현을 정할 수 있도록 등록부를 분리하고 실행·거절 판정·링크·검사 경로를 정비했다. 네 역할 모두 OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)를 사용한다. 고문은 설계 문제 제기와 범위 조율, 작성자는 구현과 자체검사, 별도 검토자는 독립 대조, 총괄은 통합과 게시 검증을 맡는다. 운영체제별 검사 요건과 실제 실행 결과는 구분한다.
+
 <a id="ko-nine-languages"></a>
 
-### [아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md) · 2027-01-01
+### [아홉 프로그래밍 언어로 비교한 157개 규칙](examples/cross-language/README.ko.md) · 2027-01-01
 
 연구자는 가능한 한 여러 언어로 구현하고 재현 과정에서 드러난 오류를 고치도록 요청했다. OpenAI Codex가 구현 의뢰서를 작성하면서 기존 비교에 쓰던 아홉 언어로 범위를 정했다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 규칙과 별도 기준 계산을 구현하고 두 판을 자체 검사했다. OpenAI Codex `gpt-6.3-astra`(`ultra`)가 독립적으로 검토해 경로계수 계산의 정밀도 손실과 정확히 중간인 값의 반올림 오류를 찾았다. 두 오류는 2판에서 고쳤다. 같은 모델과 설정의 별도 Codex 세션이 24~26묶음의 자료 경로를 고치고 장소 분류의 출력 순서를 고정했으며 다섯 언어 안내를 작성하고 점검했다.
 
@@ -644,11 +656,11 @@ OpenAI Codex(gpt-6.3-astra, 추론 ultra) 연구 담당이 원전 대조와 다�
 
 연구자가 공개 예제의 자동 검사를 요청했다. OpenAI Codex `gpt-6.3-astra` (ultra)가 검사 범위 선정, 구현, 다섯 언어 작성과 로컬 자체검사를 맡았다. 학술적 타당성과 번역의 의미는 자동으로 판정하지 않는다.
 
-표준 Ubuntu 24.04에서 [설정](.github/workflows/reproduce.yml)과 [검사기](ci/check.py)는 다섯 언어의 탐색과 내부 링크, 주장 색인과 스키마를 확인한다. 예제에는 Python, JavaScript, SQLite, Perl, NetworkX와 Rust 비교가 포함된다. 저장 기록 검사와 별도로 Lean 4.8.0으로 정리 26개, 계산 566개, 거절해야 할 변형 5개를 실행한다. R·Julia·C#·Java·Rattle의 과거 실행은 다시 실행하지 않는다. 외부 링크는 형식만 확인한다. 성공 여부는 해당 커밋의 모든 단계 결과로 확인한다.
+표준 Ubuntu 24.04에서 [설정](.github/workflows/reproduce.yml)과 [검사기](ci/check.py)는 다섯 언어의 탐색과 내부 링크, 주장 색인과 스키마를 확인한다. 예제에는 Python, JavaScript, SQLite, Perl, NetworkX와 Rust 비교가 포함된다. 저장 기록 검사와 별도로 Lean 4.8.0으로 정리 26개, 계산 566개, 거절해야 할 변형 5개를 실행한다. [언어 간 비교](examples/cross-language/README.ko.md#replay)는 Ubuntu·Windows·macOS에서 R·Julia·C#·Java를 포함한 구현을 직접 실행하도록 설정했다. 과거 Rattle 실행은 이 검사에서 제외한다. 외부 링크는 형식만 확인한다. 성공 여부는 해당 커밋의 모든 단계 결과로 확인한다.
 
 별도 검토자 OpenAI Codex `gpt-6.3-astra` (ultra)는 격리한 공개 파일 사본에서 문서 검사와 예제 진입점 30개를 재실행하고, 잘못된 입력의 거절과 실패 전파, 워크플로 설정을 확인했다. 이 로컬 검토에서 Linux 워크플로, actionlint와 Lean 증명기는 실행하지 않았다. Lean은 저장 기록만 대조했다. 사람 감수는 없었다.
 
-[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py studies` · `python3.12 -B ci/check.py core --ci` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="ko-18"></a>
 
@@ -708,7 +720,7 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ### 先行研究と9言語の比較範囲 · 2027-01-01
 
-研究者は、社会科学のために開発された言語やツールをまず調べ、同じ研究をできるだけ多くの言語で実装し、wom の設計に生かす方針を立てた。[157の規則](examples/nine-languages/README.ja.md#design)の比較結果は、このプロジェクトですでに使っていた9言語に限られる。
+研究者は、社会科学のために開発された言語やツールをまず調べ、同じ研究をできるだけ多くの言語で実装し、wom の設計に生かす方針を立てた。[157の規則](examples/cross-language/README.ja.md#design)の比較結果は、このプロジェクトですでに使っていた9言語に限られる。
 
 [DeclareDesign](https://declaredesign.org/r/declaredesign/) で研究計画をコードに記述する方法は文献で調べた。R で各規則を実装したが、このパッケージを使った実装は比較に含めていない。社会シミュレーションで使われる [MIMOSE](https://www.jasss.org/4/3/1.html)、[ML3](https://zenodo.org/records/5414747)、[SDML](https://cfpm.org/sdml/) でも照合していない。これらのツールでどの規則を表現できるかは、今回の比較からは判断できない。
 
@@ -716,9 +728,15 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 研究者は、二つの柱がどうつながるか、検証にかかる時間をなぜ短縮したいのかを説明した。Anthropic Claude Code `claude-fable-5-2`（`medium`、研究者の申告による）が以前の公開版で説明が足りない箇所を指摘した。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が研究記録と事例を照合し、5言語の原稿を作成して自ら点検した。今回の原稿は独立した査読や母語話者による校閲を受けていない。
 
+<a id="ja-cross-language"></a>
+
+### [実行と検証の範囲](examples/cross-language/README.ja.md#replay) · 2027-01-02
+
+研究者の要望は比較対象を広げることである。従来の件数は当該版の範囲を示す。各組で実装を選べるよう登録を分離し、実行、拒否の判定、リンク、検査経路を整備した。四つの役割はいずれも OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）を用いる。顧問は設計上の問題の指摘と範囲の調整、執筆担当は実装と自己点検、別の検討担当は独立した照合、統括担当は統合と公開時の検証を担う。各環境の検査要件と実行結果は区別する。
+
 <a id="ja-nine-languages"></a>
 
-### [9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md) · 2027-01-01
+### [9つのプログラミング言語で比べる157の規則](examples/cross-language/README.ja.md) · 2027-01-01
 
 研究者は、できるだけ多くの言語で実装し、再現時に判明した不具合を修正するよう求めた。今回の実装を依頼する際、OpenAI Codex が従来の比較で使っていた9言語を対象に選んだ。Anthropic Claude Code `claude-opus-5-6`（`high`）が規則と独立した基準計算を実装し、両版を自己検査した。OpenAI Codex `gpt-6.3-astra`（`ultra`）の独立検証で、パス係数の計算における精度低下と中間値の丸めの誤りが判明し、第2版で修正した。同じモデルと設定の別の Codex セッションが、24〜26組の参照先と場所の区分の出力順を修正し、5言語の案内を作成して点検した。
 
@@ -984,11 +1002,11 @@ Anthropic Claude Code 2.1.358（モデル claude-opus-5-6、推論レベル high
 
 研究者が公開例の自動検査を依頼した。OpenAI Codex `gpt-6.3-astra`（ultra）が範囲の選定、実装、5言語での執筆とローカルの自己検査を担当した。学術的妥当性と翻訳の意味は自動判定しない。
 
-標準の Ubuntu 24.04 で[設定](.github/workflows/reproduce.yml)と[検査プログラム](ci/check.py)が5言語の案内、内部リンク、主張の索引とスキーマを確認する。例には Python、JavaScript、SQLite、Perl、NetworkX、Rust による比較を含む。保存記録の検査とは別に Lean 4.8.0 で定理26件、計算566件、拒否されるべき変形5件を実行する。過去の R、Julia、C#、Java、Rattle の実行は繰り返さない。外部リンクは形式のみ確認する。成否は対象コミットの全ステップで確認する。
+標準の Ubuntu 24.04 で[設定](.github/workflows/reproduce.yml)と[検査プログラム](ci/check.py)が5言語の案内、内部リンク、主張の索引とスキーマを確認する。例には Python、JavaScript、SQLite、Perl、NetworkX、Rust による比較を含む。保存記録の検査とは別に Lean 4.8.0 で定理26件、計算566件、拒否されるべき変形5件を実行する。[言語間の比較](examples/cross-language/README.ja.md#replay)では、Ubuntu、Windows、macOS で R、Julia、C#、Java を含む実装を実行する設定とした。過去の Rattle の実行は対象外である。外部リンクは形式のみ確認する。成否は対象コミットの全ステップで確認する。
 
 別の検査担当 OpenAI Codex `gpt-6.3-astra`（ultra）は公開ファイルの隔離した複製で文書検査と例の実行項目30件を再実行し、不正な入力の拒否、失敗の伝播、ワークフローの設定を確認した。このローカル検査では Linux ワークフロー、actionlint、Lean 証明器を実行していない。Lean は保存記録のみ照合した。人による校閲は受けていない。
 
-[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py studies` · `python3.12 -B ci/check.py core --ci` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="ja-18"></a>
 
@@ -1048,7 +1066,7 @@ OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editó y comprobó las cinco vers
 
 ### Antecedentes y alcance de la comparación de nueve lenguajes · 2027-01-01
 
-El investigador decidió estudiar primero los lenguajes y las herramientas que se desarrollaron para las ciencias sociales y reproducir cada estudio en tantos lenguajes como fuera posible para orientar el diseño de wom. La comparación de las [157 reglas](examples/nine-languages/README.es.md#design) abarcó nueve lenguajes que ya se usaban en el proyecto.
+El investigador decidió estudiar primero los lenguajes y las herramientas que se desarrollaron para las ciencias sociales y reproducir cada estudio en tantos lenguajes como fuera posible para orientar el diseño de wom. La comparación de las [157 reglas](examples/cross-language/README.es.md#design) abarcó nueve lenguajes que ya se usaban en el proyecto.
 
 Consultamos la bibliografía sobre el modo en que [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite expresar en código el diseño de una investigación. Implementamos las reglas en R, pero la comparación no incluyó una implementación con ese paquete. Tampoco probamos las reglas en [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) y [SDML](https://cfpm.org/sdml/), que se utilizan en simulación social. Los resultados no permiten determinar qué reglas se pueden expresar con esas herramientas.
 
@@ -1056,9 +1074,15 @@ El investigador pidió explicar que wom se diseña desde el principio para que l
 
 El investigador explicó cómo se relacionan las dos líneas de investigación y por qué se busca reducir el tiempo de verificación. Anthropic Claude Code `claude-fable-5-2` (`medium`, según el investigador) señaló lagunas en la versión pública anterior. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) contrastó los ejemplos con el registro de investigación y redactó y revisó las cinco versiones. El nuevo texto no ha pasado por una revisión independiente ni por una corrección de hablantes nativos.
 
+<a id="es-cross-language"></a>
+
+### [Ejecución y alcance de las verificaciones](examples/cross-language/README.es.md#replay) · 2027-01-02
+
+El investigador solicitó ampliar la cobertura. Las cifras describen una edición concreta. Un registro separado permite elegir las implementaciones de cada lote. El mantenimiento abarca la ejecución, los criterios de rechazo, los enlaces y las verificaciones. Las cuatro funciones corresponden a OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`). La asesoría señaló el problema de diseño y coordinó el alcance. La autoría se ocupa de la implementación y la comprobación propia, la revisión independiente se encarga del cotejo y la coordinación general gestiona la integración y las verificaciones de publicación. Se distinguen las pruebas exigidas en cada sistema de los resultados observados.
+
 <a id="es-nine-languages"></a>
 
-### [157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · 2027-01-01
+### [157 reglas en nueve lenguajes de programación](examples/cross-language/README.es.md) · 2027-01-01
 
 El investigador pidió implementar las reglas en tantos lenguajes como fuera posible y corregir los errores detectados al reproducir los cálculos. Al preparar el encargo, OpenAI Codex seleccionó los nueve lenguajes que ya se usaban en la comparación. Anthropic Claude Code `claude-opus-5-6` (`high`) implementó las reglas, escribió los cálculos de referencia y comprobó ambas ediciones. Una revisión independiente de OpenAI Codex `gpt-6.3-astra` (`ultra`) detectó una pérdida de precisión en los coeficientes de trayectoria y un error al redondear valores equidistantes. La segunda edición corrigió ambos problemas. Otra sesión de Codex con el mismo modelo y configuración corrigió las rutas de los lotes 24 a 26, fijó el orden de las categorías de lugar y redactó y comprobó las cinco guías.
 
@@ -1324,11 +1348,11 @@ La persona responsable definió la dirección del estudio. OpenAI Codex `gpt-6.3
 
 El investigador pidió automatizar las comprobaciones de los ejemplos públicos. OpenAI Codex `gpt-6.3-astra` (ultra) eligió el alcance, implementó las pruebas, redactó cinco versiones e hizo comprobaciones locales propias. La automatización no evalúa la validez académica ni el sentido de las traducciones.
 
-En Ubuntu 24.04 estándar, el [flujo](.github/workflows/reproduce.yml) y el [programa](ci/check.py) comprueban la navegación en cinco idiomas, los enlaces internos, los índices de afirmaciones y sus esquemas. Los ejemplos incluyen comparaciones con Python, JavaScript, SQLite, Perl, NetworkX y Rust. Además de comprobar los registros guardados, se ejecutan en Lean 4.8.0 un total de 26 teoremas, 566 cálculos y 5 variantes que deben rechazarse. No se repiten las ejecuciones anteriores de R, Julia, C#, Java y Rattle. Solo se comprueba el formato de los enlaces externos. Para determinar el éxito se consulta cada paso del commit correspondiente.
+En Ubuntu 24.04 estándar, el [flujo](.github/workflows/reproduce.yml) y el [programa](ci/check.py) comprueban la navegación en cinco idiomas, los enlaces internos, los índices de afirmaciones y sus esquemas. Los ejemplos incluyen comparaciones con Python, JavaScript, SQLite, Perl, NetworkX y Rust. Además de comprobar los registros guardados, se ejecutan en Lean 4.8.0 un total de 26 teoremas, 566 cálculos y 5 variantes que deben rechazarse. La [comparación entre lenguajes](examples/cross-language/README.es.md#replay) exige nuevas ejecuciones en Ubuntu, Windows y macOS, incluidas las de R, Julia, C# y Java. Las ejecuciones anteriores de Rattle quedan fuera de esta verificación. Solo se comprueba el formato de los enlaces externos. Para determinar el éxito se consulta cada paso del commit correspondiente.
 
 Otro revisor de OpenAI Codex con `gpt-6.3-astra` (ultra) repitió las comprobaciones documentales y los 30 puntos de entrada de los ejemplos en una copia aislada de los archivos públicos. Verificó el rechazo de entradas inválidas, la propagación de fallos y la configuración del flujo. Esta revisión local no ejecutó el flujo de Linux, actionlint ni el demostrador Lean. De Lean solo se cotejaron los registros guardados. No hubo revisión humana.
 
-[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py studies` · `python3.12 -B ci/check.py core --ci` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="es-18"></a>
 
@@ -1388,7 +1412,7 @@ OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editou e conferiu as cinco versõ
 
 ### Estudos anteriores e alcance da comparação entre nove linguagens · 2027-01-01
 
-O pesquisador decidiu primeiro investigar as linguagens e ferramentas desenvolvidas para as ciências sociais e reproduzir cada estudo no maior número possível de linguagens para orientar o projeto de wom. A comparação das [157 regras](examples/nine-languages/README.pt-BR.md#design) abrangeu nove linguagens já utilizadas no projeto.
+O pesquisador decidiu primeiro investigar as linguagens e ferramentas desenvolvidas para as ciências sociais e reproduzir cada estudo no maior número possível de linguagens para orientar o projeto de wom. A comparação das [157 regras](examples/cross-language/README.pt-BR.md#design) abrangeu nove linguagens já utilizadas no projeto.
 
 Consultamos a literatura sobre como o pacote [DeclareDesign](https://declaredesign.org/r/declaredesign/) permite descrever o desenho de uma pesquisa em código. Implementamos as regras em R, mas a comparação não incluiu uma implementação com esse pacote. Também não testamos as regras em [MIMOSE](https://www.jasss.org/4/3/1.html), [ML3](https://zenodo.org/records/5414747) e [SDML](https://cfpm.org/sdml/), usados em simulações sociais. Os resultados não permitem determinar quais regras essas ferramentas conseguem expressar.
 
@@ -1396,9 +1420,15 @@ O pesquisador pediu que se explicasse que wom é uma linguagem pensada desde o i
 
 O pesquisador explicou como as duas linhas de pesquisa se relacionam e por que é importante reduzir o tempo de verificação. O Anthropic Claude Code `claude-fable-5-2` (`medium`, segundo o pesquisador) apontou lacunas na versão pública anterior. O OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) conferiu os exemplos e os registros da pesquisa, redigiu as cinco versões e fez a própria revisão. O novo texto ainda não passou por revisão independente nem por revisão de falantes nativos.
 
+<a id="pt-br-cross-language"></a>
+
+### [Execução e alcance das verificações](examples/cross-language/README.pt-BR.md#replay) · 2027-01-02
+
+O pesquisador solicitou ampliar a cobertura. Os números descrevem uma edição específica. Um registro separado permite escolher as implementações de cada lote. A manutenção abrange a execução, os critérios de rejeição, os links e as verificações. As quatro funções utilizam OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`). A assessoria apontou o problema de projeto e coordenou o escopo. A autoria responde pela implementação e pela verificação própria, a revisão independente confere os resultados e a coordenação geral cuida da integração e das verificações de publicação. Distinguem-se os testes exigidos em cada sistema dos resultados observados.
+
 <a id="pt-br-nine-languages"></a>
 
-### [157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md) · 2027-01-01
+### [157 regras em nove linguagens de programação](examples/cross-language/README.pt-BR.md) · 2027-01-01
 
 O pesquisador pediu que as regras fossem implementadas no maior número possível de linguagens e que se corrigissem as falhas encontradas ao reproduzir os cálculos. Ao preparar a tarefa, o OpenAI Codex selecionou as nove linguagens já usadas na comparação. O Anthropic Claude Code `claude-opus-5-6` (`high`) implementou as regras, escreveu os cálculos de referência e verificou as duas edições. Uma revisão independente do OpenAI Codex `gpt-6.3-astra` (`ultra`) encontrou perda de precisão nos coeficientes de caminho e um erro no arredondamento de valores equidistantes. A segunda edição corrigiu os dois problemas. Outra sessão do Codex com o mesmo modelo e configuração corrigiu os caminhos de acesso aos dados dos lotes 24 a 26, fixou a ordem das categorias de local e redigiu e verificou os cinco guias.
 
@@ -1664,11 +1694,11 @@ A pessoa responsável definiu a direção da pesquisa. OpenAI Codex `gpt-6.3-ast
 
 O responsável pela pesquisa solicitou a verificação automática dos exemplos públicos. OpenAI Codex `gpt-6.3-astra` (ultra) definiu o alcance, implementou os testes, redigiu as cinco versões e fez verificações locais próprias. A automação não avalia a validade acadêmica nem o sentido das traduções.
 
-No Ubuntu 24.04 padrão, o [fluxo](.github/workflows/reproduce.yml) e o [programa](ci/check.py) verificam a navegação em cinco idiomas, os links internos, os índices de afirmações e seus esquemas. Os exemplos incluem comparações com Python, JavaScript, SQLite, Perl, NetworkX e Rust. Além da conferência dos registros salvos, o Lean 4.8.0 executa 26 teoremas, 566 cálculos e 5 variantes que devem ser rejeitadas. Não se repetem as execuções anteriores de R, Julia, C#, Java e Rattle. Nos links externos verifica-se apenas o formato. O sucesso depende do resultado de cada etapa no commit correspondente.
+No Ubuntu 24.04 padrão, o [fluxo](.github/workflows/reproduce.yml) e o [programa](ci/check.py) verificam a navegação em cinco idiomas, os links internos, os índices de afirmações e seus esquemas. Os exemplos incluem comparações com Python, JavaScript, SQLite, Perl, NetworkX e Rust. Além da conferência dos registros salvos, o Lean 4.8.0 executa 26 teoremas, 566 cálculos e 5 variantes que devem ser rejeitadas. A [comparação entre linguagens](examples/cross-language/README.pt-BR.md#replay) exige novas execuções no Ubuntu, no Windows e no macOS, inclusive de R, Julia, C# e Java. As execuções anteriores do Rattle ficam fora dessa verificação. Nos links externos verifica-se apenas o formato. O sucesso depende do resultado de cada etapa no commit correspondente.
 
 Outro revisor do OpenAI Codex com `gpt-6.3-astra` (ultra) repetiu as verificações de documentos e os 30 pontos de entrada dos exemplos em uma cópia isolada dos arquivos públicos. Conferiu a rejeição de entradas inválidas, a propagação de falhas e a configuração do fluxo. Essa revisão local não executou o fluxo do Linux, o actionlint nem o provador Lean. Do Lean, só foram conferidos os registros salvos. Não houve revisão humana.
 
-[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py examples` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
+[Python 3.12 · Linux x86-64](ci/requirements.txt) · `python3.12 -B ci/check.py documents` · `python3.12 -B ci/check.py studies` · `python3.12 -B ci/check.py core --ci` · `python3.12 -B references/health-networks/proofs/check.py --lean lean`
 
 <a name="pt-br-18"></a>
 

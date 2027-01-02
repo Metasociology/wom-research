@@ -48,7 +48,10 @@ export function compare(d){
 const functions={classify,flow,interval,paths,compare};
 if(process.argv.includes('--batch')){
   const values=JSON.parse(readFileSync(0,'utf8')).map(([op,args])=>{
-    try {return functions[op](...args);}catch{return 'invalid';}
+    try {return functions[op](...args);}catch (e) {
+      if (op === 'classify' && e.constructor === Error && ['age','flags','source'].includes(e.message)) return 'invalid';
+      throw e;
+    }
   });
   console.log(JSON.stringify(values));
 }

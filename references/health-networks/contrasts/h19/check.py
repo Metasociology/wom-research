@@ -11,7 +11,11 @@ d=json.loads(read('estimates.json'))
 tests=[]
 def check(op,args,want):
     try:value=getattr(rules,op)(*args)
-    except ValueError:value='invalid'
+    except ValueError as exc:
+        if (op!='classify' or type(exc) is not ValueError or
+                exc.args not in [(args[0],), (args[5],), ('flags',)]):
+            raise
+        value='invalid'
     assert value==want,(op,args,want,value)
     tests.append([op,args,want])
 def main():

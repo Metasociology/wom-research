@@ -16,7 +16,7 @@ El [problema wom](references/wom-problem/README.es.md) parte de la idea de que l
 
 Si dos personas se conocen, ¿podemos deducir que una siguió el consejo de la otra? Si un artículo cita a otro, ¿significa que sus autores están de acuerdo con las conclusiones del artículo citado?
 
-[157 reglas en nueve lenguajes de programación](examples/nine-languages/README.es.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+[157 reglas en nueve lenguajes de programación](examples/cross-language/README.es.md) · [index.tsv](examples/cross-language/index.tsv) · [check.py](examples/cross-language/check.py) · [Ejecución y alcance de las verificaciones](examples/cross-language/README.es.md#replay) · [Dirección anterior](examples/nine-languages/README.es.md)
 
 <a id="teoría-y-medición-de-redes"></a>
 <a id="topic-1"></a>

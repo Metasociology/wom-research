@@ -6,6 +6,8 @@
 
 ## English
 
+To extend the comparison, record the topic, source, command and applicable batches in the [registry](examples/cross-language/registry.json), update the rule index and the [CI profiles](ci/checks.json), then run `python -B ci/check.py core`. Add study routes to [documents.tsv](documents.tsv) and run `python -B ci/check.py studies` and `python -B ci/check.py documents`. Preserve the released inputs and counts.
+
 **Start with a question.** [Open an issue](https://github.com/Metasociology/wom-research/issues/new) with a claim, a source and page if known, and a fictional example where interpretations diverge. Keep teaching materials and real responses private.
 
 1. Separate the original text from later readings. Identify people, relationships, time, missing information and assumptions.
@@ -19,6 +21,8 @@ Only contribute material you can share under the [applicable terms](LICENSING.md
 <a name="ko"></a>
 
 ## 한국어
+
+비교를 확장할 때는 [등록부](examples/cross-language/registry.json)에 주제·소스·명령·적용 묶음을 기록하고 규칙 색인과 [자동 검사 설정](ci/checks.json)을 갱신한 뒤 `python -B ci/check.py core`를 실행한다. [문서 색인](documents.tsv)에 연구별 경로를 연결하고 `python -B ci/check.py studies`와 `python -B ci/check.py documents`로 확인한다. 발표 판본의 입력과 집계는 보존한다.
 
 **주제 하나로 시작하세요.** [이슈](https://github.com/Metasociology/wom-research/issues/new)에 궁금한 주장, 출처와 쪽수(알면), 해석이 갈릴 가상의 상황을 적어 주세요. 수업 자료나 실제 응답은 첨부하지 마세요.
 
@@ -34,6 +38,8 @@ Only contribute material you can share under the [applicable terms](LICENSING.md
 
 ## 日本語
 
+比較対象を増やす際は、[登録ファイル](examples/cross-language/registry.json)に主題、ソース、コマンド、対象の組を記し、規則索引と[自動検査の設定](ci/checks.json)を更新して `python -B ci/check.py core` を実行する。[文書索引](documents.tsv)に各研究の経路を登録し、`python -B ci/check.py studies` と `python -B ci/check.py documents` で確認する。公表版の入力と集計値は保持する。
+
 **問いを一つお寄せください。** [Issue](https://github.com/Metasociology/wom-research/issues/new) に主張、わかれば出典とページ、解釈の分かれる架空の例を書いてください。教材や実際の回答は添付しないでください。
 
 1. 原典と後の解釈を分け、人、関係、時点、欠測と仮定を示します。
@@ -48,6 +54,8 @@ Only contribute material you can share under the [applicable terms](LICENSING.md
 
 ## Español
 
+Para ampliar la comparación, registra el tema, el código fuente, el comando y los lotes correspondientes en el [registro](examples/cross-language/registry.json). Actualiza el índice de reglas y los [perfiles de integración continua](ci/checks.json) y ejecuta `python -B ci/check.py core`. Añade las rutas de cada estudio a [documents.tsv](documents.tsv) y ejecuta `python -B ci/check.py studies` y `python -B ci/check.py documents`. Conserva las entradas y los recuentos de la edición publicada.
+
 **Empieza con una pregunta.** [Abre un hilo](https://github.com/Metasociology/wom-research/issues/new) con una afirmación, la fuente y la página si las conoces, y un caso ficticio con interpretaciones distintas. No adjuntes materiales de clase ni respuestas reales.
 
 1. Distingue el texto original de las lecturas posteriores. Identifica personas, vínculos, periodo, datos ausentes y supuestos.
@@ -61,6 +69,8 @@ Comparte solo aquello que puedas aportar bajo las [condiciones correspondientes]
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+Para ampliar a comparação, inclua o tema, o código-fonte, o comando e os lotes correspondentes no [registro](examples/cross-language/registry.json). Atualize o índice de regras e os [perfis de integração contínua](ci/checks.json) e execute `python -B ci/check.py core`. Acrescente os caminhos de cada estudo a [documents.tsv](documents.tsv) e execute `python -B ci/check.py studies` e `python -B ci/check.py documents`. Preserve as entradas e as contagens da edição publicada.
 
 **Comece com uma pergunta.** [Abra uma issue](https://github.com/Metasociology/wom-research/issues/new) com uma afirmação, fonte e página se souber, e um caso fictício com interpretações diferentes. Não anexe material de aula nem respostas reais.
 

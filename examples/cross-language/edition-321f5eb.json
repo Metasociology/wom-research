@@ -1,0 +1,51 @@
+{
+  "revision": "321f5eb",
+  "rulesByTopic": {
+    "1": 116,
+    "2": 22,
+    "3": 19
+  },
+  "scored": 46778,
+  "rejections": 25468,
+  "observedOnly": 23,
+  "sources": {
+    "Python+": "rules_plus.py",
+    "JavaScript+": "rules_plus.mjs",
+    "R": "rules.R",
+    "Julia": "rules.jl",
+    "SQL": "rules.sql",
+    "Rust": "rules.rs",
+    "Java": "Rules.java",
+    "C#": "rules.cs",
+    "Perl": "rules.pl"
+  },
+  "cases": {
+    "batch01": "b3504edffe4892569870c441bd5f81fc65233546e2c435959a60a0a7b84631fd",
+    "batch02": "5f1d33b55c5082fe770a6c7859f5dd47bf1627176bebbf6b143ba16f7617cf6d",
+    "batch03": "c330ee307a132820a214d24587be436abaa22913dcfb80966e2ade7885230479",
+    "batch04": "a26cd53d925a6c541bb9ec85dcfcaf18580214cd1a14b60ffb31c142c5aef88a",
+    "batch05": "560ce569f717a78a6bbc07c45cceed4ecb51b058cfbfaaab52173229f91be290",
+    "batch06": "509cfb661ebf748ed18a4791111dbcfc7700a4493dd604045e8e338e37428906",
+    "batch07": "6165484fd63c178799efcc7fe246a4a3288fa964d33539f479eae908a991f8d3",
+    "batch08": "f3b653284ceb778b9aab6a3bf91944c0e6f2a681f53fd761ff6edbd31fc75ac4",
+    "batch09": "075b05dbc207c40db6b1e6a85195a6e6f936b3736e71919e24b7ef0c93b4e21f",
+    "batch10": "66c15b1f60bcc55edc6e39d3b773952ac52f21a4c79af02347034f891f948226",
+    "batch11": "3861d4dc83b61498430cd6fc471b38e6ce67d80a08729337272978c4260b3899",
+    "batch12": "8ab18e743995959a12a4e69ed48e669ddb2c0e78ab681b64b00272ab79b08ea6",
+    "batch13": "436bf5b4485f025ba50aadf1202226313a1b5f1ab524bdacf8f7be740f514888",
+    "batch14": "cbbfd89f2bd6fbf0ddf0936c8863d292e27a5eb52e4375e5166716e2c683a214",
+    "batch15": "d5f7a8a811cbaeca3959ea62c03c129df427af7b92408795de2f6286ba471390",
+    "batch16": "6dfa92c46d7a5d3d9d38768457689917ee0cb585a3bc4426237a361bec064eb6",
+    "batch17": "6a21d899e636bbd36771687f1ac1372c68f3a4438f7a91dbc3b118008760510c",
+    "batch18": "dc702d8274bdbb0fa902fa13eb496ebba5c0574da0e115762e75980a64dc3b6b",
+    "batch19": "e7ca639c45d3c9c234f4dc440a2d012db42e46c705ca7534f35d3f4d7bc07396",
+    "batch20": "624937dffb79ca94ac1300d3a82b70416cae99e66820eea482b9c36ca35c00d7",
+    "batch21": "8433f327e33472f3bc723412bd1ea1ba8482311674974ee87570e601e75a0f70",
+    "batch22": "ed32a4b7294ed2c220a2e873a14ccfb4d19d3c128ae322903140c8ca3cb40b29",
+    "batch23": "1ea7bccd6f960abda332faad3230c5791754d36d1663e9eec37a1814059d7eb2",
+    "batch24": "880931d5ad7590ead784640b9439eed7697ba074705f360ec1dc5cf169b7e047",
+    "batch25": "659addaaa6ee9e330f59d7b066d9d44dedd14ad6505114e70fa6e58f4cceb9aa",
+    "batch26": "5993d007157adc609a627661d933956d28abc630e78e531f4dc7e7a982329406"
+  },
+  "indexSHA256": "28458bf72ad55db21dd4a05c7aa68c469340663f2ecc936a5266c24e69891810"
+}

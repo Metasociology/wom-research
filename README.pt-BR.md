@@ -14,7 +14,7 @@ Traduzimos para código os métodos de mensuração e as etapas do raciocínio d
 
 Ao traduzir o raciocínio para código, podemos identificar premissas que o artigo deixa implícitas. Se uma IA acrescenta uma dessas premissas ao reproduzir um estudo, outros pesquisadores precisam saber em que ponto a interpretação da IA entrou na análise. Os casos que reunimos na primeira linha orientam as escolhas da segunda. É com base neles que decidimos o que será preciso expressar em wom, uma linguagem de programação pensada desde o início para ser usada pela IA.
 
-Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as escolhas de quem pesquisa dos efeitos das configurações padrão de cada linguagem. Como mostra a [comparação entre nove linguagens](examples/nine-languages/README.pt-BR.md#design), essas diferenças nos ajudam a decidir quais regras o pesquisador deve poder explicitar em wom.
+Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as escolhas de quem pesquisa dos efeitos das configurações padrão de cada linguagem. Como mostra a [comparação entre nove linguagens](examples/cross-language/README.pt-BR.md#design), essas diferenças nos ajudam a decidir quais regras o pesquisador deve poder explicitar em wom.
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](references/wom-problem/README.pt-BR.md) · [O sentido do nome](references/wom-problem/README.pt-BR.md#name-and-scope)
 
@@ -40,7 +40,7 @@ Para explicar como os resultados de uma pesquisa influenciaram o comportamento d
 - **Tema 2** · [Relações sociais e saúde](references/health-networks/README.pt-BR.md)
 - **Tema 3** · [Citações e avaliação da pesquisa](INDEX.pt-BR.md#topic-3)
 
-[157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md)
+[157 regras em nove linguagens de programação](examples/cross-language/README.pt-BR.md) · [Execução e alcance das verificações](examples/cross-language/README.pt-BR.md#replay)
 
 <a id="simulação"></a>
 

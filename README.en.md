@@ -14,7 +14,7 @@ We turn the measurement methods and reasoning in social science papers into code
 
 Writing out the steps in code can reveal assumptions a paper leaves unstated. If an AI system adds such an assumption while reproducing a study, other researchers need to see where its interpretation entered the analysis. The cases we collect in this first line of research guide the second. They help us decide what researchers and AI systems need to express in wom, the programming language we are designing for them to use together.
 
-Implementing the same study in several languages helps us distinguish choices the researcher made from the effects of language defaults. As we identify those differences, we decide which rules researchers should be able to specify in wom. Our [comparison across nine languages](examples/nine-languages/README.md#design) illustrates how this works.
+Implementing the same study in several languages helps us distinguish choices the researcher made from the effects of language defaults. As we identify those differences, we decide which rules researchers should be able to specify in wom. Our [comparison across nine languages](examples/cross-language/README.md#design) illustrates how this works.
 
 [Metasociology](https://github.com/Metasociology) · [The wom problem](references/wom-problem/README.md) · [The meaning of the name](references/wom-problem/README.md#name-and-scope)
 
@@ -40,7 +40,7 @@ To explain how a study influenced people’s behavior, we first need to know who
 - **Topic 2** · [Social relationships and health](references/health-networks/README.md)
 - **Topic 3** · [Citations and research evaluation](INDEX.md#topic-3)
 
-[157 rules in nine programming languages](examples/nine-languages/README.md)
+[157 rules in nine programming languages](examples/cross-language/README.md) · [Execution and coverage](examples/cross-language/README.md#replay)
 
 <a id="simulation"></a>
 

@@ -1,4 +1,4 @@
-"""usage: python -I -B -X utf8 regression/readers.py   (from examples/nine-languages/)
+"""usage: python -I -B -X utf8 regression/readers.py   (from examples/cross-language/)
 
 as.numeric in R and double.Parse in C# can end one step away from the float nearest to a decimal. kit.R and kit.cs correct this.
 Here the correction is taken out of a temporary copy, and the frozen cases must notice."""

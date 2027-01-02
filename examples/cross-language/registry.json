@@ -1,0 +1,450 @@
+{
+  "topics": {
+    "1": "references/social-capital",
+    "2": "references/health-networks",
+    "3": "references/citation-networks"
+  },
+  "implementations": {
+    "Python+": {
+      "source": "rules_plus.py",
+      "run": [
+        "{python}",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "{kit}/run_py.py",
+        "{source}"
+      ],
+      "aliases": [
+        "Python"
+      ]
+    },
+    "JavaScript+": {
+      "source": "rules_plus.mjs",
+      "run": [
+        "node",
+        "{kit}/run.mjs",
+        "{source}"
+      ],
+      "aliases": [
+        "JavaScript"
+      ]
+    },
+    "R": {
+      "source": "rules.R",
+      "run": [
+        "Rscript",
+        "--vanilla",
+        "{kit}/run.R",
+        "{kit}",
+        "{source}"
+      ]
+    },
+    "Julia": {
+      "source": "rules.jl",
+      "run": [
+        "julia",
+        "--startup-file=no",
+        "--history-file=no",
+        "--threads=1",
+        "--compile={compile}",
+        "-O0",
+        "-L",
+        "{kit}/kit.jl",
+        "-L",
+        "{kit}/args.jl",
+        "{source}"
+      ]
+    },
+    "SQL": {
+      "source": "rules.sql",
+      "run": [
+        "{python}",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "{kit}/run_sql.py",
+        "{source}"
+      ]
+    },
+    "Rust": {
+      "source": "rules.rs",
+      "run": [
+        "{tmp}/rules{exe}"
+      ],
+      "build": [
+        "rustc",
+        "--edition=2021",
+        "-Awarnings",
+        "-C",
+        "codegen-units=1",
+        "-o",
+        "{tmp}/rules{exe}",
+        "{tmp}/main.rs"
+      ],
+      "concat": [
+        "{kit}/kit.rs",
+        "{kit}/args.rs",
+        "{source}"
+      ]
+    },
+    "Java": {
+      "source": "Rules.java",
+      "run": [
+        "java",
+        "-Xmx384m",
+        "-XX:ActiveProcessorCount=1",
+        "-cp",
+        "{tmp}",
+        "Rules"
+      ],
+      "build": [
+        "javac",
+        "-J-Xmx192m",
+        "-J-XX:ActiveProcessorCount=1",
+        "-encoding",
+        "UTF-8",
+        "-proc:none",
+        "-d",
+        "{tmp}",
+        "{kit}/Kit.java",
+        "{kit}/Args.java",
+        "{source}"
+      ]
+    },
+    "C#": {
+      "source": "rules.cs",
+      "run": [
+        "dotnet",
+        "{tmp}/rules.dll"
+      ],
+      "build": [
+        "{python}",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "{kit}/compile_cs.py",
+        "{kit}/kit.cs",
+        "{kit}/args.cs",
+        "{source}"
+      ],
+      "overrides": {
+        "win32": {
+          "run": [
+            "{tmp}/rules.exe"
+          ],
+          "build": [
+            "csc",
+            "/nologo",
+            "/optimize+",
+            "/r:System.Numerics.dll",
+            "/codepage:65001",
+            "/out:{tmp}/rules.exe",
+            "{kit}/kit.cs",
+            "{kit}/args.cs",
+            "{source}"
+          ]
+        }
+      }
+    },
+    "Perl": {
+      "source": "rules.pl",
+      "run": [
+        "perl",
+        "-I{kit}",
+        "{source}"
+      ]
+    }
+  },
+  "batches": {
+    "batch01": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch02": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch03": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch04": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch05": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch06": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch07": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch08": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch09": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch10": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch11": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch12": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch13": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch14": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch15": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch16": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch17": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch18": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch19": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch20": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch21": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch22": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch23": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch24": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch25": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "batch26": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ]
+  }
+}

@@ -16,7 +16,7 @@ O [problema wom](references/wom-problem/README.pt-BR.md) parte da ideia de que o
 
 Se duas pessoas se conhecem, podemos concluir que uma seguiu o conselho da outra? Se um artigo cita outro, isso significa que seus autores concordam com as conclusões do artigo citado?
 
-[157 regras em nove linguagens de programação](examples/nine-languages/README.pt-BR.md) · [index.tsv](examples/nine-languages/index.tsv) · [check.py](examples/nine-languages/check.py)
+[157 regras em nove linguagens de programação](examples/cross-language/README.pt-BR.md) · [index.tsv](examples/cross-language/index.tsv) · [check.py](examples/cross-language/check.py) · [Execução e alcance das verificações](examples/cross-language/README.pt-BR.md#replay) · [Endereço anterior](examples/nine-languages/README.pt-BR.md)
 
 <a id="teoria-e-mensuração-de-redes"></a>
 <a id="topic-1"></a>

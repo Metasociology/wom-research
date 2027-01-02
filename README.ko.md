@@ -14,7 +14,7 @@
 
 추론을 코드로 옮기다 보면 논문에 쓰이지 않은 가정이 드러나기도 한다. AI가 같은 연구를 재현하면서 그 가정을 보탰다면, 다른 연구자는 어디서부터 AI의 해석이 들어갔는지 알 수 있어야 한다. 첫 번째 갈래에서 모은 이런 사례들이 두 번째 갈래의 출발점이다. 이를 바탕으로 AI 친화적인 프로그래밍 언어 wom에 무엇을 어떻게 기록할 수 있어야 하는지 정해 간다.
 
-같은 연구를 여러 언어로 구현해 보면 연구자가 정한 조건과 프로그램의 기본 설정을 구별할 수 있다. [아홉 언어로 비교한 사례](examples/nine-languages/README.ko.md#design)에서 보듯, 어떤 선택을 프로그램에 맡기느냐에 따라 결과가 달라지기도 한다. 이런 사례를 통해 연구자가 wom에서 직접 정할 수 있어야 하는 규칙을 찾아간다.
+같은 연구를 여러 언어로 구현해 보면 연구자가 정한 조건과 프로그램의 기본 설정을 구별할 수 있다. [아홉 언어로 비교한 사례](examples/cross-language/README.ko.md#design)에서 보듯, 어떤 선택을 프로그램에 맡기느냐에 따라 결과가 달라지기도 한다. 이런 사례를 통해 연구자가 wom에서 직접 정할 수 있어야 하는 규칙을 찾아간다.
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](references/wom-problem/README.ko.md) · [이름에 담긴 뜻](references/wom-problem/README.ko.md#name-and-scope)
 
@@ -40,7 +40,7 @@
 - **두 번째 꼭지** · [사회적 관계와 건강](references/health-networks/README.ko.md)
 - **세 번째 꼭지** · [인용과 학술 평가](INDEX.ko.md#topic-3)
 
-[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/nine-languages/README.ko.md)
+[아홉 프로그래밍 언어로 비교한 157개 규칙](examples/cross-language/README.ko.md) · [실행과 검증 범위](examples/cross-language/README.ko.md#replay)
 
 <a id="시뮬레이션"></a>
 

@@ -14,7 +14,7 @@
 
 推論をコードにすると、論文に明記されていない仮定が見えてくることがある。研究を再現する際に AI がその仮定を補ったのなら、どこから AI の解釈が入ったのかを他の研究者がたどれる必要がある。第一の柱で集めた事例が、第二の柱の出発点になる。AI が使うことを念頭に設計するプログラミング言語 wom で、何をどう記述できるようにするかを、こうした事例から考えていく。
 
-同じ研究を複数の言語で実装すると、研究者が決めた条件と、言語の初期設定が結果に及ぼす影響とを区別しやすくなる。[9言語での比較](examples/nine-languages/README.ja.md#design)のように、一つずつ違いを確かめながら、どの規則を研究者自身が wom で指定できるようにするかを決めていく。
+同じ研究を複数の言語で実装すると、研究者が決めた条件と、言語の初期設定が結果に及ぼす影響とを区別しやすくなる。[9言語での比較](examples/cross-language/README.ja.md#design)のように、一つずつ違いを確かめながら、どの規則を研究者自身が wom で指定できるようにするかを決めていく。
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](references/wom-problem/README.ja.md) · [名前の由来](references/wom-problem/README.ja.md#name-and-scope)
 
@@ -40,7 +40,7 @@
 - **研究テーマ2**　[社会関係と健康](references/health-networks/README.ja.md)
 - **研究テーマ3**　[引用と研究評価](INDEX.ja.md#topic-3)
 
-[9つのプログラミング言語で比べる157の規則](examples/nine-languages/README.ja.md)
+[9つのプログラミング言語で比べる157の規則](examples/cross-language/README.ja.md) · [実行と検証の範囲](examples/cross-language/README.ja.md#replay)
 
 <a id="シミュレーション"></a>
 

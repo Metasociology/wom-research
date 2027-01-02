@@ -1,4 +1,4 @@
-"""usage: python -I -B -X utf8 regression/sweep.py [cases] [seed] [language...]   (from examples/nine-languages/)
+"""usage: python -I -B -X utf8 regression/sweep.py [cases] [seed] [language...]   (from examples/cross-language/)
 
 Many random inputs for the two repaired rules, near one, near the edge -1e-12 and near the middle of the sixth place.
 Every language answers all of them. The targets come from exact fractions of the numbers as written. Nothing is kept but the counts."""
@@ -39,7 +39,7 @@ def shares(rng):
 
 
 def main():
-    if N < 1 or not set(ONLY) <= set(H.ORDER):
+    if N < 1 or not set(ONLY) <= set(H.PLANS["batch05"]).intersection(H.PLANS["batch22"]):
         raise SystemExit("Specify a positive number of cases and valid language names")
     bad = 0
     for name, key, make, wrap in (("batch05", "1/C09.pathway", pathways, list), ("batch22", "1/extra.relations", shares, lambda a: ["R13.adjusted", a])):

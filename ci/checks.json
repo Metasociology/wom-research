@@ -1,0 +1,167 @@
+{
+  "extra": [
+    "examples/01-advice/compare_networkx.py",
+    "references/social-capital/twins.py"
+  ],
+  "args": {
+    "references/health-networks/check.py": [
+      "--rust"
+    ]
+  },
+  "delegated": {
+    "references/health-networks/contrasts/h19/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h21/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h31/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h33/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h34/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/julia/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/limits/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/limits/h20_check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/measurement/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/models/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/primary/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/rstats/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/rust/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/sql/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/trends/check.py": "references/health-networks/check.py",
+    "references/health-networks/portable/check.py": "references/health-networks/check.py",
+    "references/health-networks/ports/check.py": "references/health-networks/check.py",
+    "references/health-networks/proofs/check.py": "references/health-networks/check.py",
+    "references/health-networks/rules/check.py": "references/health-networks/check.py",
+    "references/social-capital/studies/calculations/applications/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/foundations/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/health/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/relations/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/claims/health/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/claims/networks/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/claims/theory/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/core/check.py": "references/social-capital/studies/claims/check.py"
+  },
+  "profiles": {
+    "linux": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "win32": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ],
+    "darwin": [
+      "Python+",
+      "JavaScript+",
+      "R",
+      "Julia",
+      "SQL",
+      "Rust",
+      "Java",
+      "C#",
+      "Perl"
+    ]
+  },
+  "versions": {
+    "node": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "--version"
+      ]
+    },
+    "Rscript": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "--version"
+      ]
+    },
+    "julia": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "--startup-file=no",
+        "--history-file=no",
+        "--version"
+      ]
+    },
+    "rustc": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "--version"
+      ]
+    },
+    "javac": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "-version"
+      ]
+    },
+    "java": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "-version"
+      ]
+    },
+    "perl": {
+      "hosts": [
+        "linux",
+        "win32",
+        "darwin"
+      ],
+      "args": [
+        "-e",
+        "print \"$^V\\n\""
+      ]
+    },
+    "dotnet": {
+      "hosts": [
+        "darwin",
+        "linux"
+      ],
+      "args": [
+        "--list-sdks"
+      ]
+    },
+    "csc": {
+      "hosts": [
+        "win32"
+      ],
+      "args": [
+        "/help"
+      ]
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "routes": {
+    "examples/01-advice": [
+      "examples/01-advice/responses.tsv",
+      "examples/01-advice/check.py"
+    ],
+    "examples/02-third-party": [
+      "",
+      "examples/02-third-party/check.py"
+    ],
+    "references/social-capital": [
+      "",
+      ""
+    ],
+    "references/social-capital/studies/applied": [
+      "",
+      ""
+    ],
+    "references/social-capital/studies/arguments": [
+      "",
+      "references/social-capital/studies/arguments/check.py"
+    ],
+    "references/social-capital/studies/bridges": [
+      "",
+      "references/social-capital/studies/bridges/check.py"
+    ],
+    "references/social-capital/studies/claims": [
+      "references/social-capital/studies/claims/index.tsv",
+      "references/social-capital/studies/claims/check.py"
+    ],
+    "references/social-capital/studies/claims/networks": [
+      "",
+      "references/social-capital/studies/claims/networks/check.py"
+    ],
+    "references/social-capital/studies/claims/theory": [
+      "",
+      "references/social-capital/studies/claims/theory/check.py"
+    ],
+    "references/social-capital/studies/comparisons": [
+      "",
+      "references/social-capital/studies/comparisons/check.py"
+    ],
+    "references/social-capital/studies/core": [
+      "",
+      "references/social-capital/studies/core/check.py"
+    ],
+    "references/social-capital/studies/corrections": [
+      "",
+      "references/social-capital/studies/corrections/check.py"
+    ],
+    "references/social-capital/studies/theory": [
+      "",
+      ""
+    ],
+    "references/health-networks": [
+      "references/health-networks/works.tsv",
+      "references/health-networks/check.py"
+    ],
+    "references/social-capital/studies/claims/health": [
+      "",
+      "references/social-capital/studies/claims/health/check.py"
+    ],
+    "references/author-order": [
+      "references/author-order/claims.json",
+      "references/author-order/check.py"
+    ],
+    "references/citation-networks": [
+      "references/citation-networks/claims.json",
+      "references/citation-networks/check.py"
+    ],
+    "references/citation-opportunities": [
+      "",
+      ""
+    ],
+    "references/citation-ranks": [
+      "references/citation-ranks/claims.json",
+      "references/citation-ranks/check.py"
+    ],
+    "references/citation-requests": [
+      "references/citation-requests/claims.json",
+      "references/citation-requests/check.py"
+    ],
+    "references/citation-votes": [
+      "references/citation-votes/claims.json",
+      "references/citation-votes/check.py"
+    ],
+    "references/citation-window": [
+      "references/citation-window/claims.json",
+      "references/citation-window/check.py"
+    ],
+    "references/editor-comments": [
+      "references/editor-comments/claims.json",
+      "references/editor-comments/check.py"
+    ],
+    "references/prestige-review": [
+      "references/prestige-review/claims.json",
+      "references/prestige-review/check.py"
+    ],
+    "references/review-agreement": [
+      "references/review-agreement/claims.json",
+      "references/review-agreement/check.py"
+    ],
+    "references/input-checks": [
+      "references/input-checks/results.json",
+      "references/input-checks/check.py"
+    ],
+    "references/wom-problem": [
+      "",
+      ""
+    ],
+    "references/game-theory": [
+      "",
+      ""
+    ],
+    "examples/cross-language": [
+      "examples/cross-language/index.tsv",
+      "examples/cross-language/check.py"
+    ],
+    "examples/nine-languages": [
+      "examples/nine-languages/index.tsv",
+      "examples/nine-languages/check.py"
+    ]
+  },
+  "checks": [
+    "examples/01-advice/check.py",
+    "examples/01-advice/compare_networkx.py",
+    "examples/02-third-party/check.py",
+    "examples/cross-language/check.py",
+    "references/author-order/check.py",
+    "references/author-order/crosscheck.mjs",
+    "references/citation-networks/check.py",
+    "references/citation-networks/crosscheck.mjs",
+    "references/citation-ranks/check.py",
+    "references/citation-ranks/crosscheck.cjs",
+    "references/citation-requests/check.py",
+    "references/citation-requests/crosscheck.mjs",
+    "references/citation-votes/check.py",
+    "references/citation-votes/crosscheck.cjs",
+    "references/citation-window/check.py",
+    "references/citation-window/crosscheck.mjs",
+    "references/editor-comments/check.py",
+    "references/editor-comments/crosscheck.mjs",
+    "references/health-networks/check.py",
+    "references/health-networks/contrasts/h19/check.py",
+    "references/health-networks/contrasts/h21/check.py",
+    "references/health-networks/contrasts/h31/check.py",
+    "references/health-networks/contrasts/h33/check.py",
+    "references/health-networks/contrasts/h34/check.py",
+    "references/health-networks/contrasts/julia/check.py",
+    "references/health-networks/contrasts/limits/check.py",
+    "references/health-networks/contrasts/limits/h20_check.py",
+    "references/health-networks/contrasts/measurement/check.py",
+    "references/health-networks/contrasts/models/check.py",
+    "references/health-networks/contrasts/primary/check.py",
+    "references/health-networks/contrasts/rstats/check.py",
+    "references/health-networks/contrasts/rust/check.py",
+    "references/health-networks/contrasts/sql/check.py",
+    "references/health-networks/contrasts/trends/check.py",
+    "references/health-networks/portable/check.py",
+    "references/health-networks/ports/check.py",
+    "references/health-networks/proofs/check.py",
+    "references/health-networks/rules/check.py",
+    "references/input-checks/check.py",
+    "references/prestige-review/check.py",
+    "references/prestige-review/crosscheck.mjs",
+    "references/review-agreement/check.py",
+    "references/review-agreement/crosscheck.mjs",
+    "references/social-capital/studies/arguments/check.py",
+    "references/social-capital/studies/arguments/test_mutations.py",
+    "references/social-capital/studies/bridges/check.py",
+    "references/social-capital/studies/calculations/applications/check.py",
+    "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/foundations/check.py",
+    "references/social-capital/studies/calculations/health/check.py",
+    "references/social-capital/studies/calculations/relations/check.py",
+    "references/social-capital/studies/calculations/test_mutations.py",
+    "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/claims/health/check.py",
+    "references/social-capital/studies/claims/networks/check.py",
+    "references/social-capital/studies/claims/theory/check.py",
+    "references/social-capital/studies/comparisons/check.py",
+    "references/social-capital/studies/core/check.py",
+    "references/social-capital/studies/core/networkx_check.py",
+    "references/social-capital/studies/corrections/check.py",
+    "references/social-capital/studies/ports/check.py",
+    "references/social-capital/twins.py"
+  ],
+  "studies": [
+    "references/author-order",
+    "references/citation-networks",
+    "references/citation-ranks",
+    "references/citation-requests",
+    "references/citation-votes",
+    "references/citation-window",
+    "references/editor-comments",
+    "references/prestige-review",
+    "references/review-agreement"
+  ],
+  "records": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "delegated": {
+    "references/health-networks/contrasts/h19/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h21/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h31/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h33/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/h34/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/julia/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/limits/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/limits/h20_check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/measurement/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/models/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/primary/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/rstats/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/rust/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/sql/check.py": "references/health-networks/check.py",
+    "references/health-networks/contrasts/trends/check.py": "references/health-networks/check.py",
+    "references/health-networks/portable/check.py": "references/health-networks/check.py",
+    "references/health-networks/ports/check.py": "references/health-networks/check.py",
+    "references/health-networks/proofs/check.py": "references/health-networks/check.py",
+    "references/health-networks/rules/check.py": "references/health-networks/check.py",
+    "references/social-capital/studies/calculations/applications/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/foundations/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/health/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/calculations/relations/check.py": "references/social-capital/studies/calculations/check.py",
+    "references/social-capital/studies/claims/health/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/claims/networks/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/claims/theory/check.py": "references/social-capital/studies/claims/check.py",
+    "references/social-capital/studies/core/check.py": "references/social-capital/studies/claims/check.py"
+  }
+}
