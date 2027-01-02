@@ -60,6 +60,24 @@ Suppose a simulation in Part II uses a single agent to decide on punishment. If 
 - **Topic 8** · [Object-oriented ontology](INDEX.md#topic-8)
 - **Topic 9** · [Assemblage theory](INDEX.md#topic-9)
 
+### Part IV · Entrepreneurship
+
+When we credit a single entrepreneur with an innovation, how much did that person achieve on their own?
+
+- **Topic 10** · [The nature and development of entrepreneurship](INDEX.md#topic-10)
+- **Topic 11** · [Opportunity discovery, opportunity creation and innovation](INDEX.md#topic-11)
+- **Topic 12** · [Entrepreneurship and social development](INDEX.md#topic-12)
+
+### Part V · Opportunities and rewards
+
+Does the person who creates an opportunity also reap the greatest reward from it?
+
+- **Topic 13** · [Social position and the formation of ties](INDEX.md#topic-13)
+- **Topic 14** · [Social networks and status attainment](INDEX.md#topic-14)
+- **Topic 15** · [Institutions and the structure of rewards](INDEX.md#topic-15)
+
+[Why put entrepreneurship first?](RESEARCH.md#en-part-order)
+
 ## Examples and checks
 
 - [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)

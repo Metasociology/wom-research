@@ -60,6 +60,24 @@ Supongamos que en una simulación de la Parte II un solo agente decide las sanci
 - **Tema 8** · [Ontología orientada a objetos](INDEX.es.md#topic-8)
 - **Tema 9** · [Teoría de los ensamblajes](INDEX.es.md#topic-9)
 
+### Parte IV · Emprendimiento
+
+Cuando atribuimos una innovación a un solo emprendedor, ¿hasta qué punto es mérito suyo?
+
+- **Tema 10** · [Naturaleza y formación del espíritu emprendedor](INDEX.es.md#topic-10)
+- **Tema 11** · [Innovación, descubrimiento y creación de oportunidades](INDEX.es.md#topic-11)
+- **Tema 12** · [Emprendimiento y desarrollo social](INDEX.es.md#topic-12)
+
+### Parte V · Oportunidades y recompensas
+
+¿Es la persona que crea una oportunidad quien obtiene la mayor recompensa por ella?
+
+- **Tema 13** · [Posición social y formación de vínculos](INDEX.es.md#topic-13)
+- **Tema 14** · [Redes sociales y logro de estatus](INDEX.es.md#topic-14)
+- **Tema 15** · [Instituciones y estructura de las recompensas](INDEX.es.md#topic-15)
+
+[¿Por qué abordar primero el emprendimiento?](RESEARCH.md#es-part-order)
+
 ## Ejemplos y comprobaciones
 
 - [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)

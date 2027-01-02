@@ -4,7 +4,7 @@
 
 First line of research · [wom-research](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
-[The wom problem](references/wom-problem/README.md) · [Part I · Connections](#theme-connections) · [Part II · Simulation](#theme-simulation) · [Part III · Actors and objects](#theme-actors-objects) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
+[The wom problem](references/wom-problem/README.md) · [Part I · Connections](#theme-connections) · [Part II · Simulation](#theme-simulation) · [Part III · Actors and objects](#theme-actors-objects) · [Part IV · Entrepreneurship](#theme-entrepreneurship) · [Part V · Opportunities and rewards](#theme-opportunities-rewards) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
 
 <a id="theme-connections"></a>
 
@@ -117,6 +117,74 @@ A document written simply to record what happened may later serve as grounds for
 ### Topic 9 · Assemblage theory
 
 If the people who decide whom to punish change, is it still the same institution? [Manuel DeLanda’s](https://edinburghuniversitypress.com/book-assemblage-theory.html) assemblage theory gives us a way to ask when several elements working together can be treated as a single actor. Returning to the model in [Topic 6](#topic-6), we can then reconsider whether one agent can represent the people, procedures and records involved in deciding on punishment.
+
+<a id="theme-entrepreneurship"></a>
+
+## Part IV · Entrepreneurship
+
+How do people who make the most of the opportunities their society offers differ from those who create opportunities that never existed there before?
+
+<a id="topic-10"></a>
+
+### Topic 10 · The nature and development of entrepreneurship
+
+When several people launch a project together, whom would we describe as entrepreneurial? [Part III](#theme-actors-objects) asks when a group can be treated as a single actor. One person sees a possibility, another develops the technology it calls for, and a third brings the team together. What qualities did each bring to the venture, and what did they learn by working together?
+
+We also ask how a willingness to take risks, achievement motivation, competitiveness and empathy combine in one person.
+
+<a id="topic-11"></a>
+
+### Topic 11 · Opportunity discovery, opportunity creation and innovation
+
+How can we tell whether someone spotted an opportunity that others had missed or created an opportunity through their own initiative? The question applies to scientific research and the arts as well as to starting a business. Could we recognize entrepreneurship before we knew whether the attempt would succeed?
+
+Do encounters with people unlike us help us discover opportunities, while ties to people like us help us act on them? Under what conditions might the reverse hold?
+
+<a id="topic-12"></a>
+
+### Topic 12 · Entrepreneurship and social development
+
+Suppose one person starts a venture that fails. Someone else builds on that attempt and makes a fortune.
+
+Which of the two showed entrepreneurship?
+
+The first venture may have opened up possibilities for others that outlasted the business itself. Whose subsequent work would we need to follow to understand how that first attempt changed society?
+
+<a id="theme-opportunities-rewards"></a>
+
+## Part V · Opportunities and rewards
+
+Which traits helped people succeed in a given society, and which did they acquire only after they succeeded? Which of these traits does the community have reason to encourage?
+
+<a id="topic-13"></a>
+
+### Topic 13 · Social position and the formation of ties
+
+Imagine an organization with fewer people at each successive level. As we move up, do we have to work more often with people who think differently? Counting the people at our level cannot tell us how many of them share our views.
+
+Say we need to choose five people to work with, but only two of the candidates share our views. At least three of our partners must then hold different views. What changes if we can work with fewer people or look for partners in other organizations? Does working with someone who disagrees with us mean we respect their judgment?
+
+Taking the [opportunities for contact discussed in Topic 1](references/social-capital/studies/core/README.md#r08) as our benchmark, we consider rank and opinion separately. Could the same person tend to form ties with people of similar rank (*homophily*) and with people who hold different views (*heterophily*)?
+
+Online, we can track whose posts a recommendation algorithm shows us and which of those authors we start a conversation with. Whether our attitude toward people who disagree with us changes is a separate question.
+
+<a id="topic-14"></a>
+
+### Topic 14 · Social networks and status attainment
+
+Do people who get along with those who disagree with them tend to attain higher social status? Or does a higher social position require them to get along with people who think differently?
+
+Suppose two colleagues hold the same rank and one is promoted. We now count their relationship as a tie between ranks even if they remain just as close. We distinguish changes in ties from changes in rank by tracking when each occurred. We also distinguish [resources people could draw on through their contacts](references/social-capital/studies/core/README.md#f20) from help they actually received.
+
+<a id="topic-15"></a>
+
+### Topic 15 · Institutions and the structure of rewards
+
+If one person creates an opportunity and someone else reaps the greatest reward, which institutions shaped that distribution? In the simulation proposed in [Topic 6](#topic-6), we could vary the rules for allocating rewards and compare the activities people choose.
+
+Suppose a belief is widespread among wealthy people. Whom would we have to study to find out what proportion of those who hold that belief become wealthy? We would need separate evidence to tell whether the belief helped people build wealth, whether their beliefs changed after they became wealthy, and whether living standards rose across the community.
+
+Even if a belief or practice contributed to someone's success, what further grounds would we need to entrust that person with leading a community? This brings us back to [the wom problem](references/wom-problem/README.md). Who needs to be able to live well for a community to flourish?
 
 <a id="survey-responses-and-measurement"></a>
 

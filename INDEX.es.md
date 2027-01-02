@@ -4,7 +4,7 @@
 
 Primera línea de investigación · [wom-research](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
 
-[El problema wom](references/wom-problem/README.es.md) · [Parte I · Conexiones](#theme-connections) · [Parte II · Simulación](#theme-simulation) · [Parte III · Actores y objetos](#theme-actors-objects) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
+[El problema wom](references/wom-problem/README.es.md) · [Parte I · Conexiones](#theme-connections) · [Parte II · Simulación](#theme-simulation) · [Parte III · Actores y objetos](#theme-actors-objects) · [Parte IV · Emprendimiento](#theme-entrepreneurship) · [Parte V · Oportunidades y recompensas](#theme-opportunities-rewards) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
 
 <a id="theme-connections"></a>
 
@@ -117,6 +117,74 @@ Un documento redactado para dejar constancia de lo ocurrido puede acabar sirvien
 ### Tema 9 · Teoría de los ensamblajes
 
 Si cambian las personas que deciden a quién sancionar, ¿sigue siendo la misma institución? A partir de la teoría de los ensamblajes (*assemblage theory*) de [Manuel DeLanda](https://edinburghuniversitypress.com/book-assemblage-theory.html), preguntamos en qué condiciones podemos tratar como un solo actor a varios elementos que actúan en conjunto. Volvamos al modelo del [tema 6](#topic-6). ¿Se dan esas condiciones para tratar como un solo agente al conjunto de personas, procedimientos y registros que intervienen en la decisión?
+
+<a id="theme-entrepreneurship"></a>
+
+## Parte IV · Emprendimiento
+
+¿En qué se diferencian quienes saben aprovechar las oportunidades que les ofrece su sociedad de quienes crean oportunidades que antes no existían en ella?
+
+<a id="topic-10"></a>
+
+### Tema 10 · Naturaleza y formación del espíritu emprendedor
+
+Cuando varias personas ponen en marcha una iniciativa, ¿a quién atribuimos el espíritu emprendedor? En la [Parte III](#theme-actors-objects) nos preguntamos en qué condiciones podemos considerar a varias personas como un solo actor. Imaginemos que una vislumbra una posibilidad, otra desarrolla la tecnología necesaria y una tercera reúne al equipo. ¿Qué cualidades tenía cada una al principio y qué aprendió al trabajar con las demás?
+
+También nos interesa cómo se combinan en una persona la disposición a asumir riesgos, la motivación de logro, la competitividad y la empatía.
+
+<a id="topic-11"></a>
+
+### Tema 11 · Innovación, descubrimiento y creación de oportunidades
+
+¿Cómo distinguir una oportunidad que siempre estuvo ahí y pasó inadvertida de otra que solo llegó a existir gracias a la iniciativa de alguien? La pregunta se plantea tanto en la investigación científica y en las artes como en la creación de empresas. ¿Podríamos reconocer el espíritu emprendedor antes de saber si el intento tuvo éxito?
+
+¿Nos ayuda el trato con personas distintas de nosotros a descubrir oportunidades y el trato con personas afines a aprovecharlas? ¿En qué condiciones podría ocurrir lo contrario?
+
+<a id="topic-12"></a>
+
+### Tema 12 · Emprendimiento y desarrollo social
+
+Supongamos que una persona emprende un negocio que fracasa y otra aprovecha ese primer intento para amasar una fortuna.
+
+¿En cuál de las dos reconocemos el espíritu emprendedor?
+
+Las posibilidades que una empresa abre a otras personas pueden perdurar tras su cierre. Para entender qué cambió en la sociedad a raíz de la primera iniciativa, ¿de quiénes tendríamos que seguir la trayectoria a partir de entonces?
+
+<a id="theme-opportunities-rewards"></a>
+
+## Parte V · Oportunidades y recompensas
+
+Entre los rasgos de las personas que tienen éxito en una sociedad, ¿cuáles contribuyeron a su éxito y cuáles adquirieron después? ¿Cuáles de esos rasgos tiene motivos la comunidad para fomentar?
+
+<a id="topic-13"></a>
+
+### Tema 13 · Posición social y formación de vínculos
+
+Imaginemos una organización en la que, cuanto más alto es el nivel jerárquico, menos personas lo ocupan. Al ascender, ¿tenemos más necesidad de colaborar con quienes piensan de otra manera? Saber cuántas personas ocupan nuestro mismo nivel no nos dice cuántas comparten nuestra opinión.
+
+Si necesitamos trabajar con cinco personas y solo dos de las disponibles comparten nuestra opinión, al menos tres pensarán de otra manera. ¿Qué cambia si podemos trabajar con menos personas o buscar colaboradores en otras organizaciones? ¿Basta con colaborar con alguien que discrepa de nosotros para concluir que respetamos su criterio?
+
+Tomando como referencia las [oportunidades de contacto del tema 1](references/social-capital/studies/core/README.es.md#r08), consideramos por separado la posición jerárquica y las opiniones. ¿Puede una misma persona tender a relacionarse con quienes ocupan posiciones similares (*homofilia*) y con quienes tienen opiniones distintas (*heterofilia*)?
+
+En internet podemos observar de quiénes son las publicaciones que nos recomienda el algoritmo y con cuáles de esas personas entablamos una conversación. Otra cuestión es si cambia nuestra actitud hacia quienes discrepan de nosotros.
+
+<a id="topic-14"></a>
+
+### Tema 14 · Redes sociales y logro de estatus
+
+¿Alcanzan posiciones sociales más altas quienes saben entenderse con personas que piensan de otra manera? ¿O es la posición que ocupan la que les exige entenderse con ellas?
+
+Supongamos que dos colegas ocupan el mismo nivel y solo uno asciende. Ahora su relación se registra como un vínculo entre personas de distinto rango, aunque siga siendo igual de estrecha. Conviene precisar cuándo cambió la relación y cuándo cambió la posición de cada cual. También distinguimos [los recursos que se podían movilizar a través de los contactos](references/social-capital/studies/core/README.es.md#f20) de la ayuda que se recibió en la práctica.
+
+<a id="topic-15"></a>
+
+### Tema 15 · Instituciones y estructura de las recompensas
+
+Si una persona crea una oportunidad y otra obtiene la mayor recompensa, ¿qué instituciones influyeron en ese reparto? Siguiendo el planteamiento del [tema 6](#topic-6), podríamos simular cómo varían las actividades que elige la gente al cambiar las reglas de reparto.
+
+Supongamos que una convicción está muy extendida entre las personas ricas. ¿A quiénes tendríamos que estudiar para saber qué proporción de quienes la comparten llegó a enriquecerse? Habría que examinar por separado si esa convicción contribuyó a que acumularan riqueza, si sus convicciones cambiaron después de enriquecerse y si en ese proceso mejoraron las condiciones de vida de toda la comunidad.
+
+Aunque una convicción o una conducta haya contribuido al éxito de una persona, ¿qué otras razones harían falta para confiarle la dirección de una comunidad? Volvemos así al [problema wom](references/wom-problem/README.es.md). ¿Quiénes deben poder vivir bien en una sociedad para que la comunidad progrese?
 
 <a id="respuestas-a-encuestas-y-medición"></a>
 

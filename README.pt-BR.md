@@ -60,6 +60,24 @@ Imagine que, em uma simulação da Parte II, um único agente decida sobre a pun
 - **Tema 8** · [Ontologia orientada a objetos](INDEX.pt-BR.md#topic-8)
 - **Tema 9** · [Teoria do agenciamento](INDEX.pt-BR.md#topic-9)
 
+### Parte IV · Empreendedorismo
+
+Quando atribuímos uma inovação a um único empreendedor, até que ponto o mérito é dele?
+
+- **Tema 10** · [A natureza e a formação do espírito empreendedor](INDEX.pt-BR.md#topic-10)
+- **Tema 11** · [Inovação, descoberta e criação de oportunidades](INDEX.pt-BR.md#topic-11)
+- **Tema 12** · [Empreendedorismo e desenvolvimento social](INDEX.pt-BR.md#topic-12)
+
+### Parte V · Oportunidades e recompensas
+
+Quem cria uma oportunidade é também quem recebe a maior recompensa por ela?
+
+- **Tema 13** · [Posição social e formação de laços](INDEX.pt-BR.md#topic-13)
+- **Tema 14** · [Redes sociais e aquisição de status](INDEX.pt-BR.md#topic-14)
+- **Tema 15** · [Instituições e estrutura de recompensas](INDEX.pt-BR.md#topic-15)
+
+[Por que começar pelo empreendedorismo?](RESEARCH.md#pt-br-part-order)
+
 ## Exemplos e verificações
 
 - [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)
