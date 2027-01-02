@@ -124,6 +124,25 @@ If the people who decide whom to punish change, is it still the same institution
 
 How do people who make the most of the opportunities their society offers differ from those who create opportunities that never existed there before?
 
+<details>
+<summary>How Parts IV and V fit together</summary>
+
+We conceived Parts IV and V together. If social position shapes whom people meet, and those encounters shape the opportunities open to them, how do people create new opportunities through those same relationships? We first considered devoting a single topic to entrepreneurship, between status attainment and the structure of rewards. We gave it a part of its own to explore how entrepreneurship develops, how it changes society, and whether we can recognize it in science and the arts as well as in business.
+
+1. [How are people connected?](#theme-connections)
+2. [What happens when people in a network interact?](#theme-simulation)
+3. [What counts as a single actor in those interactions?](#theme-actors-objects)
+4. [How do actors create possibilities that did not exist before?](#theme-entrepreneurship)
+5. [Who gets opportunities in a society, and who is rewarded for which actions?](#theme-opportunities-rewards)
+
+Starting with opportunities and rewards would make it easier to see whom each person could meet and what resources they could draw on at the outset. Without that information, we might attribute differences in outcomes entirely to personal qualities, even when people started from very different positions.
+
+We chose to put entrepreneurship first for two reasons. Part III asks when several people can act as one. That leads us to ask why we credit one person with an innovation that many helped bring about. We also want to avoid circular reasoning. If we define entrepreneurship by the traits successful people share and then attribute their success to entrepreneurship, we end up where we started. To test that explanation, we need to be able to recognize entrepreneurship before we know whether a venture succeeded.
+
+Part IV follows an initiative far enough to see what it made possible for others. Part V asks who gained access to those opportunities and who received the rewards. Even though we address these questions in that order, the first step in the study is to establish what opportunities and resources each person had at the outset.
+
+</details>
+
 <a id="topic-10"></a>
 
 ### Topic 10 · The nature and development of entrepreneurship

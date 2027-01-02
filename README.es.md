@@ -76,8 +76,6 @@ Cuando atribuimos una innovación a un solo emprendedor, ¿hasta qué punto es m
 - **Tema 14** · [Redes sociales y logro de estatus](INDEX.es.md#topic-14)
 - **Tema 15** · [Instituciones y estructura de las recompensas](INDEX.es.md#topic-15)
 
-[¿Por qué abordar primero el emprendimiento?](RESEARCH.md#es-part-order)
-
 ## Ejemplos y comprobaciones
 
 - [Listas vacías y respuestas indeterminadas](references/health-networks/README.es.md#input-boundaries)

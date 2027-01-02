@@ -124,6 +124,25 @@ Si cambian las personas que deciden a quién sancionar, ¿sigue siendo la misma 
 
 ¿En qué se diferencian quienes saben aprovechar las oportunidades que les ofrece su sociedad de quienes crean oportunidades que antes no existían en ella?
 
+<details>
+<summary>Cómo se articulan las partes IV y V</summary>
+
+Las partes IV y V se concibieron juntas. Si la posición social condiciona a quién podemos conocer y esos encuentros influyen en las oportunidades a nuestro alcance, ¿cómo creamos nuevas oportunidades a través de esas mismas relaciones? En un principio consideramos dedicar al emprendimiento un tema entre el logro de estatus y la estructura de las recompensas. Decidimos dedicarle una parte entera para explorar cómo se forma el espíritu emprendedor, cómo transforma la sociedad y si también se manifiesta en la ciencia y las artes, más allá de la creación de empresas.
+
+1. [¿Cómo se relacionan las personas?](#theme-connections)
+2. [¿Qué consecuencias tienen las interacciones entre personas vinculadas entre sí?](#theme-simulation)
+3. [¿Qué podemos considerar un solo actor en esas interacciones?](#theme-actors-objects)
+4. [¿Cómo crean los actores posibilidades que antes no existían?](#theme-entrepreneurship)
+5. [¿A quién ofrece oportunidades la sociedad, a quién recompensa y por qué acciones?](#theme-opportunities-rewards)
+
+Empezar por las oportunidades y las recompensas permite apreciar con quién podía relacionarse cada persona y de qué recursos disponía desde el principio. Si desconocemos esas diferencias de partida, podemos caer en la tentación de atribuir la disparidad de resultados únicamente a las cualidades personales.
+
+Dos razones nos llevaron a comenzar por el emprendimiento. En la Parte III examinamos cuándo varias personas pueden actuar como una sola. Esto nos lleva a preguntar por qué atribuimos a una sola persona una innovación que muchas hicieron posible. También queremos evitar un razonamiento circular. Si definimos el espíritu emprendedor a partir de los rasgos comunes a quienes tuvieron éxito y luego explicamos ese éxito por su espíritu emprendedor, volvemos al punto de partida. Para poner a prueba esa explicación necesitamos reconocer el espíritu emprendedor antes de conocer el resultado de la iniciativa.
+
+Por eso, en la Parte IV seguimos la trayectoria de una iniciativa hasta ver qué hizo posible para otras personas. En la Parte V examinamos quién tuvo acceso a esas oportunidades y quién recibió las recompensas. Aunque leamos las dos partes en este orden, la investigación comienza por averiguar con qué oportunidades y recursos contaba cada persona antes de que empezara el proyecto.
+
+</details>
+
 <a id="topic-10"></a>
 
 ### Tema 10 · Naturaleza y formación del espíritu emprendedor

@@ -76,8 +76,6 @@
 - **研究テーマ14**　[社会ネットワークと地位達成](INDEX.ja.md#topic-14)
 - **研究テーマ15**　[制度と報酬の構造](INDEX.ja.md#topic-15)
 
-[なぜアントレプレナーシップを先に扱うのか](RESEARCH.md#ja-part-order)
-
 ## 例と検証資料
 
 - [空の名簿と判定できない回答](references/health-networks/README.ja.md#input-boundaries)

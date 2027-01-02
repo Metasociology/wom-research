@@ -76,8 +76,6 @@
 - **열네 번째 꼭지** · [사회연결망과 지위 획득](INDEX.ko.md#topic-14)
 - **열다섯 번째 꼭지** · [제도와 보상 구조](INDEX.ko.md#topic-15)
 
-[왜 기업가정신을 먼저 다루는가?](RESEARCH.md#ko-part-order)
-
 ## 예제와 검증 자료
 
 - [빈 명단과 판정할 수 없는 응답](references/health-networks/README.ko.md#input-boundaries)

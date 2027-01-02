@@ -8,25 +8,11 @@
 
 <a id="en-part-order"></a>
 
-### Why put entrepreneurship first? · 2027-01-02
-
-We conceived Parts IV and V together. If social position shapes whom people meet, and those encounters shape the opportunities open to them, how do people create new opportunities through those same relationships? We first considered devoting a single topic to entrepreneurship, between status attainment and the structure of rewards. We gave it a part of its own to explore how entrepreneurship develops, how it changes society, and whether we can recognize it in science and the arts as well as in business.
-
-1. [How are people connected?](INDEX.md#theme-connections)
-2. [What happens when people in a network interact?](INDEX.md#theme-simulation)
-3. [What counts as a single actor in those interactions?](INDEX.md#theme-actors-objects)
-4. [How do actors create possibilities that did not exist before?](INDEX.md#theme-entrepreneurship)
-5. [Who gets opportunities in a society, and who is rewarded for which actions?](INDEX.md#theme-opportunities-rewards)
-
-Starting with opportunities and rewards would make it easier to see whom each person could meet and what resources they could draw on at the outset. Without that information, we might attribute differences in outcomes entirely to personal qualities, even when people started from very different positions.
-
-We chose to put entrepreneurship first for two reasons. Part III asks when several people can act as one. That leads us to ask why we credit one person with an innovation that many helped bring about. We also want to avoid circular reasoning. If we define entrepreneurship by the traits successful people share and then attribute their success to entrepreneurship, we end up where we started. To test that explanation, we need to be able to recognize entrepreneurship before we know whether a venture succeeded.
-
-Part IV follows an initiative far enough to see what it made possible for others. Part V asks who gained access to those opportunities and who received the rewards. Even though we address these questions in that order, the first step in the study is to establish what opportunities and resources each person had at the outset.
+### Terminology and editing for [Part IV](INDEX.md#theme-entrepreneurship) and [Part V](INDEX.md#theme-opportunities-rewards) · 2027-01-02
 
 In Topic 14, *status attainment* includes the wider process of reaching a social position. A promotion is one example. See [Nan Lin’s review of social networks and status attainment](https://www.annualreviews.org/content/journals/10.1146/annurev.soc.25.1.467).
 
-The researcher framed the questions and chose the order of the two parts. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) compared the two outlines, drafted and translated the text, and checked the five editions and their links. Two other Codex reviewers using the same model and reasoning setting compared the drafts with the Korean text, one for Japanese and one for Spanish and Brazilian Portuguese. These were editorial checks. We consulted academic usage in each language without verifying a parallel set of published translations. No native-speaker review was conducted.
+The researcher framed the questions and chose the order of the two parts. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) compared the two outlines, drafted and translated the text, and checked the five editions and their links. Two other Codex reviewers using the same model and reasoning setting compared the drafts with the Korean text, one for Japanese and one for Spanish and Brazilian Portuguese. These were editorial checks. We consulted academic usage in each language without verifying a parallel set of published translations. No native-speaker review was conducted. The same Codex editor moved the discussion of the sequence to Part IV and checked the links in all five editions.
 
 <a id="en-meaning"></a>
 
@@ -364,25 +350,11 @@ The researcher chose to retain the research archive and its history here, with l
 
 <a id="ko-part-order"></a>
 
-### 왜 기업가정신을 먼저 다루는가? · 2027-01-02
-
-제4부와 제5부는 함께 구상했다. 사회적 지위에 따라 만날 수 있는 사람이 달라지고, 누구를 만나느냐에 따라 얻을 수 있는 기회가 달라진다면, 그 관계 속에서 새로운 기회를 만들어 내는 사람은 어떻게 설명할 수 있을까? 처음에는 기업가정신을 지위 획득과 보상 구조 사이에 한 꼭지로 두는 안을 검토했다. 기업가정신은 어떻게 형성되며 사회를 어떻게 바꾸는가? 창업뿐 아니라 과학과 예술에서도 기업가정신을 찾을 수 있을까? 이 질문들을 충분히 다루기 위해 한 부를 따로 두었다.
-
-1. [인간은 어떻게 연결되는가?](INDEX.ko.md#theme-connections)
-2. [연결된 인간들의 상호작용은 어떤 결과를 만들어 내는가?](INDEX.ko.md#theme-simulation)
-3. [그 상호작용에서 무엇을 하나의 행위자로 볼 수 있는가?](INDEX.ko.md#theme-actors-objects)
-4. [행위자는 어떻게 기존에 없던 가능성을 만들어 내는가?](INDEX.ko.md#theme-entrepreneurship)
-5. [사회는 누구에게 기회를 주고, 누구의 어떤 행동에 보상하는가?](INDEX.ko.md#theme-opportunities-rewards)
-
-기회와 보상을 먼저 다루면 각자가 처음부터 누구를 만날 수 있었고 어떤 자원을 쓸 수 있었는지가 잘 보인다. 출발점이 달랐다는 사실을 모르면 두 사람의 성과가 엇갈린 이유를 개인의 성향에서만 찾기 쉽다.
-
-기업가정신을 먼저 다루기로 한 데에는 두 가지 이유가 있다. 제3부에서 여러 사람을 언제 하나의 행위자로 볼 수 있는지 물었다면, 이제 여러 사람이 함께 이룬 혁신을 왜 한 사람의 이름으로 설명하는지 물을 수 있다. 또 성공한 사람들의 공통점을 기업가정신이라고 정의한 뒤 그들이 기업가정신 덕분에 성공했다고 말하면 설명이 제자리를 맴돈다. 시도의 성패를 알기 전에도 기업가정신을 알아볼 수 있어야 이 설명을 검증할 수 있다.
-
-그래서 제4부에서는 한 사람의 시도가 다른 사람에게 어떤 일을 가능하게 했는지까지 따라간다. 제5부에서는 누가 그 기회를 얻었고 누구에게 보상이 돌아갔는지 살핀다. 두 부를 이 순서로 읽더라도 연구에서는 시도에 앞서 각자가 누릴 수 있었던 기회와 자원부터 확인해야 한다.
+### [제4부](INDEX.ko.md#theme-entrepreneurship)와 [제5부](INDEX.ko.md#theme-opportunities-rewards)의 용어와 문안 · 2027-01-02
 
 열네 번째 꼭지에서 ‘지위 획득’은 한 사람이 사회적 지위를 얻는 과정을 가리킨다. 승진은 그 과정을 설명하는 한 가지 예다. 이 용어가 쓰인 맥락은 [김두환의 교육사회학 논문 초록](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001162761)에서도 확인할 수 있다.
 
-연구자가 두 부의 문제를 제기하고 순서를 정했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 두 가지 구성을 비교해 제안하고 다섯 언어의 문안을 작성·번역한 뒤 링크와 함께 점검했다. 같은 모델과 추론 설정을 사용한 별도의 Codex 검토자 두 명이 각각 일본어 초안과 스페인어·브라질 포르투갈어 초안을 한국어와 대조했다. 검토 범위는 문서에 한정했다. 언어별 학술 용례는 확인했으며 같은 논문의 번역본 대조나 원어민 감수는 거치지 않았다.
+연구자가 두 부의 문제를 제기하고 순서를 정했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 두 가지 구성을 비교해 제안하고 다섯 언어의 문안을 작성·번역한 뒤 링크와 함께 점검했다. 같은 모델과 추론 설정을 사용한 별도의 Codex 검토자 두 명이 각각 일본어 초안과 스페인어·브라질 포르투갈어 초안을 한국어와 대조했다. 검토 범위는 문서에 한정했다. 언어별 학술 용례는 확인했으며 같은 논문의 번역본 대조나 원어민 감수는 거치지 않았다. 같은 Codex 편집자가 두 부의 순서를 정한 이유를 제4부로 옮기고 다섯 언어의 링크를 확인했다.
 
 <a id="ko-meaning"></a>
 
@@ -718,25 +690,11 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 <a id="ja-part-order"></a>
 
-### なぜアントレプレナーシップを先に扱うのか · 2027-01-02
-
-第4部と第5部は一緒に構想した。社会的地位によって出会える相手が変わり、誰と出会うかによって得られる機会が変わるとすれば、そうした関係のなかで新たな機会を生み出す人の存在をどう説明できるだろうか。当初は、地位達成と報酬の構造を扱う二つのテーマの間に、アントレプレナーシップを一つの研究テーマとして置く案を考えた。その後、アントレプレナーシップがどう育まれ、社会をどう変えるのか、また起業に限らず科学や芸術にも見いだせるのかを掘り下げるために、一つの部を充てることにした。
-
-1. [人と人はどのようにつながるのか。](INDEX.ja.md#theme-connections)
-2. [つながりのある人々の相互作用は何をもたらすのか。](INDEX.ja.md#theme-simulation)
-3. [その相互作用のなかで、何を一つの行為者とみなせるのか。](INDEX.ja.md#theme-actors-objects)
-4. [行為者はそれまでになかった可能性をどのように生み出すのか。](INDEX.ja.md#theme-entrepreneurship)
-5. [社会は誰に機会を与え、誰のどのような行動に報いるのか。](INDEX.ja.md#theme-opportunities-rewards)
-
-機会と報酬を先に扱うと、誰が当初からどんな人に会え、どんな資源を使えたのかに目が向く。出発点の違いを知らずに成果を比べると、その差を個人の資質だけで説明してしまいかねない。
-
-アントレプレナーシップを先に置いた理由は二つある。第3部では、複数の人を一つの行為者とみなせる条件を考えた。そこから、多くの人がともに成し遂げたイノベーションがなぜ一人の功績とされるのか、という問いに進むことができる。もう一つは、議論の循環を避けるためだ。成功した人の共通点をアントレプレナーシップと定義し、それがあったから成功したと説明すれば、議論は元に戻ってしまう。この説明を検証するには、試みの成否がわかる前にもアントレプレナーシップを見分けられる必要がある。
-
-そこで第4部では、ある人の試みが他の人に何を可能にしたかまでを追う。第5部では、その機会を誰が得て、報酬が誰の手に渡ったかを考える。この順で読み進める場合も、調査では試みが始まる前に各人がどのような機会や資源を得られたかをまず確かめる。
+### [第4部](INDEX.ja.md#theme-entrepreneurship)と[第5部](INDEX.ja.md#theme-opportunities-rewards)の用語と編集 · 2027-01-02
 
 研究テーマ14の「地位達成」は、ある人が社会的地位を得る過程を指す。昇進はその一例である。ネットワークとの関係でこの語を用いた例は、[関東社会学会第54回大会のテーマセッションの趣旨](https://www.kantohsociologicalsociety.jp/congress/54/points_theme-session.html)にも見られる。
 
-研究者が二つの部の問いを提起し、順序を決めた。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が二つの構成案を比較・提案し、5言語の文面を執筆・翻訳してリンクとともに点検した。別の二つのCodexセッションでも同じモデルと推論設定を用い、一方で日本語の草稿を、もう一方でスペイン語とブラジルポルトガル語の草稿を韓国語と照合した。点検の対象は文書に限った。各言語の学術的な用例は確認したが、同一論文の翻訳との照合や母語話者による校閲は行っていない。
+研究者が二つの部の問いを提起し、順序を決めた。OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が二つの構成案を比較・提案し、5言語の文面を執筆・翻訳してリンクとともに点検した。別の二つのCodexセッションでも同じモデルと推論設定を用い、一方で日本語の草稿を、もう一方でスペイン語とブラジルポルトガル語の草稿を韓国語と照合した。点検の対象は文書に限った。各言語の学術的な用例は確認したが、同一論文の翻訳との照合や母語話者による校閲は行っていない。同じCodexの編集担当が、二つの部をこの順に置いた理由を第4部に移し、5言語のリンクを確認した。
 
 <a id="ja-meaning"></a>
 
@@ -1072,25 +1030,11 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 <a id="es-part-order"></a>
 
-### ¿Por qué abordar primero el emprendimiento? · 2027-01-02
-
-Las partes IV y V se concibieron juntas. Si la posición social condiciona a quién podemos conocer y esos encuentros influyen en las oportunidades a nuestro alcance, ¿cómo creamos nuevas oportunidades a través de esas mismas relaciones? En un principio consideramos dedicar al emprendimiento un tema entre el logro de estatus y la estructura de las recompensas. Decidimos dedicarle una parte entera para explorar cómo se forma el espíritu emprendedor, cómo transforma la sociedad y si también se manifiesta en la ciencia y las artes, más allá de la creación de empresas.
-
-1. [¿Cómo se relacionan las personas?](INDEX.es.md#theme-connections)
-2. [¿Qué consecuencias tienen las interacciones entre personas vinculadas entre sí?](INDEX.es.md#theme-simulation)
-3. [¿Qué podemos considerar un solo actor en esas interacciones?](INDEX.es.md#theme-actors-objects)
-4. [¿Cómo crean los actores posibilidades que antes no existían?](INDEX.es.md#theme-entrepreneurship)
-5. [¿A quién ofrece oportunidades la sociedad, a quién recompensa y por qué acciones?](INDEX.es.md#theme-opportunities-rewards)
-
-Empezar por las oportunidades y las recompensas permite apreciar con quién podía relacionarse cada persona y de qué recursos disponía desde el principio. Si desconocemos esas diferencias de partida, podemos caer en la tentación de atribuir la disparidad de resultados únicamente a las cualidades personales.
-
-Dos razones nos llevaron a comenzar por el emprendimiento. En la Parte III examinamos cuándo varias personas pueden actuar como una sola. Esto nos lleva a preguntar por qué atribuimos a una sola persona una innovación que muchas hicieron posible. También queremos evitar un razonamiento circular. Si definimos el espíritu emprendedor a partir de los rasgos comunes a quienes tuvieron éxito y luego explicamos ese éxito por su espíritu emprendedor, volvemos al punto de partida. Para poner a prueba esa explicación necesitamos reconocer el espíritu emprendedor antes de conocer el resultado de la iniciativa.
-
-Por eso, en la Parte IV seguimos la trayectoria de una iniciativa hasta ver qué hizo posible para otras personas. En la Parte V examinamos quién tuvo acceso a esas oportunidades y quién recibió las recompensas. Aunque leamos las dos partes en este orden, la investigación comienza por averiguar con qué oportunidades y recursos contaba cada persona antes de que empezara el proyecto.
+### Terminología y redacción de las partes [IV](INDEX.es.md#theme-entrepreneurship) y [V](INDEX.es.md#theme-opportunities-rewards) · 2027-01-02
 
 En el tema 14, el *logro de estatus* se refiere al proceso por el que una persona alcanza una posición social. Un ascenso laboral es solo un ejemplo. Véase el apartado sobre [capital social, logro de estatus y acceso al empleo](https://memoria.fahce.unlp.edu.ar/trab_eventos/ev.11416/ev.11416.pdf) para un ejemplo de uso.
 
-La persona responsable de la investigación planteó las preguntas y eligió el orden de las dos partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propuso y comparó las dos opciones, redactó y tradujo los textos y comprobó las cinco versiones y sus enlaces. En dos sesiones adicionales de Codex se compararon los borradores con el texto coreano, con el mismo modelo y nivel de razonamiento. En una se revisó la versión japonesa y en la otra, las versiones en español y portugués de Brasil. La revisión se limitó a los documentos. Se consultaron usos académicos en cada idioma, sin cotejar traducciones de un mismo artículo ni recurrir a una revisión por hablantes nativos.
+La persona responsable de la investigación planteó las preguntas y eligió el orden de las dos partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propuso y comparó las dos opciones, redactó y tradujo los textos y comprobó las cinco versiones y sus enlaces. En dos sesiones adicionales de Codex se compararon los borradores con el texto coreano, con el mismo modelo y nivel de razonamiento. En una se revisó la versión japonesa y en la otra, las versiones en español y portugués de Brasil. La revisión se limitó a los documentos. Se consultaron usos académicos en cada idioma, sin cotejar traducciones de un mismo artículo ni recurrir a una revisión por hablantes nativos. El mismo editor de Codex trasladó la explicación del orden de las dos partes a la parte IV y revisó los enlaces en los cinco idiomas.
 
 <a id="es-meaning"></a>
 
@@ -1426,25 +1370,11 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 
 <a id="pt-br-part-order"></a>
 
-### Por que começar pelo empreendedorismo? · 2027-01-02
-
-As partes IV e V foram concebidas em conjunto. Se a posição social influencia quem podemos conhecer e esses encontros afetam as oportunidades a nosso alcance, como criamos novas oportunidades por meio dessas mesmas relações? A primeira ideia foi dedicar ao empreendedorismo um tema entre a aquisição de status e a estrutura de recompensas. Decidimos reservar uma parte inteira para examinar como se forma o espírito empreendedor, como ele transforma a sociedade e se também se manifesta na ciência e nas artes, além da criação de empresas.
-
-1. [Como as pessoas se conectam?](INDEX.pt-BR.md#theme-connections)
-2. [O que resulta da interação entre pessoas ligadas umas às outras?](INDEX.pt-BR.md#theme-simulation)
-3. [O que podemos considerar um único ator nessas interações?](INDEX.pt-BR.md#theme-actors-objects)
-4. [Como os atores criam possibilidades que antes não existiam?](INDEX.pt-BR.md#theme-entrepreneurship)
-5. [A quem a sociedade oferece oportunidades, quem ela recompensa e por quais ações?](INDEX.pt-BR.md#theme-opportunities-rewards)
-
-Começar pelas oportunidades e recompensas ajuda a perceber com quem cada pessoa podia se relacionar e de que recursos dispunha desde o início. Se ignorarmos que as pessoas partiram de condições diferentes, corremos o risco de atribuir a disparidade de resultados apenas às características pessoais.
-
-Duas razões nos levaram a começar pelo empreendedorismo. Na Parte III, perguntamos em que condições várias pessoas podem agir como um único ator. Isso nos leva a perguntar por que atribuímos a uma só pessoa uma inovação que muitas tornaram possível. Também queremos evitar um raciocínio circular. Se definirmos o espírito empreendedor pelas características comuns às pessoas bem-sucedidas e depois explicarmos o sucesso delas pelo espírito empreendedor, voltamos ao ponto de partida. Para testar essa explicação, precisamos reconhecer o espírito empreendedor antes de saber se a iniciativa deu certo.
-
-Por isso, na Parte IV, acompanhamos uma iniciativa até entender o que ela tornou possível para outras pessoas. Na Parte V, examinamos quem teve acesso a essas oportunidades e quem recebeu as recompensas. Ainda que a leitura siga essa ordem, o primeiro passo da pesquisa é verificar de que oportunidades e recursos cada pessoa dispunha antes do início do projeto.
+### Terminologia e redação das partes [IV](INDEX.pt-BR.md#theme-entrepreneurship) e [V](INDEX.pt-BR.md#theme-opportunities-rewards) · 2027-01-02
 
 No tema 14, a *aquisição de status* é o processo pelo qual uma pessoa alcança uma posição social. Uma promoção no trabalho é um exemplo. O termo também aparece na seção “A Análise da Realização de Êxito” do artigo [O Brasil que sobe e desce](https://www.scielo.br/j/dados/a/GLK96ZNyDjPpxfNz35MmXZs/?lang=pt).
 
-A pessoa responsável pela pesquisa formulou as perguntas e escolheu a ordem das duas partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propôs e comparou as duas opções, redigiu e traduziu os textos e conferiu as cinco versões e seus links. Duas outras sessões do Codex, com o mesmo modelo e nível de raciocínio, compararam os rascunhos com o texto em coreano. Uma examinou a versão em japonês e a outra, as versões em espanhol e português do Brasil. A revisão se limitou aos documentos. Foram consultados usos acadêmicos em cada idioma, sem cotejo de traduções de um mesmo artigo nem revisão por falantes nativos.
+A pessoa responsável pela pesquisa formulou as perguntas e escolheu a ordem das duas partes. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) propôs e comparou as duas opções, redigiu e traduziu os textos e conferiu as cinco versões e seus links. Duas outras sessões do Codex, com o mesmo modelo e nível de raciocínio, compararam os rascunhos com o texto em coreano. Uma examinou a versão em japonês e a outra, as versões em espanhol e português do Brasil. A revisão se limitou aos documentos. Foram consultados usos acadêmicos em cada idioma, sem cotejo de traduções de um mesmo artigo nem revisão por falantes nativos. O mesmo editor do Codex transferiu para a parte IV a explicação sobre a ordem das duas partes e conferiu os links nos cinco idiomas.
 
 <a id="pt-br-meaning"></a>
 

@@ -76,8 +76,6 @@ Quem cria uma oportunidade é também quem recebe a maior recompensa por ela?
 - **Tema 14** · [Redes sociais e aquisição de status](INDEX.pt-BR.md#topic-14)
 - **Tema 15** · [Instituições e estrutura de recompensas](INDEX.pt-BR.md#topic-15)
 
-[Por que começar pelo empreendedorismo?](RESEARCH.md#pt-br-part-order)
-
 ## Exemplos e verificações
 
 - [Listas vazias e respostas indeterminadas](references/health-networks/README.pt-BR.md#input-boundaries)

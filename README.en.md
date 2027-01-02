@@ -76,8 +76,6 @@ Does the person who creates an opportunity also reap the greatest reward from it
 - **Topic 14** · [Social networks and status attainment](INDEX.md#topic-14)
 - **Topic 15** · [Institutions and the structure of rewards](INDEX.md#topic-15)
 
-[Why put entrepreneurship first?](RESEARCH.md#en-part-order)
-
 ## Examples and checks
 
 - [Empty rosters and indeterminate responses](references/health-networks/README.md#input-boundaries)
