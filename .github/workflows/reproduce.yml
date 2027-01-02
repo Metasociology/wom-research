@@ -159,9 +159,54 @@ jobs:
             dirname "$exe" >> "$GITHUB_PATH"
           fi
 
+      - name: Build a job-local SQLite for Ubuntu's Python
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          # The parser stack can grow since 3.46.0. Match the library used for
+          # the Windows comparison without replacing the image's libsqlite3.
+          # https://www.sqlite.org/releaselog/3_46_0.html
+          # https://www.sqlite.org/releaselog/3_49_1.html
+          work="$(mktemp -d "$RUNNER_TEMP/replay-sqlite.XXXXXXXX")"
+          cd "$work"
+          curl --fail --silent --show-error --location --max-time 120 \
+            https://www.sqlite.org/2025/sqlite-amalgamation-3490100.zip -o source.zip
+          echo '6cebd1d8403fc58c30e93939b246f3e6e58d0765a5cd50546f16c00fd805d2c3  source.zip' | sha256sum -c -
+          "$REPLAY_PYTHON" -I -B - <<'PY'
+          from hashlib import sha3_256
+          from pathlib import Path
+          from zipfile import ZipFile
+          with ZipFile("source.zip") as archive:
+              source = archive.read("sqlite-amalgamation-3490100/sqlite3.c")
+          if sha3_256(source).hexdigest() != "22eab05c842463a3705c63922f12f68531200185ced510ed6aed2065ca44e816":
+              raise SystemExit("SQLite source digest mismatch")
+          Path("sqlite3.c").write_bytes(source)
+          PY
+          cc -O2 -fPIC -shared -Wl,-soname,libsqlite3.so.0 -DSQLITE_ENABLE_MATH_FUNCTIONS \
+            -DSQLITE_ENABLE_COLUMN_METADATA sqlite3.c -o libsqlite3.so.0 -lm -ldl -pthread
+          echo "REPLAY_SQLITE_DIR=$work" >> "$GITHUB_ENV"
+
       - name: Regenerate and compare every required implementation
         shell: pwsh
         run: |
+          if ($IsLinux) {
+            if (!$env:REPLAY_SQLITE_DIR) { throw 'Missing job-local SQLite' }
+            $env:LD_LIBRARY_PATH = (@($env:REPLAY_SQLITE_DIR, $env:LD_LIBRARY_PATH) | Where-Object { $_ }) -join ':'
+          }
+          $verify = @'
+          import sqlite3, sys
+          with sqlite3.connect(":memory:") as db:
+              version, source, root = db.execute("select sqlite_version(), sqlite_source_id(), sqrt(4)").fetchone()
+          print("Replay binding:", sys.platform, sys.version.split()[0], version, source)
+          if version != sqlite3.sqlite_version or root != 2:
+              raise SystemExit("SQLite runtime check failed")
+          if sys.platform == "linux" and (version, source) != (
+              "3.49.1", "2025-02-18 13:38:58 873d4e274b4988d260ba8354a9718324a1c26187a4ab4c1cc0227c03d0f10e70"
+          ):
+              raise SystemExit("Python did not load the pinned SQLite")
+          '@
+          & $env:REPLAY_PYTHON -I -B -X utf8 -c $verify
+          if ($LASTEXITCODE) { throw 'SQLite binding check failed' }
           & $env:REPLAY_PYTHON -B -X utf8 ci/check.py core --ci
           if ($LASTEXITCODE) { throw "Reproduction failed or incomplete ($LASTEXITCODE)" }
 
