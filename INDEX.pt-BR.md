@@ -4,7 +4,7 @@
 
 Primeira linha de pesquisa · [wom-research](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Bibliografia](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes e saúde](references/health-networks/STUDIES.pt-BR.md)
 
-[O problema wom](references/wom-problem/README.pt-BR.md) · [Parte I · Conexões](#theme-connections) · [Parte II · Simulação](#theme-simulation) · [Parte III · Atores e objetos](#theme-actors-objects) · [Parte IV · Empreendedorismo](#theme-entrepreneurship) · [Parte V · Oportunidades e recompensas](#theme-opportunities-rewards) · [Exemplos de respostas a questionários e de mensuração](#respostas-a-questionários-e-mensuração)
+[O problema wom](references/wom-problem/README.pt-BR.md) · [Parte I · Conexões](#theme-connections) · [Parte II · Simulação](#theme-simulation) · [Parte III · Atores e objetos](#theme-actors-objects) · [Parte IV · Empreendedorismo](#theme-entrepreneurship) · [Parte V · Oportunidades e recompensas](#theme-opportunities-rewards) · [Parte VI · Línguas e interdependência humana](#theme-language-interdependence) · [Exemplos de respostas a questionários e de mensuração](#respostas-a-questionários-e-mensuração)
 
 <a id="theme-connections"></a>
 
@@ -195,6 +195,40 @@ Se uma pessoa cria uma oportunidade e outra recebe a maior recompensa, que insti
 Imagine que uma convicção seja comum entre pessoas ricas. Quem teríamos de incluir no estudo para saber que proporção das pessoas com essa convicção enriqueceu? Seria preciso examinar separadamente se a convicção contribuiu para o acúmulo de riqueza, se as pessoas mudaram de convicção depois de enriquecer e se, nesse processo, melhoraram as condições de vida da comunidade como um todo.
 
 Mesmo que uma convicção ou uma forma de agir tenha contribuído para o sucesso de alguém, que outras razões seriam necessárias para confiar a essa pessoa a liderança de uma comunidade? Voltamos ao [problema wom](references/wom-problem/README.pt-BR.md). Quem precisa ter condições de viver bem em uma sociedade para que a comunidade se desenvolva?
+
+<a id="theme-language-interdependence"></a>
+
+## Parte VI · Línguas e interdependência humana
+
+Imagine a história da Torre de Babel ao contrário. Se os seres humanos, que se espalharam pelo mundo e passaram a falar línguas diferentes, voltassem a se entender, será que se reuniriam de novo em um só lugar para construir a mesma torre?
+
+Com o desenvolvimento do comércio internacional e das telecomunicações, passamos a depender cada vez mais uns dos outros. Hoje, a tradução em tempo real com o auxílio da inteligência artificial abre a possibilidade de conversarmos sem que a diferença de idioma seja um obstáculo, mesmo que cada um fale em sua língua materna.
+
+Até aqui, nossa atenção se voltou sobretudo para a maneira de superar as barreiras linguísticas. Cabe perguntar também que funções essas barreiras têm desempenhado ao longo da história da humanidade.
+
+<a id="topic-16"></a>
+
+### Tema 16 · Diversidade linguística e evolução cultural
+
+Grupos humanos que viveram em ambientes distintos desenvolveram línguas, culturas e formas de pensar próprias. A diversidade linguística contribuiu para que a humanidade buscasse soluções distintas para um mesmo problema? Ajudou a retardar a propagação de erros coletivos de julgamento de uma sociedade para outra?
+
+<a id="topic-17"></a>
+
+### Tema 17 · Tradução e compreensão mútua
+
+Por mais precisa que seja a tradução de uma frase, isso não significa que passemos a compartilhar as experiências históricas e os modos de sentir próprios da cultura em que surgiu aquela expressão.
+
+À medida que avançam as tecnologias de tradução, como varia o grau de compreensão entre as pessoas? E como varia a convicção de que se entenderam?
+
+<a id="topic-18"></a>
+
+### Tema 18 · Conexões globais e diferenciação dos grupos
+
+Voltemos ao [exemplo da Parte V](#topic-13). Precisávamos escolher cinco pessoas para trabalhar conosco e, entre as pessoas à nossa volta, só duas concordavam conosco. O que mudaria se agora pudéssemos procurar parceiros de trabalho no mundo inteiro?
+
+Se pudéssemos conversar com qualquer pessoa, talvez já não precisássemos conversar com quem pensa de outra forma.
+
+Em um grupo com uma diversidade cada vez maior de línguas e nacionalidades, as crenças dos integrantes poderiam se tornar mais homogêneas?
 
 <a id="respostas-a-questionários-e-mensuração"></a>
 

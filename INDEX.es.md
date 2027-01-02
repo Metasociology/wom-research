@@ -4,7 +4,7 @@
 
 Primera línea de investigación · [wom-research](README.es.md) · [documents.tsv](documents.tsv) · [Bibliografía](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Redes y salud](references/health-networks/STUDIES.es.md)
 
-[El problema wom](references/wom-problem/README.es.md) · [Parte I · Conexiones](#theme-connections) · [Parte II · Simulación](#theme-simulation) · [Parte III · Actores y objetos](#theme-actors-objects) · [Parte IV · Emprendimiento](#theme-entrepreneurship) · [Parte V · Oportunidades y recompensas](#theme-opportunities-rewards) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
+[El problema wom](references/wom-problem/README.es.md) · [Parte I · Conexiones](#theme-connections) · [Parte II · Simulación](#theme-simulation) · [Parte III · Actores y objetos](#theme-actors-objects) · [Parte IV · Emprendimiento](#theme-entrepreneurship) · [Parte V · Oportunidades y recompensas](#theme-opportunities-rewards) · [Parte VI · Lenguas e interdependencia humana](#theme-language-interdependence) · [Ejemplos de respuestas a encuestas y de medición](#respuestas-a-encuestas-y-medición)
 
 <a id="theme-connections"></a>
 
@@ -195,6 +195,40 @@ Si una persona crea una oportunidad y otra obtiene la mayor recompensa, ¿qué i
 Supongamos que una convicción está muy extendida entre las personas ricas. ¿A quiénes tendríamos que estudiar para saber qué proporción de quienes la comparten llegó a enriquecerse? Habría que examinar por separado si esa convicción contribuyó a que acumularan riqueza, si sus convicciones cambiaron después de enriquecerse y si en ese proceso mejoraron las condiciones de vida de toda la comunidad.
 
 Aunque una convicción o una conducta haya contribuido al éxito de una persona, ¿qué otras razones harían falta para confiarle la dirección de una comunidad? Volvemos así al [problema wom](references/wom-problem/README.es.md). ¿Quiénes deben poder vivir bien en una sociedad para que la comunidad progrese?
+
+<a id="theme-language-interdependence"></a>
+
+## Parte VI · Lenguas e interdependencia humana
+
+Imaginemos la historia de la torre de Babel al revés. Si los seres humanos, que se dispersaron por el mundo y empezaron a hablar lenguas distintas, volvieran a entenderse, ¿se reunirían de nuevo en un mismo lugar para construir la misma torre?
+
+El desarrollo del comercio internacional y de las telecomunicaciones nos ha hecho cada vez más interdependientes. Hoy, la traducción en tiempo real mediante inteligencia artificial abre la posibilidad de conversar sin que las diferencias de idioma supongan un obstáculo, aun cuando cada cual se exprese en su lengua materna.
+
+Hasta ahora nos ha interesado sobre todo cómo superar las barreras lingüísticas. También cabe preguntarse qué funciones han cumplido esas barreras a lo largo de la historia de la humanidad.
+
+<a id="topic-16"></a>
+
+### Tema 16 · Diversidad lingüística y evolución cultural
+
+Los grupos humanos que han vivido en entornos distintos han desarrollado sus propias lenguas, culturas y formas de pensar. ¿Ha contribuido la diversidad lingüística a que la humanidad explore distintas soluciones a un mismo problema? ¿Ha frenado la propagación de los errores colectivos de juicio de una sociedad a otra?
+
+<a id="topic-17"></a>
+
+### Tema 17 · Traducción y comprensión mutua
+
+Por precisa que sea la traducción de una frase, eso no significa que compartamos las experiencias históricas y las maneras de sentir propias de la cultura en la que surgió esa expresión.
+
+A medida que avanzan las tecnologías de traducción, ¿cómo cambia el grado en que nos entendemos y cómo cambia nuestra certeza de habernos entendido?
+
+<a id="topic-18"></a>
+
+### Tema 18 · Conexiones globales y diferenciación de los grupos
+
+Volvamos al [ejemplo de la Parte V](#topic-13). Teníamos que elegir a cinco personas con quienes trabajar y solo dos de nuestro entorno compartían nuestra opinión. ¿Qué cambiaría si ahora pudiéramos buscar colaboradores en todo el mundo?
+
+Si pudiéramos conversar con cualquiera, quizá ya no tuviéramos que hablar con quienes piensan de otra manera.
+
+¿Podrían las creencias de los miembros de un grupo volverse más homogéneas a medida que aumenta la diversidad de lenguas y nacionalidades dentro del grupo?
 
 <a id="respuestas-a-encuestas-y-medición"></a>
 

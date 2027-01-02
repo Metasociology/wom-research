@@ -28,7 +28,7 @@ Ao reproduzir o mesmo estudo em várias linguagens, conseguimos distinguir as es
 
 ## Temas de pesquisa
 
-A Parte I inclui exemplos que você pode executar e código para verificar o raciocínio dos estudos publicados. As partes II a V apresentam as perguntas de cada tema. As partes II e III também trazem sugestões de leitura.
+A Parte I inclui exemplos que você pode executar e código para verificar o raciocínio dos estudos publicados. As partes II a VI apresentam as perguntas de cada tema. As partes II e III também trazem sugestões de leitura.
 
 <a id="conexões"></a>
 
@@ -75,6 +75,14 @@ Como sugere [o exemplo da Parte IV](INDEX.pt-BR.md#topic-12), o fracasso de uma 
 - **Tema 13** · [Posição social e formação de laços](INDEX.pt-BR.md#topic-13)
 - **Tema 14** · [Redes sociais e aquisição de status](INDEX.pt-BR.md#topic-14)
 - **Tema 15** · [Instituições e estrutura de recompensas](INDEX.pt-BR.md#topic-15)
+
+### Parte VI · Línguas e interdependência humana
+
+Imagine a história da Torre de Babel ao contrário. Se os seres humanos, que se espalharam pelo mundo e passaram a falar línguas diferentes, voltassem a se entender, será que se reuniriam de novo em um só lugar para construir a mesma torre?
+
+- **Tema 16** · [Diversidade linguística e evolução cultural](INDEX.pt-BR.md#topic-16)
+- **Tema 17** · [Tradução e compreensão mútua](INDEX.pt-BR.md#topic-17)
+- **Tema 18** · [Conexões globais e diferenciação dos grupos](INDEX.pt-BR.md#topic-18)
 
 ## Exemplos e verificações
 

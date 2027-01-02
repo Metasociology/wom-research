@@ -4,7 +4,7 @@
 
 First line of research · [wom-research](README.md) · [documents.tsv](documents.tsv) · [Bibliography](references/social-capital/CATALOGUE.md) · [RIS](references/social-capital/references.ris) · [Networks and health](references/health-networks/STUDIES.md)
 
-[The wom problem](references/wom-problem/README.md) · [Part I · Connections](#theme-connections) · [Part II · Simulation](#theme-simulation) · [Part III · Actors and objects](#theme-actors-objects) · [Part IV · Entrepreneurship](#theme-entrepreneurship) · [Part V · Opportunities and rewards](#theme-opportunities-rewards) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
+[The wom problem](references/wom-problem/README.md) · [Part I · Connections](#theme-connections) · [Part II · Simulation](#theme-simulation) · [Part III · Actors and objects](#theme-actors-objects) · [Part IV · Entrepreneurship](#theme-entrepreneurship) · [Part V · Opportunities and rewards](#theme-opportunities-rewards) · [Part VI · Language and human interdependence](#theme-language-interdependence) · [Examples of survey responses and measurement](#survey-responses-and-measurement)
 
 <a id="theme-connections"></a>
 
@@ -195,6 +195,40 @@ If one person creates an opportunity and someone else reaps the greatest reward,
 Suppose a belief is widespread among wealthy people. Whom would we have to study to find out what proportion of those who hold that belief become wealthy? We would need separate evidence to tell whether the belief helped people build wealth, whether their beliefs changed after they became wealthy, and whether living standards rose across the community.
 
 Even if a belief or practice contributed to someone's success, what further grounds would we need to entrust that person with leading a community? This brings us back to [the wom problem](references/wom-problem/README.md). Who needs to be able to live well for a community to flourish?
+
+<a id="theme-language-interdependence"></a>
+
+## Part VI · Language and human interdependence
+
+Imagine the story of the Tower of Babel in reverse. If people who had scattered across the world and come to speak different languages could once again understand one another, would they gather in one place to build the same tower?
+
+The growth of international trade and advances in communications technology have made us increasingly dependent on one another. Real-time AI translation is opening up the possibility of talking freely across language barriers while each of us speaks our own native language.
+
+We have long asked how to overcome language barriers. We might also ask what role they have played throughout human history.
+
+<a id="topic-16"></a>
+
+### Topic 16 · Linguistic diversity and cultural evolution
+
+Human communities living in different environments have developed distinct languages, cultures and ways of thinking. Has linguistic diversity helped people explore different solutions to the same problem? Has it slowed the spread of collective errors of judgment from one society to another?
+
+<a id="topic-17"></a>
+
+### Topic 17 · Translation and mutual understanding
+
+Even a perfectly accurate translation of a sentence does not mean we share the historical experiences and cultural sensibilities that shaped the original expression.
+
+How do advances in translation technology affect how well we understand one another and how sure we are that we do?
+
+<a id="topic-18"></a>
+
+### Topic 18 · Global connections and group differentiation
+
+Think back to [Part V](#topic-13), where we had to choose five people to work with. Only two people around us shared our views. What if we could now look for people to work with anywhere in the world?
+
+Once we can talk to anyone, we may no longer need to talk to people who think differently from us.
+
+As the range of languages and nationalities within a group grows, could its members’ beliefs become more alike?
 
 <a id="survey-responses-and-measurement"></a>
 

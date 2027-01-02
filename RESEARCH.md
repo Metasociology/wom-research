@@ -6,6 +6,14 @@
 
 ## English
 
+<a id="en-part-vi"></a>
+
+### [Part VI · Language and human interdependence](INDEX.md#theme-language-interdependence) · 2027-01-02
+
+The researcher asked what role language barriers have played and approved the Korean text and the order of Topics 16–18. Topic 18 returns to the choice of five people in [Topic 13](INDEX.md#topic-13). All three topics present research questions.
+
+The lead editor proposed the outline, wrote the Korean and English texts and checked all five editions and their links. One session drafted the Japanese translation and another the Spanish and Brazilian Portuguese translations. A fourth compared the drafts with the Korean text. All used OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`). We checked published usage of [*cultural evolution*](https://plato.stanford.edu/entries/evolution-cultural/) in each language. We did not compare five editions of a single work or obtain a native-speaker review.
+
 <a id="en-part-order"></a>
 
 ### Terminology and editing for [Part IV](INDEX.md#theme-entrepreneurship) and [Part V](INDEX.md#theme-opportunities-rewards) · 2027-01-02
@@ -354,6 +362,14 @@ The researcher chose to retain the research archive and its history here, with l
 
 ## 한국어
 
+<a id="ko-part-vi"></a>
+
+### [제6부 · 언어와 인류의 상호의존](INDEX.ko.md#theme-language-interdependence) · 2027-01-02
+
+연구자가 언어의 장벽이 인류에게 어떤 기능을 해 왔는지 물었고, 한국어 원고와 세 꼭지의 순서를 확정했다. 열여덟 번째 꼭지에서는 [열세 번째 꼭지](INDEX.ko.md#topic-13)에서 함께 일할 다섯 사람을 고르던 사례로 돌아간다. 세 꼭지에는 연구 질문을 담았다.
+
+주 담당은 구성을 제안하고 한국어와 영어 원고를 쓴 뒤 다섯 언어의 문안과 링크를 대조했다. 두 편집 세션이 각각 일본어 초안과 스페인어·브라질 포르투갈어 초안을 썼고, 별도 검토 세션이 번역문을 한국어 원고와 대조했다. 네 세션 모두 OpenAI Codex Desktop `gpt-6.3-astra`(`ultra`)을 사용했다. ‘[문화적 진화](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001757847)’의 언어별 출판 용례를 확인했다. 동일 저작의 다섯 언어 번역본 대조와 원어민 감수는 거치지 않았다.
+
 <a id="ko-part-order"></a>
 
 ### [제4부](INDEX.ko.md#theme-entrepreneurship)와 [제5부](INDEX.ko.md#theme-opportunities-rewards)의 용어와 문안 · 2027-01-02
@@ -699,6 +715,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="ja"></a>
 
 ## 日本語
+
+<a id="ja-part-vi"></a>
+
+### [第6部　言語と人類の相互依存](INDEX.ja.md#theme-language-interdependence) · 2027-01-02
+
+研究者は言葉の壁が人類にとって果たしてきた役割を問い、韓国語の原稿と三つの研究テーマの順序を決めた。研究テーマ18では、[研究テーマ13](INDEX.ja.md#topic-13)で一緒に仕事をする相手を5人選ぶ例に戻る。いずれのテーマも研究の問いを示している。
+
+主担当が構成を提案し、韓国語と英語の原稿を作成したうえで、5言語の文章とリンクを確認した。二つの編集セッションがそれぞれ日本語版とスペイン語・ブラジルポルトガル語版の草稿を作成し、別のセッションで各訳を韓国語の原稿と照合した。四つのセッションはいずれも OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`） を使用した。「[文化進化](https://www.ai-gakkai.or.jp/resource/my-bookmark/my-bookmark_vol31-no6/)」に当たる語の用例を各言語の刊行物で確認した。同一著作の5言語版の照合と母語話者による校閲は行っていない。
 
 <a id="ja-part-order"></a>
 
@@ -1046,6 +1070,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español
 
+<a id="es-part-vi"></a>
+
+### [Parte VI · Lenguas e interdependencia humana](INDEX.es.md#theme-language-interdependence) · 2027-01-02
+
+El investigador planteó la pregunta sobre las funciones de las barreras lingüísticas y aprobó el texto en coreano y el orden de los temas 16 a 18. El último retoma el ejemplo del [tema 13](INDEX.es.md#topic-13), en el que había que elegir a cinco personas. Los tres temas presentan preguntas de investigación.
+
+La sesión principal propuso la estructura, redactó los textos en coreano e inglés y revisó las cinco versiones y sus enlaces. Una sesión preparó el borrador en japonés y otra, los de español y portugués de Brasil. Una cuarta sesión cotejó las traducciones con el original coreano. Las cuatro usaron OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`). Se comprobó el uso de [*evolución cultural*](https://www.scielo.org.mx/scielo.php?pid=S2395-87822024000100257&script=sci_arttext) en publicaciones en cada lengua. No se cotejaron versiones de una misma obra en los cinco idiomas ni se contó con una revisión de hablantes nativos.
+
 <a id="es-part-order"></a>
 
 ### Terminología y redacción de las partes [IV](INDEX.es.md#theme-entrepreneurship) y [V](INDEX.es.md#theme-opportunities-rewards) · 2027-01-02
@@ -1391,6 +1423,14 @@ Por decisión de la persona responsable de la investigación, se conservaron aqu
 <a name="pt-br"></a>
 
 ## Português (Brasil)
+
+<a id="pt-br-part-vi"></a>
+
+### [Parte VI · Línguas e interdependência humana](INDEX.pt-BR.md#theme-language-interdependence) · 2027-01-02
+
+O pesquisador levantou a questão do papel das barreiras linguísticas e aprovou o texto em coreano e a ordem dos temas 16 a 18. O último retoma o exemplo do [tema 13](INDEX.pt-BR.md#topic-13), em que era preciso escolher cinco pessoas. Os três temas apresentam perguntas de pesquisa.
+
+A sessão principal propôs a estrutura, redigiu os textos em coreano e inglês e conferiu as cinco versões e os links. Uma sessão preparou a versão preliminar em japonês e outra, as versões em espanhol e português do Brasil. Uma quarta sessão comparou as traduções com o original em coreano. As quatro usaram o OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`). Conferimos o uso de [*evolução cultural*](https://www.scielo.br/j/hcsm/a/RRSjpzGcrCvN4QjdBjJNkhm/?lang=pt) em publicações de cada idioma. Não comparamos versões de uma mesma obra nos cinco idiomas nem houve revisão por falantes nativos.
 
 <a id="pt-br-part-order"></a>
 

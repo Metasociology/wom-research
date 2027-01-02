@@ -28,7 +28,7 @@ Implementing the same study in several languages helps us distinguish choices th
 
 ## Research topics
 
-Part I includes examples you can run and code for checking the reasoning in published studies. Parts II through V introduce the research questions for each topic. Parts II and III also include suggested readings.
+Part I includes examples you can run and code for checking the reasoning in published studies. Parts II through VI introduce the research questions for each topic. Parts II and III also include suggested readings.
 
 <a id="connections"></a>
 
@@ -75,6 +75,14 @@ As [the example in Part IV](INDEX.md#topic-12) suggests, one person’s failure 
 - **Topic 13** · [Social position and the formation of ties](INDEX.md#topic-13)
 - **Topic 14** · [Social networks and status attainment](INDEX.md#topic-14)
 - **Topic 15** · [Institutions and the structure of rewards](INDEX.md#topic-15)
+
+### Part VI · Language and human interdependence
+
+Imagine the story of the Tower of Babel in reverse. If people who had scattered across the world and come to speak different languages could once again understand one another, would they gather in one place to build the same tower?
+
+- **Topic 16** · [Linguistic diversity and cultural evolution](INDEX.md#topic-16)
+- **Topic 17** · [Translation and mutual understanding](INDEX.md#topic-17)
+- **Topic 18** · [Global connections and group differentiation](INDEX.md#topic-18)
 
 ## Examples and checks
 
